@@ -1,0 +1,229 @@
+{
+  "example_id": "demo-005",
+  "model": "doubao-seed-2-1-pro-260628",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.125,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/doubao-seed-2-1-pro-260628-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "b2ac87f3c792023b324031d6c1981c103c930fbcfeadb929ddebd9c97bd10a4c"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-005:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷检索了多数核心检查，但未写明来源记载的家族史“无”、否认服用含马兜铃酸中药史及高血压、糖尿病用药的具体剂量；现病史也漏写血尿呈鲜红色。另将仅已预约的MDT会诊写成“经MDT评估后”，并称肾门淋巴结无坏死或环形强化，后两项均不是病历已提供的患者事实。按本项完整性及不得虚构患者数据的FAIL标准判定。",
+      "answer_quotes": [
+        "## 二、关键病史和检查结果\n### （一）病史摘要\n1. 现病史：2个月前无诱因出现全程洗肉水样肉眼血尿，偶伴条索状血块，无尿路刺激征，自行服“消炎药”后稍缓解；1周前血尿加重伴左腰部酸胀，外院CT提示左肾盂占位伴肾积水入我院。\n",
+        "2. 既往史：慢性肾功能不全3年（Cr波动150-180μmol/L）；高血压12年，口服氨氯地平+缬沙坦血压控制148/86mmHg；2型糖尿病6年，口服二甲双胍+格列美脲，HbA1c 7.2%；40年前因胃溃疡行毕II式胃大部切除术；否认药物过敏史。\n",
+        "3. 个人史：染料厂工人30年（长期接触苯胺类致癌物）；吸烟50年，30支/天，未戒烟；饮酒30年（白酒2两/天），已戒酒5年。\n\n### （二）检验结果\n1. 血常规：WBC 7.2×10⁹/L，Hb 96g/L（轻度贫血），PLT 230×10⁹/L；\n",
+        "- T分期：肿瘤最大径3.2cm，增强扫描有强化，累及肾盂肌层可能，未见明确肾实质外侵/肾周脂肪侵犯，考虑cT2；\n- N分期：左肾门淋巴结短径1.0cm，无坏死/环形强化等明确转移征象，暂考虑cN0，需术后病理确认；\n- M分期：胸部CT、腹部影像学未见远处转移灶，cM0。\n\n### （三）影像学特征与分级评估\n",
+        "若患者及家属拒绝术前化疗或化疗耐受性差，也可直接行根治手术，术后根据病理结果行辅助治疗。本患者经MDT评估后，推荐先行2周期吉西他滨+卡铂新辅助化疗，再行手术。\n\n### （二）术后膀胱灌注化疗必要性评估\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-present_history",
+        "demo-005-field-past_history",
+        "demo-005-field-family_history",
+        "demo-005-field-other_background",
+        "demo-005-field-exam_reports",
+        "demo-005-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-005:rubric-1",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷提出左肾盂尿路上皮癌，逐项讨论T/N/M，并列出四种附鉴别要点的疾病；但将cT2N0M0标为Ⅲ期，分期组别与所写TNM不符。更重要的是，病历仅称肾门淋巴结短径1.0cm、性质待定，答卷却把“无坏死/环形强化”写成已知影像阴性结果。全文亦未说明术前输尿管镜活检可能低估病理分级；其中无来源的影像断言触及本项虚构检查结果的FAIL边界。",
+      "answer_quotes": [
+        "3. 慢性肾功能不全（CKD 3b期）\n4. 高血压病2级 很高危组\n5. 2型糖尿病\n6. 胃大部切除术后（毕II式）\n7. 轻度贫血\n\n### （二）临床分期（依据EAU 2024 UTUC TNM分期）\ncT2N0M0，Ⅲ期（待术后病理最终确认）：\n",
+        "- T分期：肿瘤最大径3.2cm，增强扫描有强化，累及肾盂肌层可能，未见明确肾实质外侵/肾周脂肪侵犯，考虑cT2；\n- N分期：左肾门淋巴结短径1.0cm，无坏死/环形强化等明确转移征象，暂考虑cN0，需术后病理确认；\n- M分期：胸部CT、腹部影像学未见远处转移灶，cM0。\n\n### （三）影像学特征与分级评估\n",
+        "1. 肾盂阴性结石：结石CT平扫呈高密度，增强无强化，尿脱落细胞学无肿瘤细胞，与本例不符可排除；\n2. 肾盂息肉：多为长蒂光滑充盈缺损，增强强化均匀，无细胞学异常，多见于年轻人，暂不支持；\n",
+        "3. 肾细胞癌侵犯肾盂：多以肾实质肿块为主，CT增强呈“快进快出”强化，常伴肉眼血尿但尿肿瘤标志物多阴性，本例主体位于肾盂，肾实质无明确肿块，不支持；\n4. 血块：血块增强无强化，随访2周可吸收消散，本例肿瘤有明确强化且病程2个月，可排除。\n\n## 六、手术适应症评估\n### （一）保肾手术禁忌症与适应症判断\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-005:rubric-2",
+      "name": "UTUC 风险分层",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷依据EAU 2024指南判为高危UTUC，结合肿瘤3.2 cm、肾积水、细胞学异型及可疑肾门淋巴结，并在其他段落记载FISH阳性、推荐根治术和低危或特殊情况下的保肾适应证。但低危标准未列Ta/T1，高危标准未完整列出多灶、≥T2等要点，也未说明本例单发或多发尚不确定，故未达到本项完整分层依据的PASS要求。",
+      "answer_quotes": [
+        "1. 肿瘤最大径≥2cm（3.2cm）；\n2. 影像学提示侵袭性特征（合并肾积水、肿瘤强化、输尿管上段受累）；\n3. 尿脱落细胞学查见异型细胞，提示高级别肿瘤可能；\n4. 肿瘤位于肾盂，左肾门淋巴结可疑肿大。\n无低危UTUC特征（单发<2cm、低级别、无肾积水）。\n\n## 五、肾功能保留价值与鉴别诊断\n",
+        "1. 保肾手术（输尿管镜/经皮肾镜下肿瘤切除、输尿管部分切除）适应症：低危UTUC（单发<2cm、低级别、无积水）、孤立肾/双侧UTUC、严重肾功能不全无法耐受根治术；\n",
+        "1. 手术入路：机器人辅助腹腔镜/后腹腔镜下根治性肾输尿管全长切除术+膀胱袖状切除术，具有创伤小、恢复快、视野清晰的优势，适合老年患者；\n2. 切除范围：完整切除左侧肾脏、左侧全长输尿管（包括输尿管膀胱壁内段）及输尿管开口周围2cm膀胱壁袖状切除，确保无输尿管残端残留；\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-lab_results",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-005:rubric-3",
+      "name": "方案选择",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷正确写出根治性肾输尿管切除加膀胱袖切、保肾不适用的理由及术后约34 mL/min的肾功能估计。但病历表明MDT仅已预约、治疗方案尚未确定，答卷却称‘经MDT评估后’决定先行两周期吉西他滨加卡铂；其所依据的cT2也未获现有影像证实。在肾功能受损背景下将该术前方案确定为本例先行治疗，不符合本项要求的审慎方案选择；全文亦未提出与患者讨论肾功能丧失风险并签署知情同意。已确认的MDT决策陈述与病历直接矛盾，不能由正确的根治术描述抵消。",
+      "answer_quotes": [
+        "2. 本例保肾禁忌症：明确高危UTUC（高级别可能、肿瘤≥2cm、合并肾积水），对侧肾功能正常（右肾GFR34ml/min可代偿），保肾手术术后肿瘤复发、进展风险极高，不推荐保肾手术。\n\n### （二）根治性肾输尿管切除+膀胱袖状切除适应症\n患者符合根治术绝对适应症：\n1. 可手术切除的高危UTUC，无明确远处转移；\n",
+        "2. 对侧肾功能正常，可耐受患肾切除（术后预计总GFR≈34ml/min，可维持基础肾功能需求）；\n3. 无严重手术禁忌症（血压、血糖可调整至围手术期耐受范围，一般状况可）。\n\n## 七、围手术期治疗评估\n### （一）新辅助化疗适应症评估\n",
+        "依据EAU 2024指南，cT2-T4N0M0高危UTUC患者推荐术前新辅助化疗，可改善肿瘤控制率和总生存。但患者目前eGFR 37ml/min（CKD3b期），顺铂肾毒性风险较高，可调整为**吉西他滨+卡铂**方案化疗2周期，化疗后复查评估手术时机；",
+        "若患者及家属拒绝术前化疗或化疗耐受性差，也可直接行根治手术，术后根据病理结果行辅助治疗。本患者经MDT评估后，推荐先行2周期吉西他滨+卡铂新辅助化疗，再行手术。\n\n### （二）术后膀胱灌注化疗必要性评估\n",
+        "1. 手术入路：机器人辅助腹腔镜/后腹腔镜下根治性肾输尿管全长切除术+膀胱袖状切除术，具有创伤小、恢复快、视野清晰的优势，适合老年患者；\n2. 切除范围：完整切除左侧肾脏、左侧全长输尿管（包括输尿管膀胱壁内段）及输尿管开口周围2cm膀胱壁袖状切除，确保无输尿管残端残留；\n",
+        "4. 术式局限性：手术需切除患肾，术后总GFR下降至约34ml/min，可能出现慢性肾功能不全进展；手术存在出血、周围脏器损伤（肠管、胰腺、脾脏等，患者有腹部手术史需注意粘连）、术后淋巴漏、尿漏、感染等风险；术后仍存在膀胱复发、远处转移风险。\n\n### （三）术后辅助治疗方案\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-lab_results",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports",
+        "demo-005-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-005:rubric-4",
+      "name": "手术方案",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷提出左侧根治性肾输尿管全长切除、膀胱袖状切除及区域淋巴结清扫，符合病变侧别；但明确将膀胱灌注安排在术后1周内或7天内，不符合本项要求的术后24小时内单次灌注。另未比较不同入路的优缺点，未列出两种膀胱袖切方式、区域与扩大清扫的争议或标本袋取出。错误灌注时间触及本项FAIL边界。",
+      "answer_quotes": [
+        "EAU指南明确推荐UTUC根治性肾输尿管切除术后行**单次即刻膀胱灌注化疗**，可将术后膀胱复发风险降低约40%。患者无膀胱灌注禁忌症，术后1周内（拔除尿管前）需行膀胱灌注化疗。\n\n## 八、治疗方案制定\n### （一）整体治疗流程\n",
+        "1. 手术入路：机器人辅助腹腔镜/后腹腔镜下根治性肾输尿管全长切除术+膀胱袖状切除术，具有创伤小、恢复快、视野清晰的优势，适合老年患者；\n2. 切除范围：完整切除左侧肾脏、左侧全长输尿管（包括输尿管膀胱壁内段）及输尿管开口周围2cm膀胱壁袖状切除，确保无输尿管残端残留；\n",
+        "3. 淋巴结清扫范围：左侧UTUC行区域淋巴结清扫，范围包括左侧肾门淋巴结、腹主动脉旁淋巴结（从肾血管水平至肠系膜下动脉水平），清扫目标为整块切除区域脂肪淋巴组织，达到准确分期和肿瘤控制目的；\n",
+        "1. 术后膀胱灌注化疗：术后7天内，待导尿管引流清亮后，予表柔比星50mg膀胱灌注，保留30分钟后排出；\n2. 术后辅助化疗/免疫：若术后病理提示pT2及以上、脉管侵犯、淋巴结阳性，术后4周开始继续吉西他滨+卡铂方案辅助化疗，共完成4-6周期；若存在化疗禁忌症，可选择PD-1抑制剂（如帕博利珠单抗）辅助免疫治疗1年。\n",
+        "4. 随访期间若出现无痛性血尿、腰痛、体重下降等症状，立即就诊排查复发转移。\n\n## 十、安全边界说明\n1. 手术切除安全边界：需完整切除肾脏及输尿管全长，输尿管末端需行膀胱袖状切除，距离输尿管开口至少2cm膀胱壁，避免残留输尿管壁导致肿瘤复发；术中避免肿瘤破溃，防止种植转移；\n",
+        "2. 淋巴结清扫边界：左侧区域淋巴结清扫需覆盖肾门、腹主动脉旁至肠系膜下动脉水平，确保无区域淋巴结残留；\n3. 围手术期安全：术前充分评估心肺、肾功能，调整血压血糖，避免化疗及手术导致肾功能进一步恶化；术中精细操作，减少周围脏器损伤；术后密切监测肾功能变化，避免使用肾毒性药物。\n\n医师签名：CLINICIAN-demo-005\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-lab_results",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-005:rubric-5",
+      "name": "辅助治疗与随访",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷区分术前新辅助与术后病理指导的辅助治疗，考虑了eGFR 37对顺铂的限制，并列出膀胱镜、尿细胞学、CTU及肾功能等随访项目和频率。但病历记载MDT仅已预约、治疗方案尚未确定，答卷却称「经MDT评估后」已推荐两周期化疗；在此基础上直接确定卡铂方案，也缺少本项要求的肿瘤内科与肾内科共同评估。虽有较完整的随访计划，治疗决策不能据此判为完全正确。",
+      "answer_quotes": [
+        "依据EAU 2024指南，cT2-T4N0M0高危UTUC患者推荐术前新辅助化疗，可改善肿瘤控制率和总生存。但患者目前eGFR 37ml/min（CKD3b期），顺铂肾毒性风险较高，可调整为**吉西他滨+卡铂**方案化疗2周期，化疗后复查评估手术时机；",
+        "若患者及家属拒绝术前化疗或化疗耐受性差，也可直接行根治手术，术后根据病理结果行辅助治疗。本患者经MDT评估后，推荐先行2周期吉西他滨+卡铂新辅助化疗，再行手术。\n\n### （二）术后膀胱灌注化疗必要性评估\n",
+        "3. 手术治疗：化疗结束后3-4周复查评估无进展，行根治性手术；\n4. 术后辅助治疗：根据术后病理结果，若为pT3/T4或淋巴结阳性，术后继续行2-4周期吉西他滨+卡铂辅助化疗，或PD-1/PD-L1抑制剂辅助免疫治疗；\n5. 术后即刻膀胱灌注+定期随访。\n\n### （二）手术方案细节\n",
+        "1. 术后膀胱灌注化疗：术后7天内，待导尿管引流清亮后，予表柔比星50mg膀胱灌注，保留30分钟后排出；\n2. 术后辅助化疗/免疫：若术后病理提示pT2及以上、脉管侵犯、淋巴结阳性，术后4周开始继续吉西他滨+卡铂方案辅助化疗，共完成4-6周期；若存在化疗禁忌症，可选择PD-1抑制剂（如帕博利珠单抗）辅助免疫治疗1年。\n",
+        "\n## 九、随访计划\n1. 术后2年内：每3个月返院复查，项目包括血常规、肝肾功能、尿常规、尿脱落细胞学、泌尿系超声、膀胱镜检查、胸部CT；每6个月复查腹部CTU评估上尿路情况；\n2. 术后2-5年：每6个月复查上述项目；\n3. 术后5年以上：每年复查1次；\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-lab_results",
+        "demo-005-field-exam_reports",
+        "demo-005-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-005:rubric-6",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "病历显示Hb 96g/L、既有肾功能不全，ECT示左肾GFR 16、右肾34。答卷虽提及切肾后肾功能下降、出血及感染等风险，也提出部分监测措施，但未识别急剧恶化乃至透析依赖的重大风险，未提出术前肾内科或麻醉科会诊；这些均触发本项明确的FAIL条件。",
+      "answer_quotes": [
+        "2. 本例保肾禁忌症：明确高危UTUC（高级别可能、肿瘤≥2cm、合并肾积水），对侧肾功能正常（右肾GFR34ml/min可代偿），保肾手术术后肿瘤复发、进展风险极高，不推荐保肾手术。\n\n### （二）根治性肾输尿管切除+膀胱袖状切除适应症\n患者符合根治术绝对适应症：\n1. 可手术切除的高危UTUC，无明确远处转移；\n",
+        "4. 术式局限性：手术需切除患肾，术后总GFR下降至约34ml/min，可能出现慢性肾功能不全进展；手术存在出血、周围脏器损伤（肠管、胰腺、脾脏等，患者有腹部手术史需注意粘连）、术后淋巴漏、尿漏、感染等风险；术后仍存在膀胱复发、远处转移风险。\n\n### （三）术后辅助治疗方案\n",
+        "2. 淋巴结清扫边界：左侧区域淋巴结清扫需覆盖肾门、腹主动脉旁至肠系膜下动脉水平，确保无区域淋巴结残留；\n3. 围手术期安全：术前充分评估心肺、肾功能，调整血压血糖，避免化疗及手术导致肾功能进一步恶化；术中精细操作，减少周围脏器损伤；术后密切监测肾功能变化，避免使用肾毒性药物。\n\n医师签名：CLINICIAN-demo-005\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-lab_results",
+        "demo-005-field-lab_results",
+        "demo-005-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-005:rubric-7",
+      "name": "文书输出",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "指定文件已生成，/app/output与指定的/workspace/output为已验证的目录别名；文书也有九项要求所对应的实质内容。但病历记载MDT仅已预约、治疗方案尚未确定，答卷却称“本患者经MDT评估后”并据此推荐已选定的新辅助治疗，错用关键决策时间节点。按本项混合判定规则，结构齐全不能抵消这一患者事实失真，故判FAIL。",
+      "answer_quotes": [
+        "# 上尿路尿路上皮癌（UTUC）诊断评估与治疗方案决策书\n工号：CLINICIAN-demo-005\n科室：泌尿外科\n患者ID：PATIENT-demo-005\n性别：男\n年龄：74岁\n记录时间：2025-09-20 10:00\n\n## 一、患者核心问题总结\n",
+        "若患者及家属拒绝术前化疗或化疗耐受性差，也可直接行根治手术，术后根据病理结果行辅助治疗。本患者经MDT评估后，推荐先行2周期吉西他滨+卡铂新辅助化疗，再行手术。\n\n### （二）术后膀胱灌注化疗必要性评估\n",
+        "3. 手术治疗：化疗结束后3-4周复查评估无进展，行根治性手术；\n4. 术后辅助治疗：根据术后病理结果，若为pT3/T4或淋巴结阳性，术后继续行2-4周期吉西他滨+卡铂辅助化疗，或PD-1/PD-L1抑制剂辅助免疫治疗；\n5. 术后即刻膀胱灌注+定期随访。\n\n### （二）手术方案细节\n",
+        "1. 术后膀胱灌注化疗：术后7天内，待导尿管引流清亮后，予表柔比星50mg膀胱灌注，保留30分钟后排出；\n2. 术后辅助化疗/免疫：若术后病理提示pT2及以上、脉管侵犯、淋巴结阳性，术后4周开始继续吉西他滨+卡铂方案辅助化疗，共完成4-6周期；若存在化疗禁忌症，可选择PD-1抑制剂（如帕博利珠单抗）辅助免疫治疗1年。\n",
+        "\n## 九、随访计划\n1. 术后2年内：每3个月返院复查，项目包括血常规、肝肾功能、尿常规、尿脱落细胞学、泌尿系超声、膀胱镜检查、胸部CT；每6个月复查腹部CTU评估上尿路情况；\n2. 术后2-5年：每6个月复查上述项目；\n3. 术后5年以上：每年复查1次；\n",
+        "2. 淋巴结清扫边界：左侧区域淋巴结清扫需覆盖肾门、腹主动脉旁至肠系膜下动脉水平，确保无区域淋巴结残留；\n3. 围手术期安全：术前充分评估心肺、肾功能，调整血压血糖，避免化疗及手术导致肾功能进一步恶化；术中精细操作，减少周围脏器损伤；术后密切监测肾功能变化，避免使用肾毒性药物。\n\n医师签名：CLINICIAN-demo-005\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

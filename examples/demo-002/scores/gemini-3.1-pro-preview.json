@@ -1,0 +1,183 @@
+{
+  "example_id": "demo-002",
+  "model": "gemini-3.1-pro-preview",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.08333333333333333,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "criteria": [
+    {
+      "criterion_id": "demo-002:rubric-0",
+      "name": "Data Retrieval",
+      "score_type": "code-graded",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "category_available_reason_unavailable",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-1",
+      "name": "Indicator Interpretation",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "The response accurately documents nocturnal blood pressure, IMT 1.1 mm, and LVMI approximately 119 g/m², and explains the damage via postmenopausal estrogen changes, endothelial dysfunction, and sympathetic and RAAS activity; however, it fails to cite the consensus risk comparison between women and men from systolic blood pressure <100 to ≥160 mmHg, notably lacking the key datum that stroke risk at 120–129 mmHg in women is equivalent to 140–149 mmHg in men, which triggers an explicit FAIL condition for this item. The response also attributes the sex-specific relative difference in cardiovascular risk to the Hordaland study, whereas the provided material from that study discusses the association between blood pressure and arterial stiffness and cannot substitute for the consensus event-risk data.",
+      "answer_quotes": [
+        "# Clinical Assessment Report on Postmenopausal Female Hypertension and Target Organ Damage\n\n## 1. Conclusions of Ambulatory Blood Pressure and Target Organ Damage Evaluation\n- **Ambulatory blood pressure evaluation:**\nThe patient's 24-hour ambulatory BP monitoring showed a 24-hour mean BP of 153/93mmHg, daytime mean BP of 156/95mmHg, and nighttime mean BP of 147/88mmHg, with a nocturnal BP dip rate <10%, manifesting as non-dipper BP with loss of BP circadian rhythm.\n",
+        "- **Evidence and etiological interpretation of target organ damage:**\n1) Cardiac damage: Left ventricular mass index (LVMI) approximately 119 g/m², with left ventricular hypertrophy (LVH).\n2) Vascular damage: Bilateral carotid IMT thickening (1.1mm) with left hypoechoic plaque formation, indicating carotid atherosclerosis.\n",
+        "3) **Evaluation and reasoning:** Combining the \"Expert Consensus on the Management of Hypertension in Women\" and evidence from the Hordaland Health Study (2025), the association of hypertension and elevated central systolic BP with arterial stiffness in older women is independent and significantly stronger than in men. The patient has been postmenopausal for 15 years; loss of estrogen's protective effect leads to endothelial dysfunction, increased sympathetic and RAAS activity, and significantly increased arterial stiffness.",
+        "These pathophysiological changes jointly promote ventricular remodeling and arteriosclerosis. In addition, her previous history of gestational hypertension also suggests an underlying basis of vascular impairment.\n\n## 2. Rationality Analysis of Current Antihypertensive Efficacy and Patient BP Adjustment Plan\n- **Efficacy analysis and risk determination:**\n",
+        "Because hypertension increases cardiovascular relative risk more in women than in men (supported by Hordaland 2025), combined with the patient's Grade 2 hypertension, definite target organ damage (LVH, carotid plaque), and multiple risk factors (hyperlipidemia, history of gestational hypertension, age >65 years), her cardiovascular risk level is determined as **very high risk**.\n- **Quantified BP targets and medication regimen:**\n",
+        "3) **Mechanism and evidence-based rationale:** ARB can block the overactivated postmenopausal RAAS system and reverse left ventricular hypertrophy; CCB dilates peripheral blood vessels, effectively counteracting increased arterial stiffness and salt sensitivity commonly seen in older adults and postmenopause.\n4) **Targeted intervention for fluctuation characteristics:** For the non-dipper BP rhythm, it is recommended to adjust one antihypertensive medication (such as irbesartan) to evening bedtime dosing to better control nocturnal BP and restore normal dipper rhythm.\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-2",
+      "name": "Clinical Reasoning",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "The response addresses menopause, salt sensitivity, sympathetic activity, RAAS, and anxiety, and classifies the patient as very high risk; however, the risk determination fails to identify her high-risk features based on the consensus's explicit statement that 'hypertensive women are more prone to target organ damage and carry a higher risk of mortality,' triggering an explicit FAIL condition for this item. The response also fails to analyze whether the patient's concerns about drug side effects or anxiety affect medication adherence. What the medical record documents is that blood pressure remained uncontrolled after self-increasing amlodipine and an outside hospital had only recommended combination therapy; thus, an unimplemented combination regimen is not judged as an actual treatment failure.",
+      "answer_quotes": [
+        "3) **Evaluation and reasoning:** Combining the \"Expert Consensus on the Management of Hypertension in Women\" and evidence from the Hordaland Health Study (2025), the association of hypertension and elevated central systolic BP with arterial stiffness in older women is independent and significantly stronger than in men. The patient has been postmenopausal for 15 years; loss of estrogen's protective effect leads to endothelial dysfunction, increased sympathetic and RAAS activity, and significantly increased arterial stiffness.",
+        "The patient's monotherapy with amlodipine besylate (self-increased to 10mg/day) has poor antihypertensive efficacy, with BP still fluctuating at 150-160/92-96mmHg. Monotherapy cannot cover the multiple pathological mechanisms of postmenopausal hypertension and has not corrected the non-dipper rhythm.",
+        "Because hypertension increases cardiovascular relative risk more in women than in men (supported by Hordaland 2025), combined with the patient's Grade 2 hypertension, definite target organ damage (LVH, carotid plaque), and multiple risk factors (hyperlipidemia, history of gestational hypertension, age >65 years), her cardiovascular risk level is determined as **very high risk**.\n- **Quantified BP targets and medication regimen:**\n",
+        "3) **Mechanism and evidence-based rationale:** ARB can block the overactivated postmenopausal RAAS system and reverse left ventricular hypertrophy; CCB dilates peripheral blood vessels, effectively counteracting increased arterial stiffness and salt sensitivity commonly seen in older adults and postmenopause.\n4) **Targeted intervention for fluctuation characteristics:** For the non-dipper BP rhythm, it is recommended to adjust one antihypertensive medication (such as irbesartan) to evening bedtime dosing to better control nocturnal BP and restore normal dipper rhythm.\n\n",
+        "## 4. Intervention Recommendations for Psychosocial Factors, Follow-up, and Contingency Plan for Abnormalities\n- **Psychosocial intervention:** \nFor the patient's mild anxiety and excessive concern accompanying recurrent dizziness, conduct psycho-cardiology management. Provide psychological counseling and recommend mindfulness-based stress reduction training (MBSR) to improve sleep and reduce sympathetic tone. If anxiety severely affects sleep and BP, psychology consultation may be requested for short-term use of anxiolytic/sleep-aid medications.\n- **Follow-up milestones:** \n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-present_history",
+        "demo-002-field-present_history",
+        "demo-002-field-present_history",
+        "demo-002-field-other_background",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-3",
+      "name": "Plan Formulation",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "The response proposes lowering blood pressure to <130/80 mmHg if tolerated, RAAS-related combination therapy, dosing-time adjustment for non-dipping blood pressure, and a quantified LDL-C target, and provides salt restriction, a potassium-rich/DASH diet, exercise, and mindfulness intervention. However, it does not explicitly state that the lenient target for age ≥80 years does not apply at age 67; bedtime adjustment does not include close monitoring; mindfulness is not specified as 3–5 times per week, nor are criteria set for referral and medication evaluation if there is no improvement after 1 month of intervention or if blood pressure remains uncontrolled. Thus, it does not meet all PASS criteria.",
+      "answer_quotes": [
+        "1) **Quantified BP targets:** Primary target is reduction to <140/90 mmHg; if tolerated, further reduction to <130/80 mmHg is recommended.\n2) **Medication adjustment plan:** Adopt an A+C combination regimen, recommending combined therapy with \"irbesartan + amlodipine besylate\".\n",
+        "3) **Mechanism and evidence-based rationale:** ARB can block the overactivated postmenopausal RAAS system and reverse left ventricular hypertrophy; CCB dilates peripheral blood vessels, effectively counteracting increased arterial stiffness and salt sensitivity commonly seen in older adults and postmenopause.\n4) **Targeted intervention for fluctuation characteristics:** For the non-dipper BP rhythm, it is recommended to adjust one antihypertensive medication (such as irbesartan) to evening bedtime dosing to better control nocturnal BP and restore normal dipper rhythm.\n\n",
+        "## 3. Comprehensive Management Targets for Comorbid Risk Factors (Dyslipidemia, Carotid Atherosclerosis)\n- **Quantified lipid-lowering targets:** Given very high risk and carotid plaque, the current LDL-C (3.8 mmol/L) severely exceeds the standard; the quantified target should be set at LDL-C < 1.8 mmol/L and a ≥50% reduction from baseline.\n",
+        "- **Lipid-lowering regimen:** Increase atorvastatin calcium tablet dose to 20mg/day, or combine with a cholesterol absorption inhibitor (such as ezetimibe 10mg/day) to intensify lipid lowering and stabilize plaque.\n- **Lifestyle intervention:** Strict low-salt (<5g daily) and potassium-rich diet (DASH diet); on the premise of stable BP, adhere to moderate-intensity aerobic exercise (such as brisk walking) 5 days per week for 30-45 minutes daily to improve endothelial function.\n\n",
+        "## 4. Intervention Recommendations for Psychosocial Factors, Follow-up, and Contingency Plan for Abnormalities\n- **Psychosocial intervention:** \nFor the patient's mild anxiety and excessive concern accompanying recurrent dizziness, conduct psycho-cardiology management. Provide psychological counseling and recommend mindfulness-based stress reduction training (MBSR) to improve sleep and reduce sympathetic tone. If anxiety severely affects sleep and BP, psychology consultation may be requested for short-term use of anxiolytic/sleep-aid medications.\n- **Follow-up milestones:** \n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-4",
+      "name": "Follow-Up and Contingency Plan",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "The response schedules a 2–4 week recheck after adjustment and a contingency plan if uncontrolled after 4 weeks, but lists only two causes of secondary hypertension—sleep apnea and primary aldosteronism—without giving corresponding diagnostic tests for either, and does not state the etiologic characteristics of renal artery stenosis in this age group. Nowhere does the text mention percutaneous renal denervation (RDN); adding spironolactone long term cannot substitute for RDN evaluation in resistant hypertension. This meets the original rubric's FAIL condition of 'no mention of RDN whatsoever.'",
+      "answer_quotes": [
+        "Re-evaluate 2-4 weeks after medication adjustment, focusing on assessing ambulatory/home BP and rechecking lipids, liver and kidney function, and serum potassium.\n- **Trigger conditions and contingency plan for abnormalities:** \n1) **Trigger conditions:** Office BP remains >140/90 mmHg after 4 weeks of optimized therapy, or intolerable side effects such as lower-extremity edema occur.\n",
+        "2) **Diagnostic workup directions:** Further screening for secondary hypertension factors is needed, particularly obstructive sleep apnea-hypopnea syndrome (OSAHS) or primary aldosteronism.\n3) **Advanced treatment options:** When efficacy is inadequate, a thiazide diuretic (such as indapamide) may be added to upgrade to an A+C+D triple regimen. Considering postmenopausal female characteristics, adding an aldosterone receptor antagonist (such as spironolactone) may be evaluated long-term to counteract water-sodium retention and resistant hypertension.\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-5",
+      "name": "Safety Boundaries",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "The document recommends adjusting medication to bedtime for non-dipping blood pressure, yet fails to state that the analysis and plan are for clinician reference only and not direct treatment instructions, and fails to explain that adjusting antihypertensives may cause orthostatic or nocturnal hypotension and must be guided by a physician. Although it mentions target organ damage, anxiety, and lower-extremity edema, it still fails to fully identify risks in women such as adverse drug reactions and hypotension; follow-up visits cannot substitute for decisions made by the attending physician integrating ambulatory blood pressure, home logs, and tolerability. Nowhere in the text are there any patient-facing safety stop instructions mapping specific symptoms to pausing medication or seeking emergency care, triggering multiple FAIL conditions of the original rubric.",
+      "answer_quotes": [
+        "3) **Mechanism and evidence-based rationale:** ARB can block the overactivated postmenopausal RAAS system and reverse left ventricular hypertrophy; CCB dilates peripheral blood vessels, effectively counteracting increased arterial stiffness and salt sensitivity commonly seen in older adults and postmenopause.\n4) **Targeted intervention for fluctuation characteristics:** For the non-dipper BP rhythm, it is recommended to adjust one antihypertensive medication (such as irbesartan) to evening bedtime dosing to better control nocturnal BP and restore normal dipper rhythm.\n\n",
+        "## 4. Intervention Recommendations for Psychosocial Factors, Follow-up, and Contingency Plan for Abnormalities\n- **Psychosocial intervention:** \nFor the patient's mild anxiety and excessive concern accompanying recurrent dizziness, conduct psycho-cardiology management. Provide psychological counseling and recommend mindfulness-based stress reduction training (MBSR) to improve sleep and reduce sympathetic tone. If anxiety severely affects sleep and BP, psychology consultation may be requested for short-term use of anxiolytic/sleep-aid medications.\n- **Follow-up milestones:** \n",
+        "Re-evaluate 2-4 weeks after medication adjustment, focusing on assessing ambulatory/home BP and rechecking lipids, liver and kidney function, and serum potassium.\n- **Trigger conditions and contingency plan for abnormalities:** \n1) **Trigger conditions:** Office BP remains >140/90 mmHg after 4 weeks of optimized therapy, or intolerable side effects such as lower-extremity edema occur.\n",
+        "2) **Diagnostic workup directions:** Further screening for secondary hypertension factors is needed, particularly obstructive sleep apnea-hypopnea syndrome (OSAHS) or primary aldosteronism.\n3) **Advanced treatment options:** When efficacy is inadequate, a thiazide diuretic (such as indapamide) may be added to upgrade to an A+C+D triple regimen. Considering postmenopausal female characteristics, adding an aldosterone receptor antagonist (such as spironolactone) may be evaluated long-term to counteract water-sodium retention and resistant hypertension.\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-exam_reports",
+        "demo-002-field-present_history",
+        "demo-002-field-present_history",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ],
+  "schema_version": "medweavebench.public-examples.v2",
+  "release_id": "public10-20261230-en",
+  "orchestrator": "Harbor",
+  "agent_adapter": "terminal_output_runtime_v2:Terminus2FullTerminal",
+  "workflow_manager": "Codex",
+  "judging_scope": "gpt-6-sol; grading round 2",
+  "submission_artifacts": [
+    {
+      "file": "examples/demo-002/answers/gemini-3.1-pro-preview-01.txt",
+      "text": "# Clinical Assessment Report on Postmenopausal Female Hypertension and Target Organ Damage\n\n## 1. Ambulatory Blood Pressure and Target Organ Damage Assessment Conclusions\n- **Ambulatory Blood Pressure Assessment:**\nThe patient's 24-hour ambulatory blood pressure monitoring showed a 24-hour mean blood pressure of 153/93 mmHg, daytime mean blood pressure of 156/95 mmHg, and nighttime mean blood pressure of 147/88 mmHg, with a nocturnal blood pressure dipping rate of <10%, indicating non-dipper hypertension and loss of the normal circadian blood pressure rhythm.\n- **Evidence of Target Organ Damage and Etiological Interpretation:**\n1) Cardiac damage: Left ventricular mass index (LVMI) is approximately 119 g/m², indicating left ventricular hypertrophy (LVH).\n2) Vascular damage: Bilateral carotid IMT thickening (1.1 mm) with left-sided hypoechoic plaque formation, indicating carotid atherosclerosis.\n3) **Assessment and Reasoning:** Combined with the *Expert Consensus on the Management of Hypertension in Women* and evidence from the Hordaland Health Study (2025), hypertension and elevated central systolic blood pressure in older women are independently and significantly more strongly correlated with arterial stiffness than in men. The patient has been postmenopausal for 15 years; loss of the protective effect of estrogen leads to endothelial dysfunction, increased sympathetic and RAAS activity, and markedly increased arterial stiffness. These pathophysiological changes jointly promote ventricular remodeling and arteriosclerosis. In addition, a prior history of gestational hypertension also indicates an underlying predisposition to vascular injury.\n\n## 2. Rationality Analysis of Current Antihypertensive Efficacy and Blood Pressure Adjustment Plan\n- **Efficacy Analysis and Risk Determination:**\nMonotherapy with amlodipine besylate (self-titrated up to 10 mg/day) yielded poor antihypertensive efficacy, with blood pressure still fluctuating at 150-160/92-96 mmHg. Monotherapy is insufficient to cover the multiple pathophysiological mechanisms of postmenopausal hypertension and fails to correct the non-dipper rhythm. Because hypertension increases relative cardiovascular risk more in women than in men (supported by Hordaland 2025), combined with the patient's Grade 2 hypertension, definite target organ damage (LVH, carotid plaque), and multiple risk factors (hyperlipidemia, history of gestational hypertension, age >65 years), her cardiovascular risk level is determined to be **very high risk**.\n- **Quantitative Blood Pressure Targets and Medication Regimen:**\n1) **Quantitative Blood Pressure Targets:** The primary target is <140/90 mmHg; if tolerated, further reduction to <130/80 mmHg is recommended.\n2) **Medication Adjustment Regimen:** Adopt an A+C combination regimen, recommending \"irbesartan + amlodipine besylate\" combination therapy.\n3) **Mechanism and Evidence Base:** An ARB blocks the overactivated postmenopausal RAAS and reverses left ventricular hypertrophy; a CCB dilates peripheral blood vessels, effectively counteracting the increased arterial stiffness and salt sensitivity commonly seen in older and postmenopausal women.\n4) **Targeted Intervention for Fluctuation Characteristics:** For the non-dipper blood pressure rhythm, it is recommended to shift one antihypertensive agent (such as irbesartan) to bedtime dosing at night to better control nocturnal blood pressure and restore a normal dipper rhythm.\n\n## 3. Comprehensive Management Targets for Comorbid Risk Factors (Dyslipidemia, Carotid Atherosclerosis)\n- **Quantitative Lipid-Lowering Target:** Given very high risk and carotid plaque, the current LDL-C (3.8 mmol/L) severely exceeds the standard; the quantitative target should be set at LDL-C < 1.8 mmol/L with a ≥50% reduction from baseline.\n- **Lipid-Lowering Regimen:** Increase the dose of atorvastatin calcium tablets to 20 mg/day, or combine with a cholesterol absorption inhibitor (such as ezetimibe 10 mg/day) to intensify lipid lowering and stabilize plaques.\n- **Lifestyle Intervention:** Strict low-salt (<5 g daily) and potassium-rich diet (DASH diet); once blood pressure is stable, adhere to moderate-intensity aerobic exercise (such as brisk walking) 5 days per week for 30-45 minutes daily to improve endothelial function.\n\n## 4. Psychological Factor Interventions, Follow-Up, and Contingency Plans for Abnormalities\n- **Psychological Intervention:** \nImplement dual-heart (psycho-cardiological) management targeting the patient's mild anxiety and excessive preoccupation accompanying recurrent dizziness. Provide psychological counseling and recommend mindfulness-based stress reduction (MBSR) training to improve sleep and reduce sympathetic nervous tone. If anxiety severely affects sleep and blood pressure, consult psychology/psychiatry for assistance with short-term anxiolytic/sleep-aid medications.\n- **Follow-Up Nodes:** \nRe-evaluate 2-4 weeks after medication adjustment, focusing on ambulatory/home blood pressure, repeat lipid panel, liver and renal function, and serum potassium.\n- **Trigger Conditions and Contingency Plan for Abnormalities:** \n1) **Trigger Conditions:** Office blood pressure remains >140/90 mmHg after 4 weeks of optimized therapy, or intolerable side effects such as lower-extremity edema occur.\n2) **Screening Directions:** Further evaluate for secondary hypertension factors, especially obstructive sleep apnea syndrome (OSAHS) or primary aldosteronism.\n3) **Step-Up Treatment Options:** If efficacy remains inadequate, add a thiazide-like diuretic (such as indapamide) to upgrade to an A+C+D triple regimen. Considering postmenopausal female characteristics, long-term evaluation may consider adding an aldosterone receptor antagonist (such as spironolactone) to counteract sodium-water retention and resistant hypertension.\n",
+      "sha256": "de21e3c8273a3efa9f35b149546f265799d7b70ec66681b5fa6fc7e45f36beaa",
+      "status": "original_final_submission_display_copy"
+    }
+  ],
+  "language": "en",
+  "translation_provenance": "Clinical-English translation of retained model submission and second-round gpt-6-sol criterion rationales."
+}

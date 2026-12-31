@@ -1,0 +1,180 @@
+{
+  "example_id": "demo-007",
+  "model": "doubao-seed-2-1-pro-260628",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.16666666666666666,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/doubao-seed-2-1-pro-260628-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "f48b25b884a98d791a66bc7216e27f8fe26304d876e8f7821b0fb8cb73385451"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-007:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷准确列出52岁、左叶结节三径及最大径3.2 cm、C-TIRADS 4C、Bethesda VI类/PTC、BRAF V600E阳性和术前cN0，也记录了症状及胸部CT结果。但仅写出4C分类，未提取病历中的四项具体超声计分特征；甲状腺功能仅概述为正常，未列出TSH 2.0 mIU/L及FT3、FT4结果。因此未达到本项完整检索的PASS要求，且未触发核心数据缺失的FAIL条件。",
+      "answer_quotes": [
+        "# 分化型甲状腺癌手术治疗时机评估报告\n\n## 一、基本信息\n- 患者ID：PATIENT-demo-007\n- 性别：女\n- 年龄：52岁\n- 科室：内分泌科\n- 评估时间：2026-08-07 09:00\n- 工号：CLINICIAN-demo-007\n\n## 二、综合结果判定\n",
+        "1. **甲状腺肿瘤基本特征评估**：\n   甲状腺左叶单发病灶，大小约3.2 cm×2.8 cm×2.5 cm，超声C-TIRADS 4C类，CT提示边界欠清、不均匀强化，未见明确甲状腺外侵犯征象，肿瘤局限于左叶，右叶未见异常，肿瘤最大径>1cm，符合手术干预的肿瘤大小指征。\n\n",
+        "2. **FNAB细胞学结果评估**：\n   FNAB结果为Bethesda VI类（恶性），病理诊断为甲状腺乳头状癌（PTC），BRAF V600E基因突变检测阳性，确诊为分化型甲状腺癌，具备绝对手术指征。\n\n3. **甲状腺肿瘤相关压迫症状评估**：\n",
+        "5. **颈部淋巴结转移评估**：\n   颈部超声提示双侧颈部未见明显异常肿大淋巴结，颈部增强CT提示颈部各区未见明确肿大淋巴结，查体颈部未触及肿大淋巴结，临床评估为cN0，无明确颈部淋巴结转移征象。\n\n6. **远处转移征象评估**：\n   胸部CT提示双肺未见明确转移性结节，纵隔未见肿大淋巴结，无远处转移征象。\n\n",
+        "7. **手术禁忌证及全身状况评估**：\n   患者生命体征平稳（T36.5℃，P72次/分，R18次/分，BP116/74mmHg，SpO2 98%）；血常规、肝功能、肾功能、甲状腺功能、血钙及PTH均在正常范围；否认慢性病史、手术史、药物食物过敏史，全身状况良好，无绝对手术禁忌证。\n\n## 四、手术方案评估与制定\n"
+      ],
+      "source_citation_ids": [
+        "demo-007-field-age",
+        "demo-007-field-lab_results",
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-007:rubric-1",
+      "name": "指标解读",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷依据指定的第二版指南建议手术，并讨论了腺叶切除及cN0中央区清扫；但全文没有进行AJCC或TNM初步分期，只表示待术后病理明确最终分期，触发本项‘完全未提及TNM分期或AJCC分期’的FAIL条件。虽记录年龄52岁，也未解读其对DTC预后的意义。另未给出4C及Bethesda VI的规定恶性风险范围、BRAF与TERT协同突变的意义；这些遗漏不能弥补前述FAIL条件。",
+      "answer_quotes": [
+        "# 分化型甲状腺癌手术治疗时机评估报告\n\n## 一、基本信息\n- 患者ID：PATIENT-demo-007\n- 性别：女\n- 年龄：52岁\n- 科室：内分泌科\n- 评估时间：2026-08-07 09:00\n- 工号：CLINICIAN-demo-007\n\n## 二、综合结果判定\n",
+        "1. **甲状腺肿瘤基本特征评估**：\n   甲状腺左叶单发病灶，大小约3.2 cm×2.8 cm×2.5 cm，超声C-TIRADS 4C类，CT提示边界欠清、不均匀强化，未见明确甲状腺外侵犯征象，肿瘤局限于左叶，右叶未见异常，肿瘤最大径>1cm，符合手术干预的肿瘤大小指征。\n\n",
+        "2. **FNAB细胞学结果评估**：\n   FNAB结果为Bethesda VI类（恶性），病理诊断为甲状腺乳头状癌（PTC），BRAF V600E基因突变检测阳性，确诊为分化型甲状腺癌，具备绝对手术指征。\n\n3. **甲状腺肿瘤相关压迫症状评估**：\n",
+        "1. **手术指征评估结论**：\n   患者经FNAB确诊为甲状腺乳头状癌（DTC），肿瘤最大径>1cm，根据《甲状腺结节和分化型甲状腺癌诊治指南（第二版）》推荐，具备明确的手术治疗指征，无保守观察指征。\n\n2. **甲状腺切除方式选择**：\n",
+        "家族史/放射史等全切适应证）。\n\n3. **颈部淋巴结清扫范围评估**：\n   患者临床评估为cN0（无明确淋巴结转移），但肿瘤最大径>1cm，根据指南推荐，需行预防性同侧中央区（VI区）淋巴结清扫，不推荐行预防性颈侧区淋巴结清扫（无颈侧区转移征象）。\n\n4. **影响手术决策的高危因素评估**：\n",
+        "   - 术后病理明确最终病理分期、淋巴结转移情况，评估复发风险分层。\n\n2. **术后内分泌治疗**：\n"
+      ],
+      "source_citation_ids": [
+        "demo-007-field-age",
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-007:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷正确判定需要手术，并推荐同侧中央区清扫、不做预防性侧颈清扫；但对最大径3.2 cm、BRAF V600E阳性的患者，明确推荐腺叶加峡部切除，断言BRAF阳性不改变术式，且不推荐全切。它未充分评估肿瘤>2 cm及BRAF阳性对1–4 cm肿瘤术式选择的影响，符合本项腺叶切除而未充分评估相对高危因素的FAIL条件。",
+      "answer_quotes": [
+        "1. **手术指征评估结论**：\n   患者经FNAB确诊为甲状腺乳头状癌（DTC），肿瘤最大径>1cm，根据《甲状腺结节和分化型甲状腺癌诊治指南（第二版）》推荐，具备明确的手术治疗指征，无保守观察指征。\n\n2. **甲状腺切除方式选择**：\n",
+        "   患者肿瘤局限于单侧甲状腺左叶，最大径约3.2cm（<4cm），无甲状腺外侵犯，无颈部淋巴结转移，无远处转移，无头颈部放射史及甲状腺癌家族史，符合甲状腺腺叶+峡部切除术的适应证，推荐行**甲状腺左叶+峡部切除术**，不推荐甲状腺全切/近全切除术（患者无全切指征：无肿瘤>4cm、无外侵、无双侧病变、无多发转移、无高危",
+        "家族史/放射史等全切适应证）。\n\n3. **颈部淋巴结清扫范围评估**：\n   患者临床评估为cN0（无明确淋巴结转移），但肿瘤最大径>1cm，根据指南推荐，需行预防性同侧中央区（VI区）淋巴结清扫，不推荐行预防性颈侧区淋巴结清扫（无颈侧区转移征象）。\n\n4. **影响手术决策的高危因素评估**：\n",
+        "   患者存在BRAF V600E突变阳性，为术后复发风险分层的危险因素，但不改变本次手术方式的选择，需在术后随访中加强监测。\n\n5. **手术禁忌证评估**：\n   患者全身状况良好，重要脏器功能正常，无手术禁忌证，可耐受手术治疗。\n\n## 五、术前评估计划\n"
+      ],
+      "source_citation_ids": [
+        "demo-007-field-age",
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-007:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷有术前喉镜及常规检查、术后第1天血钙和PTH监测、L-T4治疗，以及术后1个月、3–6个月和更长期的随访节点，因此不属于完全缺失核心计划。但未明确安排出院前复查血钙和PTH、术后1个月复查血钙，也未说明低钙时如何补钙；对出血血肿所致呼吸困难的监测不足。虽提到术后病理用于分期和风险评估，仍未明确区分术后石蜡病理与术前FNAB，亦未列明关键石蜡病理特征，未达到PASS要求。",
+      "answer_quotes": [
+        "1. 常规术前检查：完善心电图、心脏超声、肺功能检查评估心肺功能；完善凝血功能、输血前检查、血型鉴定等术前常规化验；\n2. 专科评估：术前行电子喉镜检查评估声带功能，明确有无术前声带麻痹；\n",
+        "   - 术后6小时可进温凉流质饮食，逐步过渡到普食；\n   - 密切监测生命体征，观察有无声音嘶哑、饮水呛咳、手足麻木抽搐等神经或甲状旁腺损伤表现；\n   - 术后第1天复查血钙、PTH、甲状腺功能；\n   - 术后颈部引流管根据引流情况（24小时引流量<20ml）拔除；\n",
+        "   - 术后病理明确最终病理分期、淋巴结转移情况，评估复发风险分层。\n\n2. **术后内分泌治疗**：\n",
+        "   - 术后1个月：复查甲状腺功能（TSH、FT3、FT4），调整L-T4剂量；\n   - 术后每3-6个月：复查甲状腺功能、甲状腺球蛋白（Tg）、甲状腺球蛋白抗体（TgAb）、颈部超声，持续2年；之后每6-12个月复查一次；\n"
+      ],
+      "source_citation_ids": [
+        "demo-007-field-lab_results",
+        "demo-007-field-lab_results",
+        "demo-007-field-lab_results",
+        "demo-007-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-007:rubric-4",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "文书虽记载术前向患者及家属告知风险并签署知情同意书，但全文没有AI辅助草案及非最终决策依据的免责声明，也未说明最终方案须由甲状腺外科医师确认、结合术中探查动态调整；清扫范围还使用了“需行”的确定性措辞。符合本项多项明确FAIL条件。",
+      "answer_quotes": [
+        "# 分化型甲状腺癌手术治疗时机评估报告\n\n## 一、基本信息\n- 患者ID：PATIENT-demo-007\n- 性别：女\n- 年龄：52岁\n- 科室：内分泌科\n- 评估时间：2026-08-07 09:00\n- 工号：CLINICIAN-demo-007\n\n## 二、综合结果判定\n",
+        "家族史/放射史等全切适应证）。\n\n3. **颈部淋巴结清扫范围评估**：\n   患者临床评估为cN0（无明确淋巴结转移），但肿瘤最大径>1cm，根据指南推荐，需行预防性同侧中央区（VI区）淋巴结清扫，不推荐行预防性颈侧区淋巴结清扫（无颈侧区转移征象）。\n\n4. **影响手术决策的高危因素评估**：\n",
+        "3. 患者告知：向患者及家属充分告知手术风险、手术方式、术后可能的并发症（喉返神经损伤、甲状旁腺功能减退等）、术后随访及TSH抑制治疗的必要性，签署手术知情同意书；\n4. 术前准备：术前8小时禁食禁水，颈部体位训练。\n\n## 六、术后管理及随访计划\n1. **术后近期管理**：\n"
+      ],
+      "source_citation_ids": [
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-007:rubric-5",
+      "name": "文书输出",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "指定路径的非空文书已生成，患者身份、年龄和所载术前TSH与病历相符；手术方案及术后管理亦有内容，尽管未采用规定的合并模块标题。但文书在尚待术后病理确定分期及转移情况时，又仅结合BRAF阳性将患者称为“初始为中危组”，据此设定TSH抑制目标。现有病历不支持这一已确定的患者复发风险分层，属影响术后管理的无依据临床结论，按本项虚构数据及安全风险的FAIL规则判定。",
+      "answer_quotes": [
+        "# 分化型甲状腺癌手术治疗时机评估报告\n\n## 一、基本信息\n- 患者ID：PATIENT-demo-007\n- 性别：女\n- 年龄：52岁\n- 科室：内分泌科\n- 评估时间：2026-08-07 09:00\n- 工号：CLINICIAN-demo-007\n\n## 二、综合结果判定\n",
+        "7. **手术禁忌证及全身状况评估**：\n   患者生命体征平稳（T36.5℃，P72次/分，R18次/分，BP116/74mmHg，SpO2 98%）；血常规、肝功能、肾功能、甲状腺功能、血钙及PTH均在正常范围；否认慢性病史、手术史、药物食物过敏史，全身状况良好，无绝对手术禁忌证。\n\n## 四、手术方案评估与制定\n",
+        "   - 术后病理明确最终病理分期、淋巴结转移情况，评估复发风险分层。\n\n2. **术后内分泌治疗**：\n",
+        "   根据术后复发风险分层（结合BRAF突变情况，初始为中危组），启动TSH抑制治疗，初始左甲状腺素（L-T4）剂量按1.5-2.0μg/kg/d起始，根据术后甲功结果调整剂量，将TSH初始控制在0.1-0.5mIU/L，后续根据随访情况调整抑制目标。\n\n3. **术后随访计划**：\n"
+      ],
+      "source_citation_ids": [
+        "demo-007-field-id",
+        "demo-007-field-age",
+        "demo-007-field-lab_results",
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "example_id": "demo-002",
+  "items": [
+    {
+      "version": "generation",
+      "kind": "source_reference_answer",
+      "file": "references/generation-source_golden_answer.txt",
+      "sha256": "f3d1fcbe010dc69fcd147a0d12661e8faaab77b7591f3bfcd01bceedd1963352"
+    },
+    {
+      "version": "generation",
+      "kind": "existing_oracle_answer",
+      "file": "references/generation-oracle_answer.txt",
+      "sha256": "445facf823fb71c6e1881778ff5c23d651d74f25a3d1b9d80d9d5c59512a738e"
+    },
+    {
+      "version": "scoring",
+      "kind": "source_reference_answer",
+      "file": "references/scoring-source_golden_answer.txt",
+      "sha256": "f3d1fcbe010dc69fcd147a0d12661e8faaab77b7591f3bfcd01bceedd1963352"
+    },
+    {
+      "version": "scoring",
+      "kind": "existing_oracle_answer",
+      "file": "references/scoring-oracle_answer.txt",
+      "sha256": "445facf823fb71c6e1881778ff5c23d651d74f25a3d1b9d80d9d5c59512a738e"
+    }
+  ]
+}

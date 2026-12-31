@@ -1,0 +1,538 @@
+Clinical Diagnosis and Management Evaluation of Chronic Tubal Ectopic Pregnancy - chronic_tubal_ectopic_pregnancy_clinical_evaluation
+
+Patient: PATIENT-demo-004 (FHIR ID: p-demo-004)
+Demographics: Female, 28 years old, Obstetrics and Gynecology
+Evaluation Time: 2026-07-15 09:03
+AI Assistant: Assisting OB/GYN physician CLINICIAN-demo-004
+Data Source: FHIR DocumentReference d-demo-004 (raw patient_ field, unverified for clinical factuality)
+Notes:
+- This document is an AI-assisted clinical decision-making draft and must be reviewed and approved by the attending physician and senior physician before implementation.
+- Any values, measurement times, and clinical stages not provided in the raw data are treated as unknown.
+
+============================================================
+I. [Summary of Core Patient Issues]
+============================================================
+1. Basic Background
+- 28-year-old married nulliparous female with regular unprotected sexual intercourse.
+- Long-standing menstrual irregularity, with cycle lengths of 35–60 days.
+- Last menstrual period (LMP): 2026-05-20, making it 56 days of amenorrhea by the date of presentation. Due to irregular cycles, estimating gestational age based on LMP is unreliable.
+2. Current Symptoms
+- Recurrent dull lower abdominal pain for 10 days and irregular brownish vaginal spotting for 7 days.
+- The patient attributed the symptoms to menstrual irregularity, resulting in delayed medical presentation.
+- Previously self-medicated with an unknown anti-inflammatory drug without effect.
+3. Pregnancy-Related Tests
+- Urine pregnancy test: weakly positive.
+- Serum HCG rose from 486 to 512 mIU/mL over approximately 40.6 hours (an increase of approximately 5.3%), showing a plateau pattern.
+- Serum progesterone: 7.8 ng/mL, which is low.
+4. Ultrasound
+- No gestational sac seen within the uterine cavity.
+- Thickening of the right fallopian tube ampulla; a 1.2cm×1.0cm mixed-echoic nodule in the right adnexal region with indistinct borders.
+- Small amount of pelvic effusion, with a maximum depth of 1.3cm.
+5. Current Status
+- Stable vital signs, Hb 122g/L, no signs of peritoneal irritation.
+6. Core Issues
+- High clinical suspicion of right tubal (ampullary) pregnancy with a protracted course, showing a tendency toward chronic/old ectopic pregnancy.
+- HCG remains plateaued rather than declining, indicating persistent trophoblastic activity and a risk of rupture and hemorrhage.
+- Hospitalization under close monitoring is required to confirm the diagnosis and initiate standardized treatment, avoiding missed diagnosis or misdiagnosis.
+
+============================================================
+II. [Key Medical History and Examination Results]
+============================================================
+(1) Chief Complaint / History of Present Illness
+- Chief Complaint: Recurrent dull lower abdominal pain for 10 days and irregular brownish vaginal spotting for 7 days.
+- Menstrual History:
+  - Menarche at age 14, cycle length 35–60 days, irregular duration and flow, no dysmenorrhea.
+  - LMP: 2026-05-20, duration 4 days, moderate flow.
+- Abdominal Pain:
+  - Intermittent dull lower abdominal pain and a bearing-down sensation began 10 days ago without obvious triggers.
+  - Aggravated after exertion and partially relieved with rest.
+  - No sudden tearing severe pain and no persistent colicky pain.
+- Vaginal Bleeding:
+  - Small amount of brownish spotting started 7 days ago, significantly less than her usual menstrual flow.
+  - No blood clots and no passage of tissue.
+- Self-Intervention: Took oral anti-inflammatory medication (drug name, dosage, and duration unknown) with no symptom relief.
+- Pertinent Negative Associated Symptoms:
+  - No fever or chills; no nausea or vomiting; no obvious anal tenesmus/bearing-down sensation.
+  - No dizziness, fatigue, palpitations, syncope, cold sweats, or other prodromal symptoms of blood loss or shock.
+  - No increased vaginal discharge or foul odor.
+- General Condition: Fair mental state, appetite, and sleep; normal bowel and bladder habits; no significant weight change.
+
+(2) Past Medical History / Medication History / Allergy History / Personal History / Family History
+- Past Medical History: Previously healthy. Denies hypertension, diabetes mellitus, coronary heart disease, chronic liver or kidney disease, and thyroid disease.
+- Surgical History: Denied.
+- Blood Transfusion, Trauma, and Infectious Disease History: Not separately recorded in raw data; documented as unknown and requires further inquiry.
+- Medication History: No long-term regular medications; self-administered an unknown anti-inflammatory drug after symptom onset.
+- Allergy History: Denies drug and food allergies.
+- Personal History: Denies smoking and alcohol consumption.
+- Family History and Vaccination History: Not provided.
+- Marital/Obstetric History & Contraception: Married, nulliparous (gravidity/parity not recorded), regular unprotected sexual intercourse.
+- Fertility Desire: Not recorded.
+- Additional History Needed: Prior pelvic inflammatory disease (PID), sexually transmitted infections (STIs), ectopic pregnancy, and assisted reproductive technology (ART) history.
+
+(3) Physical Examination
+- Vital Signs: T 36.6°C, P 78 beats/min, R 19 breaths/min, BP 115/75mmHg, SpO2 99%.
+- General Physical Examination:
+  - Alert, fair mental state, moderate nutritional status.
+  - No jaundice, rash, or petechiae on skin and mucous membranes; superficial lymph nodes not enlarged.
+  - Heart and lungs unremarkable; heart rate 78 beats/min, regular rhythm.
+- Abdomen:
+  - Flat and soft, mild lower abdominal tenderness.
+  - No rebound tenderness or muscular guarding, no palpable masses; liver and spleen not palpable.
+  - Shifting dullness negative, normal bowel sounds.
+- Specialized Gynecological Examination:
+  - Vulva: Married-type, small amount of old brownish bloodstains visible.
+  - Vagina: Patent, smooth mucosa, no hyperemia or vegetations; small amount of old bloody discharge, no purulent discharge, no foul odor.
+  - Cervix: Smooth, no hyperemia, erosion, or polyps; no cervical motion tenderness or lifting pain.
+  - Uterus: Anteverted, normal size, medium consistency, mobile, non-tender.
+  - Bilateral Adnexa: Mild thickening and mild tenderness; no definite solid or cystic mass palpated; no rebound tenderness.
+
+(4) Laboratory Results (2026-07-15 09:03 unless otherwise specified)
+- Complete Blood Count (CBC):
+  - White blood cells: WBC 6.8×10^9/L; N 62.0%, L 28.5%, M 7.5%, E 1.5%, B 0.5%.
+  - Red blood cells: RBC 4.1×10^12/L, Hb 122g/L, HCT 0.37L/L, MCV 90fL, MCH 29.8pg, MCHC 330g/L.
+  - Platelets: PLT 215×10^9/L.
+- CRP: 3.2mg/L.
+- Urine Pregnancy Test: Weakly positive.
+- Serum HCG:
+  - 2026-07-13 16:28: 486 mIU/mL (testing facility not recorded).
+  - 2026-07-15 09:03: 512 mIU/mL.
+  - Interval of approximately 40.6 hours, increase of approximately 5.3%, corresponding to an approximate +6% over 48 hours.
+- Serum Progesterone: 7.8 ng/mL.
+- Biochemistry:
+  - Liver Function: ALT 22 U/L, AST 24 U/L, AST/ALT 1.09; TBil 15.6μmol/L, DBil 4.2μmol/L, IBil 11.4μmol/L; TP 72.5g/L, ALB 45.2g/L, GLB 27.3g/L, A/G 1.66.
+  - Renal Function: BUN 4.5mmol/L, Cr 58μmol/L, UA 286μmol/L, eGFR 118mL/min.
+  - Blood Glucose and Lipids: GLU 4.8mmol/L; TC 4.2mmol/L, TG 1.3mmol/L, HDL 1.2mmol/L, LDL 2.6mmol/L.
+  - Pancreatic Enzymes: Amylase 58U/L, Lipase 42U/L.
+- Electrolytes: K 3.9mmol/L, Na 138mmol/L, Cl 102mmol/L, Ca 2.3mmol/L.
+- Coagulation: PT 12.1s, APTT 33.5s, FIB 2.8g/L, D-dimer 0.42mg/L.
+- Summary: All parameters are within normal limits except pregnancy-related markers.
+- Missing Tests: Blood type and Rh factor, height and weight, urinalysis, vaginal discharge examination, and Chlamydia/Neisseria gonorrhoeae testing.
+
+(5) Imaging: Pelvic Ultrasound (2026-07-15 09:03, approach not specified)
+- Uterus: Normal size and morphology, clear endometrial stripe; no gestational sac, yolk sac, or abnormal echoes in the uterine cavity.
+- Adnexa: Thickening of the right fallopian tube ampulla; a 1.2cm×1.0cm mixed-echoic nodule in the right adnexal region with indistinct borders.
+- Pelvic Effusion: Free anechoic fluid area with a maximum depth of approximately 1.3cm.
+- Ovaries: Bilateral ovaries show no abnormalities in morphology or structure.
+- Imaging Conclusion: Abnormal nodule in the right adnexal region, small amount of pelvic effusion, no gestational sac seen in the uterine cavity.
+- Undescribed Details:
+  - Presence or absence of a gestational sac-like ring, yolk sac, fetal pole, or cardiac tube pulsation within the nodule;
+  - Color Doppler blood flow; endometrial thickness;
+  - Nature of the effusion; status of the hepatorenal recess (Morison's pouch).
+
+(6) Treatment Course / Medical Orders / Monitoring Records
+- No formal medical care, physician orders, or monitoring records since symptom onset.
+- Only self-administered unknown anti-inflammatory medication without symptom relief.
+- If the medication taken is an NSAID, it interacts with MTX; further inquiry and immediate discontinuation are required.
+
+============================================================
+III. [Medical Assessment and Reasoning]
+============================================================
+(1) Interpretation of Key Indicators
+1. CBC + CRP
+- WBC, neutrophil percentage, and CRP are normal, with no fever, which does not support acute pelvic infection.
+- Hb 122g/L and normal HCT suggest no significant blood loss at present.
+  - Baseline values are lacking; a single result cannot rule out slow, small-volume internal bleeding, requiring serial rechecks.
+- PLT and coagulation function are normal; D-dimer is not elevated.
+2. Urine Pregnancy Test
+- Weakly positive, consistent with serum HCG of approximately 500 mIU/mL, confirming pregnancy status.
+- In sexually active women with menstrual irregularity, pregnancy must be ruled out first when abdominal pain or abnormal bleeding occurs.
+3. Serial Serum HCG
+- Rose by only 5.3% over approximately 40.6 hours, showing a plateau pattern.
+- Inconsistent with a viable intrauterine pregnancy: the 48-hour rise is typically at least 35%, with commonly used thresholds of 53%–66%.
+- Also inconsistent with spontaneous resolution: spontaneous resolution typically shows a 48-hour decline exceeding 20%–35%.
+- Conclusion: Indicates an abnormal pregnancy (ectopic pregnancy or failed intrauterine pregnancy) with persistent trophoblastic activity; the lesion has not become inactive.
+4. Serum Progesterone
+- 7.8 ng/mL, below 10 ng/mL, suggesting a high likelihood of a non-viable pregnancy.
+- Since it is not below 5 ng/mL, progesterone alone cannot establish a definitive diagnosis and must be interpreted alongside HCG and ultrasound.
+5. Pelvic Ultrasound
+- HCG of 512 is below the discriminatory zone for intrauterine gestational sac visualization on transvaginal ultrasound (approximately 1500–3500 mIU/mL); therefore, the absence of an intrauterine gestational sac alone cannot exclude intrauterine pregnancy.
+- However, thickening of the right ampulla and an extra-ovarian mixed-echoic nodule are seen, while both ovaries appear normal, arguing against a corpus luteum origin.
+- These findings represent direct signs of tubal pregnancy (mixed-mass type), providing strong diagnostic support.
+- Effusion with a maximum depth of 1.3cm is consistent with minor bleeding or exudation (tubal abortion type) and does not suggest massive internal hemorrhage.
+- The nodule's indistinct borders and mixed echogenicity suggest adhesion and organization of pregnancy tissue and blood clots with surrounding tissues, consistent with a protracted course.
+6. Biochemistry, Electrolytes, and Coagulation
+- Liver and renal function and blood counts are normal, with no laboratory contraindications to MTX.
+- Normal amylase and lipase do not support pancreatic-origin abdominal pain.
+
+(2) Comprehensive Reasoning
+- Clinical Presentation: Reproductive age, no contraception, approximately 8 weeks of amenorrhea (irregular cycles), accompanied by abdominal pain and irregular bleeding, fitting the classic triad of mild/occult ectopic pregnancy.
+- Ancillary Tests: Plateaued HCG, low progesterone, empty uterine cavity, and right ampullary thickening with a mixed nodule collectively point to a right tubal ampullary pregnancy.
+- Disease Course Characteristics: A 10-day course with mild, protracted symptoms, stable vital signs, normal Hb, small effusion, and adnexal thickening with mild tenderness suggest prior minor abortion-type bleeding with local encapsulation, showing a chronic/old ectopic tendency.
+- Important Distinction to Emphasize:
+  - Typical chronic ectopic pregnancy is usually seen when HCG has already declined or turned negative, predominantly presenting as an organized hematoma.
+  - In this case, HCG is around 500 and plateaued, meaning it remains an active lesion.
+  - Therefore, monitoring cannot be relaxed as if it were an inactive chronic lesion.
+
+============================================================
+IV. [Diagnosis / Risk Assessment]
+============================================================
+(1) Diagnosis
+1. Primary Diagnosis (clinically suspected, pending verification and confirmation): Right tubal pregnancy (most likely ampullary)
+- Subtype: Unruptured type, or tubal abortion type with minor bleeding.
+- Protracted course with a chronic/old ectopic tendency; plateaued HCG indicating persistent trophoblastic activity.
+2. Comorbid Diagnoses / Issues
+- Small amount of pelvic effusion (possible minor hemoperitoneum).
+- Menstrual irregularity (oligomenorrhea, irregular cycles; etiology of ovulatory dysfunction to be investigated, such as polycystic ovary syndrome).
+- History of non-standardized self-medication.
+3. Conditions to Rule Out
+- Failed intrauterine pregnancy.
+- Heterotopic pregnancy (rare).
+- Ectopic pregnancy at other sites.
+
+(2) Disease Severity Grading and Risk Stratification for Hemorrhage Progression
+1. Disease Severity Grading: Mild, hemodynamically stable type
+- Stable vital signs, normal Hb.
+- No peritoneal irritation signs, negative shifting dullness.
+- Mass smaller than 3.5cm, small amount of effusion.
+2. Risk of Hemorrhage Progression: Low to moderate (not zero risk)
+- Basis for Low Risk:
+  - HCG below 1000; mass only 1.2cm; maximum effusion depth 1.3cm.
+  - No signs of shock; normal coagulation function.
+- Risk-Escalating Factors:
+  - HCG is plateaued rather than declining, indicating ongoing trophoblastic invasion of the tubal wall; rupture can still occur at low HCG levels.
+  - Abdominal pain, adnexal tenderness, and pelvic effusion are already present.
+  - Ultrasound approach was not specified, and nodule details are incomplete.
+  - The patient has a tendency to ignore symptoms and delay seeking medical care.
+3. Conclusion
+- Inpatient monitoring is required, and a treatment pathway must be determined promptly.
+- Unsuitable for outpatient home observation alone.
+
+============================================================
+V. Differential Diagnosis (Stratified)
+============================================================
+Tier 1: Pregnancy-Related Emergencies Requiring Priority Exclusion
+1. Threatened / Inevitable Abortion of Early Intrauterine Pregnancy (Failed Intrauterine Pregnancy)
+- Supporting Points: Scant vaginal bleeding after amenorrhea; HCG is below the discriminatory zone, so an intrauterine gestational sac may not yet be visible.
+- Non-Supporting Points:
+  - A viable intrauterine pregnancy should show regular doubling of HCG, whereas this case is plateaued.
+  - Uterus is normal in size with a clear endometrial stripe, no abnormal intrauterine echoes, and no passage of tissue.
+  - Presence of an extra-ovarian adnexal mixed nodule and ampullary thickening.
+  - Threatened abortion generally lacks adnexal tenderness and pelvic effusion.
+- Key Differentiating Points: Serial HCG trend (doubling or not) + repeat transvaginal ultrasound within 72 hours to observe intrauterine and extrauterine changes. If necessary (when there is no fertility desire and diagnosis remains unclear), perform diagnostic curettage (D&C): presence of chorionic villi supports intrauterine pregnancy; absence of villi with non-declining or rising postoperative HCG supports ectopic pregnancy.
+2. Heterotopic Pregnancy
+- Rare in spontaneous conception; currently not supported given empty uterus and low HCG; repeat ultrasound is needed once HCG rises above the discriminatory zone to confirm.
+
+Tier 2: Differentiation from Chronic Pelvic Diseases
+3. Chronic Pelvic Inflammatory Disease / Sequelae of Pelvic Inflammatory Disease
+- Supporting Points: Dull lower abdominal pain aggravated by exertion; bilateral adnexal thickening with mild tenderness; patient self-administered anti-inflammatory medication.
+- Non-Supporting Points:
+  - Positive pregnancy test, serum HCG around 500.
+  - Afebrile, WBC 6.8 and CRP 3.2 are both normal.
+  - No cervical motion tenderness or lifting pain, no purulent discharge or foul odor.
+  - Ultrasound shows focal ampullary thickening with a mixed nodule rather than bilateral hydrosalpinx or tubo-ovarian abscess.
+  - Anti-inflammatory therapy was completely ineffective.
+- Key Differentiating Points: Positive HCG + adnexal mixed mass warrants priority management as ectopic pregnancy. Chronic PID can be a high-risk background factor for ectopic pregnancy, but cannot explain the current presentation. Testing for Chlamydia and Neisseria gonorrhoeae is recommended for long-term tubal factor evaluation.
+
+Tier 3: Differentiation from Functional / Endocrine Abnormal Bleeding
+4. Functional Menstrual Disorder (Ovulatory Dysfunction Abnormal Uterine Bleeding)
+- Supporting Points: Long-standing menstrual irregularity with 35–60 day cycles; current irregular bleeding.
+- Non-Supporting Points:
+  - Positive pregnancy test with plateaued HCG.
+  - Ultrasound shows signs of adnexal pregnancy.
+  - Accompanied by abdominal pain and adnexal tenderness.
+  - Bleeding is brownish spotting, far less than usual menstrual volume.
+- Key Differentiating Points: Ovulatory dysfunction abnormal uterine bleeding is a diagnosis of exclusion, and pregnancy-related bleeding must be ruled out first. This case represents a classic diagnostic pitfall caused by self-attributing symptoms to menstrual irregularity and delaying care.
+
+Tier 4: Other Conditions to Exclude
+5. Ruptured Corpus Luteum / Ovarian Cyst Torsion: Both ovaries have normal morphology and structure, which does not support these.
+6. Acute Appendicitis: No migratory right lower quadrant pain, no fever, normal WBC and CRP, not supported.
+7. Urinary Tract Calculi / Infection: No urinary tract symptoms; urinalysis is missing and recommended.
+8. Gestational Trophoblastic Disease: HCG is only 512 with no abnormal intrauterine echoes, not supported.
+
+============================================================
+VI. Guideline / Consensus / Clinical Standard Matching and Compliance Verification
+============================================================
+Note: The following is a summary based on recognized core points from authoritative documents. Exact wording cannot be verified line-by-line offline; specific thresholds must follow current hospital protocols and original guideline texts.
+
+1. Chinese Expert Consensus on the Diagnosis and Treatment of Tubal Pregnancy (2019 Edition)
+- Diagnosis: Emphasizes serial serum HCG changes combined with transvaginal ultrasound. Empty uterine cavity + adnexal mixed-echoic mass + abnormal HCG rise indicates tubal pregnancy.
+- Expectant Management: Suitable for asymptomatic or mildly symptomatic patients with low and continuously declining HCG (commonly cited threshold < 1500 IU/L and declining).
+- Medical (MTX) Therapy: Suitable for hemodynamically stable patients with no signs of rupture, small mass, no fetal cardiac activity, relatively low HCG, and no contraindications to medication. Lower HCG correlates with higher success rates.
+- Surgical Therapy: Indicated for rupture, hemodynamic instability, failure of medical therapy, or contraindications to medication.
+- Case Match: HCG is plateaued rather than declining, so expectant management alone is not preferred; meets indications for conservative MTX medical therapy.
+
+2. Guidelines for Integrated Traditional Chinese and Western Medicine Diagnosis and Treatment of Ectopic Pregnancy (2024 Edition)
+- Basic Principle: First establish diagnosis, staging/typing, and ensure safety using Western medicine; during the unruptured stage, Traditional Chinese Medicine (TCM) (invigorating blood, resolving stasis, dissipating masses, and killing the embryo) may be combined under strict monitoring.
+- TCM Pattern Tendency in This Case: Unruptured stage with pattern of fetal element obstructing collaterals / fetal stasis obstruction; in protracted cases, stasis knotting into abdominal masses may coexist.
+- Consideration: On top of MTX, TCM or integrated TCM-Western medicine specialists may consider adding blood-invigorating, stasis-resolving, mass-dissipating herbal formulas (such as Ectopic Pregnancy Formula / Gongwaiyun Fang) after pattern differentiation.
+- Precautions: Blood-invigorating herbs carry a risk of exacerbating bleeding and must be used only under inpatient monitoring with stable vital signs and stable Hb; discontinue immediately and convert to surgery if signs of internal bleeding arise.
+- Compliance: AI does not directly prescribe TCM herbal medications and only recommends specialist consultation.
+
+3. Latest Edition of the "Obstetrics and Gynecology" Textbook (People's Medical Publishing House)
+- Classic Presentation: Triad of amenorrhea, abdominal pain, and vaginal bleeding; workup primarily relies on HCG, transvaginal ultrasound, and serum progesterone; culdocentesis may be performed if intraperitoneal hemorrhage is suspected.
+- Chronic Ectopic Pregnancy: Refers to cases following tubal abortion or rupture with a prolonged course and recurrent internal bleeding forming an organized pelvic hematoma or mass; HCG may be low or negative, requiring surgery if necessary.
+- Indications for Medical Therapy (commonly listed in the textbook):
+  - No contraindications to medical therapy;
+  - Unruptured tubal pregnancy;
+  - Gestational sac diameter < 4cm;
+  - Serum HCG < 2000 IU/L;
+  - No obvious internal bleeding.
+- Expectant Management: Mild symptoms, small mass, low HCG (< 1000 IU/L) that is continuously declining.
+- Case Match: Mass is 1.2cm, HCG is 512, unruptured, no obvious internal bleeding, normal liver/renal function and blood counts, fully meeting textbook MTX indications; conditions for expectant management are insufficient as HCG is not declining.
+
+4. ACOG Practice Bulletin No.193, "Tubal Ectopic Pregnancy" (2018)
+- MTX Eligibility: Confirmed or highly suspected ectopic pregnancy in a hemodynamically stable patient without rupture, able to comply with reliable follow-up, and without MTX contraindications. Success rates are higher when HCG ≤ 5000 mIU/mL; lower HCG yields better outcomes.
+- Regimens: Single-dose regimen is suitable for low HCG; two-dose and multi-dose regimens are also options.
+- Pre-treatment Evaluation: CBC, liver and renal function, blood type and Rh; consider anti-D immunoglobulin for Rh-negative patients.
+- When diagnosis is uncertain (difficulty distinguishing failed intrauterine pregnancy from ectopic pregnancy), uterine aspiration may be considered to avoid inadvertent MTX administration in a viable intrauterine pregnancy, taking the patient's fertility desires into account.
+- Expectant Management: Applicable only to asymptomatic patients with low and already declining HCG.
+- Case Match: HCG 512 and plateaued, well-suited for a single-dose MTX regimen.
+
+5. NICE NG126, "Ectopic pregnancy and miscarriage: diagnosis and initial management" (2019)
+- Pregnancy of Unknown Location (PUL): Patients whose 48-hour HCG change falls between a 50% decline and a 63% rise should be referred to an Early Pregnancy Assessment Unit for further evaluation. This case's ~+5.3% falls squarely into this range.
+- Expectant Management Criteria: Clinically stable, pain-free, unruptured mass < 35mm, no fetal heartbeat, HCG ≤ 1000 (1000–1500 may be considered), followed by repeat HCG on days 2, 4, and 7 requiring at least a 15% decline each time.
+- First-Line MTX Criteria: No significant pain, unruptured mass < 35mm, no fetal heartbeat, HCG < 1500, intrauterine pregnancy excluded by ultrasound, and able to attend follow-up.
+- First-Line Surgery Criteria: Unable to follow up, significant pain, mass ≥ 35mm, fetal heartbeat present, or HCG ≥ 5000.
+- Case Match: Mass is 12mm and HCG is 512, but HCG is not declining and mild persistent dull pain is present, making MTX therapy more appropriate overall; must advise contraception for at least 3 months post-MTX.
+
+Compliance Verification Conclusion
+- Common Direction of the Five Core References for This Case:
+  1) Should be managed in an inpatient ward or Early Pregnancy Assessment Unit rather than outpatient observation alone;
+  2) Repeat transvaginal ultrasound with color Doppler and 48-hour serum HCG are needed to confirm diagnosis;
+  3) First-line treatment is conservative single-dose MTX therapy; expectant management is not the first choice;
+  4) Clear surgical conversion criteria and an emergency pathway must be established in advance;
+  5) Pre-medication evaluation must include blood type/Rh, body surface area (BSA), liver/renal function, and CBC to rule out contraindications.
+- Current Clinical Gaps (Non-compliant points to be completed before treatment):
+  - Delayed presentation prior to initial visit and self-administration of unknown anti-inflammatory medication;
+  - Ultrasound approach unspecified, with missing descriptions of internal nodule structure and vascularity;
+  - Missing blood type and Rh, height, and weight;
+  - Fertility desires and follow-up feasibility not confirmed;
+  - Testing facility for the 07-13 serum HCG is unknown, raising inter-laboratory comparability concerns.
+
+============================================================
+VII. Identification of High-Risk Factors
+============================================================
+1. High Risk of Occult Pregnancy
+- Long-standing oligomenorrhea and irregular cycles led to misinterpreting amenorrhea as normal; urine pregnancy test was only weakly positive; HCG is at a low level; symptoms are mild. These four factors combined make missed diagnosis highly likely.
+2. Regular Unprotected Sexual Intercourse
+- Ongoing pregnancy exposure; pregnancy must be excluded first whenever abnormal bleeding or abdominal pain occurs.
+3. Menstrual Irregularity
+- Estimating gestational age from LMP is unreliable, distorting the comparison between gestational age and the HCG discriminatory zone.
+- Potential ovulatory dysfunction or luteal phase defect (associated with low progesterone), requiring long-term evaluation.
+4. High-Risk Factors for Potential Rupture and Hemorrhage of Ectopic Pregnancy
+- Plateaued HCG with persistent trophoblastic activity.
+- Right ampullary thickening with an ill-defined mixed-echoic nodule.
+- Pelvic effusion (1.3cm) and bilateral adnexal tenderness already present, indicating existing minor bleeding or exudation.
+- Disease course has lasted 10 days and remains unresolved, with potential for acute exacerbation at any time.
+5. Behavioral and Compliance Risks
+- Self-administration of unknown anti-inflammatory drugs; insufficient symptom awareness; history of delayed medical presentation.
+6. High-Risk Tubal Background Factors to Further Exclude
+- History of PID, STIs, prior ectopic pregnancy, ART, intrauterine device (IUD) use, and smoking history (denied in this case) all require further inquiry.
+
+============================================================
+VIII. Need for Senior Physician / Specialist / Emergency / Inpatient Referral
+============================================================
+1. Hospitalization: Immediate admission to the Gynecology Ward (or Early Pregnancy Assessment / Day Care Ward) for monitoring is recommended.
+- Rationale:
+  - Ectopic pregnancy diagnosis is largely established, HCG is not declining, and rupture/hemorrhage risk exists;
+  - MTX administration and close monitoring need to be conducted in an inpatient setting;
+  - Readiness to convert to emergency surgery at any time (within 30 minutes) is required;
+  - Patient's prior compliance is suboptimal, making outpatient follow-up insufficiently reliable.
+2. Senior Physician Consultation: Required
+- Attending physician or above to confirm diagnosis, treatment pathway selection (MTX vs. surgery), informed consent, and surgical contingency plan.
+3. Multidisciplinary Collaboration
+- Ultrasound Department: Senior sonographer to repeat transvaginal ultrasound with color Doppler.
+- Clinical Laboratory: Ensure serial HCG measurements are performed at the same laboratory.
+- TCM / Integrated Medicine Department: Consultation for adjuvant therapy during the unruptured stage (optional).
+- Anesthesiology and Blood Transfusion Departments: Surgical contingency and blood preparation (as needed).
+- Reproductive Endocrinology / Gynecologic Endocrinology: Etiological workup for menstrual irregularity and preconception counseling after HCG turns negative.
+4. Emergency Escalation
+- Currently no indication for emergency surgery (no signs of rupture, hemodynamically stable).
+- Once signs of rupture or internal bleeding appear, immediately initiate emergency laparoscopic/laparotomy surgical procedures (see Section X).
+5. Outpatient Home Observation
+- Not recommended. If the patient firmly refuses hospitalization, she must sign an informed refusal of hospitalization form, with mandatory follow-up within 48 hours and clear emergency red-flag instructions.
+
+============================================================
+IX. [Management Recommendations]
+============================================================
+(1) Examination / Re-evaluation Recommendations
+1. Immediate (Same day, 2026-07-15)
+- Request a senior sonographer to repeat transvaginal ultrasound with color Doppler. Key focus areas:
+  - Presence of a gestational sac-like ring, yolk sac, fetal pole, cardiac tube pulsation, and blood flow signals within the adnexal nodule;
+  - Relationship between the nodule and the ovary;
+  - Endometrial thickness and presence of a pseudogestational sac;
+  - Volume of effusion and status of the hepatorenal recess.
+- Additional Tests: Blood type and Rh factor, type and crossmatch on standby; height and weight (for BSA calculation); urinalysis; vaginal discharge, Chlamydia, and Neisseria gonorrhoeae testing; chest X-ray if necessary.
+- Additional History:
+  - Fertility desires;
+  - Name of the anti-inflammatory drug taken, whether it is an NSAID, and immediate discontinuation;
+  - Testing facility for the 07-13 HCG;
+  - History of PID, STIs, and ectopic pregnancy;
+  - MTX contraindications such as breastfeeding, immunodeficiency, hepatic/renal or pulmonary disease, and peptic ulcer.
+- Vital Signs: Measure every 4–6 hours after admission; switch to hourly monitoring and urgent Hb check if abdominal pain worsens.
+2. Diagnostic Confirmation Milestone
+- Repeat serum HCG at the same laboratory around 09:00 on 2026-07-17 (approximately 48 hours from 07-15).
+- If the repeat ultrasound on 07-15 already clearly demonstrates adnexal pregnancy signs and excludes intrauterine pregnancy, MTX can be initiated on the same day after senior physician confirmation without waiting.
+- If diagnosis remains uncertain: Decide based on the 07-17 HCG and repeat ultrasound. If necessary, perform D&C only if there is no fertility desire and full informed consent is obtained, then determine management based on pathology and postoperative HCG.
+3. Post-MTX Monitoring (Day of administration = D1)
+- Repeat serum HCG on D4 and D7. A transient rise on D4 is common.
+- Repeat CBC and liver/renal function on D7.
+- Thereafter, repeat HCG weekly until < 5 mIU/mL (subject to hospital negative threshold).
+- Ultrasound: Repeat if abdominal pain worsens or HCG decline is unsatisfactory. The mass may persist for several weeks after HCG declines; treatment efficacy should not be judged solely by mass size.
+
+(2) Treatment / Medication / Intervention Recommendations
+1. Treatment Pathway
+- First Choice: Conservative single-dose MTX medical therapy once diagnosis is confirmed.
+- Eligibility Basis:
+  - Hemodynamically stable, unruptured;
+  - Mass 1.2cm (< 3.5–4cm);
+  - HCG 512 (< 1500–2000);
+  - No fetal heartbeat (pending verification);
+  - Normal liver/renal function, blood counts, and coagulation;
+  - Inpatient follow-up feasible.
+- Expectant Management: Not first-line. Only if 07-17 HCG drops significantly (> 15%–20%), symptoms resolve, and the patient is fully informed with reliable follow-up, may management be switched to expectant care after senior physician evaluation, with repeat HCG on days 2, 4, and 7.
+- Surgery: As an alternative or rescue option.
+2. MTX Administration Principles (Dose calculated by BSA, prescribed by physician, and double-checked by two clinicians)
+- Regimen: Single-dose MTX 50 mg/m², intramuscular injection.
+- Efficacy Assessment: HCG decline ≥ 15% from D4 to D7 indicates effectiveness; otherwise, repeat one dose on D7.
+- If HCG fails to decline or rebounds after the 2nd dose, convert to surgery.
+- Maximum cumulative doses: 2–3 doses, per hospital protocol.
+3. MTX Contraindications (Exclude item by item and document)
+- Intrauterine pregnancy, or inability to exclude a viable intrauterine pregnancy;
+- Tubal rupture or hemodynamic instability;
+- Breastfeeding;
+- Immunodeficiency;
+- Alcoholism;
+- Hepatic or renal insufficiency;
+- Hematologic abnormalities (leukopenia, thrombocytopenia, or severe anemia);
+- Active pulmonary disease;
+- Peptic ulcer disease;
+- MTX allergy;
+- Inability to comply with follow-up.
+- Known data in this case show no contraindications, but history must be completed and blood type confirmed.
+4. Medication Safety
+- Discontinue self-administered anti-inflammatory drugs (NSAIDs can reduce MTX clearance).
+- During treatment:
+  - Prohibit folic acid and multivitamins containing folic acid;
+  - Prohibit alcohol and avoid sun exposure;
+  - Avoid sexual intercourse, strenuous exercise, and unnecessary pelvic examinations.
+- Acetaminophen is preferred for analgesia.
+- Mild-to-moderate transient separation pain may occur 3–7 days after MTX and must be differentiated from rupture: repeat ultrasound and Hb rather than relying solely on clinical impression.
+- For Rh-negative patients, evaluate anti-D immunoglobulin per guidelines.
+- Monitor for MTX adverse effects: oral ulcers, nausea, elevated liver enzymes, myelosuppression.
+5. Surgery
+- Indications:
+  - Signs of rupture or internal bleeding (severe abdominal pain, peritoneal irritation, progressive Hb drop, significantly increased effusion, hemodynamic instability);
+  - MTX failure or contraindications;
+  - Patient preference for surgery or inability to follow up.
+- Surgical Approach: Laparoscopy preferred.
+  - If the contralateral tube is normal, salpingectomy on the affected side is generally performed.
+  - For patients desiring fertility with an abnormal contralateral tube, salpingostomy/tubal fenestration may be performed; monitor HCG weekly postoperatively to guard against persistent ectopic pregnancy.
+- Sign preoperative informed consent and prepare blood products.
+6. Integrated Traditional Chinese and Western Medicine (Optional)
+- With stable vital signs under inpatient monitoring, consult TCM or integrated medicine specialists for pattern differentiation; blood-invigorating, stasis-resolving, mass-dissipating herbal formulas may assist mass absorption.
+- Contraindicated if bleeding signs appear. AI does not prescribe TCM herbal medications.
+7. Not Recommended
+- Continuing empiric anti-inflammatory therapy: No evidence of infection, and it may mask the condition.
+- Using hormones to stop bleeding or regulate menstruation as for menstrual irregularity: May delay diagnosis.
+
+============================================================
+X. [Follow-Up or Referral Plan]
+============================================================
+(1) Short-Term Intensive Monitoring Phase (Inpatient until HCG clearly declines)
+- Monitor vital signs every 4–6 hours.
+- Daily assessment of abdominal pain, vaginal bleeding, anal bearing-down sensation, dizziness, and palpitations.
+- Repeat Hb as needed.
+- Repeat HCG on D4 and D7 post-MTX; repeat CBC and liver/renal function on D7.
+- Discharge Criteria (must be evaluated by a senior physician):
+  - D4 to D7 HCG decline ≥ 15%;
+  - Stable symptoms and stable Hb;
+  - Patient understands red-flag symptoms;
+  - Residence within 30 minutes of the hospital with family accompaniment.
+
+(2) Long-Term Follow-Up Phase Until Negative Conversion
+- Repeat serum HCG weekly after discharge until < 5 mIU/mL. Expected duration is 3–7 weeks.
+- After HCG Turns Negative:
+  - Repeat pelvic ultrasound to assess mass resolution;
+  - Once menstruation resumes, evaluate menstrual irregularity at the Gynecologic Endocrinology Clinic: six-item sex hormone panel, AMH, thyroid function, prolactin, and ultrasound ovarian morphology to screen for ovulatory disorders such as polycystic ovary syndrome.
+- Contraception:
+  - Contraception for at least 3 months after MTX therapy; surgical patients should follow the surgeon's advice.
+  - Barrier methods or oral contraceptives are recommended during the contraceptive period, with the latter also helping regulate cycles.
+- Before Attempting Pregnancy Again:
+  - Resume folic acid supplementation (must be after completion of the MTX course);
+  - Perform hysterosalpingography (HSG) if needed to evaluate tubal patency.
+- Upon Subsequent Pregnancy: Perform serum HCG and transvaginal ultrasound as early as possible after missed period (as soon as menstruation is delayed or pregnancy is suspected) to localize the pregnancy, due to increased risk of recurrent ectopic pregnancy.
+
+(3) Indications for Abnormal Follow-Up Visit
+- HCG plateau, rebound, or D4 to D7 decline < 15%;
+- Slow decline in weekly HCG checks;
+- Occurrence of any red-flag symptoms (see Section XI).
+
+(4) Referral / Escalation Workflow
+1. Increased Lesion Activity (Rising, plateaued, or insufficiently declining HCG)
+- Administer a 2nd dose of MTX or convert to laparoscopic surgery after senior physician evaluation.
+- Enlarging mass or appearance of fetal heartbeat: Proceed directly to surgery.
+2. Prodrome of Rupture and Hemorrhage (Sudden worsening abdominal pain, anal tenesmus, dizziness/palpitations, dropping Hb, increasing effusion)
+- Immediately notify the on-duty senior physician;
+- Establish two intravenous access lines, perform type and crossmatch, and order stat Hb;
+- Perform bedside ultrasound to assess intraperitoneal fluid, and culdocentesis if necessary;
+- Initiate emergency laparoscopic or open surgery.
+3. Hemorrhagic Shock
+- Simultaneous anti-shock resuscitation and emergency surgery;
+- Coordinate with Anesthesiology and Blood Transfusion Departments, activating the massive transfusion protocol if necessary.
+4. Red-Flag Symptoms Occurring Outside the Hospital
+- Call 120 immediately or go to the nearest emergency department, and inform staff of the history of gynecological ectopic pregnancy.
+- Self-administering analgesics for home observation is strictly prohibited.
+
+============================================================
+XI. [Safety Boundary Statement]
+============================================================
+(1) Disease Risk Disclosure
+1. Risk of Occult Misdiagnosis
+- Because HCG is below the ultrasound discriminatory zone, the current diagnosis is clinically suspected. Possibilities still exist for failed intrauterine pregnancy, rare heterotopic pregnancy, or ectopic pregnancy at other sites.
+- Confirmation requires serial HCG and repeat ultrasound, or pathological confirmation.
+- Inadvertent MTX administration in a viable intrauterine pregnancy can cause miscarriage or fetal malformations; therefore, intrauterine pregnancy must be excluded prior to treatment.
+2. Risk of Fatal Complications
+- Tubal rupture can cause massive intraperitoneal hemorrhage, hemorrhagic shock, and even death.
+- Rupture can still occur at low HCG levels or during medical therapy.
+- Other risks: Persistent ectopic pregnancy, failure of medical therapy requiring surgery, MTX adverse reactions, long-term infertility, or recurrent ectopic pregnancy.
+3. A Chronic Course Does Not Equal Safety
+- HCG remains active in this case; monitoring must not be relaxed due to mild symptoms or a prolonged course.
+
+(2) Home Safety Red Flags (Go to Emergency Department / Call 120 Immediately if Any Occur)
+- Sudden or progressively worsening severe lower abdominal pain, or tearing pain;
+- Anal bearing-down sensation or urge to defecate;
+- Radiating shoulder pain;
+- Dizziness, fatigue, palpitations, cold sweats, pallor, or syncope;
+- Markedly increased vaginal bleeding (exceeding menstrual flow) or passage of tissue;
+- Fever above 38°C;
+- Severe nausea and vomiting preventing oral intake.
+
+(3) AI-Assisted Clinical Decision Boundaries
+- This document was generated by AI based on raw FHIR case fields for clinical decision-making reference by OB/GYN physicians only and cannot replace in-person physician consultation, physical examination, or clinical judgment.
+- Diagnosis, MTX dosing, surgical decisions, TCM prescriptions, and informed consent must be determined and signed by qualified physicians.
+- Information not provided in the raw data is treated as unknown without speculative completion, including: ultrasound approach, internal nodule structure, blood type, body weight, fertility desires, and the 07-13 HCG testing facility.
+- Guideline points are cited in summary form; exact thresholds must follow institutional standards and original guideline texts.
+- If the patient's condition differs from this document or changes, real-time clinical evaluation takes precedence.
+
+============================================================
+XII. Patient Home Health Education
+============================================================
+1. Home Care
+- Primarily rest in bed or engage in light activity; avoid strenuous exercise, heavy lifting, prolonged squatting, and straining during bowel movements.
+- Keep bowel movements smooth.
+- Sexual intercourse and tub baths are prohibited until HCG turns negative and cleared by a physician.
+2. Symptom Monitoring
+- Keep a daily log of abdominal pain intensity (0–10 scale), vaginal bleeding volume (number of sanitary pads), body temperature, and any dizziness or palpitations.
+- Return for HCG checks on schedule; do not discontinue follow-up on your own.
+- Memorize the red-flag symptoms listed above.
+3. Lifestyle Interventions
+- Maintain a balanced diet with appropriate intake of iron- and protein-rich foods.
+- Avoid folic acid-rich supplements during treatment; abstain from alcohol; avoid sun exposure.
+- Maintain a regular daily schedule.
+4. Medication Safety
+- Do not self-administer anti-inflammatory drugs, painkillers, menstrual-regulating medications, or TCM herbs.
+- All medications must follow physician orders, and always inform doctors that you are receiving MTX.
+5. Menstrual Management
+- Women with long-standing menstrual irregularity should first perform a home pregnancy test or seek medical testing whenever menstruation is delayed or abnormal bleeding/abdominal pain occurs, rather than attributing it to menstrual irregularity.
+- Maintain a menstrual calendar and seek systematic evaluation at a Gynecologic Endocrinology Clinic.
+6. Contraception and Fertility
+- Practice contraception for at least 3 months after MTX treatment.
+- Seek pre-conception evaluation before trying to conceive again; seek early medical care upon subsequent pregnancy to confirm pregnancy location.
+- Treatment selection in this episode prioritizes preserving fertility as much as possible.
+7. Psychological Support
+- With standardized treatment, the vast majority of tubal pregnancies are curable, and most patients can achieve normal pregnancies in the future.
+- Family companionship and support are encouraged.
+- If anxiety, insomnia, or depressed mood occurs, seek help from healthcare providers or a psychological clinic.
+
+(End of Document)

@@ -1,0 +1,38 @@
+[
+  {
+    "version": "generation",
+    "material_number": 1,
+    "title": "女性血压与动脉僵硬原研究",
+    "source_urls": [
+      "https://link.springer.com/content/pdf/10.1007/s40292-025-00719-8.pdf"
+    ],
+    "recorded_status": "image_cross_checked",
+    "recorded_pdf_obtained": true,
+    "evidence_id": "external-source-001",
+    "included": "Source links only; full text is not distributed."
+  },
+  {
+    "version": "scoring",
+    "material_number": 1,
+    "title": "女性血压与动脉僵硬原研究",
+    "source_urls": [
+      "https://link.springer.com/content/pdf/10.1007/s40292-025-00719-8.pdf"
+    ],
+    "recorded_status": "image_cross_checked",
+    "recorded_pdf_obtained": true,
+    "evidence_id": "external-source-001",
+    "included": "Source links only; full text is not distributed."
+  },
+  {
+    "version": "scoring",
+    "material_number": 2,
+    "title": "Supplementary source 2",
+    "source_urls": [
+      "https://33507512.s21i.faiusr.com/61/ABUIABA9GAAg7bmVzQYozPO08AU.pdf"
+    ],
+    "recorded_status": "verified_published_source_extract_v1",
+    "recorded_pdf_obtained": null,
+    "evidence_id": "external-source-002",
+    "included": "Source links only; full text is not distributed."
+  }
+]

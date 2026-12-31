@@ -1,0 +1,74 @@
+# Timing Assessment Report for Surgical Treatment of Differentiated Thyroid Cancer
+
+## I. Basic Information
+- Patient ID: PATIENT-demo-007
+- Sex: Female
+- Age: 52 years
+- Department: Endocrinology
+- Assessment Time: 2026-08-07 09:00
+- Staff ID: CLINICIAN-demo-007
+
+## II. Comprehensive Assessment Conclusion
+The patient was confirmed to have papillary thyroid carcinoma by FNAB cytology (Bethesda Category VI, malignant) with a maximum tumor diameter of approximately 3.2 cm, meeting clear indications for surgical treatment; the patient's general condition is good, with no surgical contraindications, and no signs of distant metastasis or definite lymph node metastasis. Scheduled surgical treatment within a defined timeframe is recommended.
+
+## III. Multidimensional Assessment of Indications for DTC Surgical Treatment
+Item-by-item evaluation based on the *Guidelines for the Diagnosis and Treatment of Thyroid Nodules and Differentiated Thyroid Cancer (2nd Edition)*:
+1. **Assessment of Basic Thyroid Tumor Characteristics**:
+   Solitary lesion in the left thyroid lobe measuring approximately 3.2 cm × 2.8 cm × 2.5 cm, ultrasound C-TIRADS Category 4C, CT indicating ill-defined borders and heterogeneous enhancement, with no definite signs of extrathyroidal extension; tumor is confined to the left lobe with no abnormalities in the right lobe, and maximum tumor diameter is >1 cm, meeting the tumor size indication for surgical intervention.
+
+2. **Assessment of FNAB Cytology Results**:
+   FNAB result is Bethesda Category VI (malignant), with a pathological diagnosis of papillary thyroid carcinoma (PTC) and positive BRAF V600E gene mutation testing, confirming differentiated thyroid cancer with an absolute indication for surgery.
+
+3. **Assessment of Compressive Symptoms Related to the Thyroid Tumor**:
+   The patient has no neck compression sensation, hoarseness, dysphagia, or dyspnea; physical examination shows the trachea is midline, and imaging reveals no tracheal or esophageal invasion, with no local compressive symptoms at present.
+
+4. **Assessment of High-Risk Factors for Thyroid Cancer**:
+   The patient has no prior history of head and neck radiation exposure, no family history of thyroid cancer, and no high-risk exposure factors for thyroid cancer; however, BRAF V600E mutation positivity is present as an adverse molecular prognostic factor.
+
+5. **Assessment of Cervical Lymph Node Metastasis**:
+   Neck ultrasound showed no significantly enlarged abnormal lymph nodes bilaterally, contrast-enhanced neck CT showed no definite enlarged lymph nodes in any cervical compartment, and no enlarged lymph nodes were palpable on neck physical examination; clinically assessed as cN0, with no definite signs of cervical lymph node metastasis.
+
+6. **Assessment of Signs of Distant Metastasis**:
+   Chest CT showed no definite metastatic nodules in either lung and no enlarged mediastinal lymph nodes, indicating no signs of distant metastasis.
+
+7. **Assessment of Surgical Contraindications and General Condition**:
+   The patient's vital signs are stable (T 36.5°C, P 72 beats/min, R 18 breaths/min, BP 116/74 mmHg, SpO2 98%); CBC, liver function, renal function, thyroid function, serum calcium, and PTH are all within normal limits; denies chronic medical history, surgical history, and drug or food allergies; general condition is good with no absolute surgical contraindications.
+
+## IV. Surgical Plan Evaluation and Formulation
+1. **Surgical Indication Assessment Conclusion**:
+   The patient is confirmed to have papillary thyroid carcinoma (DTC) by FNAB with a maximum tumor diameter >1 cm; according to the *Guidelines for the Diagnosis and Treatment of Thyroid Nodules and Differentiated Thyroid Cancer (2nd Edition)*, clear indications for surgical treatment are met, and there is no indication for conservative observation.
+
+2. **Selection of Thyroid Resection Procedure**:
+   The patient's tumor is confined unilaterally to the left thyroid lobe, with a maximum diameter of approximately 3.2 cm (<4 cm), no extrathyroidal extension, no cervical lymph node metastasis, no distant metastasis, and no history of head and neck radiation or family history of thyroid cancer, meeting the indications for thyroid lobectomy + isthmusectomy. **Left thyroid lobectomy + isthmusectomy** is recommended, and total/near-total thyroidectomy is not recommended (the patient lacks indications for total thyroidectomy: no tumor >4 cm, no extrathyroidal invasion, no bilateral lesions, no multiple metastases, and no high-risk family/radiation history).
+
+3. **Assessment of Cervical Lymph Node Dissection Extent**:
+   The patient is clinically assessed as cN0 (no definite lymph node metastasis), but the maximum tumor diameter is >1 cm; per guideline recommendations, prophylactic ipsilateral central compartment (level VI) lymph node dissection is required, while prophylactic lateral neck lymph node dissection is not recommended (no signs of lateral neck metastasis).
+
+4. **Assessment of High-Risk Factors Influencing Surgical Decision-Making**:
+   The patient is positive for the BRAF V600E mutation, which is a risk factor for postoperative recurrence risk stratification, though it does not alter the selection of the current surgical procedure; intensified monitoring is required during postoperative follow-up.
+
+5. **Assessment of Surgical Contraindications**:
+   The patient's general condition is good with normal vital organ function and no surgical contraindications, and can tolerate surgical treatment.
+
+## V. Preoperative Evaluation Plan
+1. Routine Preoperative Testing: Complete ECG, echocardiography, and pulmonary function tests to evaluate cardiopulmonary function; complete routine preoperative laboratory tests including coagulation profile, pre-transfusion testing, and blood typing;
+2. Specialty Evaluation: Perform preoperative electronic laryngoscopy to evaluate vocal cord function and rule out preoperative vocal cord paralysis;
+3. Patient Disclosure: Fully inform the patient and family of surgical risks, surgical approach, potential postoperative complications (recurrent laryngeal nerve injury, hypoparathyroidism, etc.), and the necessity of postoperative follow-up and TSH suppression therapy, and sign the surgical informed consent form;
+4. Preoperative Preparation: Fast from food and water for 8 hours preoperatively, and perform neck positioning training.
+
+## VI. Postoperative Management and Follow-up Plan
+1. **Early Postoperative Management**:
+   - Resume a cool/lukewarm liquid diet 6 hours postoperatively, gradually transitioning to a regular diet;
+   - Closely monitor vital signs and observe for manifestations of nerve or parathyroid injury such as hoarseness, choking while drinking, or numbness/tetany of the extremities;
+   - Re-check serum calcium, PTH, and thyroid function on postoperative day 1;
+   - Remove the postoperative neck drainage tube according to drainage output (24-hour drainage <20 mL);
+   - Clarify final pathological staging and lymph node metastasis status based on postoperative pathology, and evaluate recurrence risk stratification.
+
+2. **Postoperative Endocrine Therapy**:
+   Based on postoperative recurrence risk stratification (combined with BRAF mutation status, initially classified as intermediate risk), initiate TSH suppression therapy with a starting dose of levothyroxine (L-T4) at 1.5–2.0 μg/kg/d, adjust the dose according to postoperative thyroid function results to initially maintain TSH at 0.1–0.5 mIU/L, and subsequently adjust the suppression target based on follow-up findings.
+
+3. **Postoperative Follow-up Plan**:
+   - 1 month postoperatively: Re-check thyroid function (TSH, FT3, FT4) and adjust L-T4 dosage;
+   - Every 3–6 months postoperatively: Re-check thyroid function, thyroglobulin (Tg), thyroglobulin antibodies (TgAb), and neck ultrasound for 2 years; thereafter re-check once every 6–12 months;
+   - If suspicious lymph node metastasis or abnormal elevation of Tg levels occurs, perform contrast-enhanced neck CT and systemic imaging evaluation as needed to rule out recurrence or metastasis;
+   - Periodically assess recovery of parathyroid function and recurrent laryngeal nerve function postoperatively, and evaluate and promptly intervene for adverse effects of TSH suppression therapy (such as cardiovascular events and bone loss).

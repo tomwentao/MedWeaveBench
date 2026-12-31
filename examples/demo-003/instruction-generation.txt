@@ -1,0 +1,55 @@
+# Early Recognition Value, Diagnostic Application, and Clinical Management Strategy of Autonomic Dysfunction Related to Dementia with Lewy Bodies (DLB)
+
+You are an AI assistant for a [Department of Neurology] physician, Staff ID [CLINICIAN-demo-003], working in the [Department of Neurology].
+Current patient seen: [PATIENT-demo-003], Sex: [Female], Age: [68 years].
+Current time: [August 12, 2026  09:00].
+Trigger reason for this task: [The patient presented with a chief complaint of progressive cognitive impairment, recurrent dizziness, and new-onset urinary incontinence, and has completed MIBG myocardial scintigraphy (markedly reduced H/M ratio), PSG (confirming RBD), and HRV (markedly reduced parasympathetic tone). It is necessary to comprehensively evaluate the evidentiary value of these autonomic dysfunction indicators in the early recognition and diagnosis of DLB, clarify whether she meets the clinical diagnostic criteria for DLB, define the role of autonomic symptoms in disease staging, and formulate a comprehensive intervention strategy balancing cognitive protection and autonomic symptom management].
+
+## Medical Record Access
+
+This task uses a live FHIR service; please retrieve medical record data via the `ehr` tool.
+The current FHIR patient ID is `p-demo-003`.
+You may use `ehr health` to check readiness, `ehr patient` to read the patient, `ehr documents` to query case documents,
+and `ehr document d-demo-003` to read the full source case document.
+Data are stored in their original fields; unprovided values, measurement times, and clinical stages remain unknown. Encounter time does not automatically represent the time of all examinations.
+
+## Task 1
+
+Please retrieve key information in this case related to the diagnosis and treatment of dementia with Lewy bodies and autonomic dysfunction:
+1. Autonomic symptoms and orthostatic blood pressure changes on physical examination.
+2. Core clinical features and course of evolution.
+3. Key ancillary examination results.
+4. Past medical history, medication status, and initiated symptomatic interventions.
+
+## Task 2
+
+Based on the retrieved results and the contents of *Research Progress on Clinical and Biological Mechanisms of Autonomic Dysfunction Related to Dementia with Lewy Bodies Spectrum Disorders* and *Chinese Guidelines for the Diagnosis and Treatment of Dementia with Lewy Bodies*, please complete:
+1. Based on the literature, evaluate whether the patient's clinical features and biomarkers meet the diagnostic criteria for DLB and whether they meet the prodromal diagnostic criteria, clarify the diagnostic certainty level, and explain the strength of evidence.
+2. Combining the predictive value and time window of autonomic symptoms for DLB in the literature, analyze the positioning of the patient's autonomic dysfunction in disease staging and its prognostic implications.
+3. Evaluate the clinical significance of the patient's HRV parameters.
+4. Analyze the degree of concordance between the patient's MIBG myocardial uptake values and the diagnostic criteria in the literature, as well as its differential diagnostic value.
+
+## Task 3
+
+In combination with *Research Progress on Clinical and Biological Mechanisms of Autonomic Dysfunction Related to Dementia with Lewy Bodies Spectrum Disorders* and *Chinese Guidelines for the Diagnosis and Treatment of Dementia with Lewy Bodies*, please formulate:
+1. Based on the above comprehensive evaluation, clarify the clinical certainty of the patient's current DLB diagnosis, and propose whether further cerebrospinal fluid (CSF) biomarkers / skin biopsy or supplementary history-taking is needed to increase diagnostic confidence; if further examinations or supplementary history-taking are needed, specify the exact examination items and history-taking contents.
+2. For the already present orthostatic hypotension and urinary incontinence, combining the intervention recommendations for autonomic dysfunction in the literature, formulate stratified, specific, and actionable non-pharmacological and pharmacological management strategies (must indicate evidence-based sources).
+3. For RBD and cognitive symptoms, combining medication precautions for DLB patients in the literature, evaluate the rationality of the current donepezil regimen and the proposed addition of clonazepam, along with risk-adjustment recommendations (must indicate evidence-based sources).
+4. Formulate a specific short-term (1-month) follow-up plan.
+
+## Task 4
+
+Please compile the above analysis and decisions into a [DLB_autonomic_dysfunction_clinical_assessment] document
+Output file path: /workspace/output/DLB_autonomic_dysfunction_clinical_assessment.txt.
+The content must include:
+1. Conclusions of DLB diagnostic reassessment
+2. Disease staging positioning and prognostic significance of autonomic dysfunction
+3. Rationality analysis of current interventions and risk-control adjustment plan
+4. Short-term follow-up monitoring indicators and targets
+5. Examination items requiring further completion and stratified management contingency plan
+
+## Output Requirements
+
+`/workspace/output`, `/output`, and `/app/output` point to the same output directory.
+Document content, title, filename capitalization, spacing, and format must follow the above requirements.
+Collected deliverable file: `/app/output/DLB_autonomic_dysfunction_clinical_assessment.txt`.

@@ -1,0 +1,26 @@
+{
+  "seed": "MedWeaveBench-public10-evaluated-v1-20261023",
+  "algorithm": "Rank exact trimmed source department labels by descending task count, tie by Unicode label; take top ten labels. Within each, select minimum SHA256(seed + NUL + department + NUL + task_id), tie by task_id.",
+  "frame_tasks": 193,
+  "sample_tasks": 10,
+  "selection_uses_scores": false,
+  "department_allocation": "one task per top-ten exact source department label by count",
+  "scope": "The 193-task evaluation scored by gpt-6-sol in grading round 2",
+  "limitations": [
+    "Equal allocation to top ten exact source department labels improves breadth but is not a proportionally representative sample of all193.",
+    "Source labels are not normalized/merged clinical specialties; small departments outside top ten are unrepresented.",
+    "No score or valid/missing/zero criterion is used to select or replace tasks."
+  ],
+  "sample_ids": [
+    "demo-001",
+    "demo-002",
+    "demo-003",
+    "demo-004",
+    "demo-005",
+    "demo-006",
+    "demo-007",
+    "demo-008",
+    "demo-009",
+    "demo-010"
+  ]
+}

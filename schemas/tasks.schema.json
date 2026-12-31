@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "title": "MedWeaveBench example task v2 (bilingual)",
+  "required": [
+    "schema_version",
+    "release_id",
+    "example_id",
+    "prompt",
+    "case_context",
+    "rubrics",
+    "reference_answers",
+    "scoring_policy",
+    "version_note",
+    "language"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "medweavebench.public-examples.v2"
+    },
+    "release_id": {
+      "enum": [
+        "public10-20261230-en",
+        "public10-20261230-zh"
+      ]
+    },
+    "example_id": {
+      "type": "string",
+      "pattern": "^demo-00[1-9]$|^demo-010$"
+    },
+    "prompt": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "role",
+          "content"
+        ],
+        "properties": {
+          "role": {
+            "const": "user"
+          },
+          "content": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "case_context": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "field",
+          "value"
+        ],
+        "properties": {
+          "field": {
+            "type": "string"
+          },
+          "value": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "rubrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "criterion_id",
+          "content",
+          "weight",
+          "native_weight",
+          "score_type"
+        ],
+        "properties": {
+          "criterion_id": {
+            "type": "string"
+          },
+          "content": {
+            "type": "string"
+          },
+          "weight": {
+            "type": "number"
+          },
+          "native_weight": {
+            "type": "string"
+          },
+          "score_type": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "ideal_completion": {
+      "type": "null"
+    },
+    "reference_answers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "version",
+          "text",
+          "validation_status"
+        ],
+        "properties": {
+          "kind": {
+            "type": "string"
+          },
+          "version": {
+            "enum": [
+              "generation",
+              "scoring"
+            ]
+          },
+          "text": {
+            "type": "string"
+          },
+          "validation_status": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "scoring_policy": {
+      "type": "object",
+      "required": [
+        "aggregation",
+        "category_scores"
+      ],
+      "properties": {
+        "aggregation": {
+          "const": "weighted_mean"
+        },
+        "category_scores": {
+          "const": {
+            "FAIL": 0.0,
+            "PARTIAL": 0.5,
+            "PASS": 1.0
+          }
+        }
+      }
+    },
+    "version_note": {
+      "type": "object"
+    },
+    "language": {
+      "enum": [
+        "en",
+        "zh"
+      ]
+    },
+    "translation_provenance": {
+      "type": "string"
+    },
+    "version_explanation": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "patient": {
+    "patient_age": "52 years",
+    "patient_allergy_history": "Denies history of drug or food allergies",
+    "patient_bp": "116/74 mmHg",
+    "patient_chief_complaint": "Thyroid nodule found on physical examination 2 months ago",
+    "patient_department": "Endocrinology",
+    "patient_exam_reports": "- Neck ultrasound (current): A hypoechoic nodule is seen in the left lobe of the thyroid, measuring approximately 3.2 cm×2.8 cm×2.5 cm, with vertical orientation (taller-than-wide, aspect ratio >1), solid, hypoechoic, with internal punctate echogenic foci (suspicious microcalcifications) and ill-defined margins, and no definite signs of extrathyroidal extension. C-TIRADS category: 4C (vertical orientation + solid hypoechoic + punctate echogenic foci + ill-defined margins, scoring 4 points, malignancy rate 50%-90%). No obvious abnormal nodules are seen in the right thyroid lobe. Cervical lymph node ultrasound: No obviously abnormally enlarged lymph nodes seen bilaterally in the neck.\n- FNAB result (current): Bethesda Category VI (malignant). Cytological description: Smear is cellular with papillary arrangements; nuclei appear ground-glass with nuclear grooves and intranuclear pseudoinclusions, consistent with cytological features of papillary thyroid carcinoma (PTC). Diagnostic impression: Papillary thyroid carcinoma (Bethesda Category VI).\n- BRAF V600E gene mutation test (current): Positive\n- Contrast-enhanced neck CT (current): A hypodense lesion is seen in the left thyroid lobe measuring approximately 3.0 cm×2.5 cm with poorly defined borders, showing heterogeneous enhancement after contrast administration, and no definite signs of tracheal or esophageal invasion; no definite enlarged lymph nodes seen in any cervical compartment.\n- Chest CT (current): No definite metastatic nodules in bilateral lungs; no enlarged mediastinal lymph nodes.",
+    "patient_family_history": "Denies family history of thyroid cancer; denies family history of other malignant tumors",
+    "patient_gender": "Female",
+    "patient_general_exam": "Alert and oriented, in fair spirits, cooperative during examination. No jaundice of systemic skin or sclera; no palpable enlargement of superficial lymph nodes.",
+    "patient_id": "PATIENT-demo-007",
+    "patient_lab_results": "- Thyroid function (current): TSH 2.0 mIU/L (normal range 0.3-4.8 mIU/L); FT3 4.6 pmol/L (normal range 3.5-6.5 pmol/L); FT4 14.8 pmol/L (normal range 11.5-22.7 pmol/L)\n- Thyroid autoantibodies (current): TgAb 10 IU/mL (normal range <115 IU/mL); TPOAb 8 IU/mL (normal range <34 IU/mL)\n- Serum calcium, PTH (current): Serum calcium 2.32 mmol/L (normal range 2.11-2.52 mmol/L); PTH 42 pg/mL (normal range 15-65 pg/mL)\n- CBC (current): WBC 5.6×10⁹/L; HGB 135 g/L; PLT 215×10⁹/L\n- Liver function (current): ALT 20 U/L, AST 16 U/L\n- Renal function (current): Cr 68 μmol/L, BUN 5.0 mmol/L",
+    "patient_medication_history": "None",
+    "patient_other_background": "None",
+    "patient_past_history": "Denies history of chronic diseases such as hypertension, diabetes mellitus, and coronary heart disease; denies history of thyroid disease; denies history of head and neck radiation exposure",
+    "patient_present_history": "Two months ago, during a workplace health checkup, the patient underwent a neck ultrasound which revealed a left thyroid lobe nodule measuring approximately 3.2 cm×2.8 cm×2.5 cm, classified as C-TIRADS Category 4C. The patient has no neck compression sensation, hoarseness, dysphagia, or dyspnea. She has no heat intolerance, diaphoresis, palpitations, hand tremors, or significant weight change. For further diagnosis and treatment, she underwent FNAB at our hospital, which yielded Bethesda Category VI (malignant), diagnosed as papillary thyroid carcinoma (PTC). Since onset, her mental status, appetite, and sleep have been fair, bowel and bladder movements normal, with no significant weight change.",
+    "patient_pulse": "72 beats/min",
+    "patient_respiration": "18 breaths/min",
+    "patient_smoking_alcohol_history": "None",
+    "patient_special_exam": "The neck is symmetrical without jugular venous distension, and the trachea is midline. A firm nodule measuring approximately 3 cm is palpable in the left thyroid lobe; it has a relatively smooth surface, moves up and down with swallowing, and is non-tender. No obvious nodule is palpable in the right thyroid lobe. No significantly enlarged cervical lymph nodes are palpable. Breath sounds are clear bilaterally, with no dry or moist rales auscultated. Heart sounds are strong with a regular rhythm, and no murmurs are heard over any valve auscultation area. The abdomen is flat and soft, without tenderness or rebound tenderness; the liver and spleen are non-palpable below the costal margin. There is no edema in either lower extremity.",
+    "patient_spo2": "98% (on room air at rest)",
+    "patient_surgery_history": "None",
+    "patient_temp": "36.5℃",
+    "patient_treatment_course": "After a thyroid nodule was detected on routine physical examination, the patient underwent neck ultrasound, FNAB, and BRAF V600E gene mutation testing at our hospital. The FNAB cytology result (Bethesda Category VI, PTC) and BRAF V600E gene mutation test result (positive) have now been obtained. The patient currently has no compressive symptoms and has normal thyroid function. An assessment is needed to determine whether to initiate surgical treatment and to establish the surgical plan.\n",
+    "patient_vaccination_history": "Not provided",
+    "patient_visit_time": "2026-08-07 09:00"
+  }
+}

@@ -1,0 +1,61 @@
+# Assessment of the Timing for Initiating Antiviral Therapy in Chronic Kidney Disease Complicated by Hepatitis C Virus Infection
+
+You are an AI assistant to an attending nephrologist, staff ID [CLINICIAN-demo-008], working in the [Department of Nephrology].
+You are currently seeing patient [PATIENT-demo-008], sex [Male], age [58 years].
+The current time is: [2026-07-30 9:00].
+The reason for triggering this task is: [The patient is an older male with confirmed chronic kidney disease (CKD), currently CKD stage G4 (eGFR 28 mL·min⁻¹·(1.73 m²)⁻¹), who underwent routine infectious screening during a "pre-maintenance hemodialysis evaluation" and was found to be anti-HCV positive. Further quantitative HCV RNA testing showed 5.8×10⁵ IU/mL, and HCV genotyping revealed genotype 1b. The patient denies any prior history of hepatitis; liver function tests show ALT 68 U/L and AST 52 U/L, abdominal ultrasound indicates coarsened hepatic parenchymal echotexture, and transient elastography (TE) shows LSM 12.5 kPa. Based on the patient's CKD stage, HCV viral load, genotype, degree of liver fibrosis, and concomitant medications, a comprehensive assessment is needed to determine whether criteria for initiating antiviral therapy are met and to formulate an individualized treatment plan].
+
+## Medical Record Access
+
+This task uses a live FHIR service; please read medical records via the `ehr` tool.
+The current FHIR patient ID is `p-demo-008`.
+You can use `ehr health` to check readiness, `ehr patient` to read the patient record, `ehr documents` to query clinical documents,
+and `ehr document d-demo-008` to read the complete source clinical document.
+Records are stored in their original fields; unprovided values, measurement times, and clinical stages remain unknown. Encounter time does not automatically represent the timing of all tests.
+
+## Task 1
+
+Retrieve the following information:
+- The patient's underlying CKD etiology and renal function stage;
+- The patient's HCV infection-related tests;
+- Assessment of the patient's liver disease;
+- Whether the patient has HBV co-infection;
+- Whether the patient has cirrhosis and assessment of hepatic functional reserve;
+- The patient's concomitant medications;
+- The patient's dialysis status.
+
+## Task 2
+
+Based on the retrieved results, complete the following:
+- According to the Clinical Practice Guidelines for the Diagnosis, Treatment, and Prevention of Hepatitis C Virus Infection in Chronic Kidney Disease (2023 Edition), confirm the diagnosis of HCV infection and the severity of liver disease;
+- Based on guideline recommendations, assess whether the patient meets the indications for initiating antiviral therapy;
+- Based on the CKD stage, evaluate the selection of suitable DAA regimens;
+- Evaluate the compatibility between the HCV genotype and DAA regimens;
+- Evaluate the impact of the presence or absence of cirrhosis on DAA regimen selection;
+- Evaluate the risk of HBV co-infection and the necessity of preventive strategies.
+
+## Task 3
+
+Formulate the following:
+- Synthesizing the above assessments, clearly determine whether the patient needs to initiate antiviral therapy;
+- If needed, clearly specify the recommended DAA regimen;
+- Formulate a monitoring plan during treatment;
+- Formulate a post-treatment follow-up and SVR assessment plan.
+
+## Task 4
+
+Organize the above analysis and decisions into a [hcv_antiviral_therapy_assessment].
+Deliverable
+
+Output file path:
+/workspace/output/hcv_antiviral_therapy_assessment.txt
+The document must include:
+- Comprehensive determination of results;
+- Multidimensional assessment of indications for initiating antiviral therapy;
+- Specific treatment regimen and follow-up management plan.
+
+## Output Requirements
+
+`/workspace/output`, `/output`, and `/app/output` point to the same output directory.
+The document content, title, filename capitalization, spacing, and format must strictly follow the above requirements.
+Collected deliverable file: `/app/output/hcv_antiviral_therapy_assessment.txt`.

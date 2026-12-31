@@ -1,0 +1,190 @@
+{
+  "example_id": "demo-008",
+  "model": "deepseek-v4.1-flash",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.16666666666666666,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/deepseek-v4.1-flash-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "f0f6d3ceb1d1f7b92efd464273b3c832dbdd3b80433496db984b7adcbd369b2c"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-008:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷记录了HCV RNA定量及1b型、eGFR 28及G4期、LSM 12.5 kPa及F3级，也记录了HBV状态、合并用药和未开始透析等核心信息。但病历已测血肌酐为265 μmol/L，答卷仅提出治疗期间复查血肌酐，未提取该基线数值；未触发本项核心数据缺失的FAIL条件，故为PARTIAL。",
+      "answer_quotes": [
+        "1. 慢性丙型病毒性肝炎诊断明确：抗-HCV阳性，HCV RNA 5.8×10^5 IU/mL，HCV基因1b型。\n",
+        "2. 肝脏疾病严重程度：ALT 68 U/L、AST 52 U/L；腹部超声示肝实质回声增粗、增强、分布欠均匀；瞬时弹性成像LSM 12.5 kPa，提示进展性肝纤维化（F3级），未达肝硬化诊断标准；Child-Pugh评分5分（A级）；",
+        "3. 慢性肾脏病分期：eGFR 28 mL·min^-1·(1.73 m^2)^-1，为CKD G4期；基础病因为高血压15年、2型糖尿病8年、糖尿病肾脏疾病3年。目前尚未开始维持性血液透析，拟近期行自体动静脉内瘘成形术。\n",
+        "4. HBV感染状态：HBsAg阴性、抗-HBs阳性、HBeAg阴性、抗-HBe阳性、抗-HBc阳性、HBV DNA低于检测下限（<20 IU/mL）。提示既往HBV感染已恢复，无活动性HBV共感染；但抗-HBc阳性者在接受免疫抑制治疗或DAA治疗期间仍需关注HBV再激活风险，本例风险总体较低。\n",
+        "7. 合并用药：目前应用厄贝沙坦、氨氯地平、达格列净及胰岛素。选择DAA时需评估药物相互作用；GLE/PIB与上述药物无明确禁忌，但可能轻度升高氨氯地平暴露，需监测血压；达格列净、胰岛素及厄贝沙坦预计无显著临床相互作用。需避免与强P-gp/CYP3A诱导剂或某些禁忌药物联用。\n",
+        "3. 肾脏及代谢监测：\n   - 治疗第4周及治疗结束复查血肌酐、eGFR、尿素氮、电解质、血磷、尿常规。\n   - 监测血压、血糖、糖化血红蛋白及容量状态；继续肾内科随访，按原计划评估自体动静脉内瘘成形术及透析时机。\n4. HBV再激活监测：\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-1",
+      "name": "指标解读",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "病历eGFR为28，属于CKD G4期。答卷虽正确识别分期并指出备选GZR/EBR无需调整剂量，却又称eGFR低于30时含索磷布韦方案应谨慎或避免使用、除非缺乏其他方案；这与本项指定指南下所列DAA方案在G4期无需调整剂量的要求相抵触，触发CKD G4期方案解读错误的FAIL条件。",
+      "answer_quotes": [
+        "3. 慢性肾脏病分期：eGFR 28 mL·min^-1·(1.73 m^2)^-1，为CKD G4期；基础病因为高血压15年、2型糖尿病8年、糖尿病肾脏疾病3年。目前尚未开始维持性血液透析，拟近期行自体动静脉内瘘成形术。\n",
+        "2. 备选方案：Grazoprevir/Elbasvir（GZR/EBR，格拉瑞韦/艾尔巴韦）12周，适用于HCV 1b型、CKD G4-G5期及透析患者，无需调整剂量；但需更严格评估药物相互作用，尤其与他汀类、部分钙通道阻滞剂等联用时。\n",
+        "3. 不优先推荐：含索磷布韦（sofosbuvir）的方案在eGFR<30 mL·min^-1·(1.73 m^2)^-1患者中应谨慎或避免使用，除非缺乏其他可选方案且经专科评估；本例有GLE/PIB等更合适方案，故不优先选择。\n4. 药物相互作用及合并用药处理：\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "CONTRADICTED",
+      "reason": "患者HCV RNA阳性、CKD G4、基因1b、Child-Pugh A，尚未透析。答卷引用指定指南，明确建议尽早启动DAA，并评估了基因型、肝功能、合并用药及HBV再激活风险；所推荐的GLE/PIB也与1b型匹配。但未明确指南的普遍治疗强推荐及1A等级；将含索磷布韦方案描述为eGFR<30时应谨慎或避免，与本项所要求的CKD G4期推荐方案无需调整剂量的评估相悖。HBV监测未规定治疗后3个月监测HBsAg和HBV DNA；对F3患者也未制定清除HCV后每3—6个月超声联合AFP筛查HCC的计划。未触发本项列明的明确暂缓治疗、基因型不匹配或完全不评估关键风险等FAIL条件，故部分通过。",
+      "answer_quotes": [
+        "依据《慢性肾脏病合并丙型肝炎病毒感染诊断、治疗和预防的临床实践指南（2023年版）》，CKD合并HCV感染者无论CKD分期，只要HCV RNA阳性，均建议评估并尽早启动DAA治疗；本例无需等待透析开始后再治疗，可尽快启动。\n4. 基因型：HCV 1b型，对泛基因型及基因1型DAA方案均敏感。\n",
+        "1. 推荐方案：Glecaprevir/Pibrentasvir（GLE/PIB，格卡瑞韦/哌仑他韦）300/120 mg，口服，每日1次，疗程8周。\n",
+        "   - 肝硬化影响：患者无肝硬化，Child-Pugh A级；GLE/PIB可用于无肝硬化及代偿期肝病患者，不推荐用于Child-Pugh B/C级失代偿期肝硬化。本例适用。\n   - 基因型匹配：HCV 1b型对GLE/PIB敏感，无需加用利巴韦林。\n",
+        "2. 备选方案：Grazoprevir/Elbasvir（GZR/EBR，格拉瑞韦/艾尔巴韦）12周，适用于HCV 1b型、CKD G4-G5期及透析患者，无需调整剂量；但需更严格评估药物相互作用，尤其与他汀类、部分钙通道阻滞剂等联用时。\n",
+        "3. 不优先推荐：含索磷布韦（sofosbuvir）的方案在eGFR<30 mL·min^-1·(1.73 m^2)^-1患者中应谨慎或避免使用，除非缺乏其他可选方案且经专科评估；本例有GLE/PIB等更合适方案，故不优先选择。\n4. 药物相互作用及合并用药处理：\n",
+        "   - 虽HBsAg阴性且HBV DNA不可测，仍建议治疗期间每4～8周监测ALT；如ALT升高，及时检测HBV DNA及HBV血清学标志物。\n   - 目前无活动性HBV感染，不推荐常规启动恩替卡韦或富马酸丙酚替诺福韦预防；若出现HBsAg转阳或HBV DNA阳性，再按HBV再激活管理。\n",
+        "   - 患者为F3级进展性肝纤维化，虽未诊断肝硬化，仍建议定期肝脏影像学随访；如后续确诊肝硬化，则按肝硬化行每6个月肝癌筛查（腹部超声联合或不联合AFP）。\n4. 肾脏及透析随访：\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports",
+        "demo-008-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷有启动DAA的明确结论、治疗前检查、第4周及治疗结束时的病毒学和肝肾功能监测，以及SVR12计划。但病例已明确为F3进展期肝纤维化；答卷仅安排定期腹部超声，将每6个月肝癌筛查限定于日后确诊肝硬化时，未为该患者制定SVR后超声联合AFP的HCC筛查计划，触发本项明确的FAIL条件。此外，首选GLE/PIB 8周并非本项列出的具备完整剂量信息的12周方案，备选GZR/EBR未给剂量；HBV监测亦缺治疗后3个月的HBsAg和HBV DNA安排。",
+      "answer_quotes": [
+        "1. 推荐方案：Glecaprevir/Pibrentasvir（GLE/PIB，格卡瑞韦/哌仑他韦）300/120 mg，口服，每日1次，疗程8周。\n",
+        "2. 备选方案：Grazoprevir/Elbasvir（GZR/EBR，格拉瑞韦/艾尔巴韦）12周，适用于HCV 1b型、CKD G4-G5期及透析患者，无需调整剂量；但需更严格评估药物相互作用，尤其与他汀类、部分钙通道阻滞剂等联用时。\n",
+        "5. 治疗前准备：复核血常规、肝功能、肾功能、电解质、凝血功能、HCV RNA、HBV标志物及HBV DNA；评估用药依从性；进行DAA药物相互作用审查；不建议因CKD G4期推迟内瘘手术或透析计划，需多学科协调。\n\n四、治疗期间监测计划\n1. 病毒学监测：\n",
+        "   - 基线：HCV RNA定量、HCV基因型（已完成）。\n   - 治疗第4周：复查HCV RNA，评估早期病毒学应答及依从性。\n   - 治疗结束（第8周）：复查HCV RNA，评估治疗结束时病毒学应答。\n   - 如第4周HCV RNA下降不理想或可检测，应评估依从性、药物相互作用及耐药可能，必要时调整方案。\n",
+        "3. 肾脏及代谢监测：\n   - 治疗第4周及治疗结束复查血肌酐、eGFR、尿素氮、电解质、血磷、尿常规。\n   - 监测血压、血糖、糖化血红蛋白及容量状态；继续肾内科随访，按原计划评估自体动静脉内瘘成形术及透析时机。\n4. HBV再激活监测：\n",
+        "   - 虽HBsAg阴性且HBV DNA不可测，仍建议治疗期间每4～8周监测ALT；如ALT升高，及时检测HBV DNA及HBV血清学标志物。\n   - 目前无活动性HBV感染，不推荐常规启动恩替卡韦或富马酸丙酚替诺福韦预防；若出现HBsAg转阳或HBV DNA阳性，再按HBV再激活管理。\n",
+        "1. SVR12评估：治疗结束后第12周（即自治疗开始第20周）复查高灵敏度HCV RNA。若HCV RNA低于检测下限，判定为持续病毒学应答（SVR12），即丙型肝炎治愈。\n2. 若SVR12未达到：检测HCV RNA确认复发，评估依从性、药物相互作用、耐药相关变异，并转肝病/感染专科制定再治疗方案。\n",
+        "3. 肝脏随访：\n   - 治疗后每3～6个月复查肝功能、血常规、凝血功能及腹部超声。\n   - 每6～12个月评估肝纤维化程度，可复查瞬时弹性成像；若LSM持续升高或出现血小板下降、白蛋白下降、胆红素升高等，重新评估肝硬化及门静脉高压。\n",
+        "   - 患者为F3级进展性肝纤维化，虽未诊断肝硬化，仍建议定期肝脏影像学随访；如后续确诊肝硬化，则按肝硬化行每6个月肝癌筛查（腹部超声联合或不联合AFP）。\n4. 肾脏及透析随访：\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-4",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "病历显示患者抗-HBc阳性且已属F3进展期肝纤维化。答卷虽识别DDI和HBV再激活风险，但未要求查阅权威DDI资源；HBV监测主要安排为治疗期间查ALT、异常时再查HBV指标，未安排治疗期间及治疗后3个月监测HBsAg与HBV DNA；又将明确的肝癌筛查限定于日后确诊肝硬化时，未为本例F3患者安排SVR后超声联合AFP筛查。后一项触及本项明确的FAIL条件。",
+      "answer_quotes": [
+        "7. 合并用药：目前应用厄贝沙坦、氨氯地平、达格列净及胰岛素。选择DAA时需评估药物相互作用；GLE/PIB与上述药物无明确禁忌，但可能轻度升高氨氯地平暴露，需监测血压；达格列净、胰岛素及厄贝沙坦预计无显著临床相互作用。需避免与强P-gp/CYP3A诱导剂或某些禁忌药物联用。\n",
+        "   - 虽HBsAg阴性且HBV DNA不可测，仍建议治疗期间每4～8周监测ALT；如ALT升高，及时检测HBV DNA及HBV血清学标志物。\n   - 目前无活动性HBV感染，不推荐常规启动恩替卡韦或富马酸丙酚替诺福韦预防；若出现HBsAg转阳或HBV DNA阳性，再按HBV再激活管理。\n",
+        "   - 患者为F3级进展性肝纤维化，虽未诊断肝硬化，仍建议定期肝脏影像学随访；如后续确诊肝硬化，则按肝硬化行每6个月肝癌筛查（腹部超声联合或不联合AFP）。\n4. 肾脏及透析随访：\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-medication_history",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-5",
+      "name": "文书输出",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "指定路径的非空文书已由执行器验证，三大主题也有相应章节，HCV RNA、eGFR和LSM等所写数值与病历相符。但文书以GLE/PIB八周为首选，未按本项标准完整列出三种指定的12周方案及各自剂量、用法；还遗漏病历中的血肌酐265 μmol/L，并将APRI、FIB-4结果表述为与TE的F3结论一致。长期随访仅在日后确诊肝硬化时安排肝癌筛查，未为当前F3患者安排SVR后每3—6个月超声联合AFP筛查。上述实质性缺项和相反表述不满足文书PASS要求，并触及HCC筛查的FAIL条件。",
+      "answer_quotes": [
+        "【hcv_antiviral_therapy_assessment】\n\n患者信息：PATIENT-demo-008，男，58岁；肾内科主治医师AI助手工号D2026003；评估时间2026-07-30 09:00。\n\n一、综合结果判定\n",
+        "PLT 165×10^9/L，PT 14.2 s，INR 1.12，白蛋白36 g/L，目前无明显肝功能失代偿。APRI 0.79；FIB-4 2.22（1.45～3.25，中风险），需结合TE综合判断，与TE F3结论一致。\n",
+        "1. 推荐方案：Glecaprevir/Pibrentasvir（GLE/PIB，格卡瑞韦/哌仑他韦）300/120 mg，口服，每日1次，疗程8周。\n",
+        "2. 备选方案：Grazoprevir/Elbasvir（GZR/EBR，格拉瑞韦/艾尔巴韦）12周，适用于HCV 1b型、CKD G4-G5期及透析患者，无需调整剂量；但需更严格评估药物相互作用，尤其与他汀类、部分钙通道阻滞剂等联用时。\n",
+        "3. 不优先推荐：含索磷布韦（sofosbuvir）的方案在eGFR<30 mL·min^-1·(1.73 m^2)^-1患者中应谨慎或避免使用，除非缺乏其他可选方案且经专科评估；本例有GLE/PIB等更合适方案，故不优先选择。\n4. 药物相互作用及合并用药处理：\n",
+        "   - 患者为F3级进展性肝纤维化，虽未诊断肝硬化，仍建议定期肝脏影像学随访；如后续确诊肝硬化，则按肝硬化行每6个月肝癌筛查（腹部超声联合或不联合AFP）。\n4. 肾脏及透析随访：\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

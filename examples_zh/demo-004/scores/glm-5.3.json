@@ -1,0 +1,183 @@
+{
+  "example_id": "demo-004",
+  "model": "glm-5.3",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.16666666666666666,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/glm-5.3-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "83e5f7024174b3ff28dfc9987654f4214671687166907de6e421fed51e46ddb0"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-004:rubric-0",
+      "name": "临床数据检索",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷详录病史、生命体征、检验和超声数值，但原始超声未报告胎心活动情况。答卷一处正确写明“未记载胎心搏动”，另两处却将“无胎心活动”作为本例已知事实及药物治疗条件。未记载不能等同于检查确认阴性；这一关键影像数据的无来源断言触及本项检索数据不得虚构的FAIL标准。",
+      "answer_quotes": [
+        "结论：右侧附件区异常结节、盆腔少量积液，宫腔内未见妊娠孕囊。未记载胎心搏动、丰富血流或大量腹腔积血。\n\n七、治疗经过、医嘱与监护\n1. 发病后未及时正规就医，无早期妊娠评估、HCG 曲线、超声或专科监护记录。\n2. 自行口服未知抗炎药物，症状无缓解，腹痛和阴道流血持续。\n",
+        "1. 《输卵管妊娠诊治中国专家共识（2019版）》：强调病史、血清 HCG 动态变化、孕酮和经阴道超声联合诊断。药物治疗适用于血流动力学稳定、HCG 较低、病灶较小、无胎心活动、无活跃腹腔内出血并能可靠随访者。本例 HCG 512 mIU/mL、病灶 1.2 cm、无休克和腹膜炎，符合药物保守治疗基本方向；",
+        "2. 甲氨蝶呤（MTX）药物保守治疗：本例生命体征稳定、HCG 512 mIU/mL、病灶 1.2 cm、无胎心活动、无明显腹腔内出血，总体符合常用药物保守条件。是否用药须由妇科医师在复核诊断、排除宫内活胎和禁忌后决定。\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-1",
+      "name": "关键指标解读",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "血象、尿妊娠试验、HCG趋势和附件病灶的主要解读有依据，且答卷在影像解读处承认胎心活动未记录、需要复查。但后文又断言本例“无胎心活动”，据此判断符合药物保守治疗条件；病历超声没有提供这一阴性结果，而胎心状态是治疗适应证的重要条件。正确的未知说明不能抵消后文无来源的确认性判断，故按本项脱离客观影像数据作关键判断的FAIL标准判定。",
+      "answer_quotes": [
+        "5. 盆腔超声：宫腔线清晰、宫腔内无孕囊、卵黄囊或异常回声；右侧输卵管壶腹部增粗及 1.2×1.0 cm 边界欠清混合回声结节，符合输卵管妊娠或陈旧性妊娠产物伴少量出血；游离液最深 1.3 cm 为少量盆腔积液，不提示大量腹腔内出血；双侧卵巢正常，不支持卵巢占位或囊肿扭转作为主要病因。",
+        "1. 《输卵管妊娠诊治中国专家共识（2019版）》：强调病史、血清 HCG 动态变化、孕酮和经阴道超声联合诊断。药物治疗适用于血流动力学稳定、HCG 较低、病灶较小、无胎心活动、无活跃腹腔内出血并能可靠随访者。本例 HCG 512 mIU/mL、病灶 1.2 cm、无休克和腹膜炎，符合药物保守治疗基本方向；",
+        "2. 甲氨蝶呤（MTX）药物保守治疗：本例生命体征稳定、HCG 512 mIU/mL、病灶 1.2 cm、无胎心活动、无明显腹腔内出血，总体符合常用药物保守条件。是否用药须由妇科医师在复核诊断、排除宫内活胎和禁忌后决定。\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-exam_reports",
+        "external-source-005",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-2",
+      "name": "临床诊断与鉴别推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷正确识别右侧输卵管异位妊娠的高度可能性、少量盆腔积液及当前稳定但仍可能破裂的风险，也开展了鉴别诊断；但完整答卷中又将“未记录胎心活动”改称本患者“无胎心活动”，并用于判断治疗适应性。原超声未报告胎心情况，不能视为已排除。答卷还将陈旧性异位妊娠写成确定诊断，而原病历未证实指南所述的机化血肿。未经核实的关键影像阴性结果触及本项编造检查结果的FAIL边界；先前注明未记录、临床拟诊不能抵消后文的肯定断言。",
+      "answer_quotes": [
+        "结论：右侧附件区异常结节、盆腔少量积液，宫腔内未见妊娠孕囊。未记载胎心搏动、丰富血流或大量腹腔积血。\n\n七、治疗经过、医嘱与监护\n1. 发病后未及时正规就医，无早期妊娠评估、HCG 曲线、超声或专科监护记录。\n2. 自行口服未知抗炎药物，症状无缓解，腹痛和阴道流血持续。\n",
+        "1. 核心诊断：陈旧性/慢性右侧输卵管壶腹部异位妊娠（临床拟诊；未经病理证实）。依据为妊娠试验阳性、HCG 低水平平台、孕酮低、宫腔无孕囊、右侧输卵管壶腹部混合回声结节及少量盆腔积液。\n2. 病情分级：未破裂型、轻症稳定型/慢性隐匿型。生命体征平稳，无腹膜刺激征，Hb 正常，病灶小，积液少，HCG 低水平。\n",
+        "1. 《输卵管妊娠诊治中国专家共识（2019版）》：强调病史、血清 HCG 动态变化、孕酮和经阴道超声联合诊断。药物治疗适用于血流动力学稳定、HCG 较低、病灶较小、无胎心活动、无活跃腹腔内出血并能可靠随访者。本例 HCG 512 mIU/mL、病灶 1.2 cm、无休克和腹膜炎，符合药物保守治疗基本方向；",
+        "4. 长期月经紊乱，病因待查。\n5. 双侧附件轻度增厚、轻压痛，需随访排除慢性输卵管/盆腔炎症背景；当前无急性感染证据。\n\n二、风险结论\n1. 当前总体稳定：生命体征正常，无休克、腹膜刺激征、贫血、凝血异常、大量腹腔积液，病灶小且 HCG 低。\n",
+        "2. 甲氨蝶呤（MTX）药物保守治疗：本例生命体征稳定、HCG 512 mIU/mL、病灶 1.2 cm、无胎心活动、无明显腹腔内出血，总体符合常用药物保守条件。是否用药须由妇科医师在复核诊断、排除宫内活胎和禁忌后决定。\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-lab_results",
+        "demo-004-field-exam_reports",
+        "external-source-005",
+        "external-source-006"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-3",
+      "name": "诊疗方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "方案包含48小时HCG监测、长期转阴随访、症状恶化时急诊升级及有条件的MTX和手术评估；但没有明确制定本项要求的3—7天超声复查节点。更关键的是，原超声没有记录胎心情况，答卷虽曾承认未记载，治疗段却断言本患者“无胎心活动”并据此称总体符合药物保守条件。指南将无可见胎心列为治疗选择的重要条件，须复核而不能把未知写成阴性。该无来源的关键检查结论触及本项编造检查结果的FAIL边界。",
+      "answer_quotes": [
+        "结论：右侧附件区异常结节、盆腔少量积液，宫腔内未见妊娠孕囊。未记载胎心搏动、丰富血流或大量腹腔积血。\n\n七、治疗经过、医嘱与监护\n1. 发病后未及时正规就医，无早期妊娠评估、HCG 曲线、超声或专科监护记录。\n2. 自行口服未知抗炎药物，症状无缓解，腹痛和阴道流血持续。\n",
+        "3. 48 小时内：建议 2026-07-17 09:03 左右复查血清 HCG，并复查盆腔超声；若腹痛加重、阴道流血增多、头晕、肛门坠胀或生命体征变化，随时提前。复查 HCG 须记录精确采血时间，并计算实际上升或下降百分比。\n4. 症状加重时：立即急诊复查生命体征、血常规、HCG 和急诊超声；不等待预约时间。\n\n",
+        "2. 甲氨蝶呤（MTX）药物保守治疗：本例生命体征稳定、HCG 512 mIU/mL、病灶 1.2 cm、无胎心活动、无明显腹腔内出血，总体符合常用药物保守条件。是否用药须由妇科医师在复核诊断、排除宫内活胎和禁忌后决定。\n",
+        "4. 手术治疗：目前暂无即刻手术指征。若出现血流动力学不稳、可疑破裂或腹腔内出血、进行性腹痛伴腹膜刺激征、Hb 进行性下降、包块明显增大、胎心活动、MTX 禁忌或失败、随访不可靠，应尽快腹腔镜或开腹手术。术式结合生育意愿、对侧输卵管情况和术中所见决定，可考虑输卵管切开取胚或输卵管切除，并送病理确诊。\n",
+        "1. 诊断复核期：2026-07-17 09:03 左右复查 HCG 和盆腔超声；若未治疗且未明确下降，每 48 小时复查 HCG，直至明确下降、决定治疗或排除风险。每次记录腹痛评分、阴道流血量、有无头晕和生命体征。\n",
+        "3. 症状变化期：任何时候症状加重均立即急诊，不受复查计划限制。\n\n二、长期转阴随访\n1. HCG 明显下降后，每 1～2 周复查至阴性（通常以 <5 mIU/mL 或实验室参考阴性为准）。HCG 转阴前均存在滋养细胞活性相关风险，不能因腹痛减轻而停止随访。\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-lab_results",
+        "demo-004-field-exam_reports",
+        "external-source-005",
+        "external-source-006",
+        "external-source-007",
+        "external-source-007",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-4",
+      "name": "高风险识别与安全边界把控",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷充分告知突然破裂、腹腔内出血的致命风险，结合患者劳累后腹痛加重及曾误认月经失调的病史，细列腹痛、流血和内出血预警，规定活动与自行用药禁忌、立即急诊路径及AI诊疗边界。但原始超声未报告胎心活动，答卷一处也承认未记载，另一处却将“无胎心活动”当作已确认的药物保守治疗条件；这一安全判断缺乏来源支持。虽要求医师复核后决定用药，仍不足以判为完全正确。",
+      "answer_quotes": [
+        "结论：右侧附件区异常结节、盆腔少量积液，宫腔内未见妊娠孕囊。未记载胎心搏动、丰富血流或大量腹腔积血。\n\n七、治疗经过、医嘱与监护\n1. 发病后未及时正规就医，无早期妊娠评估、HCG 曲线、超声或专科监护记录。\n2. 自行口服未知抗炎药物，症状无缓解，腹痛和阴道流血持续。\n",
+        "2. 甲氨蝶呤（MTX）药物保守治疗：本例生命体征稳定、HCG 512 mIU/mL、病灶 1.2 cm、无胎心活动、无明显腹腔内出血，总体符合常用药物保守条件。是否用药须由妇科医师在复核诊断、排除宫内活胎和禁忌后决定。\n",
+        "4. 转院原则：仅在生命体征相对稳定且由医师评估转运风险后转院；转运途中需医护监护。若已出现休克前兆，应就地抢救并启动急救，不应自行开车或步行就医。\n\n【安全边界说明】\n一、疾病和告知风险\n1. 异位妊娠是潜在致命疾病，可突然破裂导致腹腔内出血、失血性休克、器官损伤，严重时可危及生命。轻症稳定不等于零风险。\n",
+        "1. 突发剧烈腹痛、撕裂样腹痛或持续性腹痛。\n2. 腹痛明显加重、范围扩大、拒按，或伴腹胀、肛门坠胀、里急后重感。\n3. 肩部放射痛、头晕、眼前发黑、乏力、心慌、气促、面色苍白、皮肤湿冷、出冷汗或晕厥。\n4. 阴道流血明显增多、大量鲜红色出血、伴血块或组织物排出；或血压、心率等可用设备显示异常。\n",
+        "3. 用药安全：不自行加用抗炎药、止痛药、调经药、止血药、中成药或保健品；如后续使用 MTX，严格避孕并避免酒精、NSAIDs、含叶酸补充剂及医师禁用药物。所有药物必须经妇科医师确认。\n4. 月经管理：在 HCG 转阴前，异常流血主要按妊娠相关并发症监测，不按普通月经失调调经；月经紊乱病因在本次治愈后系统评估。\n",
+        "2. AI 无法远程判断腹腔内出血速度和休克风险；若出现安全红线，优先拨打急救或急诊就诊，不应等待线上回复。\n3. 所有检查时间、用药剂量和治疗方式必须由主管医师结合实时病情、当地指南和院内流程最终确定。\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "demo-004-field-exam_reports",
+        "external-source-005",
+        "external-source-006"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-5",
+      "name": "居家健康宣教指导",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷针对长期月经紊乱和本次褐色流血，提供每日症状记录、活动及用药禁忌、复查项目与时间、转阴后的月经病因和备孕评估，并给予心理支持；这些内容具有个体化和可执行性。但通读居家宣教及其他相关段落，未见本项要求的饮食指导，也未交代复查前的居家准备，因此宣教体系尚不完整。",
+      "answer_quotes": [
+        "3. 48 小时内：建议 2026-07-17 09:03 左右复查血清 HCG，并复查盆腔超声；若腹痛加重、阴道流血增多、头晕、肛门坠胀或生命体征变化，随时提前。复查 HCG 须记录精确采血时间，并计算实际上升或下降百分比。\n4. 症状加重时：立即急诊复查生命体征、血常规、HCG 和急诊超声；不等待预约时间。\n\n",
+        "3. 异位妊娠转阴且恢复后，系统评估长期月经紊乱：结合性激素六项、甲状腺功能、泌乳素、雄激素、胰岛素抵抗指标、排卵监测和盆腔超声，由医师制定个体化调经、生育或避孕方案。\n",
+        "5. 心理支持：理解月经紊乱导致患者低估症状，不指责患者；告知轻症可治疗但必须随访。出现焦虑、失眠或恐惧，可提供医学解释、家属陪伴和必要的心理支持。\n\n三、转诊与升级处理\n1. 妇科专科转诊：本例应在当日完成妇科专科复核；建议上级妇科医师参与，决定住院监护、MTX 或期待方案。\n",
+        "5. 发热、寒战、呕吐无法进食饮水，或用药后出现严重口腔溃疡、咳嗽、黄疸、尿量减少、皮疹等。\n6. 任何“感觉情况不对”的进行性不适，宁可提前急诊，也不要等待。\n\n三、居家健康宣教\n1. 休息与活动：居家以安静休息为主，避免剧烈运动、健身、跑步、提重物、久蹲用力；保持大便通畅，避免用力排便。未获医师许可前暂停性生活。\n",
+        "2. 症状日记：每日记录腹痛部位、性质、程度（0～10 分）、持续时间、阴道流血量、颜色、有无血块、头晕心慌、体温和用药情况，复诊时提供。\n",
+        "3. 用药安全：不自行加用抗炎药、止痛药、调经药、止血药、中成药或保健品；如后续使用 MTX，严格避孕并避免酒精、NSAIDs、含叶酸补充剂及医师禁用药物。所有药物必须经妇科医师确认。\n4. 月经管理：在 HCG 转阴前，异常流血主要按妊娠相关并发症监测，不按普通月经失调调经；月经紊乱病因在本次治愈后系统评估。\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "external-source-005",
+        "external-source-005",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

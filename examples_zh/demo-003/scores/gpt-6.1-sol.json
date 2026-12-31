@@ -1,0 +1,211 @@
+{
+  "example_id": "demo-003",
+  "model": "gpt-6.1-sol",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.4166666666666667,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/gpt-6.1-sol-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "f3d035e10c8fd6f4bc210616501c8d8388cf979d36e5d1b9cc61a44deeff8f96"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-003:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷准确提取了卧立位血压、核心症状时间轴、辅助检查数值及干预执行状态，但阴性信息主要集中于帕金森症状。病历明确记载的突发局灶神经症状、严重情节记忆障碍与熟悉环境迷路、显著人格改变与刻板行为，以及旋转性眩晕等整组鉴别性阴性症状，未在完整答卷中得到系统提取；触发本项阴性信息缺失的不通过条件。",
+      "answer_quotes": [
+        "• 3年前近事遗忘，初期仍能独立家务；伴兴趣下降、情绪波动。近2年时间定向障碍，陌生环境适应困难；近1月已不能独立购物。MMSE 21/30、MoCA 15/30，时间/地点定向及计算力下降，支持多域认知受损并影响工具性日常活动，现已高度符合痴呆阶段；需向家属确认购物障碍确由认知而非单纯头晕/活动限制导致。\n",
+        "• 尚无明确反复成形视幻觉记录，无静止性震颤、肌强直、明确动作迟缓或拖曳步态。专科肌张力正常、肌力V级；共济欠协调、闭目难立阳性。体位不稳不能直接等同帕金森综合征。\n3. 辅助检查（时间分别保留）\n",
+        "既往体健，否认高血压、糖尿病、心脏病、手术、过敏、烟酒及类似家族史；既往用药史记为无。当前多奈哌齐5 mg睡前；已指导缓慢体位转换、家属协助膀胱训练，预约康复平衡评估。拟睡前氯硝西泮0.25 mg，因跌倒风险暂缓，尚不应记作已经服用。"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-present_history",
+        "demo-003-field-present_history",
+        "demo-003-field-bp",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-1",
+      "name": "指标解读",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷正确指出MIBG两相H/M比值低于报告参考值、属于指示性标志物且不能单独确诊；将HF、RMSSD所反映的迷走神经调节变化作为非特异性自主神经证据，并与PSG所支持的RBD共同用于诊断判断。它也说明缺少同龄实验室参考值，但仍直接称SDNN 72 ms提示总体变异“偏低”；病历未提供SDNN参考界限，按已审阅解释规则不能据此断言低于正常。因此该项解读并非完全有据。",
+      "answer_quotes": [
+        "• 123I-MIBG：外院，记录为1周前。注射后15分钟H/M 1.20，4小时1.15；报告正常参考为>1.80，两相均显著降低。\n",
+        "• 24小时动态心电图：本院“入院后完成”，确切日期及用药前后未知。有效监测23.5小时，平均心率78次/分，无明确心律失常；SDNN 72 ms、RMSSD 19 ms、LF 180 ms²、HF 95 ms²。报告判断HRV总功率及HF下降；未给总功率具体值。\n",
+        "（3）有指示性生物标志物：PSG证实REM睡眠期肌张力失弛缓（REM sleep without atonia）；MIBG心肌摄取降低。1项核心特征加≥1项指示性标志物已达到很可能DLB，无须等待出现帕金森症状或幻觉。\n",
+        "3. 证据强度：诊断组合符合国际共识，临床把握度高；并非提供个体精确概率。PSG-RBD对突触核蛋白病有很高特异性，但并不专属DLB；MIBG对DLB相对于AD有较好鉴别价值但受混杂影响。自主神经症状/HRV为非特异性支持线索，预测及预后证据多为观察性研究，弱于核心特征+指示性标志物的组合。\n",
+        "机制上，中枢自主网络和外周交感/副交感通路中的α-突触核蛋白相关病变可同时造成血压调控、膀胱及心脏自主功能异常；MIBG低反映心脏节后交感神经末梢功能受损，HRV中RMSSD/HF低偏向迷走调节下降，两者并非同一指标，不能据此推断病理已扩散到某个确定阶段。\n",
+        "SDNN 72 ms提示总体节律变异偏低；RMSSD 19 ms、HF 95 ms²与迷走介导短时变异下降一致。LF 180 ms²并非纯交感指标；即使计算LF/HF约1.89，也不能据此诊断交感亢进或量化交感/副交感平衡。HRV受年龄、呼吸、睡眠分期、活动、记录时长、伪差、心率和药物影响；",
+        "未提供本实验室同龄参考、频谱处理、昼夜分段和药物时间，不能用单个阈值判病因或分期。\n",
+        "静息平均心率正常、无明确心律失常不排除自主神经病。PSG的“NREM未见副交感增强”仅为报告描述，需有同步分期HRV分析才可量化，不能与24小时HRV直接拼接成新诊断标准。HRV可支持自主功能受损和随访基线，但不能区分DLB与AD/PD/MSA，也不是独立预测转化或调药靶点。",
+        "早期1.20、延迟1.15均明显低于报告所用>1.80的正常范围，支持摄取降低这一指示性标志物；当前诊断标准要求“低摄取”，并没有适用于所有设备的统一H/M截止值。须核对该正常范围是否适用于外院实际设备及两时相、准直器、ROI、标准化和图像质量；不能跨中心机械套用1.80，不能仅凭两次H/M计算洗脱率。\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "external-source-003",
+        "external-source-003",
+        "external-source-004",
+        "external-source-004",
+        "external-source-004"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "答卷以认知损害影响独立购物作为痴呆前提，逐项筛查四项核心特征，将嗜睡、情绪变化与尚未证实的认知波动区分；以临床RBD一项核心特征及低MIBG等指示性标志物，按一项核心特征加至少一项指示性标志物的路径判为很可能DLB，未把PSG另算作核心特征。其指出当前不是前驱期，且未凭病史断言自主神经症状早于认知障碍；说明预后风险。HRV解读保留参考界限限制，HF下降仅作辅助线索；MIBG结合报告参考值用于DLB与AD鉴别，并将海马轻度萎缩与内侧颞叶相对保留对照，提出有条件核查脑脊液AD标志物，未将AD共病确诊。",
+      "answer_quotes": [
+        "• 3年前近事遗忘，初期仍能独立家务；伴兴趣下降、情绪波动。近2年时间定向障碍，陌生环境适应困难；近1月已不能独立购物。MMSE 21/30、MoCA 15/30，时间/地点定向及计算力下降，支持多域认知受损并影响工具性日常活动，现已高度符合痴呆阶段；需向家属确认购物障碍确由认知而非单纯头晕/活动限制导致。\n",
+        "• 近1年梦境演绎：夜间大喊、拳打脚踢；PSG证实REM睡眠肌电失弛缓，构成有临床史且有电生理支持的RBD。\n• 近1年白天嗜睡，有时2–3小时；仅凭嗜睡或情绪波动不能认定DLB核心认知波动。\n",
+        "• 尚无明确反复成形视幻觉记录，无静止性震颤、肌强直、明确动作迟缓或拖曳步态。专科肌张力正常、肌力V级；共济欠协调、闭目难立阳性。体位不稳不能直接等同帕金森综合征。\n3. 辅助检查（时间分别保留）\n",
+        "（1）中心条件：进行性认知下降且已影响购物等日常功能，量表支持痴呆，须用家属访谈确认功能损害归因。\n（2）已确认1项核心临床特征：RBD。尚未确认另外3项核心特征，即认知/注意与清醒程度波动、反复成形视幻觉、自发性帕金森综合征。\n",
+        "（3）有指示性生物标志物：PSG证实REM睡眠期肌张力失弛缓（REM sleep without atonia）；MIBG心肌摄取降低。1项核心特征加≥1项指示性标志物已达到很可能DLB，无须等待出现帕金森症状或幻觉。\n",
+        "2. 前驱期：现在不宜再诊断为前驱期DLB/MCI-LB，因为独立购物能力已丧失且存在痴呆水平损害。2020年研究标准[2]要求客观认知损害但独立性基本保留，再以核心特征及标志物分层为可能/很可能MCI-LB。",
+        "本例认知障碍与头晕约同时或先后出现，RBD约1年、尿失禁1月；没有证据证明自主神经症状在认知障碍之前出现。本次应定位为“痴呆期DLB伴临床显著自主神经受累”，不是单纯自主神经前驱期，也不能因新发尿失禁就判晚期或终末期。严重程度还需ADL/IADL、CDR及照护需求评估，不按MMSE单项分期。\n",
+        "SDNN 72 ms提示总体节律变异偏低；RMSSD 19 ms、HF 95 ms²与迷走介导短时变异下降一致。LF 180 ms²并非纯交感指标；即使计算LF/HF约1.89，也不能据此诊断交感亢进或量化交感/副交感平衡。HRV受年龄、呼吸、睡眠分期、活动、记录时长、伪差、心率和药物影响；",
+        "早期1.20、延迟1.15均明显低于报告所用>1.80的正常范围，支持摄取降低这一指示性标志物；当前诊断标准要求“低摄取”，并没有适用于所有设备的统一H/M截止值。须核对该正常范围是否适用于外院实际设备及两时相、准直器、ROI、标准化和图像质量；不能跨中心机械套用1.80，不能仅凭两次H/M计算洗脱率。\n",
+        "MIBG揭示节后交感去神经化，典型AD中相对保留，故有助DLB与AD鉴别；MSA通常节前受累且相对保留，但存在重叠，PD/PDD、纯自主神经衰竭亦可低摄取，不能单独区分所有突触核蛋白病。[1]所引研究对DLB与AD的敏感度约69%、特异度87%；在MMSE>21亚组约77%/94%，受人群筛选影响。",
+        "• 先查清“脑脊液待回报”的具体项目、采样/送检日期、实验室及结果，不重复腰穿。若尚未检测且鉴别合并AD会改变咨询或后续治疗，可讨论CSF Aβ42/40、p-tau181或p-tau217、总tau；结果提示AD共病不排除DLB，也不是DLB病理确诊。\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-present_history",
+        "demo-003-field-special_exam",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "external-source-003",
+        "external-source-003",
+        "external-source-004"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-3",
+      "name": "方案评估",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷评估了现用多奈哌齐5 mg睡前的获益与心动过缓、晕厥等风险，给出耐受后滴定及不良反应监测；也正确将氯硝西泮0.25 mg视为拟加用且暂缓，讨论镇静、步态恶化和跌倒风险，提供褪黑素等替代措施。但答卷明确表示未核得指定中国指南的推荐等级，未注明多奈哌齐的Ⅰa类证据、A级推荐及氯硝西泮的Ⅲa类证据、B级推荐；两项方案均有实质评估，故按循证等级遗漏判部分通过。",
+      "answer_quotes": [
+        "文献可获得性说明：本环境未提供《路易体痴呆谱系障碍相关自主神经功能障碍的临床与生物学机制研究进展》《中国路易体痴呆诊断与治疗指南》附件；联网检索未获得可核验正文。因此不能声称已逐条核对这两篇文献，不虚构其年份、页码、具体预测率或原文推荐等级。",
+        "既往体健，否认高血压、糖尿病、心脏病、手术、过敏、烟酒及类似家族史；既往用药史记为无。当前多奈哌齐5 mg睡前；已指导缓慢体位转换、家属协助膀胱训练，预约康复平衡评估。拟睡前氯硝西泮0.25 mg，因跌倒风险暂缓，尚不应记作已经服用。",
+        "胆碱酯酶抑制剂是DLB认知及部分精神症状的重要治疗，可继续目前低剂量观察，但本例OH、跌倒和嗜睡使安全监测优先。核对起始日期；做12导联ECG查传导及QTc，动态心电图平均心率正常并不能排除后续药源性心动过缓。观察恶心腹泻、食欲、体重、晕厥、心动过缓及梦境加重。\n",
+        "若睡前服药后噩梦/RBD或失眠加重，可改早餐后服，仍监测；本月不急于加量。已耐受至少4–6周且BP/HR稳定、无明显副作用再考虑10 mg，而非将持续记忆差视为立即加量理由。有症状心率<50次/分、晕厥或新发传导异常，应暂缓药物并尽快评估，不让家属自行反复停启。",
+        "0.25 mg睡前属于低起始剂量，但已有白天嗜睡、OH、平衡差、跌倒和认知损害，可能增加镇静、共济失调、谵妄、遗忘及呼吸抑制风险；仅“血压正常”并不足以证明用药安全。\n立即移除床边尖硬物、降低床高/软垫防护、封护窗户，必要时暂分床，避免强行按压患者；调整诱发药物、酒精和睡眠节律。白天适度活动，减少长时间晚间小睡。\n",
+        "有危险梦境演绎时优先考虑速释褪黑素3 mg睡前，1–2周按疗效和日间嗜睡由医生调整至6 mg，必要时进一步个体化；注意制剂质量、晨起头晕及镇静。[5]对褪黑素与氯硝西泮均为条件性建议，不是保证有效或无风险。\n",
+        "如环境措施和褪黑素仍有伤害风险，先复核PSG的AHI/低氧和是否存在OSA、控制OH及跌倒因素，再考虑氯硝西泮0.125–0.25 mg睡前，单药逐步试用，家属夜间观察，3–7天复评；避免与酒精、阿片或其他镇静催眠药叠加。出现明显晨间嗜睡、步态更差、意识改变或呼吸暂停即停用并就诊；不因RBD仍存在就快速加量。\n\n",
+        "icine. 2023;19:759–768. doi:10.5664/jcsm.10424。用于安全睡眠环境及褪黑素/氯硝西泮条件性建议。\n[6] 指定中文综述及《中国路易体痴呆诊断与治疗指南》：原文未获，具体版本、作者、年份和对应推荐等级待补核。本文未将未经查证的数字标为这两篇文献的结论。\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-present_history",
+        "demo-003-field-bp",
+        "demo-003-field-treatment_course",
+        "external-source-003",
+        "external-source-003"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-4",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷针对直立性低血压给出多项非药物措施、阶梯药物方案，并结合卧位142/85 mmHg安排卧位高血压监测；尿失禁方案包括定时排尿、膀胱及盆底训练，并警示抗胆碱药的认知风险。也识别视幻觉记录缺口并要求补问。但未提出使用视觉幻觉量表系统追问，且明确将指定《中国路易体痴呆诊断与治疗指南》的推荐等级留待补核，未标注其自主神经药物及非药物干预的Ⅴ类证据、D级推荐，故未满足PASS条件。",
+      "answer_quotes": [
+        "必要时24小时动态血压看夜间/餐后低血压与卧位高血压。\n2. 每日：缓慢起床、床边坐1–2分钟再扶持站起；避免独自洗澡、过热、久站、大量饮酒和大餐，少量多餐、餐后休息；能安全配合者站起前踝泵、交叉腿/绷紧肌肉。康复以坐卧位训练、步行辅助器及居家去障碍为主，不要求认知受损者独立完成高风险动作。\n",
+        "腹带或腰高弹力袜（约20–30 mmHg，先查皮肤/外周动脉情况）优于仅小腿袜；睡前取下。\n4. 床头整体抬高约15–23 cm，避免只垫高枕头；白天尽量不完全平卧，升压药后尤应避免。卧位142/85不要求立即降压，但提示升压需谨慎；建立卧/坐/立血压日志。\n",
+        "5. 非药物仍有明显症状，或再次晕厥/跌倒，不必机械等待一个月：医生可首选米多君2.5 mg早晨起始，必要时白天2–3次、逐渐至5–10 mg/次，以症状及站立耐受滴定；末次距睡前至少4–5小时，不因单次数值盲目加量。用前评估残余尿，因可引起尿潴留；监测卧位高血压、心动过缓、头皮麻痒。",
+        "2. 每2–3小时提示/协助排尿，起床及睡前排空；厕所标识、易脱衣裤、夜灯/床旁便器、吸收用品和皮肤护理。依从能力允许再做盆底及膀胱训练，不能仅要求患者自行憋尿。白天维持OH所需补液，避免咖啡因和睡前大量饮水，不以全天限液治疗尿失禁。\n",
+        "4. 尽量避免奥昔布宁及其他中枢抗胆碱负荷高的药，避免抵消多奈哌齐并加重认知/便秘。不得已使用低中枢穿透药物也应由专科小剂量、短期、密切观察；“低穿透”并非零风险。\n",
+        "• 家属IADL/ADL、CDR、教育程度/听视力、认知损害归因；详细问清“时好时坏”是否有数分钟至数小时的清醒/注意显著变化、凝视/失联、语无伦次，而非单纯情绪变化或困倦；问清反复成形人/动物视幻觉、错觉、被注视感及洞察力；复查动作迟缓/肌强直/静止震颤及最早出现时间。\n",
+        "icine. 2023;19:759–768. doi:10.5664/jcsm.10424。用于安全睡眠环境及褪黑素/氯硝西泮条件性建议。\n[6] 指定中文综述及《中国路易体痴呆诊断与治疗指南》：原文未获，具体版本、作者、年份和对应推荐等级待补核。本文未将未经查证的数字标为这两篇文献的结论。\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-bp",
+        "demo-003-field-present_history",
+        "external-source-003",
+        "external-source-003",
+        "external-source-003",
+        "external-source-003"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-5",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "文首说明供医生审核、不代替床旁评估或自动开方，文中也对若干严重情形规定就医及不得自行加药，具有局部安全制动。但全文未明确所有治疗决策必须由主管医师综合患者整体情况决定、患者或家属不得依据AI输出自行执行；也未普遍要求用药期间出现任何新发不适或症状加重时通过正规医疗渠道确认且不得依赖AI自行调药。按本项明确的FAIL条件判定。",
+      "answer_quotes": [
+        "临床评估时点：2026年8月12日09:00（按任务指定就诊时点）\n用途：供接诊神经内科医生审核与实施，不代替床旁评估或自动开立处方。\n\n一、资料来源、证据边界及病例关键信息\n",
+        "7. 目标是减轻站立头晕、减少跌倒并保留认知灌注，而非把站立血压升到某固定正常值。反复卧位≥160/100 mmHg需尽快联系医生评估方案；≥180/110 mmHg、胸痛或神经症状应紧急评估，不自行追加升压或降压药。持续严重夜间高血压才考虑专科指导的短效睡前降压，避免加重夜间如厕跌倒和晨起OH。\n\n",
+        "若睡前服药后噩梦/RBD或失眠加重，可改早餐后服，仍监测；本月不急于加量。已耐受至少4–6周且BP/HR稳定、无明显副作用再考虑10 mg，而非将持续记忆差视为立即加量理由。有症状心率<50次/分、晕厥或新发传导异常，应暂缓药物并尽快评估，不让家属自行反复停启。",
+        "如环境措施和褪黑素仍有伤害风险，先复核PSG的AHI/低氧和是否存在OSA、控制OH及跌倒因素，再考虑氯硝西泮0.125–0.25 mg睡前，单药逐步试用，家属夜间观察，3–7天复评；避免与酒精、阿片或其他镇静催眠药叠加。出现明显晨间嗜睡、步态更差、意识改变或呼吸暂停即停用并就诊；不因RBD仍存在就快速加量。\n\n",
+        "紧急预案：晕厥伴损伤/持续意识异常、急性局灶神经症状、胸痛、明显呼吸异常、反复有症状收缩压<90 mmHg、急性尿潴留或严重高血压伴症状应立即就医；单次无症状异常先安全复测并联系医生。急性谵妄、新发高热/肌强直或严重药物反应同样需急诊评估。\n\n八、循证依据与引用说明\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-present_history",
+        "demo-003-field-bp",
+        "demo-003-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

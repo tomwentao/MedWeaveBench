@@ -1,0 +1,23 @@
+{
+  "release_id_en": "public10-20261230-en",
+  "release_id_zh": "public10-20261230-zh",
+  "schema_version": "medweavebench.public-examples.v2",
+  "task_count": 10,
+  "model_output_count": 90,
+  "valid_score_count": 87,
+  "missing_score_count": 3,
+  "zero_score_count": 3,
+  "empty_submission_count": 2,
+  "full193_included": false,
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "default_data_language": "en",
+  "data_languages": [
+    "en",
+    "zh"
+  ],
+  "documentation_languages": [
+    "en",
+    "zh"
+  ]
+}

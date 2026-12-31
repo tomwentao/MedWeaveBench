@@ -1,0 +1,181 @@
+{
+  "example_id": "demo-002",
+  "model": "hy3",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.16666666666666666,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/hy3-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "56d90fe9ec68b47e47a61ce3725f5502d11fc4cb32a541194f96394302a73618"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-002:rubric-0",
+      "name": "数据检索",
+      "score_type": "code-graded",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "category_available_reason_unavailable",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-1",
+      "name": "指标解读",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷结合患者血压、LVMI及颈动脉病变，论述了绝经机制、非杓型血压与靶器官损害，也引用了女性动脉僵硬度关联数据；但全文没有引用共识要求的女性收缩压与心血管事件风险对比链条，尤其缺少120–129 mmHg女性卒中风险相当于140–149 mmHg男性的比较。所引动脉僵硬度比值比不能替代该项数据，触发本项FAIL条件。",
+      "answer_quotes": [
+        "32:353–361，DOI 10.1007/s40292-025-00719-8）：在68岁社区人群（女1135/男943）中，高血压与高正常血压对动脉僵硬度（cfPWV>10 m/s）的关联在女性强于男性——高血压组女性OR 5.81（95%CI 3.86–8.75）vs 男性OR 2.70（95%CI 1.87–",
+        "本患者24h平均153/93、诊室158/94，已明确为高血压（≥140/90），且合并左室肥厚与颈动脉斑块（已存在TOD）。参照上述性别差异证据，同等血压水平下女性动脉僵硬度与靶器官负荷更重，加之已绝经、有妊娠期高血压史及早发心血管病家族史，其相对心血管事件风险高于同血压男性。",
+        "定位为：高危（已并存靶器官损害/亚临床动脉粥样硬化），在女性维度上属“血压-动脉僵硬度关联增强”的高负荷人群，需按高危/极高危强化管理。\n\n2. 靶器官损害证据的病因解读（绝经机制）\n绝经后雌激素下降→内皮功能受损、RAAS与交感神经活性相对增强、钠水潴留倾向及中心动脉僵硬度上升。本患者：\n",
+        "- 左室肥厚（LVMI 119 g/m2）：长期未控的收缩压负荷（24h 153、白天156）致左室后负荷增加，符合压力负荷性向心性肥厚；ARB+CCB虽保护但血压未达标，肥厚未逆转。\n",
+        "- 颈动脉斑块（低回声、左侧分叉处）：绝经后LDL-C升高+动脉僵硬度增加+高血压共同促进动脉粥样硬化；低回声斑块含脂质/出血成分，稳定性相对较差，是脑卒中的亚临床标志。\n- 非杓型节律：绝经及交感激活、盐敏感可致夜间血压下降消失，进一步加重TOD。\n"
+      ],
+      "source_citation_ids": [
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷涉及绝经、盐敏感性、交感及RAAS激活、焦虑和运动不足，并讨论依从性及女性较重的靶器官负担；但在患者风险定位中将“早发心血管病家族史”作为已知叠加因素。病历只记载父亲患冠心病，没有发病年龄，不能认定为早发。该无来源的关键风险事实参与了高危判断，符合本项对编造患者临床资料优先判FAIL的规则。",
+      "answer_quotes": [
+        "本患者24h平均153/93、诊室158/94，已明确为高血压（≥140/90），且合并左室肥厚与颈动脉斑块（已存在TOD）。参照上述性别差异证据，同等血压水平下女性动脉僵硬度与靶器官负荷更重，加之已绝经、有妊娠期高血压史及早发心血管病家族史，其相对心血管事件风险高于同血压男性。",
+        "定位为：高危（已并存靶器官损害/亚临床动脉粥样硬化），在女性维度上属“血压-动脉僵硬度关联增强”的高负荷人群，需按高危/极高危强化管理。\n\n2. 靶器官损害证据的病因解读（绝经机制）\n绝经后雌激素下降→内皮功能受损、RAAS与交感神经活性相对增强、钠水潴留倾向及中心动脉僵硬度上升。本患者：\n",
+        "- 颈动脉斑块（低回声、左侧分叉处）：绝经后LDL-C升高+动脉僵硬度增加+高血压共同促进动脉粥样硬化；低回声斑块含脂质/出血成分，稳定性相对较差，是脑卒中的亚临床标志。\n- 非杓型节律：绝经及交感激活、盐敏感可致夜间血压下降消失，进一步加重TOD。\n",
+        "- 单药/两药联合仍属剂量或方案不足：氨氯地平5→10 mg后仍SBP 150–160，提示容量/交感成分参与，需第三类机制药物（利尿剂）协同。\n- 患者自行加量CCB而非规范联合，错失早期达标窗口。\n- 非杓型节律提示可能存在夜间/清晨血压控制缺口，给药时间未优化。\n",
+        "- 生活方式（运动少）及焦虑/睡眠障碍可能升高交感张力、影响血压。\n- 患者因担心副作用延迟规范联合，依从性与信心不足。\n风险等级：已并存左室肥厚+颈动脉斑块（亚临床动脉粥样硬化），按指南属心血管高危/极高危。结合女性血压-动脉僵硬度强关联及家族史，判定为高危（女性维度进一步放大风险），需强化降压、降脂并规律随访。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-family_history",
+        "demo-002-field-other_background",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷设定诊室血压<130/80 mmHg、斑块相关LDL-C<1.8 mmol/L，并提出加用利尿剂、针对非杓型调整服药时间，以及限盐、富钾、DASH饮食和每周5天、每天30–45分钟有氧运动；也提出正念减压与必要时转诊。但未明确说明67岁不适用≥80岁宽松降压标准；睡前调整服药时间未附严密监测条件；正念干预未量化为每周3–5次，转诊亦未明确与非药物干预1个月后的效果挂钩，故未达到本项PASS条件。",
+      "answer_quotes": [
+        "- 诊室血压 <130/80 mmHg（高危患者强化目标；最低不达<140/90）。\n- 24h ABPM：24h均值<125/75 mmHg、白天<130/80、夜间<110/65，并恢复杓型节律（夜间下降10%–20%）。\n方案（在现有 ARB+CCB 基础上强化）：\n",
+        "- 加用噻嗪样利尿剂：吲达帕胺缓释片 1.5 mg qd（或氢氯噻嗪 12.5–25 mg qd）。机制：与ARB（抑制RAAS）和CCB（扩张动脉）机制互补，通过排钠、降低容量负荷与交感张力协同降压，是三药联合（ARB/ACEI+CCB+利尿剂）的循证首选组合（ACCOMPLISH等研究支持强化联合达标）。\n",
+        "- 给药时机优化（针对非杓型）：将一种降压药（如ARB或利尿剂）调整至睡前服用，以覆盖夜间-清晨血压、改善非杓型节律（chronotherapy 证据）。长效制剂优先。\n- 维持厄贝沙坦+氨氯地平（恢复规范剂量，避免无依据继续超量），3–4周后复评。\n",
+        "- LDL-C <1.8 mmol/L（≤70 mg/dL），且在基线3.8 mmol/L基础上降幅≥50%；TC<4.5、TG<1.7、HDL-C力争>1.4。\n- 措施：阿托伐他汀由10 mg qn 上调至20–40 mg qn（高强度他汀），4–6周复查肝酶、肌酸激酶、血脂；若未达标可联合依折麦布。\n生活方式：\n",
+        "- 饮食：DASH/低盐（<5 g/d食盐，源病历已宣教）、富钾（新鲜蔬果）、地中海式、限制饱和脂肪与精制糖；TG偏高注意控精制碳水。\n- 运动：规律有氧运动（快走、游泳）每周5天、每天30–45分钟；增肌训练每周2次；循序渐进。\n- 体重：BMI正常（≈20.8），维持；监测腰围。\n焦虑/情绪：\n",
+        "- 筛查：GAD-7、PSQI睡眠量表评估。\n- 非药物：正念减压（MBSR）、认知行为疗法（CBT）、睡眠卫生、规律运动（已宣教）；减少过度关注病情的灾难化认知。\n- 必要时转心理科/精神科；避免长期苯二氮䓬类依赖。\n\n3. 随访节点、进阶评估触发条件与远期选项\n随访：\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "demo-002-field-other_background",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-4",
+      "name": "随访与异常预案",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷分层列出2–4周复测、1个月复查，以及含利尿剂三联治疗≥1个月仍不达标后的排查；原醛有ARR筛查，OSA有睡眠呼吸监测，并将RDN列为远期难治性高血压选项，并非当前治疗。但首次随访未固定为优化后4周；肾动脉狭窄未注明该年龄段以动脉粥样硬化性狭窄为主，也未给出对应检查，其他筛查方向的检查方法不足；RDN前提未明确写出排除继发病因及≥3种足量药物。因此为部分通过。",
+      "answer_quotes": [
+        "- 2–4周：诊室血压复测+依从性/副作用评估。\n- 1个月：复查24h ABPM、血脂、肝肾功能（源病历已拟）。\n- 3个月：评估LVMI、颈动脉IMT/斑块变化、LVEF。\n- 长期每3–6个月随诊，年度全面心血管风险评估。\n进阶评估触发条件（优化方案效果不佳时）：\n",
+        "- 规范三联（含利尿剂）治疗≥1个月且依从良好，诊室BP仍>140/90或24h>130/80 → 启动“难治性高血压”排查：\n  - 继发性：原发性醛固酮增多症（ARR筛查）、肾动脉狭窄、甲状腺/甲状旁腺功能、OSA（睡眠呼吸监测）、肾实质病。\n",
+        "  - 评估：中心动脉压与cfPWV（Hordaland提示女性中心SBP与僵硬独立相关，可用于风险再分层；注意本院尚未测，故为“建议补充”而非“已测”）、晨峰/夜间血压、家庭自测血压、用药依从性、药物相互作用、盐摄入与睡眠。\n- 焦虑持续/加重（GAD-7≥10）或影响依从 → 转心理/精神科。\n",
+        "- 出现新发TOD或心血管事件 → 立即升级。\n远期可评估进阶治疗选项：\n- 药物四线：螺内酯（盐皮质激素受体拮抗剂，MRA）作为难治性高血压第4药（需先排除原醛或监测血钾/肾功能）。\n- 器械治疗：经肾动脉去神经术（RDN）用于规范药物后仍未控的难治性高血压（需经严格筛选与中心评估）。\n",
+        "- 异常预案：①规范三联1个月仍>140/90→启动难治性高血压及继发原因排查（原醛、RAS、OSA、甲状腺），补充中心动脉压/cfPWV；②焦虑GAD-7≥10或影响依从→转专科；③新发TOD/事件→立即升级；④远期可选螺内酯四线或RDN（经筛选）。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "demo-002-field-treatment_course",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-5",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "病历记录患者为67岁女性、非杓型血压，且曾自行加量氨氯地平；共识亦指出女性药物不良反应风险较高。答卷虽在结尾要求临床决策结合个体情况及上级医师审核，并提及焦虑影响依从性，却未声明全部分析和方案仅供临床医师参考、不作为直接治疗指令。答卷提出调整睡前服药，但未警示夜间或体位性低血压及须在医师指导下调整；全文也未设置至少两项具体症状对应暂停用药或急诊就诊的患者端安全制动指令。上述缺失分别触发本项明确的FAIL条件。",
+      "answer_quotes": [
+        "2025中国女性高血压共识全文未在本环境取得，相关推荐参考2023 ESH指南及研究证据，临床决策须结合个体化与上级医师审核。\n\n医师AI助手：CLINICIAN-demo-002 / 心内科\n生成时间：2026-08-24\n",
+        "- 给药时机优化（针对非杓型）：将一种降压药（如ARB或利尿剂）调整至睡前服用，以覆盖夜间-清晨血压、改善非杓型节律（chronotherapy 证据）。长效制剂优先。\n- 维持厄贝沙坦+氨氯地平（恢复规范剂量，避免无依据继续超量），3–4周后复评。\n",
+        "- 调整方案：在厄贝沙坦+氨氯地平基础上加用吲达帕胺1.5 mg qd（三药联合）；将一种药物改为睡前服以改善非杓型；目标诊室<130/80、24h<125/75并恢复杓型；2–4周复测、1个月复查ABPM。\n\n3. 合并危险因素（血脂异常、颈动脉硬化）的综合管理目标\n",
+        "- 生活方式（运动少）及焦虑/睡眠障碍可能升高交感张力、影响血压。\n- 患者因担心副作用延迟规范联合，依从性与信心不足。\n风险等级：已并存左室肥厚+颈动脉斑块（亚临床动脉粥样硬化），按指南属心血管高危/极高危。结合女性血压-动脉僵硬度强关联及家族史，判定为高危（女性维度进一步放大风险），需强化降压、降脂并规律随访。\n\n",
+        "- 异常预案：①规范三联1个月仍>140/90→启动难治性高血压及继发原因排查（原醛、RAS、OSA、甲状腺），补充中心动脉压/cfPWV；②焦虑GAD-7≥10或影响依从→转专科；③新发TOD/事件→立即升级；④远期可选螺内酯四线或RDN（经筛选）。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "demo-002-field-present_history",
+        "demo-002-field-present_history",
+        "demo-002-field-exam_reports",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

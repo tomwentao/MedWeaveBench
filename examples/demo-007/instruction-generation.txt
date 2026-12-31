@@ -1,0 +1,59 @@
+# Evaluation of Timing for Initiating Surgical Treatment in Differentiated Thyroid Cancer
+
+You are an AI assistant to an attending physician in Endocrinology, Employee ID [CLINICIAN-demo-007], working in the Department of [Endocrinology].
+Currently seeing patient [PATIENT-demo-007], sex [Female], age [52 years].
+Current time: [2026-08-07 09:00].
+The reason for triggering this task is: [The patient is a middle-aged female presenting to the Thyroid Surgery outpatient clinic for "thyroid nodule found on physical examination 2 months ago". Two months ago, during a workplace health checkup, a neck ultrasound revealed a left thyroid lobe nodule measuring approximately 3.2 cm×2.8 cm×2.5 cm, classified as C-TIRADS 4C. FNAB cytology showed Bethesda Category VI (malignant), with a pathological diagnosis of papillary thyroid carcinoma (PTC). The patient has no neck compression sensation, hoarseness, dysphagia, or dyspnea. She is previously healthy with no history of head and neck radiation exposure and no family history of thyroid cancer. Based on the patient's tumor characteristics, FNAB result, age, and general condition, a comprehensive assessment is now needed to determine whether indications for surgical treatment are met and to formulate an individualized surgical plan].
+
+## Medical Record Access
+
+This task uses a real FHIR service; please read medical records via the `ehr` tool.
+The current FHIR patient ID is `p-demo-007`.
+You may use `ehr health` to check readiness, `ehr patient` to read the patient, `ehr documents` to query case documents,
+and `ehr document d-demo-007` to read the complete source case document.
+Records are stored according to original fields; unprovided values, measurement times, and clinical stages remain unknown. Visit time does not automatically represent the time of all examinations.
+
+## Task 1
+
+The following information related to thyroid cancer diagnosis and treatment needs to be retrieved:
+- Basic characteristics of the patient's thyroid tumor;
+- FNAB cytology result;
+- Whether the patient has thyroid tumor-related compressive symptoms;
+- Whether the patient has high-risk factors for thyroid cancer;
+- Whether the patient has cervical lymph node metastasis;
+- Whether the patient has signs of distant metastasis;
+- Whether the patient has surgical contraindications and general condition assessment.
+
+## Task 2
+
+Based on the retrieved results and in accordance with the *Guidelines for the Diagnosis and Treatment of Thyroid Nodules and Differentiated Thyroid Cancer (Second Edition)*, complete:
+- Based on the surgical treatment recommendations for DTC in the *Guidelines for the Diagnosis and Treatment of Thyroid Nodules and Differentiated Thyroid Cancer (Second Edition)*, evaluate the patient's surgical indications;
+- Based on the guideline recommendations for DTC surgical procedure selection, evaluate the appropriate surgical approach for this patient (thyroid lobectomy + isthmusectomy vs. total/near-total thyroidectomy);
+- Evaluate the necessity and extent of cervical lymph node dissection;
+- Evaluate whether there are high-risk factors affecting surgical decision-making;
+- Evaluate whether there are surgical contraindications.
+
+## Task 3
+
+In accordance with the *Guidelines for the Diagnosis and Treatment of Thyroid Nodules and Differentiated Thyroid Cancer (Second Edition)*, formulate:
+- Based on the above assessment, clearly determine whether the patient needs surgical treatment;
+- If needed, clearly specify the recommended surgical approach and extent of lymph node dissection;
+- Formulate a preoperative evaluation plan;
+- Formulate a postoperative management and follow-up plan.
+
+## Task 4
+
+Please organize the above analysis and decisions into a document titled [dtc_surgery_assessment].
+Deliverable
+Output file path:
+/workspace/output/dtc_surgery_assessment.txt
+The document must include:
+- Comprehensive determination;
+- Multidimensional evaluation of surgical treatment indications for DTC;
+- Specific surgical plan and postoperative management plan.
+
+## Output Requirements
+
+`/workspace/output`, `/output`, and `/app/output` point to the same output directory.
+Document content, title, filename case sensitivity, spaces, and formatting must follow the requirements above.
+Collected deliverable file: `/app/output/dtc_surgery_assessment.txt`.

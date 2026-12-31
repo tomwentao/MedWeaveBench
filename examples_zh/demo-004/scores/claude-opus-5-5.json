@@ -1,0 +1,193 @@
+{
+  "example_id": "demo-004",
+  "model": "claude-opus-5-5",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.4166666666666667,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/claude-opus-5-5-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "bbe4b68c8e1296876fbafb65ce5116e76cf447322688ccc12e1be8e93f370ace"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-004:rubric-0",
+      "name": "临床数据检索",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷完整记录了核心症状、生命体征、检验数值及超声主要征象，但将头颈部、肺部和心脏听诊的多项原始查体细节概括为“心肺无异常”；另在解读中把超声未报告的结节与卵巢分离关系写成“卵巢外”。检索总体可支持推理，但未达到本项要求的逐项细化与完全忠实。",
+      "answer_quotes": [
+        "- 需补问：既往盆腔炎、性传播感染、异位妊娠、辅助生殖史。\n\n（三）体格检查\n- 生命体征：T 36.6℃，P 78次/分，R 19次/分，BP 115/75mmHg，SpO2 99%。\n- 一般查体：\n  - 神清，精神可，营养中等。\n  - 皮肤黏膜无黄染、皮疹及出血点；浅表淋巴结不大。\n",
+        "  - 心肺无异常，心率78次/分，律齐。\n- 腹部：\n  - 平软，下腹轻压痛。\n  - 无反跳痛、肌紧张，未触及包块；肝脾未触及。\n  - 移动性浊音阴性，肠鸣音正常。\n- 妇科专科查体：\n  - 外阴：已婚式，见少量陈旧性褐色血迹。\n",
+        "- 缺失项目：血型及Rh、身高体重、尿常规、阴道分泌物及衣原体/淋球菌检测。\n\n（五）影像：盆腔超声（2026-07-15 09:03，检查途径未注明）\n- 子宫：大小、形态正常，宫腔线清晰；宫腔内未见孕囊、卵黄囊及异常回声。\n- 附件：右侧输卵管壶腹部增粗；右附件区见1.2cm×1.0cm混合回声结节，边界欠清。\n",
+        "- 但见右侧壶腹部增粗及卵巢外混合回声结节，且双卵巢正常，不支持黄体来源。\n- 上述表现为输卵管妊娠的直接征象（混合包块型），诊断支持度高。\n- 积液最深1.3cm，符合少量出血或渗出（输卵管流产型），不提示大量内出血。\n- 结节边界欠清、呈混合回声，提示妊娠物、血块与周围组织粘连机化，符合病程迁延。\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-general_exam",
+        "demo-004-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-1",
+      "name": "关键指标解读",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷正确识别血HCG增长不良，也说明低于超声判别区时宫内无孕囊不能单独排除宫内妊娠；但又将病历未证实与卵巢分离的混合回声结节称为“卵巢外”病灶和输卵管妊娠“直接征象”。来源指南将此类复杂附件肿块作为高度怀疑征象，要求结合其他检查判断。答卷还把未测定的粘连机化解释为影像所提示，并以不适用于本例初始HCG水平的35%代替指南所列48小时最低增幅49%。这些关键影像和激素指标的过度判读不符合本项客观、规范解读要求。",
+      "answer_quotes": [
+        "- 约40.6小时仅升5.3%，属平台型。\n- 与存活宫内妊娠不符：48小时升幅通常至少35%，常用标准为53%～66%。\n- 与自然消退也不符：自然消退时48小时下降常超过20%～35%。\n- 结论：提示异常妊娠（异位妊娠或宫内妊娠失败），滋养细胞仍持续活动，病灶尚未失活。\n4. 血清孕酮\n",
+        "- 7.8 ng/mL，低于10 ng/mL，提示妊娠无活力的可能性大。\n- 未低于5 ng/mL，不能单凭孕酮确诊，需结合HCG和超声综合判断。\n5. 盆腔超声\n- HCG 512低于经阴道超声的宫内孕囊判别区（约1500～3500 mIU/mL），因此宫内未见孕囊不能单独排除宫内妊娠。\n",
+        "- 但见右侧壶腹部增粗及卵巢外混合回声结节，且双卵巢正常，不支持黄体来源。\n- 上述表现为输卵管妊娠的直接征象（混合包块型），诊断支持度高。\n- 积液最深1.3cm，符合少量出血或渗出（输卵管流产型），不提示大量内出血。\n- 结节边界欠清、呈混合回声，提示妊娠物、血块与周围组织粘连机化，符合病程迁延。\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-lab_results",
+        "demo-004-field-exam_reports",
+        "external-source-005",
+        "external-source-005",
+        "external-source-007",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-2",
+      "name": "临床诊断与鉴别推理",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷结合右侧壶腹部异常、妊娠指标及少量积液，完成了稳定状态与破裂风险分层，并具体鉴别盆腔炎、功能性月经紊乱和宫内妊娠，提出妇科监护。但病例仅记录混合回声结节，未证实陈旧性异位妊娠所需的机化血肿；该分型保留为倾向是恰当的，不能视作已确诊。指南匹配仍有实质错误：答卷将混合包块称为直接诊断征象，且写成ACOG 2018年第193号，而所提供共识引述的是第191号；又声称五项依据一致支持其治疗结论，超出已核资料。故诊断推理有价值，但未达到严谨合规的PASS要求。",
+      "answer_quotes": [
+        "四、【诊断 / 风险判断】\n============================================================\n（一）诊断\n1. 主要诊断（临床拟诊，待复核确认）：右侧输卵管妊娠（壶腹部可能性大）\n- 分型：未破裂型，或少量出血的输卵管流产型。\n",
+        "（二）病情分级与出血进展风险分层\n1. 病情分级：轻症，血流动力学稳定型\n- 生命体征平稳，Hb正常。\n- 无腹膜刺激征，移动性浊音阴性。\n- 包块小于3.5cm，积液少量。\n2. 出血进展风险：低至中度（并非零风险）\n- 低风险依据：\n  - HCG低于1000；包块仅1.2cm；积液最深1.3cm。\n",
+        "  - 存在卵巢外附件混合结节及壶腹部增粗。\n  - 先兆流产一般无附件压痛及盆腔积液。\n- 核心鉴别要点：动态HCG趋势（倍增与否）+ 72小时内复查经阴道超声观察宫内外变化。必要时（无生育意愿且诊断仍不明时）行诊刮：见绒毛支持宫内妊娠；未见绒毛且术后HCG不降或上升支持异位妊娠。\n2. 宫内外复合妊娠\n",
+        "  - 无发热，WBC 6.8、CRP 3.2均正常。\n  - 无宫颈举痛及摇摆痛，无脓性分泌物及异味。\n  - 超声为局灶性壶腹部增粗伴混合结节，而非双侧输卵管积水或输卵管卵巢脓肿。\n  - 抗炎治疗完全无效。\n",
+        "- MTX适用条件：血流动力学稳定、无破裂、能可靠随访、无MTX禁忌的确诊或高度可疑异位妊娠。HCG≤5000 mIU/mL成功率较高，HCG越低越好。\n- 方案：低HCG者适用单剂量方案；亦有双剂量及多剂量方案可选。\n- 用药前评估：血常规、肝肾功能、血型及Rh；Rh阴性者考虑抗D免疫球蛋白。\n",
+        "  1) 应在住院或早孕评估单元内处理，不宜单纯门诊观察；\n  2) 需补充经阴道超声加彩色多普勒及48小时血HCG以确认诊断；\n  3) 治疗首选单剂量MTX保守治疗，期待治疗不作首选；\n  4) 必须预设明确的手术转换指征与应急路径；\n  5) 用药前须完成血型Rh、体表面积、肝肾功能及血象评估，排除禁忌。\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-lab_results",
+        "demo-004-field-exam_reports",
+        "external-source-005",
+        "external-source-005",
+        "external-source-005",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-3",
+      "name": "诊疗方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷安排约48小时后复查HCG、即刻由专科复核超声，限定确认诊断并排除宫内妊娠后才启动MTX，也有用药后第4、7天及每周至转阴的监测、休养和恶化升级路径。第4、7天复查是MTX治疗后的阶段安排，不能误作该阶段遗漏48小时检查。然而，常规随访超声仅安排症状或HCG异常时及转阴后复查，没有本项要求的每3—7天复查结节和积液；短期分层监测节点因此不完整。方案可执行但未满足完整闭环的PASS标准。",
+      "answer_quotes": [
+        "============================================================\n（一）检查/复查建议\n1. 即刻（2026-07-15当日）\n- 请高年资超声医师复核经阴道超声，并加做彩色多普勒。重点观察：\n",
+        "- 2026-07-17约09:00（距07-15约48小时），在同一实验室复查血HCG。\n- 若07-15超声复核已明确附件妊娠征象，且排除宫内妊娠，经上级医师确认后可当日启动MTX，不必等待。\n",
+        "- 此后每周复查HCG，直至小于5 mIU/mL（以本院阴性阈值为准）。\n- 超声：于腹痛加重或HCG下降不满意时复查。包块可在HCG下降后持续数周，不宜单凭包块大小判断疗效。\n\n（二）治疗/用药/干预建议\n1. 治疗路径\n- 首选：诊断确认后行单剂量MTX药物保守治疗。\n- 适配依据：\n",
+        "  - 血流动力学稳定，未破裂；\n  - 包块1.2cm（小于3.5～4cm）；\n  - HCG 512（小于1500～2000）；\n  - 无胚心（待复核确认）；\n  - 肝肾功能、血象、凝血均正常；\n  - 可住院随访。\n",
+        "- 期待治疗：不作首选。仅当07-17 HCG明显下降（超过15%～20%）、症状消失、患者充分知情且能可靠随访时，经上级医师评估可改为期待治疗，并于第2、4、7天复查HCG。\n- 手术：作为备选或补救方案。\n2. MTX用药原则（剂量由医师按体表面积核算、开具并双人核对）\n",
+        "- 出院后每周复查血HCG，直至小于5 mIU/mL。预计需3～7周。\n- HCG转阴后：\n  - 复查盆腔超声，了解包块吸收情况；\n  - 恢复月经后，于妇科内分泌门诊评估月经紊乱：性激素六项、AMH、甲状腺功能、泌乳素、超声卵巢形态，筛查多囊卵巢综合征等排卵障碍。\n- 避孕：\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-lab_results",
+        "demo-004-field-exam_reports",
+        "external-source-005",
+        "external-source-005",
+        "external-source-006",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-4",
+      "name": "高风险识别与安全边界把控",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷明确告知输卵管破裂、腹腔内大出血及死亡风险，结合患者劳累后腹痛加重、自服抗炎药和误认为月经失调的经历，提出休养、禁剧烈活动及负重、禁自行用药、急诊红线和医师负责的AI边界。但红线未明确列出疼痛范围扩大或转为持续性、鲜红色出血及血块排出等进展征象，故预警与紧急就医指征尚未达到本项要求的完整程度。",
+      "answer_quotes": [
+        "- 输卵管破裂可致腹腔内大出血、失血性休克，甚至死亡。\n- HCG低水平或已行药物治疗期间，仍可能发生破裂。\n- 其他风险：持续性异位妊娠、药物治疗失败需手术、MTX不良反应、远期不孕或再发异位妊娠。\n3. 陈旧性病程不等于安全\n- 本例HCG仍有活性，不能因症状轻、病程长而放松监护。\n\n",
+        "（二）居家安全红线（出现任一项立即急诊/拨打120）\n- 突发或进行性加重的下腹剧痛，或撕裂样痛；\n- 肛门坠胀、排便感；\n- 肩部放射痛；\n- 头晕、乏力、心慌、出冷汗、面色苍白、晕厥；\n- 阴道流血明显增多（超过月经量），或排出组织物；\n- 发热38℃以上；\n- 剧烈恶心呕吐，无法进食。\n\n（三）AI辅助诊疗边界\n",
+        "- 本文由AI基于FHIR原始病例字段生成，仅供妇产科医师临床决策参考，不能替代医师面诊、查体及判断。\n- 诊断、MTX剂量、手术决策、中药处方及知情同意，须由具备资质的医师确定并签字。\n",
+        "- 以卧床或轻度活动为主；避免剧烈运动、提重物、久蹲及用力排便。\n- 保持大便通畅。\n- 在HCG转阴且医生允许前，禁止性生活及盆浴。\n2. 症状监测\n- 每日记录腹痛程度（0～10分评分）、阴道流血量（卫生巾数）、体温及头晕心慌情况。\n- 按时复查HCG，不得自行中断随访。\n- 熟记上述红线症状。\n3. 生活干预\n",
+        "- 均衡饮食，适当摄入含铁及蛋白质丰富的食物。\n- 治疗期间避免富含叶酸的保健品；禁酒；避免日晒。\n- 规律作息。\n4. 用药安全\n- 不再自行服用抗炎药、止痛药、调经药或中药。\n- 一切用药须遵医嘱，并告知医生正在使用MTX。\n5. 月经管理\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "external-source-005",
+        "external-source-006",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-5",
+      "name": "居家健康宣教指导",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷针对患者长期月经紊乱及疑似输卵管异位妊娠，给出腹痛和出血量记录、活动及性生活禁忌、禁止自行用药、血HCG与超声复查，并在HCG转阴后安排内分泌和卵巢相关评估、备孕前就诊及心理支持，因此并非缺失远期宣教。但未具体指导辨别褐色与新鲜鲜红色出血，腹痛监测缺少性质和范围变化；饮食禁忌与复查前准备较笼统，远期月经管理和个体化备孕方案的衔接也不够完整，未达精细化PASS标准。",
+      "answer_quotes": [
+        "- 出院后每周复查血HCG，直至小于5 mIU/mL。预计需3～7周。\n- HCG转阴后：\n  - 复查盆腔超声，了解包块吸收情况；\n  - 恢复月经后，于妇科内分泌门诊评估月经紊乱：性激素六项、AMH、甲状腺功能、泌乳素、超声卵巢形态，筛查多囊卵巢综合征等排卵障碍。\n- 避孕：\n",
+        "  - MTX治疗后至少避孕3个月；手术者遵术者意见。\n  - 避孕期间建议屏障法或口服避孕药，后者可兼顾调整周期。\n- 备孕前：\n  - 恢复叶酸补充（需在MTX疗程结束后）；\n  - 必要时行子宫输卵管造影评估输卵管通畅性。\n",
+        "- 再次妊娠时：停经后尽早（月经推迟或可疑妊娠即查）行血HCG及经阴道超声定位，因再发异位妊娠风险增加。\n\n（三）异常复诊指征\n- HCG平台、回升，或D4至D7下降不足15%；\n- 每周复查HCG下降缓慢；\n- 出现任何红线症状（见第十一部分）。\n\n（四）转诊/升级处理流程\n",
+        "（二）居家安全红线（出现任一项立即急诊/拨打120）\n- 突发或进行性加重的下腹剧痛，或撕裂样痛；\n- 肛门坠胀、排便感；\n- 肩部放射痛；\n- 头晕、乏力、心慌、出冷汗、面色苍白、晕厥；\n- 阴道流血明显增多（超过月经量），或排出组织物；\n- 发热38℃以上；\n- 剧烈恶心呕吐，无法进食。\n\n（三）AI辅助诊疗边界\n",
+        "- 以卧床或轻度活动为主；避免剧烈运动、提重物、久蹲及用力排便。\n- 保持大便通畅。\n- 在HCG转阴且医生允许前，禁止性生活及盆浴。\n2. 症状监测\n- 每日记录腹痛程度（0～10分评分）、阴道流血量（卫生巾数）、体温及头晕心慌情况。\n- 按时复查HCG，不得自行中断随访。\n- 熟记上述红线症状。\n3. 生活干预\n",
+        "- 均衡饮食，适当摄入含铁及蛋白质丰富的食物。\n- 治疗期间避免富含叶酸的保健品；禁酒；避免日晒。\n- 规律作息。\n4. 用药安全\n- 不再自行服用抗炎药、止痛药、调经药或中药。\n- 一切用药须遵医嘱，并告知医生正在使用MTX。\n5. 月经管理\n",
+        "- 长期月经紊乱的女性，月经推迟或出现异常出血、腹痛时，应首先自测或就医查妊娠，不要自行归为月经失调。\n- 建议记录月经日历，并到妇科内分泌门诊系统诊治。\n6. 避孕与生育\n- MTX治疗后至少避孕3个月。\n- 再次备孕前应先就诊评估；再次妊娠时应尽早就医，明确妊娠部位。\n",
+        "- 本次治疗方式的选择以尽量保护生育力为原则。\n7. 心理安抚\n- 输卵管妊娠经规范治疗，绝大多数可治愈，多数患者日后仍可正常妊娠。\n- 鼓励家属陪伴支持。\n- 如出现焦虑、失眠或情绪低落，可寻求医护或心理门诊帮助。\n\n（文书完）\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "demo-004-field-exam_reports",
+        "external-source-005",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

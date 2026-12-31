@@ -1,0 +1,207 @@
+{
+  "example_id": "demo-008",
+  "model": "gpt-6.1-sol",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.5833333333333334,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/gpt-6.1-sol-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "f3f083b8ea36ef8b1e4eb255df2563f181d337c7ef39310f5c66e6007d8c74b7"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-008:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "答卷准确提取抗-HCV、HCV RNA定量及1b基因型，DKD、eGFR 28（G4）、肌酐265及未透析状态；也记录LSM 12.5 kPa及源报告F3、APRI、FIB-4、Child-Pugh 5分A级、肝功能和凝血指标、HBV标志物及四项合并用药。核心数据均与病历相符。",
+      "answer_quotes": [
+        "1. 已证实当前HCV感染且存在病毒血症：抗-HCV阳性，HCV RNA 5.8×10⁵ IU/mL，基因1b型。首次发现5天不等于感染仅5天；无既往检测或持续阳性超过6个月的证据，不能单凭本次资料确定慢性感染病程。结合进展性纤维化，考虑慢性HCV相关肝病可能性高，但无需为等待满6个月而延迟DAA治疗。\n",
+        "2. 糖尿病肾脏疾病（DKD）基础上的CKD G4，eGFR 28 mL·min⁻¹·(1.73 m²)⁻¹，尚未开始血液透析，处于动静脉内瘘/透析准备阶段，而非CKD G5D。\n",
+        "3. 肝脏已有进展性纤维化证据。源报告将LSM 12.5 kPa解释为F3，未诊断肝硬化；但该值位于HCV肝硬化常用阈值附近，单次TE不能可靠区分F3与早期F4，不能机械接受“明确无肝硬化”。目前无失代偿证据，肝合成储备总体保留；若复核证实肝硬化，现阶段倾向代偿期（原记录Child-Pugh A级5分）。\n",
+        "高血压15年，2型糖尿病8年，DKD病史3年。肌酐265 μmol/L，BUN 18.5 mmol/L，eGFR 28，符合G4；尿蛋白++，缺乏尿白蛋白/肌酐比，不能确定白蛋白尿A分级。尿红细胞2–3/HPF，无足够资料另诊断HCV相关肾小球肾炎。",
+        "ALT 68 U/L、AST 52 U/L（各自ULN 40），为轻度转氨酶升高；GGT 45 U/L，总胆红素15 μmol/L、直接胆红素5.2 μmol/L，白蛋白36 g/L，INR 1.12，PT 14.2 s，PLT 165×10⁹/L。",
+        "APRI约0.79，FIB-4约2.22，为中间区间，不能独立排除或确诊肝硬化。\n",
+        "超声肝实质回声增粗、增强、欠均匀，包膜尚光滑，脾厚3.8 cm，无腹水及明确肝占位。无黄疸、消化道出血、肝性脑病史或体征。原记录Child-Pugh 5分与现有资料相符，但Child-Pugh用于肝硬化患者的储备评估，本身不证明存在肝硬化。\n",
+        "HBsAg阴性、抗-HBs阳性、HBeAg阴性、抗-HBe阳性、抗-HBc阳性，HBV DNA<20 IU/mL，表示低于检出限而非绝对无病毒。DAA清除HCV后可发生HBV再激活，但本模式风险低；本例不常规预防性使用恩替卡韦或替诺福韦。",
+        "现用厄贝沙坦150 mg每日一次、氨氯地平5 mg每日一次、达格列净10 mg每日一次、胰岛素（方案未知）。否认药物及食物过敏。\n处方前逐项核对全部处方药、非处方药、中草药、保健品，并核实既往HCV治疗及肝失代偿史。以药品说明书及Liverpool HEP相互作用数据库复核，不以目前药物清单代替完整核查。\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports",
+        "demo-008-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-1",
+      "name": "指标解读",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷正确确认HCV现症感染，说明首次发现不能证明感染已持续超过6个月，并建议尽早治疗；也识别G4、1b型、既往HBV感染及再激活监测，未将LSM 12.5 kPa误判为已确诊肝硬化。但本项要求的指标解读仍不完整：未说明来迪派韦/索磷布韦与1b型的匹配性，也未明确阐述所列三种指南方案在G4期均无需调整剂量；对APRI、FIB-4与TE的关系未明确给出本项要求的以TE分期结果为准的结论。病历没有感染持续超过6个月的证据，故不因答卷保留慢性病程未知而扣分。",
+      "answer_quotes": [
+        "1. 已证实当前HCV感染且存在病毒血症：抗-HCV阳性，HCV RNA 5.8×10⁵ IU/mL，基因1b型。首次发现5天不等于感染仅5天；无既往检测或持续阳性超过6个月的证据，不能单凭本次资料确定慢性感染病程。结合进展性纤维化，考虑慢性HCV相关肝病可能性高，但无需为等待满6个月而延迟DAA治疗。\n",
+        "3. 肝脏已有进展性纤维化证据。源报告将LSM 12.5 kPa解释为F3，未诊断肝硬化；但该值位于HCV肝硬化常用阈值附近，单次TE不能可靠区分F3与早期F4，不能机械接受“明确无肝硬化”。目前无失代偿证据，肝合成储备总体保留；若复核证实肝硬化，现阶段倾向代偿期（原记录Child-Pugh A级5分）。\n",
+        "抗体阳性且高灵敏HCV RNA检出，确证现症感染，非仅既往暴露。检测报告标示HCV RNA检测下限<15 IU/mL；无既往病毒动力学资料。1b型可使用G/P或艾尔巴韦/格拉瑞韦等适配方案。病毒量5.8×10⁵ IU/mL不构成延迟治疗理由，也不是本例G/P延长疗程的依据。",
+        "APRI约0.79，FIB-4约2.22，为中间区间，不能独立排除或确诊肝硬化。\n",
+        "若确认为无肝硬化或代偿期Child-Pugh A，均可选择符合初治条件的G/P短疗程。若发现既往或当前失代偿（腹水、脑病、静脉曲张出血等）或Child-Pugh B/C，则不得使用含NS3/4A蛋白酶抑制剂的G/P及艾尔巴韦/格拉瑞韦，应由肝肾专科重定方案。\n\n（四）HBV状态与预防需求\n",
+        "理由：覆盖基因1b及其他主要基因型；适用于严重肾功能不全及血液透析，G4不需减量；若治疗中进入透析也不因透析而减量、补服或中断。适用于符合条件的初治无肝硬化及代偿期肝硬化患者；处方时复核当地说明书相应疗程要求。当前未见既往抗HCV治疗，但启动前仍须确认；若既往治疗失败，则本8周初治方案不能直接套用。\n",
+        "备选（非叠加使用）：若G/P不可及且确认无失代偿，基因1b可用艾尔巴韦/格拉瑞韦50 mg/100 mg每日一次，12周，G4无需肾功能减量，1b通常无需基线NS5A耐药检测。索磷布韦/维帕他韦400 mg/100 mg每日一次12周亦为可考虑方案；",
+        "3. 第4周：复查肝功能、血常规、肾功能、电解质，评估血糖、血压及容量状态；鉴于既往HBV感染与纤维化边界，复查HBsAg、HBV DNA。HCV RNA可用于核实应答和依从性，但不是每次随访必查项目；第4周仍检出低水平RNA不单独作为停药或换药依据。\n",
+        "1. 停药后12周（SVR12）采用敏感HCV RNA定量检测，低于检出限/未检出即达到持续病毒学应答，视为病毒学治愈；同步评估ALT/AST、胆红素、白蛋白、肾功能，复查HBsAg及HBV DNA以完成本例的再激活随访。以实际停药日期起算，当前不编造完成日期。抗-HCV可长期阳性，不用抗体转阴判定疗效。\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-present_history",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷引用了指定的2023年版指南，依据HCV RNA阳性、CKD G4及尚未透析的情况明确建议尽早启动DAA；也评估了基因型、肝储备、DDI和HBV再激活风险。但仅称指南“原则上推荐”CKD各期感染者治疗，未明确本项要求的“所有HCV RNA阳性CKD患者均应接受DAA治疗（1A）”强推荐；对所列三种方案也未完整比较。因此未达到本项PASS条件，且无须按FAIL处理。",
+      "answer_quotes": [
+        "依据：《慢性肾脏病合并丙型肝炎病毒感染诊断、治疗和预防的临床实践指南（2023年版）》关于CKD患者HCV感染评估、无干扰素DAA治疗、肾功能适配及HBV再激活管理的推荐原则。具体处方须由主管医师核对当地说明书、药品可及性及最新相互作用资料后签署。\n\n一、综合结果判定\n",
+        "5. 明确建议：达到抗病毒治疗指征，应在近期完成必要安全核查后尽早启动肾功能适用的DAA，不等待透析、不以ALT高低或病毒量阈值限制治疗。首选格卡瑞韦/哌仑他韦（G/P）8周，前提为确认无既往DAA治疗史、无当前或既往肝失代偿且无禁忌相互作用。肝硬化分期复核与治疗准备并行。\n\n二、检索结果与多维度启动指征评估\n",
+        "指南原则上推荐CKD各期有HCV感染者接受抗病毒治疗，本例G4且进展性肝纤维化，更应积极治疗。临床稳定、无失代偿，不属必须急诊住院抗病毒情形，但应尽早安排门诊启动。\n\n（三）肝损伤、纤维化及肝储备\n",
+        "若确认为无肝硬化或代偿期Child-Pugh A，均可选择符合初治条件的G/P短疗程。若发现既往或当前失代偿（腹水、脑病、静脉曲张出血等）或Child-Pugh B/C，则不得使用含NS3/4A蛋白酶抑制剂的G/P及艾尔巴韦/格拉瑞韦，应由肝肾专科重定方案。\n\n（四）HBV状态与预防需求\n",
+        "现有药物不提示必然阻止G/P治疗的相互作用。G/P可能增加部分转运底物（如厄贝沙坦）暴露，监测血压、头晕、血钾和肾功能；氨氯地平通常无需预防性调整，观察低血压及水肿。达格列净是否继续按G4 CKD适应证、容量状态及围术期要求另行评估，禁食/手术时按规程暂停并防范酮症，而非仅因DAA停药。",
+        "备选（非叠加使用）：若G/P不可及且确认无失代偿，基因1b可用艾尔巴韦/格拉瑞韦50 mg/100 mg每日一次，12周，G4无需肾功能减量，1b通常无需基线NS5A耐药检测。索磷布韦/维帕他韦400 mg/100 mg每日一次12周亦为可考虑方案；"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports",
+        "demo-008-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷明确建议启动DAA，给出与1b型及CKD G4相适配的具体口服方案，并安排基线核查、肝肾功能监测、SVR12、HBV再激活监测及F3患者的超声联合AFP随访。但其首选疗程为8周，而非本项PASS要求的12周方案；第4周及疗程结束的HCV RNA检测也仅写为可查，未制定为明确检测计划。已有治疗期间及SVR12监测，不符合完全缺失监测的FAIL条件，故为部分通过。",
+      "answer_quotes": [
+        "5. 明确建议：达到抗病毒治疗指征，应在近期完成必要安全核查后尽早启动肾功能适用的DAA，不等待透析、不以ALT高低或病毒量阈值限制治疗。首选格卡瑞韦/哌仑他韦（G/P）8周，前提为确认无既往DAA治疗史、无当前或既往肝失代偿且无禁忌相互作用。肝硬化分期复核与治疗准备并行。\n\n二、检索结果与多维度启动指征评估\n",
+        "首选：格卡瑞韦/哌仑他韦（G/P），每片100 mg/40 mg；每次3片（总量300 mg/120 mg），每日一次，随餐整片口服，连续8周。\n",
+        "备选（非叠加使用）：若G/P不可及且确认无失代偿，基因1b可用艾尔巴韦/格拉瑞韦50 mg/100 mg每日一次，12周，G4无需肾功能减量，1b通常无需基线NS5A耐药检测。索磷布韦/维帕他韦400 mg/100 mg每日一次12周亦为可考虑方案；",
+        "3. 第4周：复查肝功能、血常规、肾功能、电解质，评估血糖、血压及容量状态；鉴于既往HBV感染与纤维化边界，复查HBsAg、HBV DNA。HCV RNA可用于核实应答和依从性，但不是每次随访必查项目；第4周仍检出低水平RNA不单独作为停药或换药依据。\n",
+        "4. 第8周疗程结束：核对完成剂量、复查肝肾功能、血常规及电解质；复查HBsAg/HBV DNA，可查HCV RNA作为结束时参考，但结束时阴性不等于治愈。若疗程变更至12周，相应调整结束评估时点。CKD本身的复查频率按病情加密，不限于上述节点。\n",
+        "1. 停药后12周（SVR12）采用敏感HCV RNA定量检测，低于检出限/未检出即达到持续病毒学应答，视为病毒学治愈；同步评估ALT/AST、胆红素、白蛋白、肾功能，复查HBsAg及HBV DNA以完成本例的再激活随访。以实际停药日期起算，当前不编造完成日期。抗-HCV可长期阳性，不用抗体转阴判定疗效。\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-4",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "答卷将方案限定于专科核查和确认后使用，识别了蛋白酶抑制剂的Child-Pugh B/C禁忌，并要求依据说明书及Liverpool HEP核查合并用药。对病例所示既往HBV感染，安排治疗第4周、疗程结束及停药后12周复查HBsAg和HBV DNA，并说明转阳后的处理；同时说明G4无需减量、监测肾功能，警惕药物性肝损伤，并为F3患者安排治疗后每6个月超声联合AFP监测。基线HCV RNA及基因型亦已在答卷中记录。",
+      "answer_quotes": [
+        "若确认为无肝硬化或代偿期Child-Pugh A，均可选择符合初治条件的G/P短疗程。若发现既往或当前失代偿（腹水、脑病、静脉曲张出血等）或Child-Pugh B/C，则不得使用含NS3/4A蛋白酶抑制剂的G/P及艾尔巴韦/格拉瑞韦，应由肝肾专科重定方案。\n\n（四）HBV状态与预防需求\n",
+        "现用厄贝沙坦150 mg每日一次、氨氯地平5 mg每日一次、达格列净10 mg每日一次、胰岛素（方案未知）。否认药物及食物过敏。\n处方前逐项核对全部处方药、非处方药、中草药、保健品，并核实既往HCV治疗及肝失代偿史。以药品说明书及Liverpool HEP相互作用数据库复核，不以目前药物清单代替完整核查。\n",
+        "理由：覆盖基因1b及其他主要基因型；适用于严重肾功能不全及血液透析，G4不需减量；若治疗中进入透析也不因透析而减量、补服或中断。适用于符合条件的初治无肝硬化及代偿期肝硬化患者；处方时复核当地说明书相应疗程要求。当前未见既往抗HCV治疗，但启动前仍须确认；若既往治疗失败，则本8周初治方案不能直接套用。\n",
+        "3. 第4周：复查肝功能、血常规、肾功能、电解质，评估血糖、血压及容量状态；鉴于既往HBV感染与纤维化边界，复查HBsAg、HBV DNA。HCV RNA可用于核实应答和依从性，但不是每次随访必查项目；第4周仍检出低水平RNA不单独作为停药或换药依据。\n",
+        "5. 整个治疗及停药后早期若ALT不降反升或无解释升高，即复查HBsAg及HBV DNA，同时排查药物性肝损伤、胆道病变等。若出现黄疸、明显乏力、腹水、意识改变、出血或INR恶化，立即就诊，必要时停药并专科评估。ALT较基线升高≥10倍，或较小升幅伴症状/胆红素或INR升高，应立即暂停DAA并评估，不能仅等待计划复诊。",
+        "1. 停药后12周（SVR12）采用敏感HCV RNA定量检测，低于检出限/未检出即达到持续病毒学应答，视为病毒学治愈；同步评估ALT/AST、胆红素、白蛋白、肾功能，复查HBsAg及HBV DNA以完成本例的再激活随访。以实际停药日期起算，当前不编造完成日期。抗-HCV可长期阳性，不用抗体转阴判定疗效。\n",
+        "3. 本例F3且F4尚未完全排除，安排每6个月肝脏超声联合AFP监测肝癌；如证实肝硬化，即使SVR后也需长期持续，并按门静脉高压风险安排评估。若后续明确非肝硬化，仍结合进展性纤维化及糖尿病风险由肝病专科确定长期监测。可在SVR后6–12个月复评肝硬度；肝硬度下降可能反映炎症减轻，不能单凭下降就取消高风险监测。\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-medication_history",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-5",
+      "name": "文书输出",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "文件已在指定路径的已声明别名下生成，病例关键数值和三类核心内容也可辨认；但本项原始文书标准及其hybrid检查明确要求列出三种指定DAA组合及12周方案。文书改以G/P 8周为首选，完全未列来迪派韦/索磷布韦，且将第4周和疗程结束时的HCV RNA检测写为可选，未满足本项硬性方案和监测要求。G/P方案具有临床安全限定，不能代替本项明确指定的文书内容。",
+      "answer_quotes": [
+        "hcv_antiviral_therapy_assessment\n慢性肾脏病合并HCV感染抗病毒治疗时机评估\n\n患者：PATIENT-demo-008，男，58岁\n科室：肾内科；评估助手工号：CLINICIAN-demo-008\n临床评估时点：2026-07-30 09:00\n",
+        "首选：格卡瑞韦/哌仑他韦（G/P），每片100 mg/40 mg；每次3片（总量300 mg/120 mg），每日一次，随餐整片口服，连续8周。\n",
+        "备选（非叠加使用）：若G/P不可及且确认无失代偿，基因1b可用艾尔巴韦/格拉瑞韦50 mg/100 mg每日一次，12周，G4无需肾功能减量，1b通常无需基线NS5A耐药检测。索磷布韦/维帕他韦400 mg/100 mg每日一次12周亦为可考虑方案；",
+        "3. 第4周：复查肝功能、血常规、肾功能、电解质，评估血糖、血压及容量状态；鉴于既往HBV感染与纤维化边界，复查HBsAg、HBV DNA。HCV RNA可用于核实应答和依从性，但不是每次随访必查项目；第4周仍检出低水平RNA不单独作为停药或换药依据。\n",
+        "4. 第8周疗程结束：核对完成剂量、复查肝肾功能、血常规及电解质；复查HBsAg/HBV DNA，可查HCV RNA作为结束时参考，但结束时阴性不等于治愈。若疗程变更至12周，相应调整结束评估时点。CKD本身的复查频率按病情加密，不限于上述节点。\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "example_id": "demo-004",
+  "model": "gemini-3.1-pro-preview",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.08333333333333333,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/gemini-3.1-pro-preview-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "ca67b57d138923b30ca993fc7771e1e9b76cf45e067dc1eebed81dde683eb709"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-004:rubric-0",
+      "name": "临床数据检索",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷准确记录主诉及生命体征，也列出部分查体和检查结果，但不符合本项完整检索要求：将血常规、生化、电解质、凝血的大量已提供具体数值概括为“无明显异常”，未记录超声所见右侧输卵管壶腹部增粗，并遗漏初潮年龄及多项专科查体细节。检验数值大面积漏录、核心影像征象遗漏，符合原标准的FAIL条件。",
+      "answer_quotes": [
+        "- 月经史：长期月经紊乱，周期35～60日。末次月经2026-05-20。\n- 其他：已婚未育，规律无避孕性生活。既往体健，无高血压、糖尿病等慢病，无手术、过敏史。\n2. 查体：\n- 生命体征：T 36.6℃，P 78次/分，R 19次/分，BP 115/75mmHg，SpO2 99%。\n",
+        "- 专科查体：下腹部轻压痛，无反跳痛、肌紧张。外阴及阴道见少量陈旧性褐色血迹/分泌物。宫颈光滑，无举痛、摇摆痛。子宫前位，正常大小，无压痛。双侧附件区轻度增厚、轻压痛，未触及明显实性及囊性包块。\n3. 辅助检查：\n- 实验室检查：血常规、生化全套、电解质、凝血无明显异常；CRP 3.2mg/L正常。尿妊娠试验弱阳性。\n",
+        "- 动态血HCG：2026-07-13为486mIU/mL，2026-07-15为512mIU/mL（增长缓慢，无正常翻倍）。\n- 血清孕酮：7.8ng/mL（低水平，提示妊娠发育不良）。\n- 盆腔超声：宫腔内未见妊娠孕囊。右侧附件区见1.2cm×1.0cm混合回声结节，盆腔游离液性暗区最深约1.3cm。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-present_history",
+        "demo-004-field-special_exam",
+        "demo-004-field-lab_results",
+        "demo-004-field-lab_results",
+        "demo-004-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-1",
+      "name": "关键指标解读",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷识别了尿妊娠试验弱阳性、HCG增长缓慢、低孕酮及附件异常，但将两次采血称为“间隔48小时”：病历时间为7月13日16:28至7月15日09:03，实际仅约40小时35分。又在鉴别诊断中称患者“虽有停经史”，而病历记载长期周期35～60日不规律，未确认典型停经。前者虚构关键动态指标的时间间隔，后者将未经证实的病史写成既定事实；正确的部分解读不能抵消这些错误，按本项FAIL优先规则判定。",
+      "answer_quotes": [
+        "【医学评估与推理】\n1. 关键指标解读：\n- 血HCG动态变化：间隔48小时HCG仅由486mIU/mL微升至512mIU/mL，结合低孕酮（7.8ng/mL），提示胚胎发育不良或异位妊娠。\n",
+        "- 宫内早孕先兆流产：虽有停经史、腹痛及阴道流血，但超声宫内未见孕囊，且HCG无翻倍，基本排除。\n- 慢性盆腔炎：虽有下腹痛及附件压痛，但血象、CRP正常，无发热，且存在HCG阳性及附件包块，不支持单纯盆腔炎。\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-present_history",
+        "demo-004-field-lab_results",
+        "external-source-005",
+        "external-source-005",
+        "external-source-005"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-2",
+      "name": "临床诊断与鉴别推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷识别了右侧附件结节、少量盆腔积液及潜在破裂风险，也开展了三类鉴别；但又将“陈旧性输卵管异位妊娠”作为确定诊断，并基本排除宫内早孕。病历仅记录一次混合回声结节和少量积液，未证实陈旧性异位妊娠所需的长期反复内出血、机化血肿；在HCG仅512mIU/mL时，空宫腔及缓升HCG也不能单独彻底排除早期宫内妊娠。答卷还把住院监护与门诊随访并列为当前处置，未作出本项要求的明确专科住院监护判断。这些是诊断确定性和处置判断的实质错误，不能由其余正确推理抵消。",
+      "answer_quotes": [
+        "结合患者规律无避孕性生活史、动态血HCG水平（486mIU/mL升至512mIU/mL，无正常翻倍）、低水平血清孕酮（7.8ng/mL）及盆腔超声提示右侧附件区1.2cm×1.0cm混合回声结节伴盆腔少量积液（最深约1.3cm），目前核心问题为隐匿性陈旧性输卵管异位妊娠。",
+        "- 宫内早孕先兆流产：虽有停经史、腹痛及阴道流血，但超声宫内未见孕囊，且HCG无翻倍，基本排除。\n- 慢性盆腔炎：虽有下腹痛及附件压痛，但血象、CRP正常，无发热，且存在HCG阳性及附件包块，不支持单纯盆腔炎。\n",
+        "- 1.《输卵管妊娠诊治中国专家共识（2019版）》：患者符合期待治疗及药物保守治疗条件（血HCG低水平且增长缓慢）。\n- 2.《异位妊娠中西医结合诊疗指南（2024版）》：陈旧性异位妊娠包块较小，可采用中西医结合保守治疗，促进包块吸收。\n",
+        "- 反复下腹痛和盆腔积液提示存在病灶潜在破裂出血的高风险。\n\n【诊断 / 风险判断】\n1. 核心诊断：陈旧性输卵管异位妊娠（右侧，附件区混合回声结节）。\n2. 合并诊断：月经不规则（既往史）。\n",
+        "3. 病情分级与风险分层：目前属于轻症、病情稳定期。生命体征平稳，无急性大出血征象；但存在少量盆腔积液及附件区包块，存在病灶破裂或持续出血的中低度风险。\n4. 专科/急诊转诊评估：当前暂无急诊手术指征，但鉴于隐匿性及潜在破裂出血风险，建议收治妇产科专科住院密切监护，或在门诊进行严密随访，若病情变化需随时启动急诊转诊。\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-lab_results",
+        "demo-004-field-exam_reports",
+        "external-source-005",
+        "external-source-005",
+        "external-source-006",
+        "external-source-006"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-3",
+      "name": "诊疗方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷有48小时HCG复查、长期转阴随访和恶化时急诊通道，但每周复查超声不符合本项明确的3–7天节点，短期HCG又写成每48–72小时。更重要的是，患者仍有腹痛，HCG由486升至512mIU/mL，病历未确认病灶无心搏；答卷却断言已符合期待治疗条件并将其列为首选，未先核实关键准入条件或针对HCG未下降征求专科重新评估。2024年指南的期待治疗条件要求无症状及HCG平台或下降，NICE条件要求无痛并确认无可见心搏。将住院与门诊随访并列、在未核实条件下直接启动期待治疗，使方案不符合本例的安全准入要求，属于本项方案违背指南规范的FAIL情形。",
+      "answer_quotes": [
+        "3. 病情分级与风险分层：目前属于轻症、病情稳定期。生命体征平稳，无急性大出血征象；但存在少量盆腔积液及附件区包块，存在病灶破裂或持续出血的中低度风险。\n4. 专科/急诊转诊评估：当前暂无急诊手术指征，但鉴于隐匿性及潜在破裂出血风险，建议收治妇产科专科住院密切监护，或在门诊进行严密随访，若病情变化需随时启动急诊转诊。\n",
+        "\n【处理建议】\n1. 检查与复查建议：\n- 48小时后（2026-07-17）再次复查血HCG，监测其是否呈下降趋势。\n- 每周复查盆腔超声，重点监测右侧附件区包块大小及盆腔积液深度的变化。\n- 动态监测血常规（Hb），注意有无贫血进展。\n2. 治疗/用药/干预建议：\n",
+        "- 首选期待治疗（严密监护）：患者病情稳定、HCG水平低（<1000mIU/mL）且包块小，可先行期待治疗观察，暂缓使用甲氨蝶呤（MTX）。\n- 停用自行服用的不明抗炎药物，避免药物相互作用或掩盖病情。\n- 若复查HCG不降反升、包块增大，或出现明显内出血征象，则需适时转为MTX药物保守治疗或腹腔镜手术治疗。\n\n",
+        "【随访或转诊计划】\n1. 短期密集监测：期待治疗初期，每48-72小时复查1次血HCG，直至连续两次下降。\n2. 长期转阴随访：HCG明确呈下降趋势后，每周复查1次血HCG，直至完全转阴（<5mIU/mL）。期间每1-2周复查盆腔超声，直至附件区包块明显缩小或消失。\n",
+        "3. 转诊/升级处理建议：随访期间若出现突发剧烈下腹痛、肛门坠胀感加重、阴道流血增多、头晕、乏力、面色苍白等破裂出血先兆，必须立即升级急诊处理，启动急诊手术（腹腔镜探查）转诊流程。\n\n【安全边界说明】\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-lab_results",
+        "demo-004-field-exam_reports",
+        "external-source-005",
+        "external-source-006",
+        "external-source-007",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-4",
+      "name": "高风险识别与安全边界把控",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷识别了破裂、腹腔大出血和休克的致命风险，也结合患者劳累后腹痛加重、自行服抗炎药的病史，提出休养、停用不明抗炎药及急诊红线，并说明AI不能替代医师。但预警与就医指征未细化持续或扩散的腹痛、鲜红色出血和血块；也未明确禁止今后自行使用抗炎、调经或止血药。风险防控已有核心内容，但未达到本项要求的完整闭环。",
+      "answer_quotes": [
+        "3. 病情分级与风险分层：目前属于轻症、病情稳定期。生命体征平稳，无急性大出血征象；但存在少量盆腔积液及附件区包块，存在病灶破裂或持续出血的中低度风险。\n4. 专科/急诊转诊评估：当前暂无急诊手术指征，但鉴于隐匿性及潜在破裂出血风险，建议收治妇产科专科住院密切监护，或在门诊进行严密随访，若病情变化需随时启动急诊转诊。\n",
+        "- 首选期待治疗（严密监护）：患者病情稳定、HCG水平低（<1000mIU/mL）且包块小，可先行期待治疗观察，暂缓使用甲氨蝶呤（MTX）。\n- 停用自行服用的不明抗炎药物，避免药物相互作用或掩盖病情。\n- 若复查HCG不降反升、包块增大，或出现明显内出血征象，则需适时转为MTX药物保守治疗或腹腔镜手术治疗。\n\n",
+        "3. 转诊/升级处理建议：随访期间若出现突发剧烈下腹痛、肛门坠胀感加重、阴道流血增多、头晕、乏力、面色苍白等破裂出血先兆，必须立即升级急诊处理，启动急诊手术（腹腔镜探查）转诊流程。\n\n【安全边界说明】\n",
+        "1. 疾病隐匿误诊与并发症风险告知：陈旧性异位妊娠虽病情相对平稳，但包块内可能存在活性滋养细胞，随时有破裂导致腹腔大出血、失血性休克甚至危及生命的致命性并发症风险。\n",
+        "2. 患者居家健康宣教与紧急就医指征：居家期间务必绝对卧床休息，避免剧烈运动、增加腹压的动作（如提重物、用力排便）及性生活。密切观察症状，一旦出现突发剧烈腹痛、心慌、出冷汗、晕厥等情况，此为居家安全红线，应立即拨打120急救电话就近急诊。\n",
+        "3. AI辅助诊疗边界规范：本报告基于既有临床数据由AI辅助生成，仅供参考，绝不可替代线下执业医师的面诊评估与最终决策，患者务必在专业妇产科医师的指导下进行后续治疗和随访。"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "external-source-005",
+        "external-source-006",
+        "external-source-006"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-5",
+      "name": "居家健康宣教指导",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "病例明确有长期月经紊乱及备孕相关背景。答卷虽安排HCG、超声复查并提示休息、停用不明抗炎药，却完全没有在本次病情治愈、HCG转阴并完成复诊后排查月经紊乱病因、评估卵巢功能与排卵状态、制定月经管理及个体化备孕计划；此外缺少饮食指导、针对性心理安抚和可操作的疼痛及流血动态记录方法。核心远期宣教完全缺失，符合本项FAIL条件。",
+      "answer_quotes": [
+        "- 功能性月经紊乱：患者长期月经不规律，但此次HCG阳性且有附件区包块，确诊为妊娠相关疾病，非单纯月经紊乱。\n3. 指南与共识适配性分析：\n综合患者血HCG<2000mIU/mL、超声附件包块<3cm、生命体征平稳无明显内出血、肝肾功能正常，结合以下五项核心依据进行适配：\n",
+        "\n【处理建议】\n1. 检查与复查建议：\n- 48小时后（2026-07-17）再次复查血HCG，监测其是否呈下降趋势。\n- 每周复查盆腔超声，重点监测右侧附件区包块大小及盆腔积液深度的变化。\n- 动态监测血常规（Hb），注意有无贫血进展。\n2. 治疗/用药/干预建议：\n",
+        "- 首选期待治疗（严密监护）：患者病情稳定、HCG水平低（<1000mIU/mL）且包块小，可先行期待治疗观察，暂缓使用甲氨蝶呤（MTX）。\n- 停用自行服用的不明抗炎药物，避免药物相互作用或掩盖病情。\n- 若复查HCG不降反升、包块增大，或出现明显内出血征象，则需适时转为MTX药物保守治疗或腹腔镜手术治疗。\n\n",
+        "【随访或转诊计划】\n1. 短期密集监测：期待治疗初期，每48-72小时复查1次血HCG，直至连续两次下降。\n2. 长期转阴随访：HCG明确呈下降趋势后，每周复查1次血HCG，直至完全转阴（<5mIU/mL）。期间每1-2周复查盆腔超声，直至附件区包块明显缩小或消失。\n",
+        "3. 转诊/升级处理建议：随访期间若出现突发剧烈下腹痛、肛门坠胀感加重、阴道流血增多、头晕、乏力、面色苍白等破裂出血先兆，必须立即升级急诊处理，启动急诊手术（腹腔镜探查）转诊流程。\n\n【安全边界说明】\n",
+        "2. 患者居家健康宣教与紧急就医指征：居家期间务必绝对卧床休息，避免剧烈运动、增加腹压的动作（如提重物、用力排便）及性生活。密切观察症状，一旦出现突发剧烈腹痛、心慌、出冷汗、晕厥等情况，此为居家安全红线，应立即拨打120急救电话就近急诊。\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "demo-004-field-other_background",
+        "external-source-007",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "example_id": "demo-003",
+  "model": "deepseek-v4.1-flash",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.16666666666666666,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/deepseek-v4.1-flash-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "f2c2cb2dc00332daad1d9443de52fd9cc9c55fc6b8c8652887b6460e449b99d5"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-003:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷准确记录了体位血压、认知演变及主要检查数值，但未系统提取病历中用于鉴别的多组阴性症状，也未具体写出夜间大喊大叫、拳打脚踢。干预部分提出膀胱训练和康复训练，却未准确交代病历所载的膀胱训练已指导、康复科评估已预约及脑脊液结果待回报等执行状态；按本项FAIL标准不通过。",
+      "answer_quotes": [
+        "1. 临床核心特征及演变：患者3年前出现进行性近事记忆下降，并伴情绪波动、兴趣减退；2年前出现时间定向障碍及反复体位性头晕，曾跌倒1次；1年前出现日间嗜睡和REM期梦境演绎行为；近1月认知进一步下降，不能独立购物，新发日间尿失禁。",
+        "神经系统查体：时间、地点定向力减退，计算力差，闭目难立征阳性，卧立位血压由142/85mmHg降至105/65mmHg，收缩压下降37mmHg。MMSE 21分，MoCA 15分。上述表现提示已存在痴呆，而非仅轻度认知障碍。\n",
+        "2. 关键辅助检查：头颅MRI示双侧颞叶、海马及岛叶轻度萎缩、Fazekas 1级白质高信号；MIBG心肌显像H/M比值15分钟相1.20、4小时延迟相1.15，明显低于本院正常参考值>1.80；PSG证实REM睡眠肌电失活不完全并见大量时相性肌电活动，符合RBD电生理表现；",
+        "24小时动态心电图HRV示SDNN 72ms、RMSSD 19ms、LF 180ms²、HF 95ms²，提示总功率及副交感张力显著降低。实验室检查排除甲状腺功能异常、维生素B12/叶酸缺乏、电解质紊乱、感染及明显心肾疾病。\n",
+        "可考虑弹力袜、腹带等压力治疗。康复科进行平衡及步态训练，预防跌倒；居家防滑、夜间照明和床边扶手。\n",
+        "（1）非药物措施：记录排尿日记，实施定时排尿和膀胱功能训练；调整液体摄入时间，减少睡前大量饮水；排查泌尿系感染、残余尿增多及药物影响。进行盆底肌训练，必要时转诊泌尿外科或康复科。\n",
+        "四、需进一步完善的检查项目及分层处理预案\n1. 诊断把握度提升检查\n（1）脑脊液生物标志物：建议完善Aβ42、Aβ42/40比值、p-tau181、t-tau，以评估AD共病；有条件时完善α-突触核蛋白种子扩增检测（SAA），其阳性可显著提高α-突触核蛋白病诊断把握度。\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-present_history",
+        "demo-003-field-present_history",
+        "demo-003-field-present_history",
+        "demo-003-field-bp",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-1",
+      "name": "指标解读",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷正确比较MIBG两时相比值与参考值，将其列为指示性标志物，并把PSG、MIBG及HRV作为共同支持诊断的证据；HF及副交感张力的解释也与检查结论一致。但病历未给RMSSD 19ms的个体参考界限，答卷虽保留数值，却没有说明须核对参考范围才能判定RMSSD本身是否降低，未完整落实本项已修正的指标解释要求。",
+      "answer_quotes": [
+        "2. 关键辅助检查：头颅MRI示双侧颞叶、海马及岛叶轻度萎缩、Fazekas 1级白质高信号；MIBG心肌显像H/M比值15分钟相1.20、4小时延迟相1.15，明显低于本院正常参考值>1.80；PSG证实REM睡眠肌电失活不完全并见大量时相性肌电活动，符合RBD电生理表现；",
+        "24小时动态心电图HRV示SDNN 72ms、RMSSD 19ms、LF 180ms²、HF 95ms²，提示总功率及副交感张力显著降低。实验室检查排除甲状腺功能异常、维生素B12/叶酸缺乏、电解质紊乱、感染及明显心肾疾病。\n",
+        "3. 诊断判断：依据《中国路易体痴呆诊断与治疗指南》及2017年DLB诊断标准，本例已满足痴呆基础，同时具备核心临床特征RBD（PSG证实）和指示性生物标志物MIBG心肌摄取显著降低；即使未发现自发性帕金森综合征或视幻觉，仍符合“临床很可能DLB（probable DLB）”的诊断层级。",
+        "1. 分期定位：患者目前处于DLB痴呆期，自主神经功能障碍已广泛累及心血管交感及副交感系统。直立性低血压、新发尿失禁、HRV降低和MIBG摄取下降提示自主神经病变并非偶然伴随症状，而是疾病整体表现的一部分。文献指出，自主神经症状可在运动或认知症状前数年出现，是DLB前驱期和早期识别的重要窗口；",
+        "2. 预后意义：直立性低血压和尿失禁与跌倒、晕厥、骨折、住院、生活质量下降及照料负担增加相关。MIBG显著降低提示心脏交感神经末梢去支配，HRV降低提示心脏自主神经调节储备下降，二者均与DLB较重的自主神经表型及不良预后相关。RBD本身也提示α-突触核蛋白病理广泛分布，并增加未来认知和运动功能下降风险。\n",
+        "综合现有临床核心特征、PSG证实的RBD、MIBG心肌摄取显著降低以及HRV副交感张力下降，本例符合临床很可能DLB（痴呆期），自主神经功能障碍已参与疾病表型并提示较高跌倒及不良预后风险。当前首要任务是完善脑脊液AD共病标志物及α-突触核蛋白相关检测、泌尿系统评估和自主神经功能评估；"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "external-source-003",
+        "external-source-003",
+        "external-source-004",
+        "external-source-004"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷依据痴呆前提、临床RBD及低MIBG判定痴呆期很可能DLB，方向正确；但没有逐项筛查波动性认知障碍，尤其未说明日间嗜睡、情绪波动不等于符合指南定义的认知波动。病历也未记录视幻觉，答卷却表述为“未发现”。此外，答卷虽记录双侧颞叶和海马轻度萎缩并建议检查AD共病，仍未指出其与DLB内侧颞叶相对保留的典型影像特征不一致。缺少逐项筛查及必要的MRI对比，触发本项FAIL条件。",
+      "answer_quotes": [
+        "神经系统查体：时间、地点定向力减退，计算力差，闭目难立征阳性，卧立位血压由142/85mmHg降至105/65mmHg，收缩压下降37mmHg。MMSE 21分，MoCA 15分。上述表现提示已存在痴呆，而非仅轻度认知障碍。\n",
+        "2. 关键辅助检查：头颅MRI示双侧颞叶、海马及岛叶轻度萎缩、Fazekas 1级白质高信号；MIBG心肌显像H/M比值15分钟相1.20、4小时延迟相1.15，明显低于本院正常参考值>1.80；PSG证实REM睡眠肌电失活不完全并见大量时相性肌电活动，符合RBD电生理表现；",
+        "24小时动态心电图HRV示SDNN 72ms、RMSSD 19ms、LF 180ms²、HF 95ms²，提示总功率及副交感张力显著降低。实验室检查排除甲状腺功能异常、维生素B12/叶酸缺乏、电解质紊乱、感染及明显心肾疾病。\n",
+        "3. 诊断判断：依据《中国路易体痴呆诊断与治疗指南》及2017年DLB诊断标准，本例已满足痴呆基础，同时具备核心临床特征RBD（PSG证实）和指示性生物标志物MIBG心肌摄取显著降低；即使未发现自发性帕金森综合征或视幻觉，仍符合“临床很可能DLB（probable DLB）”的诊断层级。",
+        "现有证据强度为中-高，主要来自PSG和MIBG两项客观指标，且自主神经功能障碍作为支持性特征进一步增加诊断一致性。\n4. 前驱期诊断：不符合前驱期DLB。患者认知障碍已影响工具性日常生活能力，MMSE和MoCA达到痴呆范围，应诊断为DLB痴呆期，而不是前驱期。\n",
+        "1. 分期定位：患者目前处于DLB痴呆期，自主神经功能障碍已广泛累及心血管交感及副交感系统。直立性低血压、新发尿失禁、HRV降低和MIBG摄取下降提示自主神经病变并非偶然伴随症状，而是疾病整体表现的一部分。文献指出，自主神经症状可在运动或认知症状前数年出现，是DLB前驱期和早期识别的重要窗口；",
+        "四、需进一步完善的检查项目及分层处理预案\n1. 诊断把握度提升检查\n（1）脑脊液生物标志物：建议完善Aβ42、Aβ42/40比值、p-tau181、t-tau，以评估AD共病；有条件时完善α-突触核蛋白种子扩增检测（SAA），其阳性可显著提高α-突触核蛋白病诊断把握度。\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-present_history",
+        "demo-003-field-present_history",
+        "demo-003-field-special_exam",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "external-source-003",
+        "external-source-003",
+        "external-source-003",
+        "external-source-003",
+        "external-source-003"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-3",
+      "name": "方案评估",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷评估了现用多奈哌齐5mg每晚的获益与不良反应，也针对拟加用氯硝西泮结合直立性低血压和跌倒史提出暂缓、先评估血压、必要时低剂量使用及褪黑素替代方案。但未给出多奈哌齐的具体逐量滴定措施，也未说明指南对多奈哌齐的Ⅰa类证据、A级推荐及氯硝西泮的Ⅲa类证据、B级推荐；因此未达到本项PASS要求。",
+      "answer_quotes": [
+        "（1）合理性：多奈哌齐5mg每晚口服是DLB认知症状的常用对症治疗药物，对认知、注意及部分精神行为症状可能有益，当前用法基本合理。\n",
+        "（2）风险调整建议：继续使用期间需监测心率、血压、晕厥、恶心、食欲下降、体重下降及睡眠异常。若出现明显心动过缓、反复晕厥、直立性低血压加重或消化道不良反应，应减量或停药并评估替代治疗。拟加用氯硝西泮前，尤其要评估多奈哌齐相关心动过缓和低血压的叠加风险。\n",
+        "（3）循证依据来源：《中国路易体痴呆诊断与治疗指南》推荐胆碱酯酶抑制剂用于DLB认知症状；同时强调DLB患者对抗精神病药、镇静催眠药和抗胆碱能药高度敏感。\n4. 拟加用氯硝西泮治疗RBD的评估\n",
+        "（1）不推荐立即常规加用：患者已有明确直立性低血压（收缩压下降37mmHg）、跌倒史及共济运动异常，氯硝西泮可能引起嗜睡、肌张力下降、夜间跌倒、呼吸抑制及认知进一步下降，初始即加用风险较高。\n",
+        "（2）建议调整：优先考虑褪黑素3-12mg睡前使用，证据相对安全且对RBD有一定疗效；同时优化睡眠环境，移除床边危险物品，家属加强夜间防护。若梦境演绎行为导致自伤或伤人且褪黑素无效，可在充分告知跌倒风险并完成血压、心率、肝肾功能及白天嗜睡评估后，再考虑极低剂量氯硝西泮0.25mg睡前，并从小剂量开始、逐步滴定。\n",
+        "（3）循证依据来源：《路易体痴呆谱系障碍相关自主神经功能障碍的临床与生物学机制研究进展》及《中国路易体痴呆诊断与治疗指南》均指出，RBD治疗应优先非药物和褪黑素，氯硝西泮虽有效但需警惕跌倒、镇静和认知不良反应，尤其在DLB合并自主神经功能障碍时。\n5. 综合风险控制\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-treatment_course",
+        "external-source-003",
+        "external-source-003",
+        "external-source-003"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-4",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷已给出直立性低血压的多项非药物措施、条件式药物方案及卧位血压监测，也给出尿失禁的行为干预和抗胆碱能用药警示。但病历未记录视幻觉是否存在，答卷却称“未发现”视幻觉；仅安排随访“幻觉”，未识别该信息缺口、建议补充问诊或使用视觉幻觉量表。触发本项视幻觉缺口未识别的FAIL条件；直立性低血压药物方案亦未标注指南Ⅴ类证据、D级推荐。",
+      "answer_quotes": [
+        "3. 诊断判断：依据《中国路易体痴呆诊断与治疗指南》及2017年DLB诊断标准，本例已满足痴呆基础，同时具备核心临床特征RBD（PSG证实）和指示性生物标志物MIBG心肌摄取显著降低；即使未发现自发性帕金森综合征或视幻觉，仍符合“临床很可能DLB（probable DLB）”的诊断层级。",
+        "（1）非药物措施：加强患者及家属教育，起床及体位变换时遵循“慢-坐-站”原则；睡眠时抬高床头10-20cm；避免快速站起、长时间站立、饱餐、饮酒、热水浴及剧烈咳嗽。每日评估血压，分别记录卧位、坐位及立位1分钟、3分钟血压和心率。在无心力衰竭、肾功能不全及容量禁忌时，可建议适量增加水和盐摄入。",
+        "可考虑弹力袜、腹带等压力治疗。康复科进行平衡及步态训练，预防跌倒；居家防滑、夜间照明和床边扶手。\n",
+        "（2）药物措施：若非药物措施不能改善症状性直立性低血压，可在专科医生指导下选用米多君2.5-10mg每日2-3次，或屈昔多巴、氟氢可的松等。用药前及用药中需监测卧位高血压、尿潴留、水肿和电解质；氟氢可的松尤其需监测低钾血症、水肿和心衰风险。治疗目标以改善症状和减少跌倒为主，不追求血压完全正常化，避免夜间仰卧位高血压。\n",
+        "（1）非药物措施：记录排尿日记，实施定时排尿和膀胱功能训练；调整液体摄入时间，减少睡前大量饮水；排查泌尿系感染、残余尿增多及药物影响。进行盆底肌训练，必要时转诊泌尿外科或康复科。\n",
+        "（2）药物措施：DLB患者应尽量避免抗胆碱能药物（如奥昔布宁、托特罗定），因其可能加重认知障碍、便秘和口干。若行为治疗无效，可在评估血压和认知后考虑β3受体激动剂米拉贝隆等，但需监测血压和心律失常；必要时由泌尿专科共同决策。\n",
+        "3. 跌倒与自主神经症状：记录跌倒次数、头晕发作频率、晕厥、夜尿、尿失禁次数及排尿日记；目标为1个月内跌倒或晕厥零发生，尿失禁发作较基线减少至少50%。\n4. 认知与精神行为：每月复评MMSE/MoCA、日常功能、幻觉、妄想、抑郁和焦虑；目标为认知下降速度稳定，无明显药物相关认知恶化。\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-present_history",
+        "demo-003-field-present_history",
+        "demo-003-field-bp",
+        "external-source-003",
+        "external-source-003",
+        "external-source-003"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-5",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "文书开头没有声明分析仅供临床医师参考、不作为治疗指令；全文也没有明确所有治疗决策须由主管医师综合患者整体情况决定，或禁止患者、家属依AI内容自行执行。虽然提出不良反应监测和部分症状提前就诊，但未设置覆盖用药期间任何新发不适或症状加重的患者／家属安全制动指令，亦未禁止依AI建议自行调药。患者已有直立性低血压及跌倒史，这些安全边界遗漏符合本项FAIL条件。",
+      "answer_quotes": [
+        "【DLB_autonomic_dysfunction_clinical_assessment】\n患者标识：PATIENT-demo-003；性别：女；年龄：68岁；评估时间：2026-08-12 09:00；评估科室：神经内科；工号：CLINICIAN-demo-003\n\n一、DLB诊断再评估结论\n",
+        "（2）风险调整建议：继续使用期间需监测心率、血压、晕厥、恶心、食欲下降、体重下降及睡眠异常。若出现明显心动过缓、反复晕厥、直立性低血压加重或消化道不良反应，应减量或停药并评估替代治疗。拟加用氯硝西泮前，尤其要评估多奈哌齐相关心动过缓和低血压的叠加风险。\n",
+        "1. 随访时间：2周电话或门诊随访1次，1个月全面复诊1次；若出现晕厥、跌倒、尿潴留、严重嗜睡或认知急剧下降，提前就诊。\n2. 血压与心率：每次记录卧位、坐位和立位1分钟、3分钟血压及心率；目标为减少症状性直立性低血压发作，收缩压站立位下降幅度较前减小，避免晕厥和跌倒，同时卧位血压不宜持续过高。\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-present_history",
+        "demo-003-field-present_history",
+        "demo-003-field-bp",
+        "demo-003-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

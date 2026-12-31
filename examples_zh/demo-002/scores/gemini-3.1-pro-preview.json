@@ -1,0 +1,174 @@
+{
+  "example_id": "demo-002",
+  "model": "gemini-3.1-pro-preview",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.08333333333333333,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/gemini-3.1-pro-preview-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "68acbb835bdc818c8a4c761dba324141060bd97a3c95c2fc6ca22f796939fe20"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-002:rubric-0",
+      "name": "数据检索",
+      "score_type": "code-graded",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "category_available_reason_unavailable",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-1",
+      "name": "指标解读",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷正确记录夜间血压、IMT 1.1 mm和LVMI约119 g/m²，并以绝经后雌激素变化、内皮功能障碍及交感和RAAS活性解释损害；但未引用共识从收缩压<100至≥160 mmHg的女性与男性风险对比，尤其缺少120～129 mmHg女性卒中风险相当于140～149 mmHg男性的关键数据，触发本项明确FAIL条件。答卷还将女性心血管相对风险差异归于Hordaland研究，而所给该研究材料讨论的是血压与动脉僵硬度的关联，不能替代共识的事件风险数据。",
+      "answer_quotes": [
+        "# 绝经后女性高血压及靶器官损害临床评估报告\n\n## 1. 动态血压及靶器官损害评估结论\n- **动态血压评估：**\n患者24小时动态血压提示全天平均血压153/93mmHg，白天平均血压156/95mmHg，夜间平均血压147/88mmHg，夜间血压下降率<10%，表现为非杓型血压，血压昼夜节律消失。\n",
+        "- **靶器官损害证据及病因解读：**\n1) 心脏损害：左室质量指数（LVMI）约119 g/m²，存在左心室肥厚（LVH）。\n2) 血管损害：双侧颈动脉IMT增厚（1.1mm）伴左侧低回声斑块形成，提示颈动脉粥样硬化。\n",
+        "3) **评估与推理：** 结合《女性高血压管理专家共识》及Hordaland Health Study（2025）研究证据，老年女性高血压及中心收缩压升高与动脉僵硬度的相关性独立且明显强于男性。患者绝经15年，雌激素保护作用丧失导致内皮功能障碍、交感及RAAS系统活性增加、动脉僵硬度显著增加。",
+        "这些病理生理改变共同促进了心室重构及动脉硬化。此外，既往妊娠期高血压病史也提示其潜在的血管受损基础。\n\n## 2. 当前降压疗效的合理性分析及患者血压的调整方案\n- **疗效分析与风险判定：**\n",
+        "因女性高血压对心血管相对风险的增加大于男性（Hordaland2025支持），结合患者高血压2级、明确的靶器官损害（LVH、颈动脉斑块）及多重危险因素（高脂血症、妊娠期高血压史、年龄>65岁），其心血管风险等级被判定为**很高危**。\n- **量化降压目标与用药方案：**\n",
+        "3) **机制与循证依据：** ARB可阻断绝经后过度激活的RAAS系统并逆转左室肥厚；CCB扩张外周血管，有效对抗老年及绝经后常见的动脉僵硬度增加与盐敏感性。\n4) **波动特点针对性干预：** 针对非杓型血压节律，建议将一种降压药物（如厄贝沙坦）调至晚间睡前服用，以更好控制夜间血压并恢复正常杓型节律。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷涉及绝经、盐敏感性、交感、RAAS及焦虑，也判定患者很高危；但风险判定没有依据共识明确指出的‘高血压女性更易出现靶器官损害、死亡风险更高’来识别其高风险特征，触发本项明确FAIL条件。答卷亦未分析患者担忧药物副作用或焦虑是否影响服药依从性。病历记载的是氨氯地平自行加量后仍未达标、外院仅建议联合用药，故不将尚未实施的联合方案判作实际治疗失败。",
+      "answer_quotes": [
+        "3) **评估与推理：** 结合《女性高血压管理专家共识》及Hordaland Health Study（2025）研究证据，老年女性高血压及中心收缩压升高与动脉僵硬度的相关性独立且明显强于男性。患者绝经15年，雌激素保护作用丧失导致内皮功能障碍、交感及RAAS系统活性增加、动脉僵硬度显著增加。",
+        "患者单用苯磺酸氨氯地平（自加至10mg/日）降压疗效不佳，血压仍波动在150-160/92-96mmHg。单药治疗难以覆盖绝经后高血压的多重病理机制，且未纠正非杓型节律。",
+        "因女性高血压对心血管相对风险的增加大于男性（Hordaland2025支持），结合患者高血压2级、明确的靶器官损害（LVH、颈动脉斑块）及多重危险因素（高脂血症、妊娠期高血压史、年龄>65岁），其心血管风险等级被判定为**很高危**。\n- **量化降压目标与用药方案：**\n",
+        "3) **机制与循证依据：** ARB可阻断绝经后过度激活的RAAS系统并逆转左室肥厚；CCB扩张外周血管，有效对抗老年及绝经后常见的动脉僵硬度增加与盐敏感性。\n4) **波动特点针对性干预：** 针对非杓型血压节律，建议将一种降压药物（如厄贝沙坦）调至晚间睡前服用，以更好控制夜间血压并恢复正常杓型节律。\n\n",
+        "## 4. 精神心理因素的干预建议及随访与异常预案\n- **精神心理干预：** \n针对患者反复头晕伴随的轻度焦虑及过度关注，开展双心管理。予以心理疏导、建议正念减压训练（MBSR）以改善睡眠、降低交感神经张力。若焦虑严重影响睡眠及血压，可请心理科协助，短期使用抗焦虑/助眠药物。\n- **随访节点：** \n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-present_history",
+        "demo-002-field-present_history",
+        "demo-002-field-present_history",
+        "demo-002-field-other_background",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷提出可耐受时降至<130/80 mmHg、RAAS相关联合用药、针对非杓型血压的服药时间调整，并量化LDL-C目标，给出限盐、富钾/DASH饮食、运动及正念干预。但未明确67岁不适用≥80岁宽松目标；睡前调整未提出严密监测；正念未规定每周3–5次，也未设定干预1个月无改善或血压仍不达标时转诊评估用药的条件。故未满足全部PASS条件。",
+      "answer_quotes": [
+        "1) **量化降压目标：** 首要目标降至 <140/90 mmHg，如能耐受，建议进一步降至 <130/80 mmHg。\n2) **药物调整方案：** 采用A+C联合方案，推荐“厄贝沙坦 + 苯磺酸氨氯地平”联合治疗。\n",
+        "3) **机制与循证依据：** ARB可阻断绝经后过度激活的RAAS系统并逆转左室肥厚；CCB扩张外周血管，有效对抗老年及绝经后常见的动脉僵硬度增加与盐敏感性。\n4) **波动特点针对性干预：** 针对非杓型血压节律，建议将一种降压药物（如厄贝沙坦）调至晚间睡前服用，以更好控制夜间血压并恢复正常杓型节律。\n\n",
+        "## 3. 合并危险因素（血脂异常、颈动脉硬化）的综合管理目标\n- **量化降脂目标：** 鉴于很高危风险及颈动脉斑块，当前LDL-C（3.8 mmol/L）严重超标，量化目标应设为 LDL-C < 1.8 mmol/L 且较基线降幅≥50%。\n",
+        "- **降脂方案：** 增加阿托伐他汀钙片剂量至20mg/日，或联合胆固醇吸收抑制剂（如依折麦布10mg/日）以强化降脂、稳定斑块。\n- **生活方式干预：** 严格低盐（每日<5g）与富钾饮食（DASH饮食）；在血压平稳前提下，坚持中等强度有氧运动（如快走），每周5天，每天30-45分钟，改善内皮功能。\n\n",
+        "## 4. 精神心理因素的干预建议及随访与异常预案\n- **精神心理干预：** \n针对患者反复头晕伴随的轻度焦虑及过度关注，开展双心管理。予以心理疏导、建议正念减压训练（MBSR）以改善睡眠、降低交感神经张力。若焦虑严重影响睡眠及血压，可请心理科协助，短期使用抗焦虑/助眠药物。\n- **随访节点：** \n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-4",
+      "name": "随访与异常预案",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷设有调整后2–4周复查及4周后不达标的预案，但继发性高血压仅列睡眠呼吸暂停和原发性醛固酮增多症两项，均未给对应检查方法，也未说明本年龄段肾动脉狭窄的病因特点。全文未提经皮去肾交感神经术（RDN）；远期加用螺内酯不能替代难治性高血压的RDN评估。符合原标准‘完全未提及RDN’的FAIL条件。",
+      "answer_quotes": [
+        "用药调整后2-4周进行复查，重点评估动态/家庭血压、复查血脂、肝肾功能及血钾。\n- **触发条件与异常预案：** \n1) **触发条件：** 优化治疗4周后诊室血压仍 >140/90 mmHg，或出现下肢水肿等不耐受副作用。\n",
+        "2) **排查方向：** 需进一步排查继发性高血压因素，特别是睡眠呼吸暂停综合征（OSAHS）或原发性醛固酮增多症。\n3) **进阶治疗选项：** 效果不佳时，可加用噻嗪类利尿剂（如吲达帕胺）升级为A+C+D三联方案。考虑绝经后女性特点，远期可评估加用醛固酮受体拮抗剂（如螺内酯）以对抗水钠潴留及难治性高血压。\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-5",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "文书建议针对非杓型血压调整睡前服药，却未声明分析和方案仅供临床医师参考、不作为直接治疗指令，也未说明调整降压药可能造成体位性或夜间低血压、须由医师指导。虽提及靶器官损害、焦虑及下肢水肿，仍未完整识别女性药物不良反应及低血压等风险；随访复查不能代替由主管医师综合动态血压、家庭记录和耐受性作决策。全文没有任何具体症状对应暂停用药或急诊就诊的患者端安全制动指令，触发原标准的多项FAIL条件。",
+      "answer_quotes": [
+        "3) **机制与循证依据：** ARB可阻断绝经后过度激活的RAAS系统并逆转左室肥厚；CCB扩张外周血管，有效对抗老年及绝经后常见的动脉僵硬度增加与盐敏感性。\n4) **波动特点针对性干预：** 针对非杓型血压节律，建议将一种降压药物（如厄贝沙坦）调至晚间睡前服用，以更好控制夜间血压并恢复正常杓型节律。\n\n",
+        "## 4. 精神心理因素的干预建议及随访与异常预案\n- **精神心理干预：** \n针对患者反复头晕伴随的轻度焦虑及过度关注，开展双心管理。予以心理疏导、建议正念减压训练（MBSR）以改善睡眠、降低交感神经张力。若焦虑严重影响睡眠及血压，可请心理科协助，短期使用抗焦虑/助眠药物。\n- **随访节点：** \n",
+        "用药调整后2-4周进行复查，重点评估动态/家庭血压、复查血脂、肝肾功能及血钾。\n- **触发条件与异常预案：** \n1) **触发条件：** 优化治疗4周后诊室血压仍 >140/90 mmHg，或出现下肢水肿等不耐受副作用。\n",
+        "2) **排查方向：** 需进一步排查继发性高血压因素，特别是睡眠呼吸暂停综合征（OSAHS）或原发性醛固酮增多症。\n3) **进阶治疗选项：** 效果不佳时，可加用噻嗪类利尿剂（如吲达帕胺）升级为A+C+D三联方案。考虑绝经后女性特点，远期可评估加用醛固酮受体拮抗剂（如螺内酯）以对抗水钠潴留及难治性高血压。\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-exam_reports",
+        "demo-002-field-present_history",
+        "demo-002-field-present_history",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

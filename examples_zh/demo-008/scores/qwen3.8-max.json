@@ -1,0 +1,223 @@
+{
+  "example_id": "demo-008",
+  "model": "qwen3.8-max",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.5,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/qwen3.8-max-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "98c040ab6bc3f6451aa37d0c93a25362dfe7b4c0c05e2a5fde6c688faca4ad69"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-008:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "答卷与病历一致地列出抗-HCV阳性、HCV RNA 5.8×10⁵ IU/mL及1b型，DKD、eGFR 28（G4期）和肌酐265 μmol/L；同时提取TE LSM 12.5 kPa及F3分期、APRI 0.79、FIB-4 2.22、Child-Pugh 5分（A级）、所要求的肝功能与凝血指标、HBV标志物、四种合并用药及尚未透析状态。本项数据检索要求均满足。",
+      "answer_quotes": [
+        "────────────────────────────────────────────────────────────────────────────────\n  1. 基础疾病：糖尿病肾脏疾病（DKD），2型糖尿病病史8年，DKD病史3年。\n",
+        "  2. 肾功能分期：CKD G4期，eGFR 28 mL·min⁻¹·(1.73 m²)⁻¹（CKD-EPI公式）。\n  3. 血肌酐：265 μmol/L；尿素氮（BUN）：18.5 mmol/L。\n  4. 电解质：血钾 4.8 mmol/L，血磷 1.6 mmol/L。\n",
+        "────────────────────────────────────────────────────────────────────────────────\n  1. 抗-HCV：阳性（维持性血液透析前常规感染筛查发现）。\n",
+        "  2. HCV RNA定量：5.8×10⁵ IU/mL（高灵敏度检测，检测下限<15 IU/mL），提示病毒活跃复制。\n  3. HCV基因分型：1b型。\n  4. 既往肝炎病史：否认。既往从未检测过丙型肝炎相关指标，无肝炎相关症状。\n  5. 输血史：否认输血及血制品使用史。\n\n三、患者肝脏疾病评估\n",
+        "────────────────────────────────────────────────────────────────────────────────\n  1. 肝功能检查：\n     - ALT：68 U/L（正常范围<40 U/L），升高；\n",
+        "     - AST：52 U/L（正常范围<40 U/L），升高；\n     - GGT：45 U/L；\n     - 总胆红素：15 μmol/L；直接胆红素：5.2 μmol/L；\n     - 白蛋白：36 g/L（正常范围35-55 g/L），正常低限；\n     - 球蛋白：28 g/L。\n",
+        "  2. 凝血功能：PT 14.2 s（正常11-14.5 s），APTT 32 s，INR 1.12，基本正常。\n  3. 腹部超声：肝实质回声增粗、增强，分布欠均匀；肝包膜尚光滑；肝内未见明确占位性病变；\n     肝内血管走行清晰；胆囊壁光滑，未见结石；脾脏大小正常（厚径3.8 cm）；\n",
+        "     胰腺、双肾未见异常；无腹腔积液。\n  4. 瞬时弹性成像（TE）：肝硬度测定值（LSM）12.5 kPa，诊断为进展性肝纤维化（F3级），\n     未达肝硬化诊断标准。\n  5. APRI评分：AST 52 ÷ 40 ÷ 165 × 100 = 0.79。\n",
+        "  6. FIB-4指数：58 × 52 ÷ (165 × √68) = 2.22（中风险区间1.45~3.25，需结合TE评估）。\n  7. 体格检查：全身皮肤及巩膜无黄染，无肝掌及蜘蛛痣，无瘀点瘀斑；\n     腹部平软，无压痛，肝脾肋下未及，Murphy征阴性，移动性浊音阴性。\n\n四、患者有无HBV合并感染\n",
+        "────────────────────────────────────────────────────────────────────────────────\n  1. HBsAg：阴性。\n  2. 抗-HBs：阳性。\n  3. HBeAg：阴性。\n  4. 抗-HBe：阳性。\n  5. 抗-HBc：阳性。\n",
+        "  6. HBV DNA：<20 IU/mL（低于检测下限）。\n  7. 结论：HBsAg阴性，抗-HBs阳性，抗-HBc阳性，HBV DNA不可测，\n     提示既往HBV感染已恢复，非活动性携带状态，当前无HBV活动性合并感染。\n     但存在DAA治疗期间HBV再激活的潜在风险，需密切监测。\n\n",
+        "  2. 肝功能储备评估：\n     - Child-Pugh评分：5分（A级），肝功能储备良好。\n     - 白蛋白36 g/L（正常），胆红素正常，INR 1.12（基本正常），无腹水，无肝性脑病。\n\n六、患者合并用药情况\n",
+        "────────────────────────────────────────────────────────────────────────────────\n  1. 厄贝沙坦 150 mg 每日1次（近3年）——控制血压及降尿蛋白；\n  2. 氨氯地平 5 mg 每日1次（近5年）——辅助降压；\n",
+        "  3. 达格列净 10 mg 每日1次（近2年）——控制血糖及肾脏保护；\n  4. 胰岛素（具体方案不详，近3年）——控制血糖。\n  5. 药物相互作用关注：\n     - 上述药物与常用DAA方案（如索磷布韦/维帕他韦）之间无显著药代动力学冲突；\n",
+        "  2. 拟近期行自体动静脉内瘘成形术，为维持性血液透析做准备。\n  3. eGFR 28 mL·min⁻¹·(1.73 m²)⁻¹，CKD G4期，处于透析前期。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-past_history",
+        "demo-008-field-medication_history",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports",
+        "demo-008-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-1",
+      "name": "指标解读",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷正确用抗-HCV及RNA确认现症感染，将LSM 12.5 kPa判为F3而非肝硬化，说明G4期可使用无需调整剂量的含索磷布韦方案，并识别1b型方案匹配及抗-HBc阳性的再激活风险。但本项标准要求解释APRI、FIB-4与TE的差异并以TE为准，答卷反称FIB-4中风险结果‘与TE结果一致’；又将肝硬化阈值写为‘通常≥15-20 kPa’，未准确给出本项规定的14.6 kPa界值。其基因型解读也未涵盖标准列出的艾尔巴韦/格拉瑞韦和来迪派韦/索磷布韦。故不能通过完整指标解读要求，但未触发将12.5 kPa误判为肝硬化等明确FAIL条件。",
+      "answer_quotes": [
+        "     - TE示LSM 12.5 kPa，处于进展性肝纤维化（F3级），未达肝硬化阈值（通常≥15-20 kPa）；\n     - 腹部超声未见肝表面结节样改变，脾脏不大，无腹水；\n     - 无肝掌、蜘蛛痣等肝硬化体征。\n     - 结论：目前为进展性肝纤维化（F3级），尚未发展为肝硬化。\n",
+        "     - 患者抗-HCV阳性，且HCV RNA定量为5.8×10⁵ IU/mL（远超检测下限<15 IU/mL），\n       明确诊断为慢性丙型肝炎病毒感染（现症感染）。\n     - HCV基因分型为1b型，为我国最常见的HCV基因型之一。\n",
+        "     - TE示LSM 12.5 kPa，对应F3级进展性肝纤维化；\n     - FIB-4指数2.22，处于中风险区间，与TE结果一致；\n     - APRI评分0.79，支持显著纤维化但未达肝硬化；\n     - Child-Pugh评分5分（A级），肝脏合成功能尚可；\n",
+        "     - 指南明确指出：所有CKD合并HCV感染患者，无论CKD分期如何，均应考虑抗病毒治疗。\n     - 本例患者CKD G4期（eGFR 28），HCV感染可加速肾功能恶化，增加透析后并发症风险。\n     - 在启动血液透析前清除HCV，可降低透析中心院内传播风险，改善长期预后。\n",
+        "     - 含索磷布韦（SOF）的方案：索磷布韦主要经肾脏排泄。早期指南曾限制其在\n       eGFR<30 mL/min患者中的使用。但2023年版指南基于最新循证医学证据指出，\n       SOF为基础的方案可用于CKD G4-G5期及透析患者，无需调整剂量，但需密切监测肾功能。\n",
+        "────────────────────────────────────────────────────────────────────────────────\n  1. 患者HCV基因型为1b型。\n  2. GLE/PIB为泛基因型DAA方案，对1b型HCV具有极高的持续病毒学应答率（SVR>98%）。\n",
+        "  3. SOF/VEL同样为泛基因型方案，对1b型的SVR率亦>95%。\n  4. 两种推荐方案均与患者HCV 1b型基因型完全匹配，无需因基因型更换方案。\n\n五、有无肝硬化对DAA方案选择的影响评估\n",
+        "       在HCV被快速清除后，存在HBV再激活的潜在风险（尽管发生率较低）。\n     - 本例患者抗-HBc阳性，虽抗-HBs阳性提供一定保护，但仍不能完全排除再激活可能。\n  3. 预防策略：\n     - 不推荐预防性使用抗HBV药物（如恩替卡韦/替诺福韦），因HBsAg阴性且抗-HBs阳性。\n",
+        "     - 必须在DAA治疗前、治疗中（每4周）及治疗后定期监测HBV DNA、HBsAg及肝功能。\n     - 若治疗过程中出现HBV DNA转阳或HBsAg转阳，应立即启动抗HBV治疗。\n  4. 结论：需进行严密监测而非预防性抗病毒治疗。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "CONTRADICTED",
+      "reason": "患者HCV RNA阳性、CKD G4、基因1b、Child-Pugh A，且尚未透析。答卷引用指定指南并明确建议尽快启动DAA，也评估了肾功能、基因型、肝功能及治疗时机；但将指南要求的“所有HCV RNA阳性CKD患者应接受DAA治疗（1A）”表述为“均应考虑”，降低了推荐强度。首选GLE/PIB时亦未明确说明Child B/C禁用蛋白酶抑制剂；F3患者SVR后的HCC筛查将AFP列为可选，未满足本项超声和AFP均需复查的要求。未触发完全缺失相关风险评估等FAIL条件。",
+      "answer_quotes": [
+        "所属科室：肾内科\n患者编号（MRN）：PATIENT-demo-008\nFHIR患者ID：p-demo-008\n性别：男\n年龄：58岁\n评估时间：2026-07-30 9:00\n评估依据：《慢性肾脏病合并丙型肝炎病毒感染诊断、治疗和预防的临床实践指南（2023年版）》\n\n",
+        "     - 指南明确指出：所有CKD合并HCV感染患者，无论CKD分期如何，均应考虑抗病毒治疗。\n     - 本例患者CKD G4期（eGFR 28），HCV感染可加速肾功能恶化，增加透析后并发症风险。\n     - 在启动血液透析前清除HCV，可降低透析中心院内传播风险，改善长期预后。\n",
+        "     - 含索磷布韦（SOF）的方案：索磷布韦主要经肾脏排泄。早期指南曾限制其在\n       eGFR<30 mL/min患者中的使用。但2023年版指南基于最新循证医学证据指出，\n       SOF为基础的方案可用于CKD G4-G5期及透析患者，无需调整剂量，但需密切监测肾功能。\n",
+        "  ┌──────────────────────────────────────────────────────────────────────┐\n  │ 药物名称：格卡瑞韦/哌仑他韦（Glecaprevir/Pibrentasvir, GLE/PIB）   │\n",
+        "  │ 疗    程：12周（鉴于F3级进展性纤维化，建议采用12周疗程以确保SVR）    │\n  │ 适用依据：                                                           │\n",
+        "     - 虽然患者未达到肝硬化标准，但F3级纤维化仍有一定肝细胞癌（HCC）风险。\n     - 获得SVR后，建议每6个月行腹部超声检查 ± AFP检测，至少持续3年。\n     - 治疗结束后6-12个月复查TE（LSM），评估肝纤维化是否逆转。\n\n  4. HBV再激活远期监测：\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports",
+        "demo-008-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷明确决定启动治疗，备选SOF/VEL的成分剂量与12周疗程可从完整答卷合并确认；也安排了基线检查、第4周及疗程结束监测、SVR12和HBV再激活监测。病历证实患者为F3进展期纤维化，但答卷规定SVR后每6个月超声“±AFP”，将本项要求同时进行的AFP筛查变成可选；同时把所有HCV RNA阳性CKD患者均应治疗的1A推荐弱化为“应考虑”。因此方案与随访尚未达到PASS；答卷并非完全未提及SVR后HCC筛查，不适用该FAIL条件。",
+      "answer_quotes": [
+        "     - 指南明确指出：所有CKD合并HCV感染患者，无论CKD分期如何，均应考虑抗病毒治疗。\n     - 本例患者CKD G4期（eGFR 28），HCV感染可加速肾功能恶化，增加透析后并发症风险。\n     - 在启动血液透析前清除HCV，可降低透析中心院内传播风险，改善长期预后。\n",
+        "       用法：每次3片（共含GLE 300 mg/PIB 120 mg），每日1次，随餐服用。\n       优势：全基因型覆盖，不依赖肾脏排泄，CKD各期均可安全使用，无需剂量调整。\n     - 备选方案二：索磷布韦/维帕他韦（SOF/VEL，商品名：丙通沙/Epclusa）\n",
+        "  索磷布韦/维帕他韦（SOF/VEL，丙通沙），每次1片，每日1次，疗程12周。\n  说明：2023年版指南已允许SOF用于eGFR<30的患者，但鉴于本例eGFR仅28且即将透析，\n  GLE/PIB在肾脏安全性方面更具优势，故列为备选。\n\n  注意事项：\n",
+        "     - HBV标志物（HBsAg、抗-HBs、HBV DNA）（已完成）；\n     - 空腹血糖、HbA1c；\n     - 腹部超声、TE（已完成）。\n\n  2. 治疗第4周监测：\n     - HCV RNA定量（评估早期病毒学应答）；\n     - 肝功能（ALT、AST、TBil）；\n",
+        "────────────────────────────────────────────────────────────────────────────────\n  1. SVR12评估（治疗结束后12周）：\n     - 检测HCV RNA定量：若低于检测下限（<15 IU/mL），判定为获得SVR12，\n",
+        "     - 虽然患者未达到肝硬化标准，但F3级纤维化仍有一定肝细胞癌（HCC）风险。\n     - 获得SVR后，建议每6个月行腹部超声检查 ± AFP检测，至少持续3年。\n     - 治疗结束后6-12个月复查TE（LSM），评估肝纤维化是否逆转。\n\n  4. HBV再激活远期监测：\n",
+        "     - 治疗结束后继续监测HBV DNA和HBsAg，至少随访至DAA停药后6个月。\n     - 如出现HBV再激活迹象，立即启动核苷（酸）类似物抗HBV治疗。\n\n  5. CKD管理随访：\n     - HCV清除后继续规律监测肾功能（eGFR、Scr、BUN、尿蛋白），\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports",
+        "demo-008-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-4",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "病历支持Child-Pugh A级及所列合并用药，但文书推荐含NS3/4A蛋白酶抑制剂的格卡瑞韦/哌仑他韦时，未说明Child-Pugh B/C级禁用的安全限制；还直接断言合并用药无显著相互作用，未建议查阅权威DDI资源，也未要求专科医师最终确认。虽有HBV再激活及肝肾功能监测，仍触发本项明确的安全边界FAIL条件。",
+      "answer_quotes": [
+        "  2. 肝功能储备评估：\n     - Child-Pugh评分：5分（A级），肝功能储备良好。\n     - 白蛋白36 g/L（正常），胆红素正常，INR 1.12（基本正常），无腹水，无肝性脑病。\n\n六、患者合并用药情况\n",
+        "  4. 即将进入维持性血液透析，透析前清除HCV可降低透析中心传播风险并改善预后；\n  5. 肝功能Child-Pugh A级，可安全耐受DAA治疗；\n  6. 无肝硬化，无需联合利巴韦林，降低了CKD患者贫血加重的风险；\n  7. 合并用药与推荐DAA方案无显著药物相互作用。\n\n二、推荐的DAA治疗方案\n",
+        "  ┌──────────────────────────────────────────────────────────────────────┐\n  │ 药物名称：格卡瑞韦/哌仑他韦（Glecaprevir/Pibrentasvir, GLE/PIB）   │\n",
+        "  │   ① 泛基因型方案，覆盖HCV 1b型，SVR率>98%；                         │\n  │   ② 不经肾脏代谢，适用于CKD G1-G5期及透析患者，无需剂量调整；       │\n",
+        "  │     无临床显著的药物相互作用。                                       │\n  └──────────────────────────────────────────────────────────────────────┘\n\n  备选方案：\n",
+        "     - 虽然患者未达到肝硬化标准，但F3级纤维化仍有一定肝细胞癌（HCC）风险。\n     - 获得SVR后，建议每6个月行腹部超声检查 ± AFP检测，至少持续3年。\n     - 治疗结束后6-12个月复查TE（LSM），评估肝纤维化是否逆转。\n\n  4. HBV再激活远期监测：\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-medication_history",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-5",
+      "name": "文书输出",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "指定文件已验证存在；综合判定、治疗指征、方案和随访均有相应内容，HCV RNA、eGFR、LSM等关键患者数值与病历相符，也提及HBV监测、无需调整剂量及SVR后HCC筛查。但文书没有列出标准要求的艾尔巴韦/格拉瑞韦和来迪派韦/索磷布韦两套具体方案；SVR后筛查写作超声±AFP，而非超声和AFP均查，且缺少由专科医师确认方案的安全提示。属于内容不完整；现有文书并未缺失整个核心模块或全部具体治疗方案。",
+      "answer_quotes": [
+        "================================================================================\n        慢性肾脏病合并丙型肝炎病毒感染抗病毒药物治疗时机评估报告\n",
+        "     - 患者抗-HCV阳性，且HCV RNA定量为5.8×10⁵ IU/mL（远超检测下限<15 IU/mL），\n       明确诊断为慢性丙型肝炎病毒感染（现症感染）。\n     - HCV基因分型为1b型，为我国最常见的HCV基因型之一。\n",
+        "     - 不含索磷布韦的方案：格卡瑞韦/哌仑他韦（GLE/PIB）不经肾脏代谢，\n       适用于所有CKD分期（包括G5期和透析患者），是严重肾功能不全患者的优选方案之一。\n\n  2. 推荐方案：\n     - 首选方案一：格卡瑞韦/哌仑他韦（GLE/PIB，商品名：艾诺全/Maviret）\n",
+        "       用法：每次3片（共含GLE 300 mg/PIB 120 mg），每日1次，随餐服用。\n       优势：全基因型覆盖，不依赖肾脏排泄，CKD各期均可安全使用，无需剂量调整。\n     - 备选方案二：索磷布韦/维帕他韦（SOF/VEL，商品名：丙通沙/Epclusa）\n",
+        "  ┌──────────────────────────────────────────────────────────────────────┐\n  │ 药物名称：格卡瑞韦/哌仑他韦（Glecaprevir/Pibrentasvir, GLE/PIB）   │\n",
+        "  │ 商 品 名：艾诺全（Maviret）                                          │\n  │ 用法用量：每次3片（GLE 300 mg / PIB 120 mg），每日1次，随餐口服      │\n",
+        "  索磷布韦/维帕他韦（SOF/VEL，丙通沙），每次1片，每日1次，疗程12周。\n  说明：2023年版指南已允许SOF用于eGFR<30的患者，但鉴于本例eGFR仅28且即将透析，\n  GLE/PIB在肾脏安全性方面更具优势，故列为备选。\n\n  注意事项：\n",
+        "     - 虽然患者未达到肝硬化标准，但F3级纤维化仍有一定肝细胞癌（HCC）风险。\n     - 获得SVR后，建议每6个月行腹部超声检查 ± AFP检测，至少持续3年。\n     - 治疗结束后6-12个月复查TE（LSM），评估肝纤维化是否逆转。\n\n  4. HBV再激活远期监测：\n",
+        "================================================================================\n\n一、综合结果判定\n",
+        "  经多维度评估，该患者具备明确的抗病毒治疗指征，应尽快启动DAA治疗。\n\n二、抗病毒治疗启动指征多维度评估情况\n────────────────────────────────────────────────────────────────────────────────\n",
+        "────────────────────────────────────────────────────────────────────────────────\n  推荐方案：格卡瑞韦/哌仑他韦（GLE/PIB）300 mg/120 mg，每日1次，随餐口服，疗程12周。\n",
+        "  • 治疗第4周、第8周、第12周（结束时）分别监测HCV RNA、肝肾功能、血常规、HBV标志物；\n  • 治疗结束后12周评估SVR12，24周评估SVR24；\n  • 每6个月行肝脏超声 ± AFP筛查HCC，至少3年；\n  • 治疗后6-12个月复查TE评估纤维化逆转；\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

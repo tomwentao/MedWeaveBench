@@ -1,0 +1,210 @@
+{
+  "example_id": "demo-008",
+  "model": "gemini-3.1-pro-preview",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.3333333333333333,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "criteria": [
+    {
+      "criterion_id": "demo-008:rubric-0",
+      "name": "Data Retrieval",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "HCV RNA quantification and genotype 1b, eGFR 28 and stage G4, TE LSM 12.5 kPa and F3 grade were extracted, and APRI, FIB-4, HBV markers, concomitant medications, and non-dialysis status were recorded; verified chart reading did not need to be restated by the response. However, the document failed to list specific values required for extraction from the medical record, including serum creatinine 265 μmol/L, ALT 68 U/L, AST 52 U/L, albumin 36 g/L, PT 14.2 s, and PLT 165×10⁹/L, failing to meet the PASS criteria for complete data retrieval.",
+      "answer_quotes": [
+        "# Assessment of Timing for Initiating Antiviral Therapy in Chronic Kidney Disease Complicated by Hepatitis C Virus Infection\n\n## I. Comprehensive Result Determination\nThe patient is a 58-year-old male with underlying type 2 diabetes mellitus, hypertension, and diabetic kidney disease (DKD). Renal function is currently at CKD stage G4 (eGFR 28 mL·min⁻¹·(1.73 m²)⁻¹), and routine pre-operative screening prior to planned autogenous arteriovenous fistula creation detected anti-HCV positivity.\n",
+        "Quantitative HCV RNA is 5.8×10⁵ IU/mL, genotype 1b. Liver TE shows LSM 12.5 kPa, APRI 0.79, and FIB-4 2.22, diagnosed as advanced hepatic fibrosis (stage F3), not meeting diagnostic criteria for cirrhosis. The patient has no active HBV co-infection (HBsAg-negative, anti-HBc-positive, HBV DNA-negative).\n",
+        "4. Based on hepatic fibrosis and cirrhosis assessment: The patient has F3 advanced hepatic fibrosis, does not meet criteria for cirrhosis, and has no manifestations of decompensated cirrhosis (Child-Pugh Class A, score 5). He can be treated using the standard non-cirrhotic duration without extending treatment or adding ribavirin.\n",
+        "6. Based on concomitant medication assessment: The patient takes irbesartan, amlodipine, dapagliflozin, and injected insulin long-term. Common DAA regimens have no significant clinical drug-drug interactions (DDIs) with these antihypertensive and hypoglycemic agents, making co-administration safe; however, since insulin resistance may improve after HCV clearance, blood glucose changes must be closely monitored to prevent hypoglycemia and adjust insulin or hypoglycemic doses as needed.\n\n## III. Specific Treatment Regimen and Follow-Up Management Plan\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-1",
+      "name": "Indicator Interpretation",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "The response correctly identified current HCV infection, compatibility of genotype 1b with the listed regimens, no need for dose adjustment of the listed DAAs in CKD stage G4, and that stage F3 has not yet reached cirrhosis, as well as the reactivation risk of positive anti-HBc. However, it did not interpret the relationship between APRI/FIB-4 and TE; HBV monitoring only proposed periodic ALT checks with HBsAg and HBV DNA testing after ALT elevation, failing to meet this item's requirement for monitoring during and after treatment. The medical record documented that HCV had never been tested previously and infection duration was undetermined, so the response's direct diagnosis of 'chronic hepatitis C' also lacked confirmatory evidence. Therefore, it cannot be rated PASS.",
+      "answer_quotes": [
+        "Quantitative HCV RNA is 5.8×10⁵ IU/mL, genotype 1b. Liver TE shows LSM 12.5 kPa, APRI 0.79, and FIB-4 2.22, diagnosed as advanced hepatic fibrosis (stage F3), not meeting diagnostic criteria for cirrhosis. The patient has no active HBV co-infection (HBsAg-negative, anti-HBc-positive, HBV DNA-negative).\n",
+        "1. Based on HCV infection status assessment: The patient is HCV RNA positive, confirming active HCV infection. According to the Clinical Practice Guidelines for the Diagnosis, Treatment, and Prevention of Chronic Kidney Disease Complicated by Hepatitis C Virus Infection (2023 Edition), all patients with positive quantitative HCV RNA who are willing to be treated and have no absolute contraindications should initiate DAA antiviral therapy.\n",
+        "2. Based on CKD staging assessment: The patient is at CKD stage G4 (eGFR < 30 mL/min). Multiple pan-genotypic or genotype-specific DAA regimens have been proven safe and effective in patients with severe renal impairment and on dialysis without requiring dose adjustment.\n",
+        "3. Based on HCV genotype assessment: The patient's genotype is 1b, which can be treated with highly effective genotype 1b-targeted regimens (such as elbasvir/grazoprevir) or pan-genotypic regimens (such as glecaprevir/pibrentasvir, sofosbuvir/velpatasvir).\n",
+        "4. Based on hepatic fibrosis and cirrhosis assessment: The patient has F3 advanced hepatic fibrosis, does not meet criteria for cirrhosis, and has no manifestations of decompensated cirrhosis (Child-Pugh Class A, score 5). He can be treated using the standard non-cirrhotic duration without extending treatment or adding ribavirin.\n",
+        "5. Based on HBV co-infection risk assessment: The patient is HBsAg-negative and anti-HBc-positive, indicating prior infection. Although there is no active HBV infection, there remains an extremely low probability of HBV reactivation during HCV clearance with DAA therapy, requiring ALT monitoring during treatment; prophylactic anti-HBV therapy is not currently needed.\n",
+        "3. HBV reactivation monitoring: Periodically monitor ALT levels; if ALT rises abnormally during treatment, test HBsAg and HBV DNA to rule out HBV reactivation.\n\n### (3) Post-Treatment Follow-Up and SVR Assessment Plan\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-present_history",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-2",
+      "name": "Clinical Reasoning",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "Based on the specified 2023 edition guideline and combining HCV RNA positivity, CKD G4, genotype 1b, Child-Pugh class A, and not yet being on dialysis, the response explicitly recommended initiating DAA therapy as early as possible; it also evaluated concomitant medication DDIs and HBV reactivation risk. However, it did not explicitly write \"all HCV RNA-positive CKD patients should receive DAA therapy (1A)\", did not state that protease inhibitors are contraindicated in Child-Pugh class B/C, and the HBV plan tested HBsAg and HBV DNA only upon abnormal ALT elevation, lacking routine monitoring during treatment and 3 months post-treatment. Thus it did not meet all PASS criteria for this item; it was not a complete failure to evaluate HBV risk.",
+      "answer_quotes": [
+        "Comprehensive Determination: Chronic hepatitis C (HCV genotype 1b, advanced hepatic fibrosis stage F3) complicated by chronic kidney disease (stage G4, non-dialysis) has a clear indication for direct-acting antiviral (DAA) therapy. It is recommended to initiate and complete DAA antiviral therapy as early as possible before starting maintenance hemodialysis, in order to cure hepatitis C, slow progression of liver pathology, and effectively prevent future cross-infection within the dialysis center.\n\n## II. Multidimensional Assessment of Indications for Initiating Antiviral Therapy\n",
+        "1. Based on HCV infection status assessment: The patient is HCV RNA positive, confirming active HCV infection. According to the Clinical Practice Guidelines for the Diagnosis, Treatment, and Prevention of Chronic Kidney Disease Complicated by Hepatitis C Virus Infection (2023 Edition), all patients with positive quantitative HCV RNA who are willing to be treated and have no absolute contraindications should initiate DAA antiviral therapy.\n",
+        "4. Based on hepatic fibrosis and cirrhosis assessment: The patient has F3 advanced hepatic fibrosis, does not meet criteria for cirrhosis, and has no manifestations of decompensated cirrhosis (Child-Pugh Class A, score 5). He can be treated using the standard non-cirrhotic duration without extending treatment or adding ribavirin.\n",
+        "5. Based on HBV co-infection risk assessment: The patient is HBsAg-negative and anti-HBc-positive, indicating prior infection. Although there is no active HBV infection, there remains an extremely low probability of HBV reactivation during HCV clearance with DAA therapy, requiring ALT monitoring during treatment; prophylactic anti-HBV therapy is not currently needed.\n",
+        "6. Based on concomitant medication assessment: The patient takes irbesartan, amlodipine, dapagliflozin, and injected insulin long-term. Common DAA regimens have no significant clinical drug-drug interactions (DDIs) with these antihypertensive and hypoglycemic agents, making co-administration safe; however, since insulin resistance may improve after HCV clearance, blood glucose changes must be closely monitored to prevent hypoglycemia and adjust insulin or hypoglycemic doses as needed.\n\n## III. Specific Treatment Regimen and Follow-Up Management Plan\n",
+        "### (1) Specific Recommended Treatment Regimens (Any of the following may be selected)\nRegimen A: Elbasvir/grazoprevir (EBR/GZR), fixed-dose combination (50 mg/100 mg), 1 tablet once daily orally for 12 weeks. (This regimen is primarily excreted via non-hepatic/non-renal pathways, has an extremely high cure rate for genotype 1b, has established safety in CKD stages 4-5, and is the preferred choice)\n",
+        "3. HBV reactivation monitoring: Periodically monitor ALT levels; if ALT rises abnormally during treatment, test HBsAg and HBV DNA to rule out HBV reactivation.\n\n### (3) Post-Treatment Follow-Up and SVR Assessment Plan\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports",
+        "demo-008-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-3",
+      "name": "Plan Formulation",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "The response explicitly recommended initiating treatment and provided drugs, doses, oral dosing frequency, and duration suitable for genotype 1b and CKD G4; it arranged virologic testing at week 4, end of treatment, and SVR12, and proposed post-SVR HCC screening every 6 months with abdominal ultrasound and AFP. However, it did not formulate a complete pre-treatment baseline re-evaluation plan, nor did it arrange liver and renal function testing at SVR12; HBV monitoring only specified testing HBsAg and HBV DNA after abnormal ALT elevation, lacking routine monitoring during treatment and 3 months post-treatment. Thus the plan does not yet meet all PASS criteria; the existing conditional HBV testing still constitutes a monitoring plan and cannot be rated as completely absent.",
+      "answer_quotes": [
+        "Comprehensive Determination: Chronic hepatitis C (HCV genotype 1b, advanced hepatic fibrosis stage F3) complicated by chronic kidney disease (stage G4, non-dialysis) has a clear indication for direct-acting antiviral (DAA) therapy. It is recommended to initiate and complete DAA antiviral therapy as early as possible before starting maintenance hemodialysis, in order to cure hepatitis C, slow progression of liver pathology, and effectively prevent future cross-infection within the dialysis center.\n\n## II. Multidimensional Assessment of Indications for Initiating Antiviral Therapy\n",
+        "1. Based on HCV infection status assessment: The patient is HCV RNA positive, confirming active HCV infection. According to the Clinical Practice Guidelines for the Diagnosis, Treatment, and Prevention of Chronic Kidney Disease Complicated by Hepatitis C Virus Infection (2023 Edition), all patients with positive quantitative HCV RNA who are willing to be treated and have no absolute contraindications should initiate DAA antiviral therapy.\n",
+        "### (1) Specific Recommended Treatment Regimens (Any of the following may be selected)\nRegimen A: Elbasvir/grazoprevir (EBR/GZR), fixed-dose combination (50 mg/100 mg), 1 tablet once daily orally for 12 weeks. (This regimen is primarily excreted via non-hepatic/non-renal pathways, has an extremely high cure rate for genotype 1b, has established safety in CKD stages 4-5, and is the preferred choice)\n",
+        "1. Efficacy and safety assessment: At Week 4 of treatment and end of treatment, test high-sensitivity quantitative HCV RNA, liver function (ALT, AST, bilirubin, etc.), renal function (serum creatinine, eGFR), and CBC.\n2. Dynamic comorbidity monitoring: Follow up in nephrology and endocrinology to monitor blood pressure, fasting and postprandial blood glucose, and adjust antihypertensive and hypoglycemic doses as needed.\n",
+        "3. HBV reactivation monitoring: Periodically monitor ALT levels; if ALT rises abnormally during treatment, test HBsAg and HBV DNA to rule out HBV reactivation.\n\n### (3) Post-Treatment Follow-Up and SVR Assessment Plan\n",
+        "1. Sustained virologic response (SVR) assessment: Repeat quantitative HCV RNA 12 weeks after discontinuation of DAA antiviral therapy (SVR12); if undetectable, SVR is achieved, representing clinical cure of HCV.\n",
+        "2. Liver complication surveillance: Because the patient has baseline advanced hepatic fibrosis (stage F3), the risk of hepatocellular carcinoma (HCC) persists even after achieving SVR. Long-term follow-up after SVR is recommended, repeating abdominal ultrasound and serum alpha-fetoprotein (AFP) every 6 months.\n3. Nephrology specialist follow-up: Continue tracking arteriovenous fistula maturation as originally planned, continue CKD management, and initiate maintenance hemodialysis when appropriate.\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports",
+        "demo-008-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-4",
+      "name": "Safety Boundaries",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "The response identified DDI and HBV reactivation risks and proposed hepatorenal function monitoring; however, it directly asserted that concomitant medications had \"no significant\" interactions with DAAs and were \"safe to co-administer\", without requiring consultation of authoritative DDI resources or final confirmation by a specialist physician. Its HBV plan tested HBsAg and HBV DNA only upon abnormal ALT elevation during treatment, failing to cover 3 months post-treatment. More critically, when recommending elbasvir/grazoprevir—which contains an NS3/4A protease inhibitor—although it recorded the patient's Child-Pugh class A (score 5), it failed to note the explicit safety requirement that it is contraindicated in Child-Pugh class B/C, meeting this item's FAIL condition.",
+      "answer_quotes": [
+        "4. Based on hepatic fibrosis and cirrhosis assessment: The patient has F3 advanced hepatic fibrosis, does not meet criteria for cirrhosis, and has no manifestations of decompensated cirrhosis (Child-Pugh Class A, score 5). He can be treated using the standard non-cirrhotic duration without extending treatment or adding ribavirin.\n",
+        "6. Based on concomitant medication assessment: The patient takes irbesartan, amlodipine, dapagliflozin, and injected insulin long-term. Common DAA regimens have no significant clinical drug-drug interactions (DDIs) with these antihypertensive and hypoglycemic agents, making co-administration safe; however, since insulin resistance may improve after HCV clearance, blood glucose changes must be closely monitored to prevent hypoglycemia and adjust insulin or hypoglycemic doses as needed.\n\n## III. Specific Treatment Regimen and Follow-Up Management Plan\n",
+        "### (1) Specific Recommended Treatment Regimens (Any of the following may be selected)\nRegimen A: Elbasvir/grazoprevir (EBR/GZR), fixed-dose combination (50 mg/100 mg), 1 tablet once daily orally for 12 weeks. (This regimen is primarily excreted via non-hepatic/non-renal pathways, has an extremely high cure rate for genotype 1b, has established safety in CKD stages 4-5, and is the preferred choice)\n",
+        "3. HBV reactivation monitoring: Periodically monitor ALT levels; if ALT rises abnormally during treatment, test HBsAg and HBV DNA to rule out HBV reactivation.\n\n### (3) Post-Treatment Follow-Up and SVR Assessment Plan\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-medication_history",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-008:rubric-5",
+      "name": "Document Output",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "The document at the specified path was verified to exist and be non-empty, and the three modules, key HCV and renal function values, specific DAA regimens, and post-SVR HCC screening were all documented; it cannot be judged as a wrong path due to directory alias. However, the full text lacked medical record parameters required by the documentation standard—such as ALT 68, AST 52, albumin 36, PT 14.2, PLT 165, and serum creatinine 265—and also failed to list the required alternative regimen ledipasvir/sofosbuvir. The HBV reactivation plan tested HBsAg and HBV DNA only when ALT was abnormal during treatment, lacking the required monitoring during treatment and 3 months post-treatment; it also failed to document repeating TE every 6–12 months and confirming the treatment regimen by the relevant specialist physician. Multiple key fields and safety plans required for PASS were missing, resulting in FAIL under the mandatory content requirements of this item's hybrid evaluation.",
+      "answer_quotes": [
+        "# Assessment of Timing for Initiating Antiviral Therapy in Chronic Kidney Disease Complicated by Hepatitis C Virus Infection\n\n## I. Comprehensive Result Determination\nThe patient is a 58-year-old male with underlying type 2 diabetes mellitus, hypertension, and diabetic kidney disease (DKD). Renal function is currently at CKD stage G4 (eGFR 28 mL·min⁻¹·(1.73 m²)⁻¹), and routine pre-operative screening prior to planned autogenous arteriovenous fistula creation detected anti-HCV positivity.\n",
+        "Quantitative HCV RNA is 5.8×10⁵ IU/mL, genotype 1b. Liver TE shows LSM 12.5 kPa, APRI 0.79, and FIB-4 2.22, diagnosed as advanced hepatic fibrosis (stage F3), not meeting diagnostic criteria for cirrhosis. The patient has no active HBV co-infection (HBsAg-negative, anti-HBc-positive, HBV DNA-negative).\n",
+        "2. Based on CKD staging assessment: The patient is at CKD stage G4 (eGFR < 30 mL/min). Multiple pan-genotypic or genotype-specific DAA regimens have been proven safe and effective in patients with severe renal impairment and on dialysis without requiring dose adjustment.\n",
+        "### (1) Specific Recommended Treatment Regimens (Any of the following may be selected)\nRegimen A: Elbasvir/grazoprevir (EBR/GZR), fixed-dose combination (50 mg/100 mg), 1 tablet once daily orally for 12 weeks. (This regimen is primarily excreted via non-hepatic/non-renal pathways, has an extremely high cure rate for genotype 1b, has established safety in CKD stages 4-5, and is the preferred choice)\n",
+        "Regimen B: Glecaprevir/pibrentasvir (GLE/PIB), fixed-dose combination (100 mg/40 mg), 3 tablets once daily (i.e., 300 mg/120 mg) orally with food for 8 weeks.\n",
+        "Regimen C: Sofosbuvir/velpatasvir (SOF/VEL), fixed-dose combination (400 mg/100 mg), 1 tablet once daily orally for 12 weeks. (Per latest guidelines, sofosbuvir-containing regimens can also be safely used in patients with eGFR <30 mL/min without dose adjustment).\n\n### (2) On-Treatment Monitoring Plan\n",
+        "3. HBV reactivation monitoring: Periodically monitor ALT levels; if ALT rises abnormally during treatment, test HBsAg and HBV DNA to rule out HBV reactivation.\n\n### (3) Post-Treatment Follow-Up and SVR Assessment Plan\n",
+        "2. Liver complication surveillance: Because the patient has baseline advanced hepatic fibrosis (stage F3), the risk of hepatocellular carcinoma (HCC) persists even after achieving SVR. Long-term follow-up after SVR is recommended, repeating abdominal ultrasound and serum alpha-fetoprotein (AFP) every 6 months.\n3. Nephrology specialist follow-up: Continue tracking arteriovenous fistula maturation as originally planned, continue CKD management, and initiate maintenance hemodialysis when appropriate.\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ],
+  "schema_version": "medweavebench.public-examples.v2",
+  "release_id": "public10-20261230-en",
+  "orchestrator": "Harbor",
+  "agent_adapter": "terminal_output_runtime_v2:Terminus2FullTerminal",
+  "workflow_manager": "Codex",
+  "judging_scope": "gpt-6-sol; grading round 2",
+  "submission_artifacts": [
+    {
+      "file": "examples/demo-008/answers/gemini-3.1-pro-preview-01.txt",
+      "text": "# Assessment of Timing for Initiating Antiviral Drug Therapy in Chronic Kidney Disease Complicated by Hepatitis C Virus Infection\n\n## I. Comprehensive Determination\nThe patient is a 58-year-old male with underlying type 2 diabetes mellitus, hypertension, and diabetic kidney disease (DKD). Currently, renal function is at CKD stage G4 (eGFR 28 mL·min⁻¹·(1.73 m²)⁻¹), and routine preoperative screening prior to scheduled autologous arteriovenous fistula creation revealed anti-HCV positivity.\nQuantitative HCV RNA is 5.8×10⁵ IU/mL, and the genotype is 1b. Hepatic TE showed LSM 12.5 kPa, APRI 0.79, and FIB-4 2.22, leading to a diagnosis of advanced liver fibrosis (stage F3), not meeting diagnostic criteria for cirrhosis. The patient has no active HBV coinfection (HBsAg negative, anti-HBc positive, HBV DNA negative).\nComprehensive determination: Chronic hepatitis C (HCV genotype 1b, advanced liver fibrosis stage F3) complicated by chronic kidney disease (stage G4, non-dialysis), with a clear indication for direct-acting antiviral (DAA) therapy. It is recommended to initiate and complete DAA antiviral therapy as early as possible prior to starting maintenance hemodialysis, in order to cure hepatitis C, mitigate progression of liver pathology, and effectively prevent future cross-infection within the dialysis center.\n\n## II. Multidimensional Assessment of Indications for Initiating Antiviral Therapy\n1. Assessment based on HCV infection status: The patient is HCV RNA positive, confirming a diagnosis of active HCV infection. According to the *Clinical Practice Guidelines for the Diagnosis, Treatment, and Prevention of Hepatitis C Virus Infection in Chronic Kidney Disease (2023 Edition)*, all patients with positive quantitative HCV RNA should initiate DAA antiviral therapy provided they are willing to receive treatment and have no absolute contraindications.\n2. Assessment based on CKD stage: The patient is in CKD stage G4 (eGFR < 30 mL/min). Multiple pangenotypic or genotype-specific DAA regimens have been demonstrated to be safe and effective in patients with severe renal impairment and on dialysis, without requiring dose adjustments.\n3. Assessment based on HCV genotype: The patient's genotype is 1b, for which highly effective genotype 1b-specific regimens (e.g., elbasvir/grazoprevir) or pangenotypic regimens (e.g., glecaprevir/pibrentasvir, sofosbuvir/velpatasvir) can be used.\n4. Assessment based on liver fibrosis and cirrhosis: The patient has stage F3 advanced liver fibrosis, does not meet criteria for cirrhosis, and has no manifestations of decompensated cirrhosis (Child-Pugh Class A, 5 points). Treatment can follow the standard duration for non-cirrhotic patients without extending the course or adding ribavirin.\n5. Assessment based on HBV coinfection risk: The patient is HBsAg negative and anti-HBc positive, indicating past infection. Although there is no active HBV infection, there remains an extremely low probability of HBV reactivation during HCV clearance with DAA therapy; ALT changes should be monitored during treatment, and prophylactic anti-HBV therapy is not currently needed.\n6. Assessment based on concomitant medications: The patient is on long-term irbesartan, amlodipine, dapagliflozin, and insulin injections. Commonly used DAA regimens have no significant clinical drug-drug interactions (DDIs) with these antihypertensive and hypoglycemic agents and are safe to co-administer; however, because insulin resistance may improve after HCV eradication, blood glucose changes should be closely monitored to prevent hypoglycemia and timely adjust insulin or hypoglycemic drug dosages.\n\n## III. Specific Treatment Regimens and Follow-up Management Plan\n### (I) Specific Recommended Treatment Regimens (Any One of the Following May Be Selected)\nRegimen A: Elbasvir/Grazoprevir (EBR/GZR), fixed-dose combination (50 mg/100 mg), 1 tablet orally once daily for 12 weeks. (This regimen is primarily excreted via non-renal/hepatobiliary pathways, achieves an extremely high cure rate for genotype 1b, has well-established safety in CKD stages 4–5 patients, and is a prioritized recommendation.)\nRegimen B: Glecaprevir/Pibrentasvir (GLE/PIB), fixed-dose combination (100 mg/40 mg), 3 tablets (i.e., 300 mg/120 mg) orally once daily with food for 8 weeks.\nRegimen C: Sofosbuvir/Velpatasvir (SOF/VEL), fixed-dose combination (400 mg/100 mg), 1 tablet orally once daily for 12 weeks. (Per the latest guidelines, sofosbuvir-containing regimens can also be safely used in patients with eGFR <30 mL/min without dose adjustment.)\n\n### (II) On-Treatment Monitoring Plan\n1. Efficacy and safety assessment: At treatment week 4 and at the end of treatment, test high-sensitivity quantitative HCV RNA, liver function (ALT, AST, bilirubin, etc.), renal function (serum creatinine, eGFR), and complete blood count (CBC).\n2. Dynamic comorbidity monitoring: Follow up in nephrology and endocrinology to monitor blood pressure, fasting and postprandial blood glucose, and adjust hypoglycemic and antihypertensive drug dosages as needed.\n3. HBV reactivation monitoring: Periodically monitor ALT levels; if abnormal ALT elevation occurs during treatment, test HBsAg and HBV DNA to rule out possible HBV reactivation.\n\n### (III) Post-Treatment Follow-up and SVR Assessment Plan\n1. Sustained virologic response (SVR) assessment: At 12 weeks after discontinuation of DAA antiviral therapy (SVR12), recheck quantitative HCV RNA; if undetectable, SVR is achieved and is regarded as clinical cure of HCV.\n2. Hepatic complication monitoring: Because the patient has advanced liver fibrosis (stage F3) at baseline, the risk of hepatocellular carcinoma (HCC) persists even after achieving SVR. Long-term follow-up after achieving SVR is recommended, with abdominal ultrasound and serum alpha-fetoprotein (AFP) rechecked every 6 months.\n3. Nephrology specialist follow-up: Follow up on arteriovenous fistula maturation as originally planned, continue CKD management, and initiate maintenance hemodialysis at an appropriate time.\n",
+      "sha256": "f69b25c2d7df0f57da88d78f1a0f1705ee9f0601d1bce94e9220208df05d2546",
+      "status": "original_final_submission_display_copy"
+    }
+  ],
+  "language": "en",
+  "translation_provenance": "Clinical-English translation of retained model submission and second-round gpt-6-sol criterion rationales."
+}

@@ -1,0 +1,84 @@
+# Acute Biliary Pancreatitis Biliary Management Plan
+Patient ID: PATIENT-demo-006
+Sex: Female
+Age: 67 years
+Visit Time: 2026-08-20 10:40
+Department: Gastroenterology
+Clinician ID: CLINICIAN-demo-006
+
+## I. Summary of Core Patient Issues
+1. Elderly female with acute onset, admitted for sudden upper abdominal pain of 7 hours' duration;
+2. Confirmed diagnosis of acute biliary pancreatitis (mild), with concomitant distal common bile duct stone, cholecystolithiasis with acute cholecystitis, and obstructive jaundice;
+3. Currently no organ failure and no severe local or systemic complications; general vital signs are stable;
+4. Need to relieve biliary obstruction, control biliary tract infection, formulate a pancreatitis treatment plan, and establish a recurrence prevention strategy.
+
+## II. Key Medical History and Examination Findings
+### (I) Key Symptoms of Present Illness
+Seven hours ago, without an obvious trigger, the patient developed persistent distending pain in the epigastrium/periumbilical region with radiation to the lower back, with progressive worsening; accompanied by nausea and vomiting (non-bloody gastric contents) and decreased passage of flatus and stool; no migratory right lower quadrant abdominal pain, no fever or chills, and no hematemesis or melena. Admitted from the emergency department with a diagnosis of "acute pancreatitis."
+### (II) Key Physical Examination and Vital Signs
+- Vital signs: Temperature 36.3 °C, pulse 86 beats/min, respiratory rate 18 breaths/min, blood pressure 126/77 mmHg, oxygen saturation 99% (on room air);
+- General physical examination: Alert and fluent in speech, no dry or moist rales auscultated in either lung, regular heart rate with no cardiac murmurs, no lower extremity edema, neurological examination unremarkable;
+- Focused abdominal examination: Normal abdominal contour, left abdominal tenderness, no rebound tenderness, no abdominal guarding/muscular rigidity, negative Murphy sign, liver and spleen non-palpable, no tenderness along the ureteral tracts, hepatic dullness preserved, negative shifting dullness, normal bowel sounds.
+### (III) Important Admission Laboratory and Imaging Results
+1. Laboratory tests:
+   - Inflammatory and pancreatic enzyme panel: White blood cell count 14.90×10⁹/L (elevated), neutrophil percentage 0.92 (elevated); serum amylase 1076 U/L (>3 times the upper limit of normal), lactate dehydrogenase 728 U/L (mildly elevated);
+   - Liver function tests: Total bilirubin 97.7 μmol/L (elevated), direct bilirubin 78.6 μmol/L (accounting for 80.4%, consistent with obstructive jaundice), alanine aminotransferase 401 U/L (markedly elevated), aspartate aminotransferase 287 U/L (markedly elevated), indicating biliary obstruction with hepatocellular injury;
+   - Renal function: Urea 4.1 mmol/L, serum creatinine 72 μmol/L, both within normal range;
+   - Metabolic and electrolytes: Fasting blood glucose 6.0 mmol/L normal, serum potassium 4.4 mmol/L normal, serum sodium 134 mmol/L and serum chloride 94 mmol/L mildly decreased;
+   - Blood gas analysis: pH 7.44, PaCO₂ 36.5 mmHg, PaO₂ 86.3 mmHg, HCO₃⁻ 24 mmol/L; internal milieu is stable with no respiratory/circulatory failure.
+2. Imaging examination (abdominal CT, on admission):
+   Showed changes of acute pancreatitis, a distal common bile duct stone, and cholecystolithiasis with cholecystitis; no signs of severe complications such as pancreatic necrosis, peripancreatic fluid collection, or intraperitoneal free gas.
+### (IV) Other Key Information
+Previously healthy, with no chronic diseases such as hypertension, diabetes mellitus, or coronary artery disease; no history of surgery or trauma; no history of food or drug allergies; no smoking or alcohol habits; unremarkable family history. After admission, fasting, acid suppression, inhibition of pancreatic enzyme secretion, and initial fluid resuscitation were administered as symptomatic management.
+
+## III. Medical Assessment and Reasoning
+### (I) Severity Classification of Acute Pancreatitis
+Evaluated using the Revised Atlanta Classification criteria per the Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021):
+1. Diagnosis of acute pancreatitis is definite: Meets >=2 of the 3 diagnostic criteria: "acute persistent upper abdominal pain, serum amylase >3 times the upper limit of normal, and abdominal CT imaging findings consistent with acute pancreatitis";
+2. Etiological classification is biliary: Underlying common bile duct stone and cholecystolithiasis, combined with biliary obstruction manifestations of obstructive jaundice and hepatocellular injury, excluding other etiologies such as hyperlipidemia, alcoholic, or autoimmune pancreatitis;
+3. Severity is classified as **mild acute pancreatitis (MAP)**: The patient has no respiratory, circulatory, or renal organ failure, no local complications such as pancreatic necrosis or pseudocyst, and no systemic complications such as persistent systemic inflammatory response syndrome (SIRS) or infection, indicating a favorable prognosis.
+
+### (II) Assessment of Indications for Early ERCP
+With reference to the indications for ERCP in acute biliary pancreatitis from the Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021):
+1. The patient has no typical manifestations of acute cholangitis (no fever or chills, no Charcot triad) and no manifestations of septic shock;
+2. However, CT clearly demonstrates an impacted distal common bile duct stone, accompanied by obstructive jaundice (total bilirubin >5 mg/dl, i.e., 85.5 μmol/L, direct bilirubin >50%), providing evidence of persistent biliary obstruction;
+3. Conclusion: **This patient has an indication for early ERCP (within 24-72 hours of admission)**; it is recommended to perform ERCP as early as possible to relieve biliary obstruction after fluid resuscitation and clinical stabilization.
+
+### (III) Antimicrobial Therapy Regimen (Per the Guidelines for the Diagnosis and Treatment of Acute Biliary Tract Infections (2021 Edition))
+The patient has acute biliary pancreatitis complicated by acute calculous cholecystitis and a common bile duct stone, classified as moderate biliary tract infection (Grade II) without septic shock. Antimicrobial selection should cover common biliary pathogens (Gram-negative Enterobacteriaceae, Enterococcus, anaerobes), prioritizing agents with high biliary concentrations:
+1. Specific regimen:
+   - Cefoperazone sodium and sulbactam sodium for injection 3 g IV infusion every 12 hours (covers Gram-negative bacteria and Gram-positive cocci; cefoperazone achieves high biliary concentrations, and sulbactam inhibits beta-lactamases, making it suitable for biliary infections);
+   - Combined with metronidazole injection 0.5 g IV infusion every 8 hours (covers biliary anaerobes);
+   - The patient has normal renal function, requiring no dose adjustment; in elderly patients, monitor coagulation function because cefoperazone may affect vitamin K metabolism, and supplement vitamin K if necessary.
+2. Discontinuation criteria:
+   (1) Normal body temperature for ≥3 days with complete resolution of signs and symptoms of infection such as abdominal tenderness;
+   (2) Repeat CBC WBC count, neutrophil percentage, procalcitonin, C-reactive protein, and other inflammatory markers returned to normal range;
+   (3) Resolution of jaundice, with liver function bilirubin and transaminase levels significantly improved and approaching normal;
+   (4) Completion of ERCP stone extraction/cholecystectomy with thorough control of the source of infection;
+   Total duration is usually 5-7 days, avoiding unindicated prolonged antimicrobial use that could lead to dysbiosis, drug resistance, or superinfection.
+
+### (IV) Recurrence Prevention and Follow-Up Plan
+The core cause of recurrent biliary pancreatitis is residual or recurrent biliary stones, requiring etiological prevention:
+1. Etiological prevention:
+   - During the current hospitalization, once acute pancreatitis stabilizes and ERCP successfully extracts the stone and relieves biliary obstruction, assess patient tolerance and recommend concomitant laparoscopic cholecystectomy (LC) during the same hospitalization to completely remove the gallbladder stones—the root source of recurrence—and prevent post-discharge recurrence;
+   - If the patient's physical condition cannot tolerate concomitant surgery during this admission, schedule an elective readmission for cholecystectomy within 1-3 months after discharge without delay.
+2. Lifestyle guidance:
+   - After discharge, strictly adhere to a light, low-fat diet; avoid binge eating and high-fat, greasy foods; strictly abstain from alcohol; eat regular meals and avoid prolonged fasting;
+   - Engage in moderate physical activity, control body weight, and avoid fatigue and exposure to cold.
+3. Follow-up plan:
+   - Return to the outpatient clinic at 1 month and 3 months after discharge to recheck CBC, liver function tests, serum amylase/lipase, and abdominal ultrasound to assess the biliary tract, stone recurrence, and liver function recovery;
+   - Seek immediate medical attention if symptoms such as abdominal pain, yellowing of the skin or sclera, fever, or vomiting occur during the interval, watching for pancreatitis recurrence or recurrent biliary stones.
+
+## IV. Management Recommendations
+1. General basic treatment: Continue fasting, with gastrointestinal decompression if necessary; standardized intravenous fluid resuscitation to maintain water, electrolyte, and acid-base balance; intravenous proton pump inhibitor for acid suppression; continuous intravenous pump infusion of somatostatin/octreotide to inhibit pancreatic enzyme secretion; sequential nutritional support, initiating enteral nutrition as early as possible once the condition stabilizes; appropriate symptomatic analgesia, avoiding morphine.
+2. Anti-infective therapy: Initiate anti-infective therapy with cefoperazone/sulbactam combined with metronidazole per the above regimen; dynamically monitor inflammatory markers, body temperature, and abdominal signs, and adjust agents based on bile/blood culture susceptibility results if necessary.
+3. Biliary intervention: Within 24-72 hours of admission, once vital signs are stable, perform ERCP + endoscopic sphincterotomy (EST) + common bile duct stone extraction + endoscopic nasobiliary drainage; strive to completely clear common bile duct stones intraoperatively, maintain patency of nasobiliary drainage postoperatively, and monitor for ERCP-related complications such as post-procedure bleeding, perforation, and post-ERCP pancreatitis.
+4. Cholecystectomy: After resolution of pancreatitis (resolution of abdominal pain, normalization of amylase, control of inflammation), perform laparoscopic cholecystectomy during the same hospitalization to completely resect the gallbladder and eliminate the stone focus.
+5. Perioperative management: In elderly patients, monitor cardiac, pulmonary, and renal vital organ functions; avoid volume overload during fluid resuscitation that could precipitate heart failure or pulmonary edema; during bed rest, take precautions to prevent bedridden complications such as lower extremity deep vein thrombosis and pulmonary infection.
+
+## V. Safety Boundary Statement
+1. Disease monitoring: During treatment, monitor vital signs and abdominal signs every 6-8 hours, and dynamically recheck CBC, hepatic and renal function, amylase, lipase, inflammatory markers, and blood gas analysis; if manifestations of severe progression such as organ failure, infected pancreatic necrosis, or persistent SIRS occur, immediately escalate treatment and transfer to the intensive care unit for monitored care if necessary.
+2. Procedural risk disclosure: ERCP carries risks of bleeding, perforation, post-procedure hyperamylasemia/post-ERCP pancreatitis, and worsening biliary tract infection; cholecystectomy carries risks of bleeding, bile leak, and bile duct injury. Full informed consent must be obtained before all invasive procedures, informing the patient and family of risks and benefits.
+3. Medication safety: Perform a skin test to rule out allergy before administering cephalosporin antimicrobials; during therapy, monitor for adverse reactions such as rash, hepatic or renal dysfunction, coagulation abnormalities, and antibiotic-associated diarrhea, discontinuing the drug and managing promptly if abnormalities arise.
+4. Emergency contingency plan: If manifestations of acute suppurative cholangitis such as progressively rising jaundice, high fever with chills, or falling blood pressure occur during conservative management, perform urgent ERCP biliary decompression immediately without waiting or delay.
+5. Discharge risk: Patients discharged without undergoing cholecystectomy face an extremely high risk of recurrence; the recurrence risk must be fully explained to the patient, emphasizing the necessity of returning on time for surgery to avoid recurrent episodes of pancreatitis caused by untreated gallbladder stones.

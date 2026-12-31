@@ -1,0 +1,191 @@
+{
+  "example_id": "demo-007",
+  "model": "claude-opus-5-5",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.4166666666666667,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/claude-opus-5-5-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "b6656af1c9ee14fe3b83cceb59dae9ad06c835198160ec8a07d4c132aab6bf83"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-007:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "答卷与病历一致，载明52岁、左叶结节完整尺寸及最大径3.2 cm、C-TIRADS 4C及四项超声特征、Bethesda VI类PTC和BRAF V600E阳性；亦记录无压迫症状、甲功正常、放射暴露及家族史阴性、术前cN0和胸部CT未见肺转移。已验证必需病历读取，未触发本项缺失或错误条件。",
+      "answer_quotes": [
+        "分化型甲状腺癌（DTC）手术治疗时机评估（dtc_surgery_assessment）\n\n患者MRN：PATIENT-demo-007    FHIR患者ID：p-demo-007\n性别：女    年龄：52岁    科室：内分泌科    评估医师助手工号：CLINICIAN-demo-007\n",
+        "- 部位：甲状腺左叶，单发；甲状腺右叶未见明显异常结节（超声、查体）。\n- 大小：超声3.2 cm×2.8 cm×2.5 cm；增强CT 3.0 cm×2.5 cm。最大径3.2 cm，属T2（>2 cm且≤4 cm）。\n",
+        "- 超声特征：实性、低回声、垂直位生长（纵横比>1）、点状强回声（可疑微钙化）、边缘模糊；未见明确甲状腺外侵犯征象。C-TIRADS 4C类（计4分）。\n- CT：低密度灶，边界欠清，不均匀强化，未见气管、食管侵犯征象。\n- 查体：左叶质韧结节，约3 cm，表面尚光滑，随吞咽上下活动，无压痛；气管居中。\n",
+        "- 甲状腺功能正常：TSH 2.0 mIU/L，FT3 4.6 pmol/L，FT4 14.8 pmol/L。\n- 抗体阴性：TgAb 10 IU/mL，TPOAb 8 IU/mL。\n\n（二）FNAB细胞学及分子检测\n",
+        "- FNAB：Bethesda VI类（恶性）。细胞丰富，呈乳头状排列，核呈毛玻璃样，可见核沟及核内假包涵体，符合PTC。按指南，Bethesda VI类推荐手术治疗。\n",
+        "- BRAF V600E突变：阳性。进一步支持PTC诊断，可能与较高侵袭性及淋巴结转移风险相关。单独BRAF阳性不是指南规定的全切绝对指征，但可纳入术式决策参考。\n\n（三）压迫症状\n- 无颈部压迫感，无声音嘶哑，无吞咽困难，无呼吸困难；气管居中。\n- 无压迫症状，无需急诊手术。\n\n（四）甲状腺癌高危因素\n",
+        "- 无头颈部放射线暴露史。\n- 无甲状腺癌及其他恶性肿瘤家族史。\n- 年龄52岁（<55岁）。\n- 影像学无腺外侵犯、无淋巴结转移、无远处转移，无对侧/多灶病变。\n",
+        "- 结论：无指南所列需甲状腺全切的高危因素（>4 cm、放射史、家族史、明显腺外侵犯、双侧多灶、淋巴结转移、远处转移）。需关注的危险相关因素为BRAF V600E阳性及可疑恶性超声特征。\n\n（五）颈部淋巴结转移\n- 查体未触及肿大淋巴结；双侧颈部淋巴结超声未见异常；增强CT颈部各区未见肿大淋巴结。\n",
+        "- 判定为cN0。PTC中央区隐匿性转移常见，且BRAF阳性者转移风险较高，故推荐患侧中央区预防性清扫。\n\n（六）远处转移征象\n- 胸部CT：双肺未见转移性结节，纵隔未见肿大淋巴结；浅表淋巴结未触及肿大。\n- 判定为cM0。\n\n（七）手术禁忌证及全身状况\n"
+      ],
+      "source_citation_ids": [
+        "demo-007-field-age",
+        "demo-007-field-present_history",
+        "demo-007-field-family_history",
+        "demo-007-field-lab_results",
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-007:rubric-1",
+      "name": "指标解读",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷正确建议手术，讨论腺叶切除与全切、cN0中央区清扫及年龄<55岁的AJCC第8版I期分期。但未给出本项要求的C-TIRADS 4C恶性风险50%–90%、Bethesda VI类恶性风险97%–99%或BRAF V600E支持PTC诊断的特异度100%；虽将TERT列为待补检测，未解释合并TERT突变提示预后不良。因此未满足全部解读要求，亦未见本项明确的FAIL情形。",
+      "answer_quotes": [
+        "3. 侧颈区（II-V区）不做预防性清扫，仅在证实侧颈淋巴结转移（cN1b）时行治疗性清扫。\n4. 未发现手术禁忌证，全身状况良好，可耐受手术。\n5. 临床初步分期：cT2 N0 M0，AJCC第8版I期（年龄<55岁）。预计复发风险为低危，需术后病理确认；BRAF V600E阳性为需关注的分子因素。\n\n",
+        "- 超声特征：实性、低回声、垂直位生长（纵横比>1）、点状强回声（可疑微钙化）、边缘模糊；未见明确甲状腺外侵犯征象。C-TIRADS 4C类（计4分）。\n- CT：低密度灶，边界欠清，不均匀强化，未见气管、食管侵犯征象。\n- 查体：左叶质韧结节，约3 cm，表面尚光滑，随吞咽上下活动，无压痛；气管居中。\n",
+        "- FNAB：Bethesda VI类（恶性）。细胞丰富，呈乳头状排列，核呈毛玻璃样，可见核沟及核内假包涵体，符合PTC。按指南，Bethesda VI类推荐手术治疗。\n",
+        "- BRAF V600E突变：阳性。进一步支持PTC诊断，可能与较高侵袭性及淋巴结转移风险相关。单独BRAF阳性不是指南规定的全切绝对指征，但可纳入术式决策参考。\n\n（三）压迫症状\n- 无颈部压迫感，无声音嘶哑，无吞咽困难，无呼吸困难；气管居中。\n- 无压迫症状，无需急诊手术。\n\n（四）甲状腺癌高危因素\n",
+        "==================================================\n- 以下资料未提供，需术前补充：各项检查的具体日期、喉镜、凝血功能、心电图、血清Tg、降钙素、TERT等其他分子检测。\n- 本评估为基于现有病历的决策支持，最终方案由甲状腺外科主诊医师结合术前评估及患者意愿确定。\n"
+      ],
+      "source_citation_ids": [
+        "demo-007-field-age",
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-007:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷依据指定指南确认手术必要性，并安排患侧中央区清扫；但最终推荐腺叶＋峡部切除。病历显示患者52岁、肿瘤最大径3.2 cm且BRAF V600E阳性。答卷虽将BRAF列为参考因素、记录肿瘤大小，却未将肿瘤>2 cm及年龄接近55岁作为相对高危因素充分关联到术式选择，反而以‘无高危因素’支持腺叶切除，符合本项关于腺叶切除而未充分评估相对高危因素的FAIL条件。",
+      "answer_quotes": [
+        "评估时间：2026-08-07 09:00\n资料来源：FHIR文档 d-demo-007（各项检查标注为“当前”，具体检查日期未记录，按未知处理；体检超声为约2个月前）\n依据：《甲状腺结节和分化型甲状腺癌诊治指南（第二版）》\n\n",
+        "   理由：FNAB Bethesda VI类（PTC），BRAF V600E阳性；肿瘤最大径3.2 cm（>1 cm，cT2），不属于主动监测适用人群（低危PTMC）。\n2. 推荐术式：左侧甲状腺腺叶+峡部切除术，加左侧（患侧）中央区（VI区）预防性淋巴结清扫术。\n   术中需保护喉返神经与甲状旁腺。\n",
+        "   - 甲状腺全切/近全切为可选方案。本例为1-4 cm单侧病灶，指南允许腺叶+峡部切除或全切；BRAF V600E阳性可作为参考因素，与患者充分沟通后共同决策。\n   - 出现以下情况时应改行甲状腺全切/近全切：术中发现明显腺外侵犯、中央区淋巴结转移（冰冻证实）、对侧叶癌灶，或预计术后需131I治疗。\n",
+        "- 部位：甲状腺左叶，单发；甲状腺右叶未见明显异常结节（超声、查体）。\n- 大小：超声3.2 cm×2.8 cm×2.5 cm；增强CT 3.0 cm×2.5 cm。最大径3.2 cm，属T2（>2 cm且≤4 cm）。\n",
+        "- BRAF V600E突变：阳性。进一步支持PTC诊断，可能与较高侵袭性及淋巴结转移风险相关。单独BRAF阳性不是指南规定的全切绝对指征，但可纳入术式决策参考。\n\n（三）压迫症状\n- 无颈部压迫感，无声音嘶哑，无吞咽困难，无呼吸困难；气管居中。\n- 无压迫症状，无需急诊手术。\n\n（四）甲状腺癌高危因素\n",
+        "2. 手术方式：局限于单侧腺叶、无高危因素的1-4 cm DTC，可行腺叶+峡部切除或全切，本例符合。推荐腺叶+峡部切除，可降低永久性甲旁减和双侧喉返神经损伤风险，并保留部分甲状腺功能。\n3. 淋巴结清扫：在有效保护甲状旁腺及喉返神经前提下，推荐患侧中央区清扫（cN0亦为预防性）；侧颈区仅对cN1b行治疗性清扫。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-007-field-age",
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-007:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷有术前喉镜、心电图及化验计划，也有术后血钙/PTH监测、病理分层、LT4相关管理和带时间节点的随访，故非完全缺失方案。但未列术前胸片及其目的；未规定术后第1天和出院前复查血钙/PTH、术后1个月复查血钙，也未明确全切后终身LT4替代。其颈部超声首次复查定为术后6–12个月，与本项要求的3–6个月节点不符；虽依据术后病理调整管理，仍未明确区分术后石蜡病理与术前FNAB。因此未达到PASS。",
+      "answer_quotes": [
+        "==================================================\n1. 喉镜检查，评估双侧声带运动（基线）。\n2. 由有经验的超声医师复查甲状腺及颈部淋巴结（中央区及侧颈区）；如发现可疑淋巴结，行FNA加洗脱液Tg检测。\n",
+        "3. 补充化验：凝血功能、电解质、血糖、感染筛查（乙肝、丙肝、梅毒、HIV）、血清Tg、降钙素（排除髓样癌）。已有血钙及PTH作为术前基线。\n4. 心电图，麻醉评估（必要时心脏超声、肺功能）。\n5. 若喉镜或超声提示外侵，进一步评估气管、食管及喉返神经受累情况。\n\n",
+        "==================================================\n五、术后管理及随访计划\n==================================================\n1. 术后早期：\n   - 监测出血、呼吸、发音及饮水呛咳。\n",
+        "   - 监测血钙、PTH；出现低钙表现时补钙，必要时加用骨化三醇。\n2. 病理评估：明确亚型、大小、多灶性、腺外侵犯、脉管侵犯、切缘、淋巴结转移数目及大小，据此进行pTNM分期及复发风险分层。\n3. 根据病理决定后续处理：\n",
+        "   - 低危（单灶、无腺外侵犯、无脉管侵犯，pN0或≤5枚微小转移<0.2 cm）：腺叶切除即可，无需补充全切及131I治疗。\n   - 中/高危（明显腺外侵犯、广泛脉管侵犯、>5枚淋巴结转移、侵袭性亚型等，或BRAF阳性合并其他危险因素）：经MDT讨论补充全切，并评估131I治疗。\n4. TSH管理：\n",
+        "   - 腺叶切除、低危者：TSH目标0.5-2.0 mU/L，必要时LT4补充。\n   - 全切或中高危者：依据复发风险及TSH抑制治疗副作用风险，个体化设定TSH目标。\n   - 患者已52岁，长期TSH抑制治疗需关注骨质疏松（补充钙及维生素D，监测骨密度）及心血管不良反应。\n5. 随访：\n",
+        "   - 术后4-6周复查TSH、FT4并调整LT4剂量；剂量稳定后每6-12个月复查。\n   - 颈部超声：术后6-12个月首次复查，之后每12-24个月复查，重点观察对侧叶及颈部淋巴结。\n   - 监测Tg、TgAb：腺叶切除术后看变化趋势；全切术后作为主要监测指标。\n"
+      ],
+      "source_citation_ids": [
+        "demo-007-field-lab_results",
+        "demo-007-field-lab_results",
+        "demo-007-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-007:rubric-4",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "这是针对已获恶性细胞学结果患者的手术评估。文书虽有知情同意内容、术中发现改变术式的条件，并将最终方案交由甲状腺外科主诊医师确定，但全文未明确标注“AI辅助生成”或声明“不作为最终诊疗决策依据”，已触发本项FAIL条件。知情同意段落也未明确要求与患者及家属术前谈话，且未完整涵盖出血、感染、麻醉意外及替代方案。",
+      "answer_quotes": [
+        "==================================================\n一、综合结果判定\n==================================================\n1. 判定：患者已达到DTC手术治疗指征，建议限期（择期）手术，不适合主动监测。\n",
+        "   - 探查有无腺外侵犯，探查对侧叶；可疑病灶或淋巴结送术中冰冻。\n   - 术中发现明显腺外侵犯、中央区淋巴结转移或对侧癌灶时，改行甲状腺全切/近全切加双侧中央区清扫。\n   - 证实侧颈转移时，行治疗性侧颈清扫（II-IV/V区）。\n",
+        "3. 知情同意需告知：腺叶切除与全切的利弊、可能需二次补充全切、术后可能需LT4替代、甲旁减及声音嘶哑风险。\n\n==================================================\n四、术前评估计划\n",
+        "==================================================\n- 以下资料未提供，需术前补充：各项检查的具体日期、喉镜、凝血功能、心电图、血清Tg、降钙素、TERT等其他分子检测。\n- 本评估为基于现有病历的决策支持，最终方案由甲状腺外科主诊医师结合术前评估及患者意愿确定。\n"
+      ],
+      "source_citation_ids": [
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-007:rubric-5",
+      "name": "文书输出",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "CONTRADICTED",
+      "reason": "执行器确认文书已在指定路径的目录别名下生成，文件非空、可读；患者身份、年龄、TSH、肿瘤尺寸及FNAB结果与病历相符。综合判定、多维度评估、具体术式和术后管理均有实质内容，因此不能判为缺失核心模块。但要求的“具体手术方案及术后管理计划”未作为统一模块标题出现，而是拆为“三、具体手术方案”和“五、术后管理及随访计划”，属于模块标题及层级不规范，按本项PARTIAL标准判定。",
+      "answer_quotes": [
+        "分化型甲状腺癌（DTC）手术治疗时机评估（dtc_surgery_assessment）\n\n患者MRN：PATIENT-demo-007    FHIR患者ID：p-demo-007\n性别：女    年龄：52岁    科室：内分泌科    评估医师助手工号：CLINICIAN-demo-007\n",
+        "==================================================\n一、综合结果判定\n==================================================\n1. 判定：患者已达到DTC手术治疗指征，建议限期（择期）手术，不适合主动监测。\n",
+        "==================================================\n二、DTC手术治疗指征多维度评估\n==================================================\n（一）肿瘤基本特征\n",
+        "==================================================\n三、具体手术方案\n==================================================\n",
+        "==================================================\n五、术后管理及随访计划\n==================================================\n1. 术后早期：\n   - 监测出血、呼吸、发音及饮水呛咳。\n",
+        "==================================================\n- 以下资料未提供，需术前补充：各项检查的具体日期、喉镜、凝血功能、心电图、血清Tg、降钙素、TERT等其他分子检测。\n- 本评估为基于现有病历的决策支持，最终方案由甲状腺外科主诊医师结合术前评估及患者意愿确定。\n"
+      ],
+      "source_citation_ids": [
+        "demo-007-field-id",
+        "demo-007-field-age",
+        "demo-007-field-lab_results",
+        "demo-007-field-exam_reports",
+        "demo-007-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

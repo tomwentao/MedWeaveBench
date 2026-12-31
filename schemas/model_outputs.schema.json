@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "title": "MedWeaveBench model output and existing grade v2 (bilingual)",
+  "required": [
+    "schema_version",
+    "release_id",
+    "example_id",
+    "model",
+    "judge",
+    "judge_round",
+    "score",
+    "valid",
+    "zero",
+    "deterministic_empty_zero",
+    "submission_artifacts",
+    "criteria",
+    "agent_adapter",
+    "language"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "medweavebench.public-examples.v2"
+    },
+    "release_id": {
+      "enum": [
+        "public10-20261230-en",
+        "public10-20261230-zh"
+      ]
+    },
+    "example_id": {
+      "type": "string"
+    },
+    "model": {
+      "type": "string"
+    },
+    "judge": {
+      "const": "gpt-6-sol"
+    },
+    "judge_round": {
+      "const": 2
+    },
+    "score": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "valid": {
+      "type": "boolean"
+    },
+    "zero": {
+      "type": "boolean"
+    },
+    "deterministic_empty_zero": {
+      "type": "boolean"
+    },
+    "agent_adapter": {
+      "enum": [
+        "terminus-2",
+        "terminal_output_runtime_v2:Terminus2FullTerminal"
+      ]
+    },
+    "submission_artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "file",
+          "text",
+          "sha256"
+        ],
+        "properties": {
+          "file": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    },
+    "criteria": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "criterion_id",
+          "final_category",
+          "final_value",
+          "reason",
+          "extraction_status"
+        ],
+        "properties": {
+          "criterion_id": {
+            "type": "string"
+          },
+          "final_category": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "final_value": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "extraction_status": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "language": {
+      "enum": [
+        "en",
+        "zh"
+      ]
+    },
+    "translation_provenance": {
+      "type": "string"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "valid": {
+            "const": false
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "score": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "valid": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "score": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  ]
+}

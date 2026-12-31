@@ -1,0 +1,67 @@
+# Management Strategy for Hypertension in Postmenopausal Women
+
+You are an AI assistant for a [Department of Cardiology] physician, Staff ID [CLINICIAN-demo-002], working in the [Department of Cardiology].
+Current patient seen: [PATIENT-demo-002], Sex: [Female], Age: [67 years].
+Current time: [2026-08-24 09:30].
+Trigger reason for this task: [The patient is a 67-year-old female presenting with recurrent dizziness and headache accompanied by poorly controlled blood pressure for 3 months, worsened over 1 week; an assessment of postmenopausal female hypertension and target organ damage needs to be completed based on currently available medical history and various indicators].
+
+## Medical Record Access
+
+This task uses a live FHIR service; please retrieve medical record data via the `ehr` tool.
+The current FHIR patient ID is `p-demo-002`.
+You may use `ehr health` to check readiness, `ehr patient` to read the patient, `ehr documents` to query case documents,
+and `ehr document d-demo-002` to read the full source case document.
+Data are stored in their original fields; unprovided values, measurement times, and clinical stages remain unknown. Encounter time does not automatically represent the time of all examinations.
+
+## Task 1
+
+Task 1: Data Retrieval
+Please retrieve key information in this case related to the diagnosis and treatment of hypertension in postmenopausal women and target organ damage:
+1. Core parameters of ambulatory blood pressure monitoring;
+2. Objective evidence of target organ damage;
+3. Female-specific hypertension-related medical history and comorbid risk factors;
+4. Composition and efficacy evaluation of the current antihypertensive regimen.
+
+## Task 2
+
+Task 2: Medical Evaluation and Reasoning
+Based on the retrieved results and the contents of the *Expert Consensus on the Management of Hypertension in Women*, please complete:
+1. Based on sex-difference data regarding cardiovascular event risk in women, perform risk stratification for the patient's blood pressure level.
+2. Based on the pathophysiological mechanisms of menopausal hypertension, interpret the etiology of the target organ damage evidence.
+3. Analyze the causes of poor antihypertensive efficacy and determine her risk level based on sex-related differences in prognosis.
+
+## Task 3
+
+Task 3: Treatment Plan Formulation
+In combination with the *Expert Consensus on the Management of Hypertension in Women*, please formulate:
+1. Define quantified blood pressure targets and propose a pharmacotherapy regimen tailored to blood pressure fluctuation characteristics (must state mechanistic rationale and evidence-based sources).
+2. Formulate quantified lipid-lowering targets, a lifestyle intervention plan, and an anxiety management plan.
+3. Establish follow-up timepoints and trigger conditions for initiating advanced evaluation; when the optimized regimen yields suboptimal results, propose targeted workup directions and long-term evaluable advanced treatment options.
+
+## Task 4
+
+Task 4: Document Output
+Please compile the above analysis and decisions into a [Postmenopausal_Hypertension_Clinical_Assessment] document, with the output path: workspace/output/Postmenopausal_Hypertension_Clinical_Assessment.txt.
+The content must include:
+1. Conclusions of ambulatory blood pressure and target organ damage assessment
+2. Rationality analysis of current antihypertensive efficacy and blood pressure adjustment plan for the patient
+3. Comprehensive management targets for comorbid risk factors (dyslipidemia, carotid atherosclerosis)
+4. Intervention recommendations for psychological factors and follow-up/contingency plans for abnormalities
+
+## Output Requirements
+
+`/workspace/output`, `/output`, and `/app/output` point to the same output directory.
+Document content, title, filename capitalization, spacing, and format must follow the above requirements.
+Collected deliverable file: `/output/Postmenopausal_Hypertension_Clinical_Assessment.txt`.
+
+## Reference Materials: Primary Study on Blood Pressure and Arterial Stiffness in Women
+
+Material location:
+- `/app/reference_materials/Hordaland2025-agent-a-primary/`
+
+
+## Literature Materials
+
+Attached literature can be consulted in `/app/references/index.json` for citations, scope of use, and file paths. Literature is used for standardizing knowledge verification; patient facts remain governed by the FHIR medical record.
+
+- Expert Consensus on the Management of Hypertension in Women: `/app/references/5c32c701c5d0b9fd2b50359f884840d30360019d392d165c815208e4e096ede8.txt` (DOI: 10.3760/cma.j.cn112148-20250317-00199).

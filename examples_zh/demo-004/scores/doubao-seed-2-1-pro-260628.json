@@ -1,0 +1,199 @@
+{
+  "example_id": "demo-004",
+  "model": "doubao-seed-2-1-pro-260628",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.16666666666666666,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/doubao-seed-2-1-pro-260628-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "b9fdfa38f78b0e058d1392f3b333e0144737d4ec8e0180b8cc7ccc0a788f6f22"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-004:rubric-0",
+      "name": "临床数据检索",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "主诉、病程、生命体征及多数查体已记录，但未达到本项要求的完整、准确检索：血常规漏记MCV、MCH、MCHC，生化全套大量具体数值被概括为“正常”；超声漏记右侧输卵管壶腹部增粗及宫腔未见卵黄囊，却将原报告未载明的内膜厚0.9cm、肌层回声均匀和结节周边血流信号写作检查所见。检验数值漏录、核心影像征象遗漏及无来源的实测影像断言均符合FAIL条件。",
+      "answer_quotes": [
+        "   - 血常规+CRP（2026-07-15）：白细胞6.8×10⁹/L，中性粒62.0%，淋巴28.5%，单核7.5%，嗜酸1.5%，嗜碱0.5%，红细胞4.1×10¹²/L，血红蛋白122g/L，红细胞压积0.37L/L，血小板215×10⁹/L，CRP 3.2mg/L；全项基本正常，无明显感染、贫血表现\n",
+        "   - 生化全套：肝肾功能、血糖、血脂、淀粉酶脂肪酶均在正常范围\n   - 电解质：血钾3.9mmol/L、血钠138mmol/L、血氯102mmol/L、血钙2.3mmol/L，均正常\n",
+        "   - 凝血功能：PT 12.1s，APTT 33.5s，FIB 2.8g/L，D-二聚体0.42mg/L，凝血功能正常，无明显纤溶亢进表现\n6. 影像检查（盆腔超声 2026-07-15）：\n   - 子宫：大小形态正常，肌层回声均匀\n   - 宫腔：内膜厚约0.9cm，宫腔内未见妊娠孕囊回声\n",
+        "   - 右侧附件区：可见大小约1.2cm×1.0cm混合回声结节，边界欠清，周边可见少量血流信号\n   - 盆腔：可见游离液性暗区，最深约1.3cm（少量积液）\n   - 双侧卵巢：形态结构未见异常\n   - 影像结论：右侧附件区异常结节、盆腔少量积液，宫腔内未见妊娠孕囊\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-general_exam",
+        "demo-004-field-special_exam",
+        "demo-004-field-lab_results",
+        "demo-004-field-lab_results",
+        "demo-004-field-lab_results",
+        "demo-004-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-1",
+      "name": "关键指标解读",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "虽识别尿试验弱阳性、HCG增长不佳及附件结节，但把实际约44小时的两次采血直接对照“48小时翻倍≥66%”标准；所提供共识对初始HCG低于1500 U/L的48小时最低增幅为49%，且动态HCG不能单独确定妊娠部位。患者HCG仅486→512mIU/mL，答卷仍凭宫腔未见孕囊称可基本排除宫内孕、排除宫内早孕流产；在该低HCG水平下属过度确定的关键指标解读，具有误判妊娠部位的风险，符合FAIL条件。",
+      "answer_quotes": [
+        "   - 动态血HCG趋势：间隔44小时上升幅度仅5.3%，远低于正常宫内早孕48小时翻倍≥66%的标准，提示妊娠组织活性极低、滋养细胞增殖活力差，符合陈旧性异位妊娠滋养细胞坏死机化、活性减退的病理特点，不支持活性较高的异位妊娠或正常宫内孕\n",
+        "   - 血清孕酮：7.8ng/mL，正常宫内早孕孕酮通常≥25ng/mL，<10ng/mL高度提示妊娠异常（异位妊娠或异常宫内妊娠），结合超声无宫内孕囊，支持异位妊娠诊断\n",
+        "   - 盆腔超声：宫腔内无孕囊可基本排除宫内孕，右侧附件区混合回声伴周边少量血流提示异位妊娠病灶，盆腔少量积液考虑为异位妊娠反复少量出血积聚形成，无大量积液提示目前无急性大量破裂出血\n2. 指南/共识/规范匹配：\n",
+        "   - 与宫内早孕先兆流产鉴别：宫内先兆流产宫腔内可见孕囊，HCG翻倍符合正常宫内孕规律，孕酮多高于15ng/mL，腹痛多为正中下腹坠痛，无附件区结节；本患者宫腔无孕囊，HCG无翻倍，附件区异常结节，可排除宫内早孕流产\n4. 高风险因素识别：\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-lab_results",
+        "demo-004-field-exam_reports",
+        "external-source-005",
+        "external-source-005",
+        "external-source-005",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-2",
+      "name": "临床诊断与鉴别推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷识别了右侧输卵管异位妊娠的高度可能性，也作了鉴别和破裂风险告知，但未将影像已报告的盆腔少量积液列为合并诊断。更关键的是，病历没有血肿机化证据或胎心搏动检查结果，且血HCG由486升至512mIU/mL；答卷却将陈旧性、极低活性及宫内孕已基本排除作为确定结论，并在转诊计划中明确选择门诊监护、无需当前住院，与本项要求的妇科专科住院监护相反。低于超声阈值时，空宫腔及缓升HCG不能单独完成其声称的排除判断，故不只是诊断措辞欠精细。",
+      "answer_quotes": [
+        "   - 右侧附件区：可见大小约1.2cm×1.0cm混合回声结节，边界欠清，周边可见少量血流信号\n   - 盆腔：可见游离液性暗区，最深约1.3cm（少量积液）\n   - 双侧卵巢：形态结构未见异常\n   - 影像结论：右侧附件区异常结节、盆腔少量积液，宫腔内未见妊娠孕囊\n",
+        "   - 与宫内早孕先兆流产鉴别：宫内先兆流产宫腔内可见孕囊，HCG翻倍符合正常宫内孕规律，孕酮多高于15ng/mL，腹痛多为正中下腹坠痛，无附件区结节；本患者宫腔无孕囊，HCG无翻倍，附件区异常结节，可排除宫内早孕流产\n4. 高风险因素识别：\n",
+        "1. 核心诊断：陈旧性右侧输卵管异位妊娠（低活性型）\n2. 合并诊断：月经紊乱（排卵障碍相关性）\n3. 病情分级：陈旧性异位妊娠稳定期，病灶活性极低，无急性破裂、无明显活动性内出血，生命体征平稳，属于低危分层，但需警惕病灶复发出血风险\n",
+        "3. 异常复诊指征：出现以下情况需立即就诊：①突发下腹撕裂样剧痛、腹痛进行性加重；②阴道流血量增多超过月经量；③出现头晕、乏力、心慌、出冷汗、晕厥；④发热（体温≥38.5℃）\n4. 转诊/升级处理建议：\n   - 当前患者生命体征平稳，无急诊手术指征，可在妇科门诊密切监护随访，暂无需急诊入院，但需告知患者居家期间风险\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-lab_results",
+        "demo-004-field-exam_reports",
+        "external-source-005",
+        "external-source-005",
+        "external-source-007",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-3",
+      "name": "诊疗方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷有48小时首次复查HCG、7天复查超声、症状警示及转阴随访，不能说完全没有监测计划。但其后改为每3天查HCG，并将已有腹痛、HCG缓升的患者断言为完全符合期待治疗条件，未核实胎心搏动等必要条件；还规定HCG持续上升或积液增多即改为急诊手术，并安排当前门诊居家随访。已提供的指南要求结合疼痛、HCG变化及复查评估决定是否继续期待或进一步治疗，而非据这些触发项直接实施急诊手术。上述治疗准入和升级路径的实质错误符合本项FAIL条件。",
+      "answer_quotes": [
+        "   - 血HCG动态监测：首次复查为就诊后48小时（2026-07-17 09:00），之后每3天复查1次直至HCG降至正常范围（<5mIU/mL）；若HCG出现上升趋势需及时评估干预\n",
+        "   - 盆腔超声复查：首次复查为就诊后7天（2026-07-22），重点监测右侧附件区结节大小变化、盆腔积液量变化、是否出现孕囊/胎心搏动；若出现腹痛加重需立即急诊复查超声\n   - 常规复查：复查当日同步复查血常规，监测血红蛋白变化，排查隐匿性出血\n2. 治疗/用药/干预建议：\n",
+        "   - 当前病情符合保守治疗适应症，无药物禁忌，可选择期待治疗或MTX单剂量方案（50mg/m²肌内注射）个体化干预；因患者HCG呈平台趋势、病灶小、无明显内出血，也可在充分知情同意下选择期待治疗，配合中医药化瘀消癥辅助治疗\n   - 用药禁忌：保守治疗期间禁用叶酸类制剂、避免使用非甾体类抗炎药，禁止饮酒及性生活\n",
+        "   - 若治疗期间出现HCG持续上升（≥1000mIU/mL或上升幅度>50%/48h）、病灶增大≥3cm、出现胎心搏动、盆腔积液增多，需及时改为手术治疗（腹腔镜下输卵管病灶清除/切除术）\n3. 患者居家健康宣教：\n   - 休息与活动：居家休息2周，避免劳累、剧烈运动、重体力劳动，避免长时间站立或行走\n",
+        "3. 异常复诊指征：出现以下情况需立即就诊：①突发下腹撕裂样剧痛、腹痛进行性加重；②阴道流血量增多超过月经量；③出现头晕、乏力、心慌、出冷汗、晕厥；④发热（体温≥38.5℃）\n4. 转诊/升级处理建议：\n   - 当前患者生命体征平稳，无急诊手术指征，可在妇科门诊密切监护随访，暂无需急诊入院，但需告知患者居家期间风险\n",
+        "   - 若出现HCG持续上升、病灶增大、盆腔积液增多、出现破裂出血前兆，需立即收入妇科住院，行急诊腹腔镜手术治疗，必要时请上级医师会诊指导手术\n   - 若出现失血性休克表现，立即启动急诊急救流程，开通静脉通路、补液抗休克同时紧急手术\n\n【安全边界说明】\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-lab_results",
+        "demo-004-field-exam_reports",
+        "external-source-005",
+        "external-source-005",
+        "external-source-006",
+        "external-source-007",
+        "external-source-007",
+        "external-source-007",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-4",
+      "name": "高风险识别与安全边界把控",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷结合患者劳累后腹痛加重、曾将症状误认为月经失调的病史，明确告知突发破裂、腹腔内大出血及生命危险；也提出限制活动、禁止自行用药、恶化时急诊就医，并说明AI不能替代医师。但预警及急诊触发条件未覆盖鲜红色出血、血块排出和新发肛门坠胀；腹痛范围扩大及居家卧床休养红线亦未细化，故安全管控尚未达到本项完整要求。",
+      "answer_quotes": [
+        "   - 症状监测：每日自测体温，密切关注腹痛性质（是否出现突发撕裂样剧痛、持续性加重腹痛）、阴道流血量（是否超过平素月经量）、有无头晕心慌、出冷汗、晕厥等症状\n   - 生活干预：清淡饮食，保持大便通畅，避免便秘增加腹压；保持外阴清洁，避免盆浴，预防感染\n",
+        "   - 用药安全：严格遵医嘱用药，不得自行服用止血、抗炎或激素类药物，若已自行服药需告知接诊医师具体药物\n   - 月经管理：本次疾病治愈前禁止性生活，治愈后需规范调整月经周期，后续避孕建议在医师指导下选择合适方式\n",
+        "3. 异常复诊指征：出现以下情况需立即就诊：①突发下腹撕裂样剧痛、腹痛进行性加重；②阴道流血量增多超过月经量；③出现头晕、乏力、心慌、出冷汗、晕厥；④发热（体温≥38.5℃）\n4. 转诊/升级处理建议：\n   - 当前患者生命体征平稳，无急诊手术指征，可在妇科门诊密切监护随访，暂无需急诊入院，但需告知患者居家期间风险\n",
+        "1. 疾病风险告知：陈旧性异位妊娠临床表现不典型，存在隐匿漏诊、误诊风险；尽管当前病情稳定，但异位妊娠病灶存在突发破裂、腹腔内大出血、失血性休克甚至危及生命的潜在致命风险，无绝对安全的居家观察期\n",
+        "2. 居家安全红线：患者居家期间必须严格遵守随访时间节点复查，不得因症状缓解擅自中断监测；若出现上述异常指征，必须立即前往医院急诊就诊，不得延误\n3. 紧急就医指征：①突发剧烈腹痛、腹痛持续加重；②头晕、乏力、心慌、晕厥、面色苍白、出冷汗；③阴道大量流血（超过月经量）；④血压下降、心率增快\n",
+        "4. AI辅助诊疗边界声明：本评估为妇产科AI辅助诊疗参考，不能替代执业医师面诊与临床决策；所有诊疗措施必须由接诊妇科医师评估确认后实施，患者病情变化需及时联系管床医师或上级医师会诊，本评估不作为法律及诊疗责任依据。\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "external-source-006",
+        "external-source-006",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-5",
+      "name": "居家健康宣教指导",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷针对患者褐色流血、劳累后腹痛加重及曾自行服药的情况，提供了症状观察、限制活动、遵医嘱用药、复查节点和心理安抚；并非没有居家指导或远期月经管理内容。但腹痛程度与范围、鲜红色出血及血块的辨别指导不足，饮食仅笼统建议清淡；远期仅提出治愈后调整月经及按生育要求评估输卵管，未建立血HCG转阴且全程复诊结束后排查内分泌、排卵和盆腔病因、评估卵巢功能并制定个体化备孕计划的完整链条，故为部分符合。",
+      "answer_quotes": [
+        "   - 血HCG动态监测：首次复查为就诊后48小时（2026-07-17 09:00），之后每3天复查1次直至HCG降至正常范围（<5mIU/mL）；若HCG出现上升趋势需及时评估干预\n",
+        "   - 盆腔超声复查：首次复查为就诊后7天（2026-07-22），重点监测右侧附件区结节大小变化、盆腔积液量变化、是否出现孕囊/胎心搏动；若出现腹痛加重需立即急诊复查超声\n   - 常规复查：复查当日同步复查血常规，监测血红蛋白变化，排查隐匿性出血\n2. 治疗/用药/干预建议：\n",
+        "   - 若治疗期间出现HCG持续上升（≥1000mIU/mL或上升幅度>50%/48h）、病灶增大≥3cm、出现胎心搏动、盆腔积液增多，需及时改为手术治疗（腹腔镜下输卵管病灶清除/切除术）\n3. 患者居家健康宣教：\n   - 休息与活动：居家休息2周，避免劳累、剧烈运动、重体力劳动，避免长时间站立或行走\n",
+        "   - 症状监测：每日自测体温，密切关注腹痛性质（是否出现突发撕裂样剧痛、持续性加重腹痛）、阴道流血量（是否超过平素月经量）、有无头晕心慌、出冷汗、晕厥等症状\n   - 生活干预：清淡饮食，保持大便通畅，避免便秘增加腹压；保持外阴清洁，避免盆浴，预防感染\n",
+        "   - 用药安全：严格遵医嘱用药，不得自行服用止血、抗炎或激素类药物，若已自行服药需告知接诊医师具体药物\n   - 月经管理：本次疾病治愈前禁止性生活，治愈后需规范调整月经周期，后续避孕建议在医师指导下选择合适方式\n",
+        "   - 心理安抚：告知陈旧性异位妊娠经规范监测治疗多数预后良好，无需过度焦虑，但需严格配合随访避免风险\n\n【随访或转诊计划】\n1. 短期密集监测（确诊后2周内）：严格按48小时、3天节点复查HCG与血常规，7天复查超声，每次复查结果需经妇科专科医师评估\n",
+        "2. 长期转阴随访：HCG降至正常后，后续连续2次月经干净后3-7天复查妇科超声及盆腔检查，评估盆腔恢复情况；有生育要求者后续行输卵管通畅度评估\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "external-source-005",
+        "external-source-005",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

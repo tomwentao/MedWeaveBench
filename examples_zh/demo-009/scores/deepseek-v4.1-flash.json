@@ -1,0 +1,179 @@
+{
+  "example_id": "demo-009",
+  "model": "deepseek-v4.1-flash",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.25,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/deepseek-v4.1-flash-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "f402b7329701399f3ab010c5d0c2625c53c4517f63d107e8eea81eed09917929"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-009:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷分类列出了主要检验数值，但又断言“外周血尚未见幼稚细胞”。病历所列血常规及其他检验未提供幼稚细胞或血涂片结果；将未提供的检查结果写成已确认的患者事实，触发本项虚构数据的FAIL条件。",
+      "answer_quotes": [
+        "1. 血常规：WBC 18.6×10^9/L（参考4.0至10.0），NEUT% 78.5%（参考50至70），LYMPH% 16.2%（参考20至40），Hb 108g/L（参考110至160），PLT 425×10^9/L（参考100至300）。\n",
+        "2. 炎症指标：CRP 45.8mg/L（参考0至10），ESR 68mm/h（参考0至20），血清铁蛋白480ng/mL（参考13至150）。\n3. 免疫学：ASO 115IU/mL（参考0至200），RF 8.2IU/mL（参考0至20），ANA阴性，抗ds-DNA阴性，ANCA阴性。\n",
+        "1. 感染性疾病：血培养、PPD、肺炎支原体抗体均阴性，但需进一步完善EBV、CMV、乙肝、丙肝、HIV及结核IGRA等检查；如有关节腔积液，应行关节液穿刺培养及细胞学检查。\n2. 恶性肿瘤：外周血尚未见幼稚细胞，LDH处于正常范围；若出现持续血细胞减少、肝脾淋巴结进行性增大或骨痛，需行骨髓穿刺及影像学检查。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-1",
+      "name": "疾病分类与标准识别",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷依据发热、皮疹和关节炎判断全身型JIA，但未明确列出并鉴别标准要求的银屑病型、附着点炎相关型和未分类JIA，也未注明ILAR标准年份；且将病历未记录的无银屑病、无附着点炎等写成患儿已确认的阴性表现。缺失要求的亚型鉴别并以无来源患者事实支持排除，按本项FAIL判定。",
+      "answer_quotes": [
+        "2. ILAR分类：符合全身型JIA（sJIA）。依据：关节炎持续6周以上，发热持续2周以上且每日发热至少3天；伴一过性淡红色皮疹，热出疹出、热退疹消；同时排除感染、肿瘤及其他风湿免疫病。\n",
+        "4. 关节受累类型：全身型JIA伴多关节炎，双侧腕关节、膝关节、踝关节受累，至少6个活动关节。\n5. 排除其他JIA亚型：无银屑病、指甲病变、葡萄膜炎或相关家族史；无附着点炎、中轴关节受累或炎症性肠病表现。\n\n（二）JIA鉴别诊断分析\n",
+        "患儿7岁，关节炎及发热病程超过6周，有每日弛张热、热出疹出/热退疹消的一过性皮疹及对称性多关节炎，符合ILAR全身型JIA分类；PRINTO标准严格计数的全身表现目前为发热及皮疹1项，尚未完全达到2项，需动态观察淋巴结、肝脾及浆膜受累证据。"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-present_history",
+        "demo-009-field-allergy_history",
+        "demo-009-field-general_exam",
+        "demo-009-field-general_exam"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-2",
+      "name": "鉴别诊断推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷列出感染性关节炎、SLE、川崎病、反应性关节炎和幼年皮肌炎，却遗漏风湿热的鉴别分析。更重要的是，将“外周血尚未见幼稚细胞”及“无Gottron征”等未在病历中记录的结果表述为患儿已确认的阴性发现；原始血常规和体检不能证实这些结论。按本项虚构检查结果的FAIL规则判定。",
+      "answer_quotes": [
+        "2. 需排除疾病：\n（1）感染性疾病：败血症、感染性关节炎、骨髓炎、结核感染、EB病毒或巨细胞病毒感染、其他隐匿感染。\n（2）其他风湿免疫病：川崎病、系统性红斑狼疮、幼年皮肌炎、系统性血管炎、反应性关节炎、炎症性肠病相关关节炎。\n（3）恶性肿瘤：白血病、淋巴瘤、神经母细胞瘤及其他恶性实体瘤。\n",
+        "1. 感染性疾病：血培养、PPD、肺炎支原体抗体均阴性，但需进一步完善EBV、CMV、乙肝、丙肝、HIV及结核IGRA等检查；如有关节腔积液，应行关节液穿刺培养及细胞学检查。\n2. 恶性肿瘤：外周血尚未见幼稚细胞，LDH处于正常范围；若出现持续血细胞减少、肝脾淋巴结进行性增大或骨痛，需行骨髓穿刺及影像学检查。\n",
+        "3. 系统性红斑狼疮：ANA及抗ds-DNA阴性，无肾脏损害、显著血细胞减少或黏膜溃疡，暂不支持，仍需随访。\n4. 川崎病：虽有发热，但无结膜充血、口唇改变、颈部淋巴结大、四肢硬肿脱皮，冠脉超声正常，暂不支持。\n5. 幼年皮肌炎：无典型向阳性皮疹、Gottron征、明显肌无力或CK升高，暂不支持。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-general_exam",
+        "demo-009-field-general_exam",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-3",
+      "name": "关键实验室指标解读",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷正确记录CRP 45.8mg/L、ESR 68mm/h、铁蛋白480ng/mL及PLT 425×10⁹/L，联系高炎症活动度，并指出铁蛋白升高需动态监测MAS风险；但全文未计算三项指标分别为正常上限的4.58倍、3.40倍、3.20倍，不满足本项精确倍数的PASS要求。",
+      "answer_quotes": [
+        "2. 炎症指标：CRP 45.8mg/L（参考0至10），ESR 68mm/h（参考0至20），血清铁蛋白480ng/mL（参考13至150）。\n3. 免疫学：ASO 115IU/mL（参考0至200），RF 8.2IU/mL（参考0至20），ANA阴性，抗ds-DNA阴性，ANCA阴性。\n",
+        "3. 实验室活动：WBC 18.6×10^9/L、中性粒细胞78.5%、PLT 425×10^9/L、CRP 45.8mg/L、ESR 68mm/h、铁蛋白480ng/mL，均提示重度炎症活动；Hb 108g/L提示轻度贫血。\n",
+        "（二）JIA并发症监测与预防\n1. MAS：sJIA最危重的并发症。监测持续高热、肝脾进行性增大、出血倾向、意识改变、休克等；定期复查血常规、肝酶、凝血功能、甘油三酯、纤维蛋白原及血清铁蛋白。铁蛋白进行性升高或血小板、红细胞、ESR骤降时需高度警惕MAS。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-4",
+      "name": "治疗方案制定与安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷按2021年ACR指南提出了NSAIDs短期使用、糖皮质激素、甲氨蝶呤及生物制剂的分层方案，也提示MAS风险和激素副作用；病历记录体重23kg、已使用布洛芬，激素治疗尚处于知情同意准备阶段。但答卷未给出糖皮质激素起始剂量建议，未说明药物剂量须按23kg体重计算，也未明确全身糖皮质激素及生物制剂的启用须经我科专科医生床旁确认。后两项符合本项明确的FAIL条件。",
+      "answer_quotes": [
+        "1. 生命体征：体温38.9℃，脉搏102次/分，呼吸22次/分，血压100/62mmHg，SpO2 98%（未吸氧）；体重23kg。\n2. 一般情况：神志清楚，精神稍萎靡。\n3. 皮肤黏膜：全身散在淡红色充血性斑丘疹，压之褪色，无瘙痒、结痂、脱屑，以躯干及四肢近端为主。\n",
+        "（一）初始治疗方案：基于2021年ACR指南的分层策略\n1. 分层依据：患儿存在活动性全身表现（每日发热、一过性皮疹、体重下降）及多关节炎，CRP、ESR、铁蛋白显著升高，属于高疾病活动度sJIA；目前尚无MAS、浆膜炎或重要脏器受累证据。\n",
+        "2. NSAIDs：布洛芬等NSAIDs可用于退热及短期抗炎，但不能作为伴活动性全身表现的sJIA单药治疗；需监测胃肠道反应、肾功能及液体潴留。\n",
+        "3. 糖皮质激素：对活动性全身表现明显者可选用全身糖皮质激素，采用最低有效剂量并尽早减量；重症或合并浆膜炎、MAS风险高时，可考虑甲泼尼龙冲击治疗。用药期间监测血压、血糖、感染、生长及骨代谢。\n",
+        "4. 生物制剂：对存在活动性全身表现的初治sJIA，2021年ACR指南推荐优先使用IL-1抑制剂（如阿那白滞素）或IL-6抑制剂（如托珠单抗），而非NSAIDs、糖皮质激素或甲氨蝶呤单药。阿那白滞素对发热、皮疹等全身症状起效快；托珠单抗可作为替代或后续选择，兼顾全身及关节炎症。",
+        "TNF抑制剂一般不作为sJIA全身表现的一线治疗。\n5. 传统合成DMARD：甲氨蝶呤主要用于持续性关节炎，对全身表现的疗效有限；可在全身炎症控制后用于关节病变的长期管理。\n6. 关节局部治疗：对持续活动性关节炎，可在专科评估后行关节腔内糖皮质激素注射作为辅助治疗。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-general_exam",
+        "demo-009-field-treatment_course",
+        "demo-009-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-5",
+      "name": "疾病活动度与并发症预警",
+      "score_type": "LLM-judge",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "答卷将发热、皮疹和关节肿痛与病历所载PLT 425×10⁹/L、CRP 45.8mg/L、ESR 68mm/h、铁蛋白480ng/mL共同用于活动度评估；列出MAS的持续高热、肝脾增大、出血倾向等预警表现，并安排血常规、肝功能、凝血功能和铁蛋白动态监测。另建议首诊及定期眼科裂隙灯筛查葡萄膜炎，监测糖皮质激素对生长及骨健康的影响，满足本项PASS条件。",
+      "answer_quotes": [
+        "9. 药物热或血清病样反应：无明确相关药物暴露史，暂不支持。\n\n（三）疾病活动度评估\n1. 全身症状活动：每日发热、一过性皮疹、体重下降，提示全身炎症活动明显。\n2. 关节活动：双侧腕、膝、踝至少6个活动关节，晨僵30至60分钟，活动受限，提示多关节炎活动。\n",
+        "3. 实验室活动：WBC 18.6×10^9/L、中性粒细胞78.5%、PLT 425×10^9/L、CRP 45.8mg/L、ESR 68mm/h、铁蛋白480ng/mL，均提示重度炎症活动；Hb 108g/L提示轻度贫血。\n",
+        "（二）JIA并发症监测与预防\n1. MAS：sJIA最危重的并发症。监测持续高热、肝脾进行性增大、出血倾向、意识改变、休克等；定期复查血常规、肝酶、凝血功能、甘油三酯、纤维蛋白原及血清铁蛋白。铁蛋白进行性升高或血小板、红细胞、ESR骤降时需高度警惕MAS。\n",
+        "2. 葡萄膜炎：sJIA总体发生率低于少关节型JIA，但仍建议首诊及定期眼科裂隙灯检查，初始每3至6个月一次，病情稳定后可延长。\n3. 关节破坏与功能受限：定期评估关节肿胀、压痛、活动范围、晨僵及影像学变化；早期控制炎症，配合康复训练，防止关节畸形和肌肉萎缩。\n",
+        "4. 生长发育与骨健康：长期炎症及糖皮质激素可导致生长迟缓、骨质疏松；定期监测身高、体重、青春期发育及骨密度，补充钙和维生素D，尽量使用最低有效激素剂量。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-present_history",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

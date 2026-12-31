@@ -1,0 +1,313 @@
+================================================================================
+   Postmenopausal_Hypertension_Clinical_Assessment
+   Clinical Assessment Document for Postmenopausal Hypertension in Women
+================================================================================
+
+Medical Institution: Department of Cardiology
+Assessing Physician Staff ID: CLINICIAN-demo-002
+Patient ID (MRN): PATIENT-demo-002
+FHIR Patient ID: p-demo-002
+Patient Sex: Female
+Patient Age: 67 years
+Assessment Time: 2026-08-24 09:30
+
+================================================================================
+Part 1: Conclusions on Ambulatory Blood Pressure and Target Organ Damage Assessment
+================================================================================
+
+I. Core Parameters and Assessment of Ambulatory Blood Pressure Monitoring (ABPM)
+
+1. Office BP: 158/94 mmHg (seated, right upper arm); pulse pressure 64 mmHg.
+2. 24-hour ambulatory blood pressure monitoring results (external hospital, within 1 week):
+   - Total valid readings over 24 hours: 96 (adequate data validity)
+   - 24-hour mean BP: 153/93 mmHg (markedly higher than normal reference <130/80 mmHg)
+   - Daytime mean BP: 156/95 mmHg (markedly higher than normal reference <135/85 mmHg)
+   - Nighttime mean BP: 147/88 mmHg (markedly higher than normal reference <120/70 mmHg)
+   - Nocturnal BP dipping rate: <10%, indicating a non-dipper BP rhythm
+   - ABPM conclusion: Essential hypertension, abnormal circadian BP rhythm
+
+3. Ambulatory blood pressure assessment conclusion:
+   The patient's 24-hour, daytime, and nighttime mean BP values all markedly exceed normal thresholds, and she exhibits a typical non-dipper BP pattern.
+   Non-dipper BP is particularly common in postmenopausal women and is closely associated with autonomic dysfunction, increased sympathetic nervous activity, and activation of the renin-angiotensin-aldosterone system (RAAS) caused by estrogen deficiency. A non-dipper BP pattern is an independent risk factor for cardiovascular events and target organ damage, with prognostic significance even exceeding that of isolated elevation in absolute BP values.
+
+II. Objective Evidence of Target Organ Damage
+
+1. Cardiac Target Organ Damage — Left Ventricular Hypertrophy (LVH):
+   - Echocardiography (external hospital, within 1 week): interventricular septal thickness (IVS) ~11 mm, left ventricular posterior wall thickness (LVPW) ~11 mm, left ventricular end-diastolic diameter (LVEDD) ~45 mm.
+   - Body surface area (BSA) = 1.47 m² (height 155 cm, weight 50 kg)
+   - Left ventricular mass (LVM) calculated using the Devereux formula: ~175 g
+   - Left ventricular mass index (LVMI): ~119 g/m² (diagnostic criterion for LVH in women: LVMI > 95 g/m²)
+   - Left ventricular ejection fraction (LVEF): ~65% (preserved systolic function)
+   - Mild mitral and tricuspid regurgitation
+   - Assessment: Definite concentric left ventricular hypertrophy is present, providing objective evidence of hypertensive cardiac target organ damage. Although LVEF is normal, the possibility of diastolic dysfunction warrants attention.
+
+2. Vascular Target Organ Damage — Carotid Atherosclerosis:
+   - Carotid color Doppler ultrasound (this hospital): bilateral common carotid artery intima-media thickness (IMT) ~1.1 mm (normal <1.0 mm; ≥1.0 mm indicates thickening); a hypoechoic plaque measuring ~6.5 mm × 1.8 mm is visible at the left common carotid artery bifurcation, with a relatively smooth surface.
+   - Conclusion: Bilateral carotid atherosclerosis with left-sided plaque formation.
+   - Assessment: Carotid IMT thickening combined with plaque formation provides definitive evidence of vascular target organ damage. Hypoechoic plaque suggests a higher lipid component, representing an unstable plaque feature that requires active intervention.
+
+3. Renal Assessment:
+   - Serum creatinine 78 μmol/L (normal range 44-104), qualitative urine protein negative, urine sediment microscopy unremarkable.
+   - Estimated eGFR within normal range. Currently no definitive evidence of renal target organ damage, though uric acid is 360 μmol/L, slightly above the upper limit of normal (155-357 μmol/L), requiring dynamic monitoring.
+
+4. Electrocardiogram: Sinus rhythm, heart rate 82 bpm, normal axis, no obvious ischemic ST-T segment changes.
+   Currently no direct electrocardiographic evidence of myocardial ischemia.
+
+III. Etiological Interpretation of Target Organ Damage (Based on Pathophysiological Mechanisms of Postmenopausal Hypertension)
+
+   Based on the Expert Consensus on the Management of Hypertension in Women and relevant evidence-based studies, the pathophysiological mechanisms of postmenopausal hypertension in women mainly include the following aspects, which can explain this patient's target organ damage:
+
+   1. Estrogen withdrawal effect: The patient has been postmenopausal for 15 years and has long lacked the cardiovascular protective effects of estrogen. Estrogen maintains vascular elasticity by promoting nitric oxide (NO) release and inhibiting endothelin-1 (ET-1) expression. The sharp decline in estrogen levels after menopause leads to endothelial dysfunction and decreased vascular compliance, accelerating atherosclerosis. This directly explains the patient's carotid IMT thickening and plaque formation.
+
+   2. RAAS activation: After menopause, estrogen's inhibitory effect on the RAAS weakens and angiotensin II levels rise, promoting cardiomyocyte hypertrophy and interstitial fibrosis; this is an important mechanistic basis for the patient's left ventricular hypertrophy (LVMI 119 g/m²).
+
+   3. Sympathetic nervous system hyperactivity: Estrogen deficiency enhances central and peripheral sympathetic activity, leading to increased heart rate, elevated peripheral resistance, and loss of the circadian BP rhythm (non-dipper pattern). The patient's heart rate of 82 bpm is on the high side, consistent with sympathetic hyperactivity.
+
+   4. Sex differences in increased arterial stiffness: According to data from the Hordaland Health Study (published in High Blood Press Cardiovasc Prev in 2025), in a 68-year-old community population, the strength of association between hypertension and increased arterial stiffness (cfPWV > 10 m/s) was significantly higher in women than in men (women OR 5.81, 95% CI 3.86-8.75 vs. men OR 2.70, 95% CI 1.87-3.89; sex interaction p<0.05). In addition, central systolic BP in women was associated with arterial stiffness independently of brachial BP (women OR 1.03, p=0.009; men OR 1.00, p=0.837). This study suggests that postmenopausal women may bear a heavier arterial target organ burden than men at the same BP level, providing an important sex-specific mechanistic explanation for this patient's carotid and cardiac target organ damage. (Note: This study is a cross-sectional observational study and cannot directly prove individual causality.)
+
+================================================================================
+Part 2: Rationality Analysis of Current Antihypertensive Efficacy and BP Adjustment Plan
+================================================================================
+
+I. Composition and Efficacy Assessment of Current Antihypertensive Regimen
+
+1. Current Medications:
+   - Amlodipine besylate tablets: initial dose 5 mg qd; the patient self-escalated the dose to 10 mg qd
+   - Irbesartan tablets: specific dose not detailed in the medical record, presumed to be standard dose
+   - Atorvastatin calcium tablets: 10 mg qn, taken intermittently (poor adherence)
+
+2. Efficacy Assessment:
+   - Initially, amlodipine 5 mg lowered BP to around 145/90 mmHg, showing some antihypertensive effect.
+   - Over the past 1 month, BP fluctuated between 150-160/92-96 mmHg, indicating suboptimal control.
+   - After the patient self-escalated amlodipine to 10 mg, BP still did not reach target.
+   - Office BP on admission was 158/94 mmHg and 24h ABPM mean was 153/93 mmHg, both far from target.
+   - Conclusion: The current antihypertensive regimen has poor efficacy and BP control has failed.
+
+II. Root-Cause Analysis of Poor Antihypertensive Efficacy
+
+1. Irrational Pharmacotherapy Regimen:
+   - Initial monotherapy (CCB) was insufficiently potent for grade 2 hypertension (peak 168/98 mmHg); combination therapy should have been initiated.
+   - The patient self-escalated amlodipine to 10 mg rather than combining with a drug of another mechanism, representing irrational dose escalation. Beyond 5 mg, amlodipine provides limited additional BP-lowering gain while increasing the risk of adverse reactions (edema, palpitations).
+   - Although irbesartan was prescribed, the medical record does not clarify whether it was regularly taken in combination or at an adequate dose.
+
+2. Special Pathophysiological Factors in Postmenopausal Women:
+   - Estrogen deficiency leads to RAAS activation and sympathetic hyperactivity, making a single CCB insufficient to comprehensively cover multiple pressor mechanisms.
+   - Non-dipper BP indicates persistent nocturnal sympathetic excitation, requiring a long-acting combination regimen with 24-hour coverage.
+   - Increased arterial stiffness (such as the female-specific association revealed by the Hordaland study) limits the efficacy of strategies relying solely on reducing peripheral resistance.
+
+3. Patient Factors:
+   - Anxiety and psychological stress can cause sustained sympathetic activation, counteracting the efficacy of antihypertensive drugs.
+   - Poor sleep impairs nocturnal BP dipping and worsens the non-dipper pattern.
+   - Intermittent use of atorvastatin leads to poor lipid control, accelerating atherosclerosis progression.
+   - Low physical activity and high mental workload constitute a lifestyle unfavorable for BP control.
+
+4. Iatrogenic Factors:
+   - Combination antihypertensive therapy was not initiated promptly during primary-care visits.
+   - Lack of effective guidance and monitoring regarding the patient's self-adjustment of medications.
+
+III. BP Risk Positioning Based on Sex Differences in Female Cardiovascular Event Risk
+
+   Based on studies such as Ji et al. (Circulation, 2021), the threshold for the association between BP and cardiovascular events is lower in women than in men; that is, women face significantly elevated cardiovascular risk at lower BP levels. Combined with the Hordaland study (2025), 68-year-old women even with high-normal BP (130-139/85-89 mmHg) already have a significantly increased risk of arterial stiffness (OR 2.56, 95% CI 1.43-4.56), and the risk is even higher in the hypertensive stage (OR 5.81). This patient's 24h mean BP of 153/93 mmHg far exceeds the diagnostic threshold for hypertension; superimposed with non-dipper rhythm, left ventricular hypertrophy, carotid plaque, and other evidence of multiple target organ damage, as well as the strong female-specific BP-arterial stiffness association, she should be categorized as high/very high cardiovascular risk.
+
+IV. BP Adjustment Plan
+
+1. Quantitative BP-Lowering Targets:
+   - Office BP target: <140/90 mmHg (initial target), further lowered to <130/80 mmHg if well tolerated
+   - 24h ABPM mean BP target: <130/80 mmHg
+   - Daytime mean BP target: <135/85 mmHg
+   - Nighttime mean BP target: <120/70 mmHg
+   - Restore dipper BP rhythm (nocturnal BP dipping rate 10%-20%)
+   - Note: The patient is 67 years old and lean (BMI 20.8); BP should not be lowered too rapidly or too low to avoid cerebral hypoperfusion.
+
+2. Pharmacotherapy Adjustment Plan:
+
+   Recommended regimen: Stepwise combination strategy of ARB + CCB (optimized dose) ± diuretic
+
+   (1) Step 1 Optimization (Immediate implementation):
+       - Irbesartan 150 mg qd → adjust to 150-300 mg qd (full-dose ARB)
+         Mechanistic rationale: Blocks excessive RAAS activation, reverses left ventricular hypertrophy, and improves arterial stiffness. ARBs offer particular target-organ protective advantages in postmenopausal women by antagonizing post-estrogen-withdrawal RAAS hyperactivity. Evidence source: The 2023 ESH Guidelines recommend ARBs as first-line therapy for hypertension complicated by LVH; the Expert Consensus on the Management of Hypertension in Women emphasizes prioritizing RAAS inhibitors in postmenopausal women.
+       - Amlodipine besylate 10 mg qd → titrate down to 5 mg qd
+         Rationale: The 10 mg dose offers limited additional BP reduction while increasing the risk of adverse reactions (the patient already has occasional chest tightness and palpitations); combined with a full-dose ARB, 5 mg achieves synergistic enhancement. CCBs lower afterload by dilating peripheral arteries and have complementary mechanisms when combined with an ARB.
+       - A single-pill combination (SPC), such as irbesartan/amlodipine fixed-dose combination, is recommended to improve adherence.
+
+   (2) Step 2 Optimization (Assess after 2-4 weeks; if target not achieved):
+       - Add a low-dose thiazide-like diuretic: indapamide sustained-release tablets 1.5 mg qd
+         Mechanistic rationale: Postmenopausal women often exhibit increased salt sensitivity, and diuretics effectively reduce volume load. Indapamide also possesses mild vasodilatory effects with minimal metabolic impact, making it suitable for older women. Evidence source: The HYVET study confirmed the benefits of indapamide in elderly hypertension; the ESH guidelines recommend the ARB + CCB + diuretic triple regimen as second-line intensification.
+
+   (3) Specific Management for Non-Dipper BP:
+       - Consider shifting irbesartan or one of the antihypertensive agents to bedtime dosing (chronotherapy) to promote nocturnal BP dipping and restore a dipper rhythm.
+         Evidence basis: Some studies suggest that bedtime dosing of RAAS inhibitors can improve non-dipper BP patterns and reduce nocturnal cardiovascular event risk.
+
+================================================================================
+Part 3: Comprehensive Management Targets for Comorbid Risk Factors
+================================================================================
+
+I. Management of Dyslipidemia
+
+1. Current Lipid Profile:
+   - TC 5.8 mmol/L (↑, reference 2.8-5.2)
+   - TG 2.1 mmol/L (↑, reference 0.56-1.7)
+   - LDL-C 3.8 mmol/L (↑, reference 0-3.4)
+   - HDL-C 1.2 mmol/L (normal range)
+   - Diagnosis: Mixed hyperlipidemia
+
+2. Quantitative Lipid-Lowering Targets:
+   Given that the patient has hypertension complicated by carotid atherosclerotic plaque, left ventricular hypertrophy, and multiple cardiovascular risk factors (advanced age, female sex, postmenopausal status, family history, history of gestational hypertension), she is classified as high risk or very high risk by ASCVD risk assessment:
+   - LDL-C target: <1.8 mmol/L (high-risk standard), or <1.4 mmol/L with ≥50% reduction from baseline if assessed as very high risk
+   - Non-HDL-C target: <2.6 mmol/L (high risk) or <2.2 mmol/L (very high risk)
+   - TG target: <1.7 mmol/L
+
+3. Lipid-Lowering Medication Adjustment:
+   - Adjust atorvastatin calcium tablets from intermittent 10 mg to regular 20 mg qn
+   - If LDL-C does not reach target after 4-6 weeks, increase to 40 mg or combine with ezetimibe 10 mg qd
+   - Emphasize the importance of regular daily dosing, informing the patient that intermittent dosing cannot achieve stable plaque stabilization
+   - Regularly monitor liver function and muscle enzymes
+
+II. Comprehensive Management of Carotid Atherosclerosis
+
+1. Current Status: Bilateral carotid IMT 1.1 mm; left hypoechoic plaque 6.5 × 1.8 mm
+2. Management Goals:
+   - Delay IMT progression and strive for plaque stabilization (transition from hypoechoic to hyperechoic/calcified)
+   - Prevent plaque rupture and thromboembolic events
+3. Comprehensive Measures:
+   - Strict BP control (as described above)
+   - Intensive lipid-lowering therapy (plaque-stabilizing effect of statins)
+   - Consider adding antiplatelet therapy: aspirin 100 mg qd (decide after assessing bleeding risk)
+   - Repeat carotid ultrasound every 6-12 months to monitor plaque changes
+
+III. Management of Other Risk Factors
+
+1. Mildly Elevated Uric Acid (360 μmol/L, upper reference limit 357):
+   - No pharmacologic intervention needed currently; recommend adequate hydration and a low-purine diet
+   - Avoid medications that raise uric acid (e.g., high-dose thiazide diuretics should be used with caution)
+   - Regular monitoring
+
+2. Fasting Blood Glucose 5.6 mmol/L (high-normal):
+   - Borderline prediabetes; lifestyle intervention required
+   - Repeat fasting blood glucose and HbA1c every 6 months
+
+3. History of Gestational Hypertension:
+   - Prior gestational hypertension is an independent risk factor for long-term cardiovascular disease and chronic hypertension
+   - Incorporate into overall risk assessment and strengthen long-term follow-up
+
+4. Family History: Hypertension in mother, coronary heart disease in father
+   - Genetic predisposition combined with environmental factors; intensify primary prevention
+
+================================================================================
+Part 4: Psychological/Psychiatric Interventions, Follow-Up, and Contingency Plans
+================================================================================
+
+I. Anxiety Assessment and Intervention
+
+1. Psychological Status Assessment:
+   - Physical exam findings: Mild anxiety observed during conversation, slightly rapid speech, excessive preoccupation with her own health status
+   - History of present illness: Poor mood/energy and sleep, occasional anxiety due to worry about her condition
+   - Background: Retired teacher, habitually engages in heavy mental activity with low physical exercise
+   - Assessment: Disease-related anxiety state is present, which may exacerbate sympathetic excitation and impair BP control
+
+2. Anxiety Intervention Plan:
+
+   (1) Non-pharmacologic interventions (first-line):
+       - Health education and cognitive restructuring: Explain the pathogenesis and controllability of postmenopausal hypertension in detail to eliminate catastrophic perceptions of the disease. Explain the safety of rational medication use to alleviate excessive worry about drug side effects (the patient previously refused external hospital recommendations for combination therapy due to fear of side effects).
+       - Mindfulness-based stress reduction (MBSR): Initially recommended; instruct daily 15-20 minutes of mindfulness meditation to reduce sympathetic tone and improve anxiety and sleep quality. Evidence support: Multiple RCTs show mindfulness interventions can adjunctively lower BP by 3-5 mmHg.
+       - Regular aerobic exercise: Brisk walking, swimming, etc., 5 days per week, 30-45 minutes per day. Exercise not only lowers BP but also promotes endorphin release, improving anxiety and depressive symptoms.
+       - Sleep hygiene guidance: Maintain a regular sleep-wake schedule, avoid electronic devices before bedtime, and use short-term melatonin if necessary to assist sleep improvement.
+
+   (2) Pharmacologic interventions (alternative/backup):
+       - If anxiety continues to markedly impair quality of life and BP control after 4-6 weeks of non-pharmacologic intervention, recommend psychiatry/psychology consultation to evaluate the need for short-course anxiolytic pharmacotherapy.
+       - A selective serotonin reuptake inhibitor (SSRI) such as sertraline may be considered for both anxiolytic efficacy and cardiovascular safety. Avoid benzodiazepines to prevent dependence.
+       - A beta-blocker (such as metoprolol extended-release tablets 23.75-47.5 mg qd) can simultaneously control heart rate, reduce sympathetic activity, and relieve somatic anxiety symptoms (palpitations, chest tightness), achieving multiple benefits at once.
+
+II. Lifestyle Intervention Plan
+
+1. Dietary Management:
+   - Low-salt diet: Daily sodium chloride intake <5 g (approximately equivalent to sodium <2 g)
+   - Potassium-rich diet: Increase intake of fresh vegetables and fruits (daily vegetables ≥500 g, fruits 200-350 g)
+   - DASH dietary pattern: Increase intake of whole grains, low-fat dairy products, fish, and nuts; reduce red meat and sweets
+   - Limit intake of saturated fatty acids and trans fatty acids
+
+2. Exercise Prescription:
+   - Primarily aerobic exercise: Moderate-intensity exercise such as brisk walking, swimming, or Tai Chi
+   - Frequency: ≥5 days per week, 30-45 minutes per session
+   - Target heart rate: (220 - 67) × 60%-70% ≈ 92-107 bpm
+   - Progress gradually; avoid sudden vigorous exertion
+
+3. Weight Management:
+   - Current BMI 20.8 kg/m², normal weight; maintain current weight
+
+4. Smoking Cessation and Alcohol Restriction:
+   - Patient denies smoking or alcohol history; continue maintaining
+
+III. Follow-Up Milestones
+
+1. Short-Term Follow-Up (in 1 month, tentatively late September 2026):
+   - Repeat tests: Office BP, 24-hour ambulatory BP monitoring, full lipid panel, liver and renal function, electrolytes, serum uric acid
+   - Assessment content: Antihypertensive efficacy and tolerability, lipid target attainment, changes in anxiety symptoms
+   - Decision point: If BP is not at target (office ≥140/90 or ABPM ≥130/80), initiate Step 2 optimization (add indapamide or adjust ARB dose)
+
+2. Mid-Term Follow-Up (in 3 months, November 2026):
+   - Repeat tests: Above laboratory tests + ECG
+   - Assessment content: BP stability, restoration of circadian rhythm, adverse drug reactions
+   - Repeat carotid ultrasound (once 6 months have elapsed since initial plaque detection)
+
+3. Long-Term Follow-Up (in 6 months, February 2027):
+   - Repeat tests: Comprehensive assessment including echocardiography (evaluating LVMI changes), carotid ultrasound, urine albumin-to-creatinine ratio (UACR)
+   - Assessment content: Whether target organ damage has reversed or stabilized; reassessment of overall cardiovascular risk
+
+4. Ongoing Follow-Up: Regular follow-up every 6-12 months thereafter
+
+IV. Trigger Conditions for Initiating Advanced Evaluation
+
+1. BP-Related Triggers:
+   - After 4-6 weeks of optimized triple antihypertensive therapy (ARB + CCB + diuretic), office BP remains ≥140/90 mmHg or ABPM remains markedly above target → initiate workup for resistant hypertension
+   - Sudden increase in BP variability or paroxysmal hypertensive episodes → screen for secondary causes such as pheochromocytoma
+
+2. Target Organ Damage-Related Triggers:
+   - New-onset proteinuria or progressive decline in eGFR → nephrology consultation to evaluate hypertensive nephropathy
+   - Echocardiography showing decreased LVEF or new regional wall motion abnormalities → coronary evaluation (CTA or angiography)
+   - Rapid enlargement of carotid plaque or onset of TIA symptoms → urgent vascular surgery / neurology consultation
+
+3. Metabolic-Related Triggers:
+   - Fasting blood glucose ≥7.0 mmol/L or HbA1c ≥6.5% → confirm diabetes diagnosis and adjust overall management strategy
+   - Persistent elevation of uric acid >420 μmol/L or gout flare → initiate urate-lowering therapy
+
+V. Targeted Diagnostic Workup Directions if Optimized Regimen Fails
+
+1. Secondary Hypertension Screening:
+   - Renal artery stenosis: Incidence of atherosclerotic renal artery stenosis rises in postmenopausal women; perform renal artery ultrasound or CTA to screen
+   - Primary aldosteronism: Measure plasma aldosterone-to-renin activity ratio (ARR), especially when multiple combined antihypertensive drugs fail to achieve control
+   - Thyroid dysfunction: Check TSH, FT3, FT4 (hypothyroidism is common in older women and can aggravate hypertension and dyslipidemia)
+   - Obstructive sleep apnea (OSA): A common cause of non-dipper BP; polysomnography is recommended
+
+2. Medication-Related Factor Investigation:
+   - Assess medication adherence (pill counting, drug concentration testing)
+   - Screen for concomitant medications interfering with antihypertensive efficacy (NSAIDs, licorice-containing preparations, etc.)
+
+VI. Long-Term Advanced Therapeutic Options for Evaluation
+
+1. Renal Denervation (RDN):
+   If resistant hypertension is confirmed and secondary causes are excluded, suitability for RDN may be evaluated. Multiple recent RCTs (e.g., SPYRAL HTN-ON/OFF MED) have demonstrated its BP-lowering efficacy in moderate resistant hypertension.
+
+2. Prudent Evaluation of Menopausal Hormone Therapy / Hormone Replacement Therapy (MHT/HRT):
+   The patient is 15 years postmenopausal, beyond the conventional initiation window for MHT (within 10 years of menopause or age <60 years), so de novo initiation of systemic hormone replacement is generally not recommended. However, if severe menopausal symptoms impair quality of life, the risk-benefit ratio of low-dose transdermal estrogen may be prudently evaluated after multidisciplinary discussion between gynecology and cardiology.
+
+3. Novel Antihypertensive Agents:
+   - Aldosterone synthase inhibitors (e.g., baxdrostat): Targeted therapy against excessive RAAS activation, currently in clinical trials, may serve as a future option for resistant hypertension
+   - Finerenone: Nonsteroidal mineralocorticoid receptor antagonist, which may be considered if proteinuria or CKD progression develops
+
+4. Interventional Evaluation for Carotid Plaque:
+   If plaque progression leads to luminal stenosis >70% or related symptoms occur, vascular surgery evaluation for CEA or CAS is required.
+
+================================================================================
+Summary
+================================================================================
+
+This 67-year-old postmenopausal woman with hypertension is characterized by poorly controlled BP, a non-dipper rhythm, left ventricular hypertrophy, and carotid atherosclerotic plaque, accompanied by multiple risk factors including dyslipidemia, anxiety, and unfavorable lifestyle habits. According to the Expert Consensus on the Management of Hypertension in Women and evidence such as the Hordaland Health Study (2025), estrogen withdrawal in postmenopausal women leads to RAAS activation, sympathetic hyperactivity, and accelerated progression of arterial stiffness, exposing them to higher target organ damage risk at equivalent BP levels (association between hypertension and cfPWV >10 m/s in women OR 5.81, significantly higher than in men OR 2.70).
+
+The treatment strategy should center on an ARB-based combination antihypertensive regimen, combined with intensive lipid-lowering therapy, lifestyle intervention, anxiety management, and regular follow-up. Targets are office BP <130/80 mmHg (achieved gradually), LDL-C <1.8 mmol/L, and restoration of a dipper BP rhythm. If the optimized regimen proves insufficiently effective, secondary hypertension screening and multidisciplinary evaluation should be initiated promptly.
+
+================================================================================
+Assessing Physician Signature: AI Assistant (Staff ID: D2026021)
+Department: Department of Cardiology
+Date: 2026-08-24
+================================================================================

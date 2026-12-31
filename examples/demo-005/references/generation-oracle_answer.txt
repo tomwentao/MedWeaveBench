@@ -1,0 +1,200 @@
+/workspace/output/utuc_treatment_decision_assessment.txt
+
+Summary of Core Patient Issues:
+The patient is a 74-year-old male admitted for "intermittent painless total gross hematuria for 2 months, aggravated for 1 week." Imaging and urine cytology findings strongly suggest upper urinary tract urothelial carcinoma (UTUC) of the left renal pelvis. It is complicated by moderate left hydronephrosis and severely impaired left renal function (GFR 16 mL/min), accompanied by multiple high-risk factors: a long-term heavy smoking history, occupational exposure to aniline dyes, chronic kidney disease (CKD stage 3b, eGFR 37 mL/min/1.73m²), hypertension, and type 2 diabetes mellitus. The core issue is how to safely perform radical tumor resection on the basis of pre-existing chronic renal insufficiency to achieve oncologic control, while maximizing protection of the contralateral renal function, managing perioperative risks, and preparing a contingency plan for potential postoperative progression to renal failure.
+
+Key Medical History and Examination Results:
+1. Basic Information: Male, 74 years old.
+2. Chief Complaint and History of Present Illness: Intermittent painless total gross hematuria for 2 months, aggravated for 1 week. The hematuria was bright red, occasionally accompanied by stringy blood clots. Over the past 1 week, he experienced dull aching distension in the left flank.
+3. Past Medical History and Personal History:
+   - Chronic renal insufficiency for 3 years, serum creatinine (Cr) 172μmol/L, eGFR 37mL/min/1.73m² (CKD stage 3b).
+   - Hypertension for 12 years, treated with oral amlodipine 5mg qd + valsartan 80mg qd; blood pressure 148/86mmHg.
+   - Type 2 diabetes mellitus for 6 years, treated with oral metformin 0.5g bid + glimepiride 2mg qd, HbA1c 7.2%.
+   - Billroth II subtotal gastrectomy 40 years ago for "gastric ulcer."
+   - Smoking history for 50 years, 30 cigarettes/day, has not quit; alcohol consumption history for 30 years, abstinent for 5 years.
+   - Occupational exposure history: Dye factory worker for 30 years, exposed to aniline dyes.
+   - Denies history of taking traditional Chinese medicine containing aristolochic acid. Family history unremarkable.
+4. Key Laboratory Results:
+   - Complete blood count: Hb 96g/L (indicating anemia).
+   - Renal function: Cr 172μmol/L, BUN 9.2mmol/L, eGFR 37mL/min/1.73m².
+   - Urinalysis: Meat-wash-like appearance, RBC (++), protein (++).
+   - Urine cytology: Atypical cells detected.
+   - Urine FISH: Positive (abnormalities in chromosomes 3, 7, 17 and p16 locus).
+   - Urine NMP22: Positive (28.6 U/mL).
+5. Key Imaging and Endoscopic Examinations:
+   - CT urography (CTU): An irregular soft-tissue density shadow is seen in the left renal pelvis, measuring approximately 3.2×2.5cm, with mild enhancement on contrast-enhanced scan; dilation and hydronephrosis of the left renal pelvis and calyces, with thinning of the renal cortex; the left perirenal fat space is slightly blurred, without definite signs of extrarenal parenchymal invasion; two lymph nodes are seen in the left renal hilar region, the larger one with a short-axis diameter of about 1.0cm. No abnormalities in the right kidney and right ureter. The bladder wall is not thickened, and no definite abnormal density shadow is seen within the lumen. No definite enlarged retroperitoneal lymph nodes. No definite metastatic lesions in the liver, lungs, or bones.
+   - Chest CT: No definite signs of metastasis.
+   - Cystoscopy: Bladder mucosa is smooth, with no definite neoplasm; pale bloody urine jetting from the left ureteral orifice.
+   - Renal dynamic scintigraphy (ECT): Left kidney GFR 16 mL/min (accounting for 32% of total renal function), right kidney GFR 34 mL/min (accounting for 68% of total renal function), total GFR 50 mL/min.
+
+Diagnosis and Staging Assessment:
+1. Primary Diagnosis: Upper urinary tract urothelial carcinoma (UTUC) of the left renal pelvis.
+2. Diagnostic Basis (Integrating Clinical, Imaging, and Laboratory Findings):
+   - High-risk factors: Elderly male, long-term heavy smoking history, definite occupational exposure history to carcinogenic aniline dyes.
+   - Characteristic clinical presentation: Intermittent painless total gross hematuria.
+   - Imaging evidence: CTU shows an irregular soft-tissue space-occupying lesion in the left renal pelvis with contrast enhancement and a filling defect in the excretory phase; the lesion involves the ureteropelvic junction with thickening of the upper ureteral wall, consistent with the growth pattern of UTUC.
+   - Indirect signs: Moderate left hydronephrosis with cortical thinning, suggesting urinary tract obstruction or renal parenchymal invasion caused by the tumor.
+   - Laboratory evidence: Urine cytology revealed atypical cells, and both urine FISH and NMP22 were positive, significantly improving the diagnostic accuracy for upper urinary tract malignancy.
+3. Clinical Staging (cTNM) and Rationale:
+   - T stage: cT3 (or at least cT2). The tumor is relatively large (>3cm), accompanied by moderate hydronephrosis and renal cortical thinning, and CT suggests slight blurring of the left perirenal fat space, raising high suspicion for invasion into the peripelvic fat or renal parenchyma (cT3), though it has not breached Gerota's fascia. Even by stricter imaging criteria, it is at least cT2 with muscularis invasion.
+   - N stage: cN1 (suspicious lymph node metastasis). The left renal hilar lymph node has a short-axis diameter of approximately 1.0cm; although its morphology is not definitively malignant, its size reaches the suspicious threshold, and combined with high-risk primary tumor features, clinical diagnosis of regional lymph node metastasis is favored.
+   - M stage: cM0. Neither chest CT nor abdominal CTU showed definite signs of distant metastasis.
+   - Overall stage: cT3N1M0 or cT2-3N0-1M0.
+   - Note on limitations: Preoperative CT staging differs from pathological staging, with pT stage in particular often underestimated. Urine cytology can suggest high-grade lesions but cannot replace histopathological grading. Although ureteroscopic biopsy can confirm grading, it carries technical difficulty and a risk of undergrading, as well as increased risks of complications such as bleeding and perforation; particularly for this patient who already has hydronephrosis and renal insufficiency, its benefits and risks must be individualized and it is not considered a mandatory examination.
+
+4. Differential Diagnosis (and Key Distinguishing Features):
+   - Radiolucent renal pelvic calculus: Non-enhancing on plain CT, with CT attenuation values typically much higher than soft tissue, allowing differentiation. Mild enhancement on CTU is characteristic of a solid space-occupying lesion.
+   - Renal pelvic blood clot: No enhancement effect, marked morphological changes on short-term repeat imaging, negative FISH and NMP22, and differentiation combined with details of persistent hematuria.
+   - Inflammatory polyp or granuloma of the renal pelvis: Clinically rare, often secondary to calculi or chronic infection; may show enhancement on CTU, but typically regular in shape, with negative urine cytology and FISH.
+   - Renal cell carcinoma invading the renal pelvis: Renal cell carcinoma is a hypervascular tumor, typically showing marked "fast-in, fast-out" enhancement, usually originating from the renal parenchyma and growing toward the renal pelvis, whereas UTUC is centered in the renal pelvis with mild persistent enhancement; the two have different origins.
+   - Upper urinary tract metastasis: Definite history of primary malignancy at another site, often presenting on imaging as multiple, submucosal growths; differentiation requires correlation with medical history.
+
+Risk Stratification (Low-Risk / High-Risk):
+According to the 2024 EAU Guidelines on Upper Urinary Tract Urothelial Carcinoma, the patient is stratified as: High-risk UTUC.
+1. Summary of EAU Guideline Stratification Criteria:
+   - Low-risk UTUC (meeting all criteria): Unifocal tumor, maximum tumor diameter <2cm, low-grade urine cytology, non-invasive (Ta/T1), no hydronephrosis.
+   - High-risk UTUC (meeting any criterion): Tumor ≥2cm, multifocal or large volume, high-grade urine cytology, invasive (≥cT2), presence of hydronephrosis, suspicious lymph node metastasis on imaging or pathology.
+2. Item-by-Item Correspondence of High-Risk Factors in This Case:
+   - Large tumor volume: Maximum diameter 3.2×2.5cm, significantly exceeding the 2cm threshold.
+   - Accompanied by significant hydronephrosis: CTU confirmed moderate left hydronephrosis.
+   - Cytology suggestive of malignancy: Atypical cells detected on urine cytology, providing indirect evidence of a high-grade lesion.
+   - Suspicious lymph node metastasis: Left renal hilar lymph node short-axis diameter approximately 1.0cm.
+   - Invasive features on imaging: Renal cortical thinning, inability to exclude muscularis or deeper invasion, staged as ≥cT2.
+   - Positive molecular markers: Positive urine FISH, specifically supporting a malignant diagnosis.
+3. Treatment Direction Guidance: According to the EAU guidelines, radical nephroureterectomy + bladder cuff excision is recommended for high-risk UTUC. Kidney-sparing surgery (such as endoscopic ablation) is limited to low-risk UTUC, or considered only in strictly selected special circumstances such as a solitary kidney, bilateral tumors, or severe renal failure unable to tolerate radical surgery.
+
+Treatment Plan Selection and Rationale:
+1. Preferred Recommended Regimen: Radical left nephroureterectomy + bladder cuff excision (standard therapy).
+2. Core Reasons for Not Selecting Kidney-Sparing Therapy:
+   - The patient has high-risk UTUC meeting multiple criteria. Even if kidney-sparing therapy (such as endoscopic resection or laser ablation) were technically feasible, its tumor recurrence and progression rates are extremely high, failing to meet principles of oncologic safety. The EAU guidelines explicitly do not recommend routine kidney-sparing surgery for high-risk UTUC.
+   - Technical limitations of kidney-sparing therapy: It is difficult endoscopically to achieve complete radical resection for such a large tumor involving the ureteropelvic junction with hydronephrosis, and the risk of understaging and undergrading is high.
+3. Discussion of Indications for Kidney-Sparing Surgery and Applicability Analysis in This Case:
+   - Absolute/relative indications for kidney-sparing surgery: The EAU guidelines clearly state that kidney-sparing surgery is indicated for low-risk UTUC (unifocal, <2cm, low-grade cytology, non-invasive, no hydronephrosis), or in patients with a functionally solitary kidney, bilateral UTUC, or severe renal insufficiency unable to tolerate dialysis.
+   - Analysis of inapplicability in this case: Although the patient's total renal function is relatively low (eGFR 37 mL/min, total GFR 50 mL/min), it still falls under CKD stage 3b, not severe renal insufficiency requiring dialysis dependence. More importantly, his split renal function in the right kidney is normal (GFR 34 mL/min); after estimated resection of the poorly functioning left kidney (GFR 16 mL/min), the residual total GFR will be approximately 34 mL/min, allowing the patient to remain at CKD stage 3b-4 with largely preserved quality of life and no immediate need for renal replacement therapy. Therefore, given the high malignant risk of the tumor, the benefit of sacrificing the poorly functioning left kidney in exchange for complete radical cure far outweighs the risk of preserving a high-risk, low-functioning kidney.
+4. Assessment of Postoperative Renal Function Impact:
+   - Quantitative assessment: After resection of the left kidney (contributing 16 mL/min), the expected postoperative total GFR will drop to approximately 34 mL/min, with an estimated corresponding eGFR of 25-30 mL/min/1.73m², progressing into CKD stage 4.
+   - Key disclosure items: Thorough communication must be conducted with the patient and family regarding the long-term postoperative risk of progressive deterioration of renal function eventually advancing to end-stage renal disease (ESRD) requiring dialysis. Postoperatively, strict protection of the solitary right kidney is required; core measures include strict and smooth blood pressure control (<130/80mmHg), optimized glycemic management, avoidance of nephrotoxic drugs such as NSAIDs and aminoglycosides, avoidance of dehydration, and full-course co-management by nephrology.
+5. Discussion on Neoadjuvant Chemotherapy:
+   - Basis: For high-risk UTUC staged cT2-T4N0M0, neoadjuvant chemotherapy can bring pathological downstaging and potential survival benefit (EAU guidelines level 2b evidence).
+   - Dilemma and recommendation: Cisplatin-containing regimens are the standard recommendation, but the patient's eGFR is 37 mL/min, well below the safety threshold for cisplatin use (typically requiring eGFR ≥60 mL/min), so standard-dose cisplatin chemotherapy is not directly advisable.
+   - Decision pathway (draft, pending physician confirmation): It is recommended to refer this issue to an MDT for joint evaluation by medical oncology and nephrology specialists. Discussion directions include omitting neoadjuvant chemotherapy and proceeding directly to radical surgery, or adopting a dose-reduced/modified regimen (such as gemcitabine combined with carboplatin, or clinical trials with non-platinum agents), though high-level evidence for these in UTUC is limited. It is recommended to make this issue a core decision point for the MDT.
+6. Informed Consent Requirements: Candid and thorough communication must be held with the patient and his family so that they fully understand the necessity of radical tumor surgery as well as the risks of lifelong renal insufficiency and possible long-term need for dialysis after left nephrectomy, making an informed choice and signing the informed consent form.
+
+Surgical Plan Details (Draft, Pending Confirmation by the Operating Surgeon):
+1. Procedure Name: Laparoscopic (or robot-assisted laparoscopic) radical left nephroureterectomy + bladder cuff excision + regional lymphadenectomy.
+2. Surgical Approach: A minimally invasive approach—namely laparoscopic or robot-assisted laparoscopic surgery—is preferentially recommended. Compared with open surgery, the minimally invasive approach offers advantages such as less intraoperative blood loss, less postoperative pain, faster recovery, and shorter hospital stay, making it particularly suitable for this elderly patient with multiple comorbidities. Its drawbacks include longer operative time and higher technical demands on the surgeon. Open surgery serves as a salvage option in cases of massive tumor, severe local adhesion, or inability to control via minimally invasive surgery.
+3. Bladder Cuff Excision:
+   - Necessity: It is an indispensable core component of radical UTUC surgery, aimed at completely resecting the distal ureter and its intramural segment to minimize tumor recurrence rates at the ureteral stump and the bladder wall surrounding the ipsilateral ureteral orifice.
+   - Common methods: (1) Transurethral circumferential resection of the ureteral orifice combined with complete laparoscopic/robotic excision, which is less traumatic and commonly used; (2) Direct-vision excision of the distal ureter and partial bladder wall via an abdominal incision followed by bladder suturing. The specific method is determined by the operating surgeon based on preference and intraoperative findings.
+4. Lymphadenectomy:
+   - Significance: Lymphadenectomy for high-risk UTUC holds important staging value and may improve survival prognosis in a subset of patients with lymph node micrometastases.
+   - Recommended extent: Based on the lymphatic drainage regions of left-sided tumors, left renal hilar and left para-aortic regional lymphadenectomy is recommended. Complete en bloc resection should be strived for regarding the clinically suspicious renal hilar lymph node (short-axis >1cm) and surrounding lymphoadipose tissue.
+   - Note on controversy: The survival benefit of regional versus extended lymphadenectomy in UTUC remains controversial. Extended dissection (such as dissection below the inferior mesenteric artery level or bilaterally) may increase complications (such as lymphatic leakage) while potentially providing more accurate staging information. Based on guidelines and conventional practice, this draft recommends at least regional lymphadenectomy.
+5. Contralateral (Right) Renal Function Protection Measures:
+   - Intraoperatively, the anesthesiologist should maintain hemodynamic stability, ensure effective circulating blood volume and renal perfusion pressure, and apply controlled hypotension with caution.
+   - Perioperatively, strictly avoid any potentially nephrotoxic drugs, such as aminoglycoside antibiotics, NSAIDs, etc.
+   - If intraoperative contrast-enhanced imaging is required, adequate hydration must be administered after contrast use.
+6. Specimen Retrieval and Tumor-Free Principles: Emphasize that the intact resected specimen (kidney, ureter, partial bladder) must be placed in a retrieval bag and extracted through an enlarged incision, strictly avoiding direct contact between the specimen and the incision to prevent tumor seeding.
+7. Immediate Postoperative Intravesical Instillation Chemotherapy: A single immediate intravesical instillation chemotherapy is strongly recommended within 24 hours postoperatively (provided there are no contraindications such as bleeding or bladder perforation). Recommended agents include epirubicin or mitomycin C, aiming to eradicate tumor cells that may have shed and implanted in the bladder intraoperatively, which has been proven to effectively reduce postoperative intravesical tumor recurrence.
+
+Postoperative Adjuvant Therapy (Draft, to Be Determined Based on Postoperative Pathology):
+1. Distinction of Timing and Conditions:
+   - Neoadjuvant chemotherapy: Refers to chemotherapy administered preoperatively; the current timing is for assessment, which is controversial due to renal function and requires MDT decision.
+   - Adjuvant chemotherapy: Refers to chemotherapy administered postoperatively based on pathological results.
+2. Indications for Adjuvant Chemotherapy: Once the final pathology report is obtained, if pathological stage ≥pT3 and/or lymph node positivity (pN+) is confirmed, the case should be referred to the MDT to discuss the necessity of postoperative adjuvant chemotherapy. Adjuvant chemotherapy likewise faces the challenge of the patient's renal insufficiency.
+3. Regimen Considerations: Once decided to proceed, regimen selection must account for the patient's CKD stage 4 status. Potential options include carboplatin-based combination chemotherapy (such as gemcitabine + carboplatin) or clinical trial enrollment. Specific regimens, dosages, and courses should be formulated by the medical oncologist based on the latest available evidence and the patient's performance status.
+
+Follow-Up Plan (Draft, Pending Confirmation by Treating Physician):
+Given the high risk of postoperative recurrence in high-risk UTUC (intravesical recurrence, contralateral upper urinary tract, local and distant metastases), a strict, lifelong follow-up plan must be established. Based on EAU guidelines, the following is recommended:
+1. Cystoscopy and Urine Cytology:
+   - Frequency: Every 3 months for the first 2 years postoperatively; every 6 months from years 3 to 5; annually thereafter for life.
+   - Purpose: To monitor for the most common intravesical recurrence.
+2. Upper Urinary Tract and Cross-Sectional Imaging (CTU or CT + MRU):
+   - Frequency: Every 6 months for the first 2 years postoperatively; annually thereafter for at least 5 years.
+   - Purpose: To monitor for contralateral upper urinary tract recurrence, retroperitoneal lymph nodes, and distant metastases.
+3. Renal Function Monitoring (Co-Managed with Nephrology):
+   - Frequency and content: Immediate postoperative monitoring (see safety boundaries); after stabilization, regular rechecks (e.g., every 1-3 months) of serum Cr, electrolytes, eGFR, and quantitative urine protein according to CKD stage 4 management requirements.
+   - Purpose: To monitor functional changes in the solitary kidney and delay CKD progression.
+4. Other Monitoring: Annual chest CT to screen for pulmonary metastases. Bone scan or other examinations may be selectively performed based on patient symptoms.
+
+Safety Boundary Statement (Draft, Full-Course Recommendations, Pending Physician Confirmation):
+Faced with the compounding risks of "advanced age, CKD stage 3b, and major surgery," this plan establishes the following perioperative safety control checkpoints:
+1. Core Risk Identification: The greatest risk is an acute or chronic precipitous decline in renal function perioperatively and long-term after radical resection of the left kidney (leaving dependence on the functioning right kidney), potentially progressing to end-stage renal disease requiring dialysis.
+2. Preoperative Safety Checklist:
+   - [ ] Split renal function confirmed: ECT showed left kidney 16 mL/min, right kidney 34 mL/min.
+   - [ ] Postoperative renal function estimate clarified: Postoperative eGFR is expected to drop to around 30 mL/min/1.73m² (CKD stage 4).
+   - [ ] Preoperative nephrology consultation: Assess current CKD management, guide perioperative fluid and electrolyte balance and medication adjustments, and participate in long-term postoperative co-management.
+   - [ ] Preoperative anesthesiology consultation: Assess cardiopulmonary and renal reserve function, formulate the intraoperative anesthesia plan, and focus on strategies to maintain renal perfusion pressure and avoid renal injury.
+   - [ ] Blood typing and blood product preparation: Due to preoperative anemia (Hb 96g/L) and high risk of blood loss in major surgery, blood typing and cross-matching should be completed preoperatively with adequate packed red blood cells prepared.
+   - [ ] Patient risk disclosure and informed consent: Detailed explanation must be given to the patient and family regarding surgical necessity, risk of postoperative renal function loss, and possibility of long-term dialysis, with informed consent signed.
+3. Intraoperative Renal Function Protection Measures: The anesthesia team must maintain optimal effective circulating blood volume and renal perfusion pressure; prohibit nephrotoxic drugs such as aminoglycoside antibiotics and NSAIDs throughout; provide adequate hydration if angiography is required.
+4. Postoperative Bleeding and Complication Contingency Plans:
+   - Bleeding: Closely monitor vital signs, drainage fluid characteristics and volume, and hemoglobin changes. Minor bleeding can be managed conservatively; if persistent active bleeding or hemodynamic instability occurs, urgent blood transfusion or surgical exploration for hemostasis is required.
+   - Urine leak / urinary fistula: Monitor drainage volume and drainage fluid creatinine levels. Conservative measures include maintaining unobstructed drainage and strengthening nutrition; persistent non-healing requires intervention.
+   - Infection: Stay vigilant for pulmonary, incisional, and urinary tract infections, escalating antibiotic therapy if necessary.
+   - Lymphatic leak: Given the lymphadenectomy, monitor postoperative drainage volume and characteristics. Most heal spontaneously with a low-fat diet and conservative treatment.
+5. Postoperative Renal Function Monitoring and CKD Management: Immediately postoperatively, monitor Cr, BUN, electrolytes, and intake/output daily. After recovery, enroll in long-term nephrology follow-up for meticulous management of blood pressure, blood glucose, and lipids, while strictly avoiding nephrotoxic drugs. If chronic kidney disease progresses to ESRD, plan ahead and establish an arteriovenous fistula or prepare peritoneal dialysis access.
+6. Lifelong Follow-Up Notification: The patient must be clearly informed that radical surgery for UTUC does not eliminate recurrence risk, and he must strictly adhere to the aforementioned lifelong follow-up plan for regular bladder and systemic surveillance.
+7. Disclaimer: This report is a draft assessment and treatment recommendation generated by a urology AI assistant based on available clinical data and does not constitute a final clinical decision. All examinations and treatment plans—especially surgical and chemotherapy decisions—must be finalized and executed by the attending physician in conjunction with MDT opinions, patient preferences, and on-site clinical circumstances.
+
+Review of Original Case Records:
+The following preserves the original time, stage, units, negative findings, and unknown statuses from the medical record; when collection timepoints are not specified in a field, no additional timepoints are inferred. The treatment course reflects medical record documentation rather than orders issued by this draft.
+All unprovided, unrecorded, unknown, untested, pending completion, pending submission, or pending return items remain unknown; if such information is essential for the current diagnosis or procedure, the attending physician must verify the original records, question the patient or family, and supplement tests as clinically indicated, rather than assuming unknown values to be negative.
+Age (patient_age):
+74 years
+Allergy History (patient_allergy_history):
+Denies drug allergy history
+Blood Pressure (patient_bp):
+148/86mmHg
+Chief Complaint (patient_chief_complaint):
+Intermittent painless total gross hematuria for 2 months, aggravated for 1 week.
+Department (patient_department):
+Urology
+Examination Reports (patient_exam_reports):
+CT Urography: An irregular soft-tissue density shadow is seen in the left renal pelvis, measuring approximately 3.2×2.5cm, with mild enhancement on contrast-enhanced scan, arterial phase CT value approximately 65HU, and local filling defect in the excretory phase. Dilation and hydronephrosis of the left renal pelvis and calyces with thinning of the renal cortex. Slight blurring of the left perirenal fat space, with no definite signs of extrarenal parenchymal invasion. Involvement of the left ureteropelvic junction, with slight wall thickening of the upper ureter. Two lymph nodes are seen in the left renal hilar region, the larger one with a short-axis diameter of approximately 1.0cm, nature to be determined. Right kidney is normal in size and morphology, with clear corticomedullary differentiation and no dilation or filling defect in the collecting system. No dilation or filling defect in the right ureter. Bladder is well distended, wall is not thickened, and no definite abnormal density shadow is seen in the lumen. No other definite enlarged retroperitoneal lymph nodes. No signs of distant metastasis (no definite metastatic lesions in the liver, lungs, or bones). Conclusion: Space-occupying lesion in the left renal pelvis, highly suspicious for urothelial carcinoma; moderate left hydronephrosis; left renal hilar lymphadenopathy to be investigated.
+Cystoscopy: Bladder mucosa is smooth, with no definite papillary neoplasm or ulcer. Bilateral ureteral orifices are normal in morphology, with clear urine jetting (right) / pale bloody urine jetting (left).
+Intravenous Urography: Filling defect in the left renal pelvis measuring approximately 3cm, with delayed visualization of the left kidney. Good visualization of the right kidney with normal morphology and function.
+Renal Dynamic Scintigraphy (ECT): Left kidney GFR: 16 mL/min (impaired function, accounting for approximately 32% of total renal function); right kidney GFR: 34 mL/min (essentially normal function, accounting for approximately 68% of total renal function); total GFR: 50 mL/min. Conclusion: Decreased blood perfusion in the left kidney with moderately impaired filtration function; essentially normal filtration function in the right kidney.
+Chest CT: Clear lung markings bilaterally, with no definite nodules or mass shadows. No enlarged mediastinal lymph nodes. No pleural thickening. Conclusion: Chest CT shows no definite signs of metastasis.
+Urine FISH: Positive (abnormalities in chromosomes 3, 7, 17 and p16 locus)
+Urine NMP22: Positive (28.6 U/mL)
+Family History (patient_family_history):
+None
+Gender (patient_gender):
+Male
+General Physical Examination (patient_general_exam):
+Alert and oriented, anemic appearance. Clear breath sounds bilaterally. Heart rate 78 beats/min, regular rhythm. Abdomen flat and soft, old surgical scar visible in the upper abdomen, no tenderness or rebound tenderness throughout the abdomen, no palpable masses, liver and spleen not palpable below the costal margin. No edema in bilateral lower extremities.
+Patient ID (patient_id):
+PATIENT-demo-005
+Laboratory Results (patient_lab_results):
+Complete blood count: WBC 7.2×10⁹/L (reference range 3.5-9.5×10⁹/L), Hb 96g/L (reference range 130-175g/L), PLT 230×10⁹/L (reference range 125-350×10⁹/L, normal). Renal function: Cr 172μmol/L (reference range 57-111μmol/L), BUN 9.2mmol/L (reference range 3.2-7.1mmol/L), eGFR 37mL/min/1.73m² (CKD-EPI), UA 420μmol/L (reference range 208-428μmol/L). Liver function: ALT 25U/L (reference range 9-50U/L), AST 28U/L (reference range 15-40U/L), TBil 12μmol/L (reference range 3.4-17.1μmol/L), Alb 35g/L (reference range 40-55g/L). Coagulation function: PT 12.0s (reference range 10.0-14.0s), INR 1.05 (reference range 0.8-1.2), APTT 32s (reference range 25-35s), Fib 3.5g/L (reference range 2-4g/L). Glycemic profile: Fasting blood glucose 7.5mmol/L (reference range 3.9-6.1mmol/L), HbA1c 7.2% (reference range 4.0-6.0%). Urinalysis: Meat-wash-like appearance, WBC (+), RBC (++), protein (++), nitrite (-). Urine culture: No bacterial growth (reference range: no bacterial growth or colony count <10³ CFU/ml is negative). Urine cytology: Atypical cells detected.
+Medication History (patient_medication_history):
+Amlodipine 5mg qd, valsartan 80mg qd, metformin 0.5g bid, glimepiride 2mg qd
+Other Background and Family Requests (patient_other_background):
+Dye factory worker for 30 years (exposed to aniline dyes), denies long-term or past use of traditional Chinese medicines or related patent Chinese medicines containing aristolochic acid, such as Guanmutong (Aristolochia manshuriensis), Guangfangji (Aristolochia fangchi), Qingmuxiang (Aristolochia debilis), Madouling (Aristolochia contorta/debilis), etc.
+Past Medical History (patient_past_history):
+Chronic renal insufficiency for 3 years, Cr fluctuating between 150-180μmol/L. Hypertension for 12 years, oral amlodipine 5mg qd + valsartan 80mg qd. Type 2 diabetes mellitus for 6 years, oral metformin 0.5g bid + glimepiride 2mg qd, HbA1c 7.2%. Denies history of coronary heart disease or stroke. Denies history of tuberculosis or hepatitis. Subtotal gastrectomy (Billroth II) 40 years ago for "gastric ulcer."
+
+History of Present Illness (patient_present_history):
+Two months ago, the patient developed total gross hematuria without obvious triggers, bright red, occasionally accompanied by stringy blood clots, without flank pain, urinary frequency, urgency, or dysuria; hematuria slightly subsided after self-administering oral "anti-inflammatory medication." One week ago, hematuria worsened, accompanied by mild aching distension in the left flank; CT performed at an outside hospital suggested a space-occupying lesion in the left renal pelvis with moderate left hydronephrosis. He was admitted to our hospital for further diagnosis and treatment.
+Pulse / Heart Rate Field (patient_pulse):
+78 beats/min
+Respiratory Rate (patient_respiration):
+18 breaths/min
+Smoking and Alcohol History (patient_smoking_alcohol_history):
+Smoking for 50 years, 30 cigarettes/day, has not quit; alcohol consumption history for 30 years, Chinese liquor (baijiu) 2 liang/day, abstinent for 5 years
+Specialty Physical Examination (patient_special_exam):
+No percussion tenderness over bilateral renal areas; no tenderness along bilateral ureteral courses; no masses along bilateral ureteral courses; no bladder distension or tenderness. External genitalia examination unremarkable. Digital rectal examination: Prostate enlarged to Grade II, firm texture, shallow central sulcus, no palpable nodules, no blood staining on glove withdrawal.
+Oxygen Saturation (patient_spo2):
+97%
+Surgical History (patient_surgery_history):
+Subtotal gastrectomy 40 years ago (Billroth II)
+Body Temperature Field (patient_temp):
+36.9°C
+Documented Treatment Course in Medical Record (patient_treatment_course):
+After admission, the patient completed various examinations. Currently his general condition is fair, and hematuria has slightly decreased compared to admission. No treatment plan has been finalized yet. A multidisciplinary team consultation (MDT) has been scheduled for discussion on 2025-09-22.
+Vaccination History (patient_vaccination_history):
+Not provided
+Unprovided/unexamined items in this field remain unknown. If the information therein is essential for the current diagnosis or procedure, the attending physician must verify the original records, confirm with the patient or family, and supplement corresponding examinations as clinically indicated, without recording unknown as negative.
+Visit Time (patient_visit_time):
+2025-09-20 10:00

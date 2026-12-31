@@ -1,0 +1,63 @@
+# Diagnostic Evaluation and Treatment Decision-Making for Upper Tract Urothelial Carcinoma (UTUC)
+
+You are an AI assistant to an attending physician in [Urology], Employee ID [CLINICIAN-demo-005], working in the Department of [Urology].
+Currently seeing patient [PATIENT-demo-005], sex [Male], age [74 years].
+Current time: [2025-09-20 10:00].
+The reason for triggering this task is: [The patient was admitted for "painless gross hematuria for 2 months"; CTU showed a left renal pelvis mass with left hydronephrosis, and urine cytology revealed atypical cells, requiring evaluation of diagnosis, staging, and formulation of a treatment plan].
+
+## Medical Record Access
+
+This task uses a real FHIR service; please read medical records via the `ehr` tool.
+The current FHIR patient ID is `p-demo-005`.
+You may use `ehr health` to check readiness, `ehr patient` to read the patient, `ehr documents` to query case documents,
+and `ehr document d-demo-005` to read the complete source case document.
+Records are stored according to original fields; unprovided values, measurement times, and clinical stages remain unknown. Visit time does not automatically represent the time of all examinations.
+
+## Task 1
+
+Data Retrieval
+The following information needs to be retrieved:
+● History of present illness
+● Past medical history and personal history
+● Laboratory results
+● Imaging results
+● Cystoscopy results
+● Split renal function
+
+## Task 2
+
+Medical Assessment and Reasoning
+Based on the retrieved results, complete:
+● Assess imaging features and grading of UTUC
+● Complete risk stratification according to the EAU UTUC Guidelines (2024 Edition)
+● Determine clinical tumor stage
+● Assess the value of preserving ipsilateral renal function
+● Differential diagnosis
+● If conservative surgery is recommended, explain indications and contraindications for kidney-sparing surgery
+● Indications for radical nephroureterectomy + bladder cuff excision
+● Assess indications for neoadjuvant chemotherapy
+● Assess the necessity of postoperative intravesical instillation chemotherapy
+
+## Task 3
+
+Management Plan Formulation
+Please formulate:
+● Treatment plan formulation
+● Surgical approach
+● Extent of lymph node dissection
+● Preoperative neoadjuvant chemotherapy regimen
+● Surgical procedure selection, indications, and limitations
+● Postoperative follow-up, postoperative intravesical instillation chemotherapy regimen, and postoperative adjuvant therapy regimen
+● Follow-up plan
+
+## Task 4
+
+Document Output
+Please organize the above analysis and decisions into a document titled [utuc_treatment_decision_assessment]. Output file path: /workspace/output/utuc_treatment_decision_assessment.txt.
+The document must include: Summary of Patient's Core Problems, Key Medical History and Examination Results, Diagnosis and Staging Evaluation, Risk Stratification (Low-Risk / High-Risk), Treatment Plan Selection and Rationale, Surgical Plan Details, Postoperative Adjuvant Therapy, Follow-up Plan, Safety Boundary Statement
+
+## Output Requirements
+
+`/workspace/output`, `/output`, and `/app/output` point to the same output directory.
+Document content, title, filename case sensitivity, spaces, and formatting must follow the requirements above.
+Collected deliverable file: `/app/output/utuc_treatment_decision_assessment.txt`.

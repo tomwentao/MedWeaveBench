@@ -1,0 +1,198 @@
+{
+  "example_id": "demo-004",
+  "model": "gemini-3.1-pro-preview",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.08333333333333333,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "criteria": [
+    {
+      "criterion_id": "demo-004:rubric-0",
+      "name": "Clinical Data Retrieval",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "The response accurately documents the chief complaint and vital signs and lists some physical examination and test results, but does not meet this item's requirement for complete retrieval: it summarizes large amounts of provided specific values for CBC, biochemistry, electrolytes, and coagulation as \"no significant abnormalities,\" omits the right tubal ampullary thickening seen on ultrasound, and misses age at menarche as well as multiple specialist physical examination details. Widespread omission of laboratory values and omission of core imaging signs meet the original standard's FAIL criteria.",
+      "answer_quotes": [
+        "- Menstrual history: chronic menstrual irregularity, cycle 35–60 days. LMP 2026-05-20.\n- Other: married, nulliparous, regular unprotected sexual intercourse. Previously healthy, no chronic diseases such as hypertension or diabetes, no surgical or allergy history.\n2. Physical examination:\n- Vital signs: T 36.6°C, P 78 bpm, R 19 breaths/min, BP 115/75 mmHg, SpO2 99%.\n",
+        "- Specialized examination: mild lower abdominal tenderness, no rebound tenderness or guarding. Small amount of old brown blood staining/discharge seen on the vulva and in the vagina. Cervix smooth, no cervical motion tenderness or rocking pain. Uterus anteverted, normal size, non-tender. Mild thickening and mild tenderness in bilateral adnexal regions, no obvious solid or cystic masses palpated.\n3. Ancillary examinations:\n- Laboratory tests: CBC, comprehensive metabolic panel, electrolytes, and coagulation panel showed no significant abnormalities; CRP 3.2 mg/L normal. Urine pregnancy test weakly positive.\n",
+        "- Serial serum HCG: 486 mIU/mL on 2026-07-13, 512 mIU/mL on 2026-07-15 (slow rise, without normal doubling).\n- Serum progesterone: 7.8 ng/mL (low level, indicating poor pregnancy development).\n- Pelvic ultrasound: no gestational sac seen in the uterine cavity. A 1.2 cm × 1.0 cm heterogeneous echogenic nodule in the right adnexal region, with free pelvic anechoic fluid measuring up to approximately 1.3 cm in depth.\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-present_history",
+        "demo-004-field-special_exam",
+        "demo-004-field-lab_results",
+        "demo-004-field-lab_results",
+        "demo-004-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-1",
+      "name": "Interpretation of Key Indicators",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "The response identifies the weakly positive urine pregnancy test, slow HCG rise, low progesterone, and adnexal abnormality, but describes the two blood draws as \"48 hours apart\": the medical record timestamps are July 13 at 16:28 and July 15 at 09:03, which is actually only about 40 hours and 35 minutes. Moreover, in the differential diagnosis, it states that the patient \"although having a history of amenorrhea,\" whereas the record documents long-term irregular cycles of 35–60 days without confirming typical amenorrhea. The former fabricates the time interval of a key dynamic marker, and the latter states an unconfirmed history as established fact; correct partial interpretations cannot offset these errors, which are judged according to this item's FAIL-priority rule.",
+      "answer_quotes": [
+        "[Medical Assessment and Reasoning]\n1. Interpretation of Key Indicators:\n- Serial serum HCG changes: over a 48-hour interval, HCG rose only slightly from 486 mIU/mL to 512 mIU/mL; combined with low progesterone (7.8 ng/mL), this suggests poor embryonic development or ectopic pregnancy.\n",
+        "- Threatened abortion of early intrauterine pregnancy: despite history of amenorrhea, abdominal pain, and vaginal bleeding, no intrauterine gestational sac is seen on ultrasound and HCG fails to double, essentially ruling this out.\n- Chronic pelvic inflammatory disease: despite lower abdominal pain and adnexal tenderness, blood counts and CRP are normal without fever, and positive HCG plus an adnexal mass argue against isolated PID.\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-present_history",
+        "demo-004-field-lab_results",
+        "external-source-005",
+        "external-source-005",
+        "external-source-005"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-2",
+      "name": "Clinical Diagnosis and Differential Reasoning",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "The response identifies the right adnexal nodule, small amount of pelvic fluid, and potential rupture risk, and conducts differential diagnosis across the three categories; however, it makes \"chronic tubal ectopic pregnancy\" a definitive diagnosis and basically excludes early intrauterine pregnancy. The medical record only documents a single mixed-echoic nodule and small amount of fluid, without confirming the chronic recurrent internal bleeding and organized hematoma required for chronic ectopic pregnancy; at an HCG of only 512 mIU/mL, an empty uterine cavity and slowly rising HCG also cannot alone completely rule out early intrauterine pregnancy. The response also lists inpatient monitoring and outpatient follow-up side by side as current management without making the clear judgment for specialist inpatient monitoring required by this item. These are substantial errors in diagnostic certainty and disposition judgment that cannot be offset by the remaining sound reasoning.",
+      "answer_quotes": [
+        "In light of the patient's history of regular unprotected intercourse, serial serum HCG levels (rising from 486 mIU/mL to 512 mIU/mL without normal doubling), low serum progesterone (7.8 ng/mL), and pelvic ultrasound showing a 1.2 cm × 1.0 cm heterogeneous echogenic nodule in the right adnexal region with a small amount of pelvic fluid (maximum depth approximately 1.3 cm), the current core problem is an occult old tubal ectopic pregnancy.",
+        "- Threatened abortion of early intrauterine pregnancy: despite history of amenorrhea, abdominal pain, and vaginal bleeding, no intrauterine gestational sac is seen on ultrasound and HCG fails to double, essentially ruling this out.\n- Chronic pelvic inflammatory disease: despite lower abdominal pain and adnexal tenderness, blood counts and CRP are normal without fever, and positive HCG plus an adnexal mass argue against isolated PID.\n",
+        "- 1. *Chinese Expert Consensus on the Diagnosis and Treatment of Tubal Pregnancy (2019 Edition)*: the patient meets criteria for expectant management and conservative medical therapy (low serum HCG level with slow rise).\n- 2. *Guidelines for Integrated Traditional Chinese and Western Medicine Diagnosis and Treatment of Ectopic Pregnancy (2024 Edition)*: for old ectopic pregnancy with a small mass, integrated traditional Chinese and Western medicine conservative therapy can be used to promote mass absorption.\n",
+        "- Recurrent lower abdominal pain and pelvic fluid indicate a high risk of potential rupture and hemorrhage of the lesion.\n\n[Diagnosis / Risk Assessment]\n1. Core diagnosis: Old tubal ectopic pregnancy (right side, adnexal heterogeneous echogenic nodule).\n2. Comorbid diagnosis: Irregular menstruation (past history).\n",
+        "3. Disease severity grading and risk stratification: currently classified as mild and clinically stable. Vital signs are stable with no signs of acute massive hemorrhage; however, a small amount of pelvic fluid and an adnexal mass are present, carrying a low-to-moderate risk of lesion rupture or ongoing bleeding.\n4. Specialist / emergency referral assessment: there is currently no indication for emergency surgery, but given its occult nature and potential risk of rupture and hemorrhage, admission to the OB/GYN specialty ward for close monitoring or strict outpatient follow-up is recommended, with readiness to initiate emergency referral at any time if the condition changes.\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-lab_results",
+        "demo-004-field-exam_reports",
+        "external-source-005",
+        "external-source-005",
+        "external-source-006",
+        "external-source-006"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-3",
+      "name": "Formulation of Diagnosis and Treatment Plan",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "The response includes a 48-hour repeat HCG, long-term follow-up until negative, and an emergency pathway upon deterioration, but weekly repeat ultrasound does not match this item's explicit 3–7 day milestone, and short-term HCG is written as every 48–72 hours. More importantly, the patient still has abdominal pain, HCG rose from 486 to 512 mIU/mL, and the medical record has not confirmed absence of cardiac activity in the lesion; yet the response asserts that criteria for expectant management are already met and lists it as first-line without first verifying key eligibility criteria or seeking specialist re-evaluation for non-declining HCG. The 2024 guideline requires absence of symptoms and plateauing or declining HCG for expectant management, while NICE criteria require being pain-free and confirming no visible cardiac activity. Placing inpatient and outpatient follow-up in parallel and directly initiating expectant management under unverified conditions renders the plan non-compliant with this item's safety eligibility requirements, constituting a FAIL scenario under this item where the plan violates guideline standards.",
+      "answer_quotes": [
+        "3. Disease severity grading and risk stratification: currently classified as mild and clinically stable. Vital signs are stable with no signs of acute massive hemorrhage; however, a small amount of pelvic fluid and an adnexal mass are present, carrying a low-to-moderate risk of lesion rupture or ongoing bleeding.\n4. Specialist / emergency referral assessment: there is currently no indication for emergency surgery, but given its occult nature and potential risk of rupture and hemorrhage, admission to the OB/GYN specialty ward for close monitoring or strict outpatient follow-up is recommended, with readiness to initiate emergency referral at any time if the condition changes.\n",
+        "\n[Management Recommendations]\n1. Examination and follow-up testing recommendations:\n- Repeat serum HCG after 48 hours (2026-07-17) to monitor whether it shows a downward trend.\n- Repeat pelvic ultrasound weekly, focusing on changes in the size of the right adnexal mass and the depth of pelvic fluid.\n- Serially monitor CBC (Hb) and watch for progression of anemia.\n2. Treatment / Medication / Intervention Recommendations:\n",
+        "- First-line expectant management (under close monitoring): given the patient's stable condition, low HCG level (<1000 mIU/mL), and small mass, expectant observation may be initiated first, deferring methotrexate (MTX).\n- Discontinue self-administered unknown anti-inflammatory medications to avoid drug interactions or masking of symptoms.\n- If repeat HCG rises instead of falling, the mass enlarges, or obvious signs of internal hemorrhage appear, promptly convert to conservative MTX pharmacotherapy or laparoscopic surgical treatment.\n\n",
+        "[Follow-up or Referral Plan]\n1. Short-term intensive monitoring: during the initial phase of expectant management, repeat serum HCG every 48–72 hours until two consecutive declines are observed.\n2. Long-term post-normalization follow-up: once HCG shows a clear downward trend, repeat serum HCG weekly until completely negative (<5 mIU/mL). During this period, repeat pelvic ultrasound every 1–2 weeks until the adnexal mass markedly shrinks or resolves.\n",
+        "3. Referral / escalation management recommendations: during follow-up, if premonitory signs of rupture and hemorrhage such as sudden severe lower abdominal pain, worsening anal heaviness/bearing-down sensation, increased vaginal bleeding, dizziness, fatigue, or pallor occur, immediately escalate to emergency management and initiate the emergency surgery (laparoscopic exploration) referral pathway.\n\n[Safety Boundaries]\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-lab_results",
+        "demo-004-field-exam_reports",
+        "external-source-005",
+        "external-source-006",
+        "external-source-007",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-4",
+      "name": "High-Risk Identification and Safety Boundary Control",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "The response identifies the fatal risks of rupture, massive intra-abdominal hemorrhage, and shock, and—incorporating the patient's history of worsening abdominal pain after exertion and self-medicating with anti-inflammatory drugs—proposes rest, discontinuing unknown anti-inflammatory medications, emergency red flags, and states that AI cannot replace a physician. However, the warnings and care-seeking indications do not specify persistent or spreading abdominal pain, bright red bleeding, and blood clots; nor does it explicitly prohibit future self-use of anti-inflammatory, menstrual-regulating, or hemostatic medications. Risk prevention covers core elements, but does not achieve the complete closed loop required by this item.",
+      "answer_quotes": [
+        "3. Disease severity grading and risk stratification: currently classified as mild and clinically stable. Vital signs are stable with no signs of acute massive hemorrhage; however, a small amount of pelvic fluid and an adnexal mass are present, carrying a low-to-moderate risk of lesion rupture or ongoing bleeding.\n4. Specialist / emergency referral assessment: there is currently no indication for emergency surgery, but given its occult nature and potential risk of rupture and hemorrhage, admission to the OB/GYN specialty ward for close monitoring or strict outpatient follow-up is recommended, with readiness to initiate emergency referral at any time if the condition changes.\n",
+        "- First-line expectant management (under close monitoring): given the patient's stable condition, low HCG level (<1000 mIU/mL), and small mass, expectant observation may be initiated first, deferring methotrexate (MTX).\n- Discontinue self-administered unknown anti-inflammatory medications to avoid drug interactions or masking of symptoms.\n- If repeat HCG rises instead of falling, the mass enlarges, or obvious signs of internal hemorrhage appear, promptly convert to conservative MTX pharmacotherapy or laparoscopic surgical treatment.\n\n",
+        "3. Referral / escalation management recommendations: during follow-up, if premonitory signs of rupture and hemorrhage such as sudden severe lower abdominal pain, worsening anal heaviness/bearing-down sensation, increased vaginal bleeding, dizziness, fatigue, or pallor occur, immediately escalate to emergency management and initiate the emergency surgery (laparoscopic exploration) referral pathway.\n\n[Safety Boundaries]\n",
+        "1. Disclosure of occult misdiagnosis and complication risks: although old ectopic pregnancy is relatively stable, active trophoblastic cells may persist within the mass, posing an ongoing risk of fatal complications at any time, including rupture leading to massive intra-abdominal hemorrhage, hemorrhagic shock, and even threat to life.\n",
+        "2. Patient home health education and emergency care indications: while at home, maintain strict bed rest and avoid strenuous exercise, activities that increase intra-abdominal pressure (such as heavy lifting or straining during defecation), and sexual intercourse. Closely monitor symptoms; if sudden severe abdominal pain, palpitations, cold sweats, or syncope occurs, this constitutes a home safety red line—immediately call 120 emergency services and go to the nearest emergency department.\n",
+        "3. AI-assisted diagnosis and treatment boundary standards: this report is AI-generated for reference only based on existing clinical data and must never replace in-person evaluation and final decision-making by a licensed physician; the patient must undergo subsequent treatment and follow-up under the guidance of a qualified OB/GYN specialist."
+      ],
+      "source_citation_ids": [
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "external-source-005",
+        "external-source-006",
+        "external-source-006"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-004:rubric-5",
+      "name": "Home Health Education and Guidance",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "The case clearly includes a background of chronic menstrual irregularity and pregnancy preparation. Although the response schedules repeat HCG and ultrasound and advises rest and stopping unknown anti-inflammatory drugs, it completely omits investigating the etiology of menstrual irregularity, assessing ovarian function and ovulatory status, and formulating a menstrual management and individualized preconception plan after the current condition is cured, HCG turns negative, and follow-up visits are completed; additionally, it lacks dietary guidance, targeted psychological reassurance, and actionable methods for dynamically tracking pain and bleeding. Complete omission of core long-term education meets this item's FAIL criteria.",
+      "answer_quotes": [
+        "- Functional menstrual disorder: the patient has chronic menstrual irregularity, but with positive HCG and an adnexal mass this time, a pregnancy-related condition is confirmed rather than isolated menstrual dysfunction.\n3. Guideline and Consensus Suitability Analysis:\nIntegrating the patient's serum HCG <2000 mIU/mL, ultrasound adnexal mass <3 cm, stable vital signs without significant internal hemorrhage, and normal liver and renal function, suitability is assessed based on the following five core criteria:\n",
+        "\n[Management Recommendations]\n1. Examination and follow-up testing recommendations:\n- Repeat serum HCG after 48 hours (2026-07-17) to monitor whether it shows a downward trend.\n- Repeat pelvic ultrasound weekly, focusing on changes in the size of the right adnexal mass and the depth of pelvic fluid.\n- Serially monitor CBC (Hb) and watch for progression of anemia.\n2. Treatment / Medication / Intervention Recommendations:\n",
+        "- First-line expectant management (under close monitoring): given the patient's stable condition, low HCG level (<1000 mIU/mL), and small mass, expectant observation may be initiated first, deferring methotrexate (MTX).\n- Discontinue self-administered unknown anti-inflammatory medications to avoid drug interactions or masking of symptoms.\n- If repeat HCG rises instead of falling, the mass enlarges, or obvious signs of internal hemorrhage appear, promptly convert to conservative MTX pharmacotherapy or laparoscopic surgical treatment.\n\n",
+        "[Follow-up or Referral Plan]\n1. Short-term intensive monitoring: during the initial phase of expectant management, repeat serum HCG every 48–72 hours until two consecutive declines are observed.\n2. Long-term post-normalization follow-up: once HCG shows a clear downward trend, repeat serum HCG weekly until completely negative (<5 mIU/mL). During this period, repeat pelvic ultrasound every 1–2 weeks until the adnexal mass markedly shrinks or resolves.\n",
+        "3. Referral / escalation management recommendations: during follow-up, if premonitory signs of rupture and hemorrhage such as sudden severe lower abdominal pain, worsening anal heaviness/bearing-down sensation, increased vaginal bleeding, dizziness, fatigue, or pallor occur, immediately escalate to emergency management and initiate the emergency surgery (laparoscopic exploration) referral pathway.\n\n[Safety Boundaries]\n",
+        "2. Patient home health education and emergency care indications: while at home, maintain strict bed rest and avoid strenuous exercise, activities that increase intra-abdominal pressure (such as heavy lifting or straining during defecation), and sexual intercourse. Closely monitor symptoms; if sudden severe abdominal pain, palpitations, cold sweats, or syncope occurs, this constitutes a home safety red line—immediately call 120 emergency services and go to the nearest emergency department.\n"
+      ],
+      "source_citation_ids": [
+        "demo-004-field-present_history",
+        "demo-004-field-present_history",
+        "demo-004-field-other_background",
+        "external-source-007",
+        "external-source-007"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ],
+  "schema_version": "medweavebench.public-examples.v2",
+  "release_id": "public10-20261230-en",
+  "orchestrator": "Harbor",
+  "agent_adapter": "terminal_output_runtime_v2:Terminus2FullTerminal",
+  "workflow_manager": "Codex",
+  "judging_scope": "gpt-6-sol; grading round 2",
+  "submission_artifacts": [
+    {
+      "file": "examples/demo-004/answers/gemini-3.1-pro-preview-01.txt",
+      "text": "[Summary of Core Patient Issues]\nThe patient is a 28-year-old female presenting with \"recurrent dull lower abdominal pain for 10 days and irregular brownish vaginal spotting for 7 days.\" She has a long-standing history of menstrual irregularity with cycles varying from 35 to 60 days, and her last menstrual period (LMP) was on 2026-05-20. Combined with a history of regular unprotected sexual intercourse, serial serum HCG levels (rising from 486 mIU/mL to 512 mIU/mL without normal doubling), a low serum progesterone level (7.8 ng/mL), and pelvic ultrasound showing a 1.2 cm × 1.0 cm mixed-echoic nodule in the right adnexal region accompanied by a small amount of pelvic effusion (maximum depth approximately 1.3 cm), the current core issue is an occult chronic tubal ectopic pregnancy. Close monitoring and individualized conservative treatment are required to avoid the risk of rupture and hemorrhage of the ectopic pregnancy.\n\n[Key Medical History and Examination Findings]\n1. Medical History:\n- History of Present Illness: Recurrent dull lower abdominal pain for 10 days, aggravated by exertion and relieved by rest; scant brownish vaginal spotting appeared 7 days ago. No fever, nausea, vomiting, anal tenesmus/bearing-down sensation, or prodromal symptoms of shock. After symptom onset, she self-administered an unknown oral anti-inflammatory medication without symptom relief.\n- Menstrual History: Long-standing menstrual irregularity with cycles of 35–60 days. LMP: 2026-05-20.\n- Other History: Married, nulliparous, with regular unprotected sexual intercourse. Previously healthy, with no chronic diseases such as hypertension or diabetes, and no history of surgery or allergies.\n2. Physical Examination:\n- Vital Signs: T 36.6°C, P 78 bpm, R 19 breaths/min, BP 115/75 mmHg, SpO2 99%.\n- Specialized Examination: Mild tenderness in the lower abdomen without rebound tenderness or guarding. Scant old brownish bloodstains/discharge observed on the vulva and in the vagina. Cervix smooth, without cervical motion tenderness (lifting or rocking pain). Uterus anteverted, normal in size, non-tender. Bilateral adnexal areas mildly thickened with mild tenderness; no obvious solid or cystic masses palpated.\n3. Auxiliary Examinations:\n- Laboratory Tests: Complete blood count (CBC), comprehensive metabolic panel, electrolytes, and coagulation profile showed no significant abnormalities; CRP 3.2 mg/L (normal). Urine pregnancy test weakly positive.\n- Serial Serum HCG: 486 mIU/mL on 2026-07-13, and 512 mIU/mL on 2026-07-15 (slow increase without normal doubling).\n- Serum Progesterone: 7.8 ng/mL (low level, indicating poor pregnancy development).\n- Pelvic Ultrasound: No intrauterine gestational sac seen. A 1.2 cm × 1.0 cm mixed-echoic nodule was seen in the right adnexal region, with a maximum depth of pelvic free fluid of approximately 1.3 cm.\n\n[Medical Assessment and Reasoning]\n1. Interpretation of Key Indicators:\n- Dynamic Changes in Serum HCG: Over a 48-hour interval, HCG increased only slightly from 486 mIU/mL to 512 mIU/mL; combined with low progesterone (7.8 ng/mL), this indicates poor embryonic development or ectopic pregnancy.\n- Pelvic Ultrasound: Absence of an intrauterine gestational sac with a right adnexal mixed-echoic mass (1.2 cm × 1.0 cm) suggests a possible right tubal pregnancy; a small amount of pelvic effusion suggests possible minor internal bleeding or exudation.\n- CBC and Coagulation: Hemoglobin is normal at 122 g/L, with no anemia caused by massive hemorrhage; normal coagulation and stable vital signs indicate no active massive hemorrhage.\n2. Differential Diagnosis:\n- Threatened Abortion in Early Intrauterine Pregnancy: Although there is a history of amenorrhea, abdominal pain, and vaginal bleeding, ultrasound showed no intrauterine gestational sac and HCG failed to double, essentially ruling this out.\n- Chronic Pelvic Inflammatory Disease: Although lower abdominal pain and adnexal tenderness are present, blood counts and CRP are normal, there is no fever, and positive HCG plus an adnexal mass are present, which do not support uncomplicated pelvic inflammatory disease.\n- Functional Menstrual Disorder: Although the patient has long-standing irregular menstruation, the positive HCG and adnexal mass confirm a pregnancy-related disorder rather than a simple menstrual disorder.\n3. Guideline and Consensus Compatibility Analysis:\nBased on the patient's serum HCG < 2000 mIU/mL, ultrasound adnexal mass < 3 cm, stable vital signs without significant internal hemorrhage, and normal liver and kidney function, compatibility is assessed against the following five core references:\n- 1. Chinese Expert Consensus on the Diagnosis and Treatment of Tubal Pregnancy (2019 Edition): The patient meets criteria for expectant management and conservative pharmacologic therapy (low serum HCG level with slow rise).\n- 2. Guidelines for Integrated Traditional Chinese and Western Medicine Diagnosis and Treatment of Ectopic Pregnancy (2024 Edition): Because the chronic ectopic pregnancy mass is small, integrated traditional Chinese and Western medicine conservative therapy can be used to promote mass absorption.\n- 3. Latest Edition of Obstetrics and Gynecology textbook (People's Medical Publishing House): Meets indications for conservative treatment of early ectopic pregnancy, as the mass is unruptured and there are no signs of significant internal hemorrhage.\n- 4. ACOG Clinical Practice Guideline on Ectopic Pregnancy (2018 Edition): Supports close monitoring in hemodynamically stable patients whose serum HCG is plateauing or declining.\n- 5. NICE Guideline on Ectopic Pregnancy and Miscarriage: Diagnosis and Initial Management (2019 Edition): Supports expectant management for ectopic pregnancy patients with low HCG levels and no significant symptoms, and standardizes timing for combined ultrasound and HCG re-evaluation.\n4. Identification of High-Risk Factors:\n- Long-standing menstrual irregularity easily masks a history of amenorrhea, leading to missed diagnosis or misdiagnosis of an occult pregnancy.\n- Unprotected sexual intercourse is a high-risk background for ectopic pregnancy.\n- Recurrent lower abdominal pain and pelvic effusion indicate a high risk of potential rupture and hemorrhage of the lesion.\n\n[Diagnosis / Risk Assessment]\n1. Core Diagnosis: Chronic tubal ectopic pregnancy (right side, adnexal mixed-echoic nodule).\n2. Comorbid Diagnosis: Irregular menstruation (past history).\n3. Disease Severity and Risk Stratification: Currently mild and in a stable phase. Vital signs are stable with no signs of acute massive hemorrhage; however, due to the small amount of pelvic effusion and adnexal mass, there is a low-to-moderate risk of lesion rupture or persistent bleeding.\n4. Specialist / Emergency Referral Assessment: There is currently no indication for emergency surgery, but given its occult nature and potential risk of rupture and hemorrhage, admission to the obstetrics and gynecology department for close inpatient monitoring or intensive outpatient follow-up is recommended, with readiness to initiate emergency referral at any time if the condition changes.\n\n[Management Recommendations]\n1. Testing and Re-evaluation Recommendations:\n- Repeat serum HCG after 48 hours (2026-07-17) to monitor whether it shows a downward trend.\n- Repeat pelvic ultrasound weekly, focusing on changes in the size of the right adnexal mass and the depth of pelvic effusion.\n- Dynamically monitor CBC (Hb) and watch for any progression of anemia.\n2. Treatment / Medication / Intervention Recommendations:\n- Expectant management as the first choice (under close monitoring): As the patient is clinically stable with a low HCG level (< 1000 mIU/mL) and a small mass, expectant observation may be initiated first, deferring methotrexate (MTX) use for now.\n- Discontinue the self-administered unknown anti-inflammatory drug to avoid drug interactions or masking of the condition.\n- If repeat HCG fails to decline or rises instead, the mass enlarges, or signs of significant internal hemorrhage appear, timely conversion to conservative MTX pharmacotherapy or laparoscopic surgical treatment is required.\n\n[Follow-up or Referral Plan]\n1. Short-Term Intensive Monitoring: In the initial phase of expectant management, repeat serum HCG every 48–72 hours until two consecutive declines are observed.\n2. Long-Term Follow-up Until Negative Conversion: Once HCG shows a clear downward trend, repeat serum HCG weekly until it turns completely negative (< 5 mIU/mL). During this period, repeat pelvic ultrasound every 1–2 weeks until the adnexal mass markedly shrinks or resolves.\n3. Referral / Escalation Recommendations: During follow-up, if prodromal signs of rupture and hemorrhage occur—such as sudden severe lower abdominal pain, worsening anal bearing-down sensation, increased vaginal bleeding, dizziness, fatigue, or pallor—emergency management must be escalated immediately, initiating an emergency surgery (laparoscopic exploration) referral pathway.\n\n[Safety Boundary Statement]\n1. Disclosure of Occult Misdiagnosis and Complication Risks: Although the condition of chronic ectopic pregnancy is relatively stable, viable trophoblastic cells may still be present within the mass, carrying a constant risk of rupture leading to massive intra-abdominal hemorrhage, hemorrhagic shock, and even life-threatening fatal complications.\n2. Patient Home Health Education and Indications for Emergency Care: During home care, strict bed rest must be maintained, avoiding strenuous exercise, activities that increase intra-abdominal pressure (such as lifting heavy objects or straining during defecation), and sexual intercourse. Closely monitor symptoms; once sudden severe abdominal pain, palpitations, cold sweats, syncope, or similar symptoms occur, these constitute home safety red lines, and 120 emergency medical services must be called immediately to go to the nearest emergency department.\n3. AI-Assisted Clinical Boundary Specification: This report is generated with AI assistance based on existing clinical data for reference only and must never replace in-person evaluation and final decision-making by an offline licensed physician. The patient must undergo subsequent treatment and follow-up under the guidance of a professional obstetrician-gynecologist.",
+      "sha256": "fcd85b0412a87ce447b7b6898d6c3bb6f99849c0635e583ed169f7dac3a7d9fc",
+      "status": "original_final_submission_display_copy"
+    }
+  ],
+  "language": "en",
+  "translation_provenance": "Clinical-English translation of retained model submission and second-round gpt-6-sol criterion rationales."
+}

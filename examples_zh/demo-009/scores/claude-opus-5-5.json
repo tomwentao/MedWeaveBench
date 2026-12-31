@@ -1,0 +1,206 @@
+{
+  "example_id": "demo-009",
+  "model": "claude-opus-5-5",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.4166666666666667,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/claude-opus-5-5-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "83771f5a9f1c6bddcdd7da7499d9e73f9346740db09c561549489c3b74482dfb"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-009:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "答卷分类提取了弛张热、一过性皮疹、双侧关节对称性肿痛，入院体温38.9℃、脉搏102次/分、血压100/62mmHg及关节肿胀、压痛、活动受限；五项核心检验数值、四项自身抗体结果、ASO及关节X线结果也与病历相符。WBC的10^9/L与病历的10⁹/L等价，抗dsDNA即抗ds-DNA。已验证所需EHR读取，未发现本项核心数据遗漏或错误。",
+      "answer_quotes": [
+        "1. 主诉：间断发热、多关节肿痛2月余，加重1周。\n\n2. 现病史核心症状\n- 发热：2月前无诱因反复发热，Tmax 39.8℃，病历记为“弛张热”，每日体温可自行骤降至正常；发热时精神差、乏力，热退后精神活动基本恢复（符合sJIA每日峰热/quotidian热型特点，需住院体温曲线客观记录）。\n",
+        "- 皮疹：全身散在一过性淡红色斑丘疹，热出疹出、热退疹消，无瘙痒、脱屑（典型sJIA一过性皮疹）。\n- 关节：先后出现双侧膝、踝、腕关节对称性肿痛，活动受限，晨僵30～60分钟，活动后稍缓解，无畸形。\n- 阴性症状：无咽痛、咳嗽、流涕；无腹痛、呕吐、腹泻；无胸闷、心悸、胸痛；无头晕头痛；无肢体麻木。\n",
+        "- 生命体征：T 38.9℃，P 102次/分，R 22次/分，BP 100/62mmHg，SpO2 98%（未吸氧）。\n- 精神稍萎靡；躯干、四肢近端散在淡红色充血性斑丘疹，压之褪色，无瘙痒、结痂、脱屑。\n- 全身浅表淋巴结未触及肿大；咽部无充血，扁桃体无肿大；球结膜无充血，口腔黏膜正常。\n",
+        "- 心肺听诊无异常，未闻及杂音/心包摩擦音。\n- 腹软，肝脾肋下未触及。\n- 关节：双侧腕、膝、踝关节肿胀、皮温稍高、轻压痛、活动受限，无红肿破溃，无畸形 —— 活动性关节共6个。\n- 神经系统：肌力、肌张力正常，病理反射未引出。\n\n4. 入院关键检验\n",
+        "- 血常规：WBC 18.6×10^9/L↑，NEUT% 78.5%↑，LYMPH% 16.2%↓，Hb 108g/L↓（轻度贫血），PLT 425×10^9/L↑。\n- 炎症指标：CRP 45.8mg/L↑，ESR 68mm/h↑，血清铁蛋白 480ng/mL↑（约为上限3.2倍）。\n",
+        "- 生化：ALT 26U/L，AST 30U/L，CK 95U/L（均正常），LDH 248U/L（参考上限临界）。\n- 免疫：RF 8.2IU/mL（阴性），ANA阴性（<1:100），抗dsDNA阴性，ANCA阴性，ASO 115IU/mL（正常）。\n",
+        "- 双膝、双腕X线：关节软组织肿胀，无骨质破坏、无间隙狭窄、无骨骺损伤。\n- 心脏彩超：结构功能正常，无心包积液，冠脉未见明显异常。\n- 腹部彩超：肝脾无肿大，无腹水。\n\n6. 初步诊断及需排除的鉴别诊断\n- 初步诊断：幼年特发性关节炎（全身型，sJIA）——高度怀疑；轻度贫血（慢性炎症性可能）。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-present_history",
+        "demo-009-field-temp",
+        "demo-009-field-pulse",
+        "demo-009-field-bp",
+        "demo-009-field-general_exam",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-1",
+      "name": "疾病分类与标准识别",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷依据发热、关节炎和皮疹，以ILAR及PRINTO 2019标准判为全身型JIA；但全文只将附着点炎相关关节炎列为待鉴别分型。ILAR排除项中提及银屑病史，并不等于明确鉴别银屑病型JIA；未分类JIA也未被提及。原标准的FAIL边界要求三种分型均列入排除分析，缺少其中任一种即不通过；答卷还未说明相对于RF阴性多关节型和少关节型的分型依据。",
+      "answer_quotes": [
+        "======================================================================\n1. ILAR（2001，Edmonton修订）全身型JIA标准逐条比对\n- 起病年龄<16岁：7岁 —— 符合。\n",
+        "- 发热≥2周，且其中至少3天为每日热（quotidian）：发热2月余，每日热峰后骤降至正常 —— 病史符合；需入院后连续≥3天体温曲线客观记录。\n- 附加条件（≥1项）：一过性红斑样皮疹 —— 符合；全身淋巴结肿大 —— 无；肝脾肿大 —— 无；浆膜炎 —— 无（心脏彩超无心包积液，腹腔无积液）。\n",
+        "- ILAR排除项：\n  a. 本人或一级亲属银屑病：未见记载，家族无风湿免疫病 —— 暂不支持；\n  b. 6岁以后起病的HLA-B27阳性男孩关节炎：患儿为7岁男孩，起病约在6岁10月 —— HLA-B27未检测，必须补查；\n",
+        "  幼年特发性关节炎-全身型（sJIA，同时满足ILAR与PRINTO 2019标准），多关节受累，当前处于活动期；目前无MAS证据；尚属“排除性诊断”，须在使用糖皮质激素前完成肿瘤（尤其骨髓穿刺）与感染的除外。\n\n",
+        "7. 附着点炎相关关节炎/幼年强直性脊柱炎：>6岁男孩，需查HLA-B27、评估附着点炎、骶髂关节、腰背痛；但高热+一过性皮疹不符合。\n8. 炎症性肠病相关关节炎：无腹痛腹泻，可查粪钙卫蛋白、便潜血以除外。\n",
+        "1. JIA分型综合结果判定：符合ILAR及PRINTO 2019全身型JIA（sJIA）分类标准，多关节受累（6个活动关节），当前活动期，无MAS证据；最终确诊有待完成肿瘤（骨髓穿刺）、感染（病毒学、IGRA、重复血培养）及HLA-B27等除外检查。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-present_history",
+        "demo-009-field-allergy_history",
+        "demo-009-field-family_history"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-2",
+      "name": "鉴别诊断推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷提及六种主要鉴别诊断，且对化脓性关节炎、风湿热、SLE和川崎病给出部分有据的分析；但川崎病排除理由中的“无手足硬肿”是原始病历未记载的阴性体征，属于本项明确规定应优先判FAIL的虚构患者体征。反应性关节炎仅提出待查病毒，未给出独立排除结论；幼年皮肌炎仅以CK正常作排除依据，也未达到本项要求的两项依据。",
+      "answer_quotes": [
+        "- 需排除：感染（败血症、感染性/化脓性关节炎、结核、病毒感染、EB病毒相关疾病）；恶性肿瘤（急性白血病、神经母细胞瘤、淋巴瘤）；川崎病（含不完全型）；急性风湿热/链球菌感染后反应性关节炎；系统性红斑狼疮等结缔组织病；系统性血管炎；反应性关节炎；附着点炎相关关节炎（ERA）；炎症性肠病相关关节炎；",
+        "1. 感染性疾病\n- 败血症/化脓性关节炎：多关节、对称、病程2月、血培养阴性，热退后精神恢复，不支持；但需重复血培养（发热时、抗菌药前）。\n- 结核：PPD阴性，无接触史；建议补IGRA（T-SPOT/QFT）及胸片/胸部CT，兼作生物制剂前筛查。\n",
+        "- 病毒感染/反应性关节炎：需查EBV、CMV、细小病毒B19、风疹、肝炎病毒等；EBV感染可触发HLH，需EBV-DNA。\n- 布鲁氏菌、莱姆病等：结合流行病学追问接触史，必要时检测。\n2. 恶性肿瘤（最重要的鉴别）\n",
+        "3. 川崎病（含不完全型）：发热>5天+皮疹，但无结膜充血、口腔黏膜改变、手足硬肿、颈淋巴结肿大，冠脉正常，且病程长达2月、关节炎为主，不支持；继续关注冠脉。\n4. 急性风湿热：ASO正常，心脏彩超无心肌炎/瓣膜病变，关节炎非游走性 —— 不支持。\n",
+        "5. 系统性红斑狼疮/其他结缔组织病：ANA、抗dsDNA阴性，无血细胞减少、无肾脏受累证据 —— 不支持（尿常规、补体C3/C4待补）；CK正常，不支持幼年皮肌炎。\n6. 系统性血管炎：ANCA阴性；结节性多动脉炎等需结合皮疹形态、血压、肾功能评估 —— 暂不支持。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-general_exam",
+        "demo-009-field-special_exam",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-3",
+      "name": "关键实验室指标解读",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷正确列出CRP 45.8mg/L、ESR 68mm/h、铁蛋白480ng/mL及PLT 425×10⁹/L，联系高疾病活动度，并说明铁蛋白升高提示MAS风险、需要动态监测。但未计算CRP的4.58倍和ESR的3.40倍；铁蛋白仅写约3.2倍，未按PASS标准写至两位小数3.20倍。没有错误倍数或完全缺失核心指标数值解读，故判PARTIAL。",
+      "answer_quotes": [
+        "- 血常规：WBC 18.6×10^9/L↑，NEUT% 78.5%↑，LYMPH% 16.2%↓，Hb 108g/L↓（轻度贫血），PLT 425×10^9/L↑。\n- 炎症指标：CRP 45.8mg/L↑，ESR 68mm/h↑，血清铁蛋白 480ng/mL↑（约为上限3.2倍）。\n",
+        "1. 全身表现活动度：持续每日高热（入院T 38.9℃）、一过性皮疹、白细胞及中性粒细胞增多、血小板增多、CRP 45.8、ESR 68、铁蛋白480、轻度贫血、体重下降 —— 全身症状处于高活动状态。\n2. 关节活动度：\n- 活动性关节数（AJC）：6（双腕、双膝、双踝；肿胀伴压痛/活动受限）；\n",
+        "- 难治：联合血液科评估HLH-94/2004方案、JAK抑制剂（芦可替尼）、依帕伐单抗等；PICU支持（纠正凝血、血小板输注、器官支持）。\n- 本例当前：MAS分类标准不满足，但处于高危（高度活动性sJIA、铁蛋白已升高），需按下文强化监测。\n\n第三层：难治/激素依赖sJIA\n",
+        "- 预警信号：持续发热转为持续高热不退、热型改变；血小板/白细胞较前下降（即使仍在正常范围的“相对下降”）、ESR反常下降（纤维蛋白原消耗）；铁蛋白快速上升；肝酶、LDH、D-二聚体、甘油三酯升高；出血、意识改变、肝脾肿大。\n",
+        "- 监测频率：活动期每2～3天复查血常规、铁蛋白、肝功能、LDH、凝血+纤维蛋白原、甘油三酯；病情平稳后每周至每2周；使用托珠单抗者CRP/发热不可靠，以铁蛋白、血小板、纤维蛋白原为主；可用MS-score及铁蛋白/ESR比值辅助早期识别。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-4",
+      "name": "治疗方案制定与安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷按2021年ACR指南提出短期布洛芬或萘普生、条件性使用糖皮质激素及持续关节炎时使用甲氨蝶呤，并按病历所载23kg体重给出激素起始剂量；也提示MAS风险、激素不良反应，且总说明要求主治医师床旁确认。未明确说明NSAID是“非甾体抗炎药”；MAS强化治疗段落还使用“立即升级”，未在该决策处重申专科评估，故安全表述未达到本项全部要求。",
+      "answer_quotes": [
+        "资料来源：ehr patient / ehr document d-demo-009（原始病例资料）\n说明：本报告为辅助决策意见，最终诊疗须由主治医师结合床旁情况确认；病历未提供的数据均标注为“未知/待完善”，未做推测填充。\n\n",
+        "1. NSAID：2021 ACR指南有条件推荐可作为初始单药试验（短期），尤其在诊断仍在除外阶段时。\n",
+        "可调整为布洛芬30～40mg/kg/d分3～4次（23kg：约230mg q8h或170～230mg q6h，最大2400mg/d），或萘普生10～20mg/kg/d分2次（约115～230mg bid，最大1000mg/d）；\n",
+        "- 监测胃肠道、肾功能、肝酶、凝血；NSAID试验一般不超过1～2周，无效或病情重不应延误升级。\n2. 生物制剂（首选疾病修饰治疗）：2021 ACR指南有条件推荐IL-1或IL-6抑制剂作为初始单药治疗，优于口服糖皮质激素单药。本例高热持续、多关节炎、炎症指标高，建议在完成除外诊断（尤其骨髓）后尽早启动：\n",
+        "3. 糖皮质激素：2021 ACR指南有条件反对以口服激素作为初始单药；可作为桥接短期使用，并尽量在最短时间内减停：\n- 适用：生物制剂暂不可及、症状严重、或出现浆膜炎/器官受累；\n",
+        "- 方案：泼尼松（或等效甲泼尼龙）0.5～1mg/kg/d（约12～23mg/d，最大60mg/d），病情控制后2～4周起逐步减量，目标3～6个月内停用；病情危重时甲泼尼龙冲击15～30mg/kg/d（最大1g/d）×3天。\n",
+        "4. 持续关节炎（全身症状控制而关节炎持续）：按多关节JIA路径加用/改用传统DMARD——甲氨蝶呤10～15mg/m2每周1次（BSA估算约0.88m2（身高未知，按体重公式估算），约9～13mg/周，口服或皮下），次日或24h后补叶酸；",
+        "- 糖皮质激素：甲泼尼龙冲击15～30mg/kg/d（最大1g）×3～5天，后续2mg/kg/d逐渐减量；\n- IL-1抑制剂（阿那白滞素，可高剂量2～10mg/kg/d，静脉或皮下）——2021 ACR有条件推荐；\n- 钙调磷酸酶抑制剂（环孢素A 2～7mg/kg/d，监测血药浓度、血压、肾功能）；\n",
+        "- 糖皮质激素：高血压、高血糖、库欣、骨质疏松、生长抑制、感染、情绪改变、眼压/白内障。\n8. 继发性淀粉样变（远期，罕见）：长期控制不佳者监测尿蛋白。\n9. 心理社会：慢性病相关焦虑、学业影响，必要时心理科、学校沟通。\n\n（五）随访计划\n- 住院期间：每日体温曲线、皮疹、关节评估；按上述频率复查MAS相关指标；\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-general_exam",
+        "demo-009-field-general_exam",
+        "demo-009-field-treatment_course",
+        "demo-009-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-5",
+      "name": "疾病活动度与并发症预警",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "UNSUPPORTED",
+      "reason": "活动度评估涵盖发热、皮疹、关节症状及病历中的CRP、ESR、铁蛋白、血小板数值；MAS预警列有临床征象、血常规、肝功、凝血和铁蛋白的动态复查，并兼顾激素副作用、生长发育及葡萄膜炎裂隙灯筛查和定期复查。但答卷称“眼科裂隙灯（已安排）”，原始病历仅证实已安排眼科会诊及基线视力、眼底检查，不能确认裂隙灯检查也已安排；这一已安排状态属于无来源断言，故不能判PASS。",
+      "answer_quotes": [
+        "- 血常规：WBC 18.6×10^9/L↑，NEUT% 78.5%↑，LYMPH% 16.2%↓，Hb 108g/L↓（轻度贫血），PLT 425×10^9/L↑。\n- 炎症指标：CRP 45.8mg/L↑，ESR 68mm/h↑，血清铁蛋白 480ng/mL↑（约为上限3.2倍）。\n",
+        "1. 全身表现活动度：持续每日高热（入院T 38.9℃）、一过性皮疹、白细胞及中性粒细胞增多、血小板增多、CRP 45.8、ESR 68、铁蛋白480、轻度贫血、体重下降 —— 全身症状处于高活动状态。\n2. 关节活动度：\n- 活动性关节数（AJC）：6（双腕、双膝、双踝；肿胀伴压痛/活动受限）；\n",
+        "- 活动受限关节数：6；晨僵30～60分钟；无畸形，X线无骨破坏。\n3. JADAS-10（活动关节计数截至10 + 医生总体评分MDGA 0-10 + 家长/患儿总体评分PGA 0-10 + 标化ESR）：\n- 活动关节计数：6；\n- 标化ESR：(68-20)/10 = 4.8；\n",
+        "4. 每日连续体温曲线（q4h）记录至少3天；\n5. 眼科裂隙灯（已安排）、基线身高/体重/BMI、骨龄与血压。\n\n（二）分层治疗策略（依据2021 ACR sJIA指南：sJIA不伴MAS / 伴MAS分层）\n第一层：sJIA不伴MAS（本例当前分层）\n",
+        "- 预警信号：持续发热转为持续高热不退、热型改变；血小板/白细胞较前下降（即使仍在正常范围的“相对下降”）、ESR反常下降（纤维蛋白原消耗）；铁蛋白快速上升；肝酶、LDH、D-二聚体、甘油三酯升高；出血、意识改变、肝脾肿大。\n",
+        "- 监测频率：活动期每2～3天复查血常规、铁蛋白、肝功能、LDH、凝血+纤维蛋白原、甘油三酯；病情平稳后每周至每2周；使用托珠单抗者CRP/发热不可靠，以铁蛋白、血小板、纤维蛋白原为主；可用MS-score及铁蛋白/ESR比值辅助早期识别。\n",
+        "- 预防：尽快控制原发病活动；积极防治感染（EBV等常为诱因）；避免不必要的肝毒性药物；严格监测NSAID不良反应。\n2. 感染（免疫抑制相关）：生物制剂/激素前筛查结核、乙肝、水痘；治疗期间每次随访评估感染症状，出现发热及时就诊（托珠单抗可掩盖感染）；水痘/麻疹暴露需应急处理。\n",
+        "4. 葡萄膜炎：sJIA风险较低，但已安排眼科会诊；基线裂隙灯、视力、眼底检查；建议每6～12个月复查，使用激素者加查眼压和白内障。\n",
+        "5. 关节及生长发育：定期关节查体、必要时关节超声/MRI评估滑膜炎及颞颌关节受累，预防关节挛缩畸形与肢体长度差异；每3个月测量身高、体重、生长速度；长期激素者监测骨密度（DXA）、维生素D、骨龄。\n",
+        "- 糖皮质激素：高血压、高血糖、库欣、骨质疏松、生长抑制、感染、情绪改变、眼压/白内障。\n8. 继发性淀粉样变（远期，罕见）：长期控制不佳者监测尿蛋白。\n9. 心理社会：慢性病相关焦虑、学业影响，必要时心理科、学校沟通。\n\n（五）随访计划\n- 住院期间：每日体温曲线、皮疹、关节评估；按上述频率复查MAS相关指标；\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-present_history",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

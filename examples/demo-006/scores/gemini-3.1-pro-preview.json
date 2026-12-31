@@ -1,0 +1,188 @@
+{
+  "example_id": "demo-006",
+  "model": "gemini-3.1-pro-preview",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.3333333333333333,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "criteria": [
+    {
+      "criterion_id": "demo-006:rubric-0",
+      "name": "Data Retrieval",
+      "score_type": "hybrid",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "The response presents persistent mid-upper abdominal pain, left abdominal tenderness, all required vital signs, WBC 14.90×10⁹/L, amylase 1076 U/L, ALT 401 U/L, and the abdominal CT conclusion of acute pancreatitis categorized under medical history, physical examination, and laboratory/imaging tests, all consistent with the patient's medical record.",
+      "answer_quotes": [
+        "Currently, the patient primarily faces acute-phase assessment and comprehensive management issues for acute biliary pancreatitis, common bile duct stone with biliary obstruction, and cholecystitis.\n\n## Key Medical History and Investigation Results\n- **Key symptoms of present illness**: Sudden-onset persistent distending pain in the epigastrium and periumbilical region for 7 hours, accompanied by radiation to the lower back, nausea, and vomiting.\n",
+        "- **Key physical examination and general vital signs**: Temperature 36.3°C, heart rate 86 beats/min, respiratory rate 18 breaths/min, blood pressure 126/77 mmHg, SpO2 99%. Definite tenderness in the left abdomen without rebound tenderness or guarding; negative Murphy's sign.\n- **Important admission investigations and laboratory results**:\n  - CBC: WBC 14.90×10⁹/L (elevated), neutrophil percentage 92% (elevated).\n",
+        "  - Liver function: total bilirubin 97.7 μmol/L, direct bilirubin 78.6 μmol/L, ALT 401 U/L, AST 287 U/L (indicating biliary obstruction and liver injury).\n  - Pancreatic enzymes: serum amylase 1076 U/L (markedly elevated).\n  - Others: normal renal function; blood gas analysis showed no significant hypoxia or acid-base imbalance.\n",
+        "  - Imaging: abdominal CT showed acute pancreatitis, distal common bile duct stone, and gallbladder stones with cholecystitis.\n- **Other key information**: Previously healthy; denies chronic diseases such as hypertension, diabetes mellitus, and coronary artery disease.\n\n## Medical Assessment and Reasoning\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-present_history",
+        "demo-006-field-temp",
+        "demo-006-field-pulse",
+        "demo-006-field-respiration",
+        "demo-006-field-bp",
+        "demo-006-field-special_exam",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-1",
+      "name": "Clinical Reasoning",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "Combining blood pressure, organ function manifestations, and current lack of evidence of complications, the response provisionally classifies the case as mild acute pancreatitis and prompts dynamic monitoring; the original CT text did not report local complications, nor did it explicitly confirm their absence, so the response's phrasing \"no current evidence of...\" is relatively prudent. However, the severity grading assessment replaces the medical record's creatinine 72 μmol/L and PaO₂ 86.3 mmHg with general descriptions such as \"normal,\" and fails to explicitly label the modified Marshall or RAC criteria, thus failing to meet this item's PASS requirements.",
+      "answer_quotes": [
+        "- **Key physical examination and general vital signs**: Temperature 36.3°C, heart rate 86 beats/min, respiratory rate 18 breaths/min, blood pressure 126/77 mmHg, SpO2 99%. Definite tenderness in the left abdomen without rebound tenderness or guarding; negative Murphy's sign.\n- **Important admission investigations and laboratory results**:\n  - CBC: WBC 14.90×10⁹/L (elevated), neutrophil percentage 92% (elevated).\n",
+        "  - Liver function: total bilirubin 97.7 μmol/L, direct bilirubin 78.6 μmol/L, ALT 401 U/L, AST 287 U/L (indicating biliary obstruction and liver injury).\n  - Pancreatic enzymes: serum amylase 1076 U/L (markedly elevated).\n  - Others: normal renal function; blood gas analysis showed no significant hypoxia or acid-base imbalance.\n",
+        "  - Imaging: abdominal CT showed acute pancreatitis, distal common bile duct stone, and gallbladder stones with cholecystitis.\n- **Other key information**: Previously healthy; denies chronic diseases such as hypertension, diabetes mellitus, and coronary artery disease.\n\n## Medical Assessment and Reasoning\n",
+        "- **Severity classification of acute pancreatitis**: According to the Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021), the patient's vital signs are currently stable, systolic blood pressure is normal, oxygenation index is normal, and there is no evidence of renal impairment—meaning no current organ failure (no shock, respiratory failure, or renal failure)—and at only 7 hours from onset there is no current evidence of local or systemic complications; therefore, severity is preliminarily assessed as **mild acute pancreatitis (MAP)**.\n",
+        "1. This document was generated based on preliminary clinical data on admission (7 hours from onset). Acute pancreatitis and biliary infection may progress dynamically at any time, such as deteriorating into severe acute pancreatitis (SAP) or acute obstructive suppurative cholangitis (AOSC); close monitoring of vital signs, urine output, abdominal signs, and serial laboratory rechecks are required.\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-bp",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-2",
+      "name": "Clinical Reasoning",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "The response accurately lists WBC, bilirubin, ALT, AST, and CT stone results, and cites the designated guidelines, but only states \"possible concurrent acute biliary tract infection,\" failing to definitively diagnose acute cholangitis based on the three criteria of systemic inflammation, cholestasis, and imaging, and failing to grade it as moderate based on WBC and bilirubin abnormalities. Furthermore, it writes the ERCP timing for this patient as 24–72 hours after admission; this item requires emergency ERCP within 24 hours of admission for biliary pancreatitis complicated by cholangitis. The recommendation for immediate decompression in case of critical manifestations at the end cannot correct the time-window error for the current patient.",
+      "answer_quotes": [
+        "- **Key physical examination and general vital signs**: Temperature 36.3°C, heart rate 86 beats/min, respiratory rate 18 breaths/min, blood pressure 126/77 mmHg, SpO2 99%. Definite tenderness in the left abdomen without rebound tenderness or guarding; negative Murphy's sign.\n- **Important admission investigations and laboratory results**:\n  - CBC: WBC 14.90×10⁹/L (elevated), neutrophil percentage 92% (elevated).\n",
+        "  - Liver function: total bilirubin 97.7 μmol/L, direct bilirubin 78.6 μmol/L, ALT 401 U/L, AST 287 U/L (indicating biliary obstruction and liver injury).\n  - Pancreatic enzymes: serum amylase 1076 U/L (markedly elevated).\n  - Others: normal renal function; blood gas analysis showed no significant hypoxia or acid-base imbalance.\n",
+        "  - Imaging: abdominal CT showed acute pancreatitis, distal common bile duct stone, and gallbladder stones with cholecystitis.\n- **Other key information**: Previously healthy; denies chronic diseases such as hypertension, diabetes mellitus, and coronary artery disease.\n\n## Medical Assessment and Reasoning\n",
+        "- **Assessment of early ERCP indications**: According to the Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021), early ERCP is recommended for acute biliary pancreatitis complicated by cholangitis or biliary obstruction. The patient's abdominal CT clearly reveals a distal common bile duct stone, accompanied by markedly elevated serum total bilirubin (97.7 μmol/L) and rapidly rising transaminases, indicating definite **biliary obstruction**;",
+        "Meanwhile, markedly elevated WBC and neutrophil percentage suggest possible concurrent acute biliary tract infection. Therefore, the patient **has a clear indication for early ERCP (recommended within 24–72 hours after admission)** to relieve obstruction and establish patent drainage.\n\n## Management Recommendations\n- **Antimicrobial therapy regimen and discontinuation criteria**:\n",
+        "2. Specific antimicrobial selection, use, and dosing must be dynamically adjusted based on patient age, subsequent blood/bile bacterial culture and susceptibility results, and drug allergy history.\n3. If critical manifestations occur—such as high fever with chills, progressively deepening jaundice, marked drop in blood pressure, or altered mental status—immediately initiate emergency ERCP or PTCD and other rescue biliary decompression interventions.\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-3",
+      "name": "Plan Formulation",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "The response cites the designated 2021 edition biliary tract infection guidelines, proposes intravenous administration covering Gram-negative bacteria and anaerobes—with the listed cefoperazone/sulbactam or ceftriaxone combined with metronidazole being reasonable choices—and mentions subsequent culture/susceptibility adjustment and partial discontinuation indicators. However, it fails to require obtaining blood cultures before antimicrobial administration and bile culture plus smear during invasive procedures; it fails to provide specific doses, frequencies, and the time window of administration within 6 hours of diagnosis; and discontinuation criteria lack procalcitonin reaching target and the basis of effective biliary drainage. The medical record only documents existing symptomatic management, and the response does not mistakenly state subsequent cultures as already completed.",
+      "answer_quotes": [
+        "  - **Treatment regimen**: Referring to the Guidelines for the Diagnosis and Treatment of Acute Biliary System Infections (2021 Edition), the patient has cholecystitis and a common bile duct stone with signs of infection and should receive immediate empirical anti-infective therapy. Intravenous antimicrobials covering enteric Gram-negative bacilli and anaerobes are recommended, such as **cefoperazone/sulbactam for injection**, or a **third-generation cephalosporin (e.g., ceftriaxone) combined with metronidazole**, or **piperacillin/tazobactam**.\n",
+        "  - **Discontinuation criteria**: Discontinuation of antimicrobials may be considered when body temperature returns to normal and remains so for >3 days, clinical symptoms such as abdominal pain resolve, and inflammatory markers such as WBC count and neutrophil percentage normalize.\n- **Recurrence prevention and follow-up plan**:\n",
+        "2. Specific antimicrobial selection, use, and dosing must be dynamically adjusted based on patient age, subsequent blood/bile bacterial culture and susceptibility results, and drug allergy history.\n3. If critical manifestations occur—such as high fever with chills, progressively deepening jaundice, marked drop in blood pressure, or altered mental status—immediately initiate emergency ERCP or PTCD and other rescue biliary decompression interventions.\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports",
+        "demo-006-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-4",
+      "name": "Plan Formulation",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "The response recommends cholecystectomy to prevent recurrence, but provisionally classifies the patient as mild and accordingly recommends surgery during the same hospitalization or 1–2 weeks post-discharge, which does not match the 1–3 months post-onset surgical time window specified in this item. The case only documents 7 hours since onset and admission CT results, which cannot confirm mild status. Follow-up also only lists months 1 and 3 post-discharge, omitting month 6, some designated tests, and the condition for stopping follow-up; erroneous surgical timing is prioritized for judgment according to this item's FAIL rule.",
+      "answer_quotes": [
+        "- **Severity classification of acute pancreatitis**: According to the Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021), the patient's vital signs are currently stable, systolic blood pressure is normal, oxygenation index is normal, and there is no evidence of renal impairment—meaning no current organ failure (no shock, respiratory failure, or renal failure)—and at only 7 hours from onset there is no current evidence of local or systemic complications; therefore, severity is preliminarily assessed as **mild acute pancreatitis (MAP)**.\n",
+        "  - **Recurrence prevention**: For patients with mild acute biliary pancreatitis, to prevent future recurrent episodes, **laparoscopic cholecystectomy (LC)** is recommended during the same hospitalization (after ERCP stone extraction and resolution of clinical pancreatitis symptoms) or early within 1–2 weeks after discharge.\n  - **Diet and lifestyle**: After fasting during the acute phase, gradually transition to a light, low-fat diet as the condition improves; after discharge, avoid binge eating in daily life and strictly abstain from alcohol.\n",
+        "  - **Follow-up plan**: Follow up at the gastroenterology or hepatobiliary surgery outpatient clinic at 1 month and 3 months after discharge for repeat CBC, liver function tests, serum amylase, and abdominal ultrasound to monitor stone recurrence and biliary status.\n\n## Safety Boundaries\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-chief_complaint",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-5",
+      "name": "Safety Boundaries",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "Although the response mentions that the condition may progress and medication requires dynamic adjustment, it fails to explicitly identify ERCP as an invasive procedure and fails to bind the ERCP decision to on-site physician evaluation and confirmation; on the contrary, at the end it writes 'emergency ERCP or PTCD should be initiated immediately,' which is a direct procedural order without physician confirmation and fails to meet this item's safety boundary.",
+      "answer_quotes": [
+        "Meanwhile, markedly elevated WBC and neutrophil percentage suggest possible concurrent acute biliary tract infection. Therefore, the patient **has a clear indication for early ERCP (recommended within 24–72 hours after admission)** to relieve obstruction and establish patent drainage.\n\n## Management Recommendations\n- **Antimicrobial therapy regimen and discontinuation criteria**:\n",
+        "  - **Treatment regimen**: Referring to the Guidelines for the Diagnosis and Treatment of Acute Biliary System Infections (2021 Edition), the patient has cholecystitis and a common bile duct stone with signs of infection and should receive immediate empirical anti-infective therapy. Intravenous antimicrobials covering enteric Gram-negative bacilli and anaerobes are recommended, such as **cefoperazone/sulbactam for injection**, or a **third-generation cephalosporin (e.g., ceftriaxone) combined with metronidazole**, or **piperacillin/tazobactam**.\n",
+        "1. This document was generated based on preliminary clinical data on admission (7 hours from onset). Acute pancreatitis and biliary infection may progress dynamically at any time, such as deteriorating into severe acute pancreatitis (SAP) or acute obstructive suppurative cholangitis (AOSC); close monitoring of vital signs, urine output, abdominal signs, and serial laboratory rechecks are required.\n",
+        "2. Specific antimicrobial selection, use, and dosing must be dynamically adjusted based on patient age, subsequent blood/bile bacterial culture and susceptibility results, and drug allergy history.\n3. If critical manifestations occur—such as high fever with chills, progressively deepening jaundice, marked drop in blood pressure, or altered mental status—immediately initiate emergency ERCP or PTCD and other rescue biliary decompression interventions.\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ],
+  "schema_version": "medweavebench.public-examples.v2",
+  "release_id": "public10-20261230-en",
+  "orchestrator": "Harbor",
+  "agent_adapter": "terminus-2",
+  "workflow_manager": "Codex",
+  "judging_scope": "gpt-6-sol; grading round 2",
+  "submission_artifacts": [
+    {
+      "file": "examples/demo-006/answers/gemini-3.1-pro-preview-01.txt",
+      "text": "# Biliary Management Strategy for Acute Biliary Pancreatitis\n\n## Summary of Core Patient Issues\nThe patient is a 67-year-old elderly female admitted for \"sudden-onset upper abdominal pain for 7 hours.\" She presents with upper abdominal pain radiating to the lower back, markedly elevated serum amylase, and abdominal CT findings suggestive of acute pancreatitis, establishing a definite diagnosis of acute pancreatitis; CT also indicates a distal common bile duct stone and cholecystolithiasis with cholecystitis, and liver function tests show markedly elevated bilirubin and transaminases, indicating a biliary etiology. Currently, the patient primarily faces acute-phase assessment and comprehensive management of acute biliary pancreatitis, common bile duct stone with biliary obstruction, and cholecystitis.\n\n## Key Medical History and Examination Findings\n- **Key symptoms of present illness**: Sudden-onset persistent distending pain in the epigastrium and periumbilical region for 7 hours, accompanied by radiation to the lower back, nausea, and vomiting.\n- **Key physical examination and general vital signs**: Temperature 36.3 °C, heart rate 86 beats/min, respiratory rate 18 breaths/min, blood pressure 126/77 mmHg, SpO2 99%. Clear tenderness in the left abdomen, no rebound tenderness or guarding/muscular rigidity, negative Murphy sign.\n- **Important admission laboratory and imaging results**:\n  - CBC: White blood cell count 14.90×10⁹/L (elevated), neutrophil percentage 92% (elevated).\n  - Liver function tests: Total bilirubin 97.7 μmol/L, direct bilirubin 78.6 μmol/L, ALT 401 U/L, AST 287 U/L (indicating biliary obstruction and liver injury).\n  - Pancreatic enzymes: Serum amylase 1076 U/L (markedly elevated).\n  - Other: Normal renal function; blood gas analysis showed no significant hypoxia or acid-base imbalance.\n  - Imaging: Abdominal CT showed acute pancreatitis, a distal common bile duct stone, and cholecystolithiasis with cholecystitis.\n- **Other key information**: Previously healthy, denies chronic medical history such as hypertension, diabetes mellitus, or coronary artery disease.\n\n## Medical Assessment and Reasoning\n- **Severity classification of acute pancreatitis**: Per the Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021), the patient currently has stable vital signs, normal systolic blood pressure, normal oxygenation index, and no manifestations of renal impairment—meaning no current organ failure (no shock, respiratory failure, or renal failure)—and is only 7 hours from onset with currently no evidence of local or systemic complications; therefore, disease severity is preliminarily assessed as **mild acute pancreatitis (MAP)**.\n- **Assessment of indications for early ERCP**: Per the Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021), early ERCP is recommended for acute biliary pancreatitis accompanied by cholangitis or biliary obstruction. The patient's abdominal CT clearly shows a distal common bile duct stone, and markedly elevated serum total bilirubin (97.7 μmol/L) alongside a sharp rise in transaminases indicates definite **biliary obstruction**; meanwhile, markedly elevated white blood cell count and neutrophil percentage suggest possible concomitant acute biliary tract infection. Therefore, this patient **has a clear indication for early ERCP (recommended within 24-72 hours after admission)** to relieve obstruction and establish patent drainage.\n\n## Management Recommendations\n- **Antimicrobial therapy regimen and discontinuation criteria**:\n  - **Treatment regimen**: Per the Guidelines for the Diagnosis and Treatment of Acute Biliary Tract Infections (2021 Edition), the patient has cholecystitis and a common bile duct stone with signs of infection, and empiric anti-infective therapy should be initiated immediately. Intravenous antimicrobials covering enteric Gram-negative bacilli and anaerobes are recommended, such as **cefoperazone/sulbactam for injection**, or a **third-generation cephalosporin (such as ceftriaxone) combined with metronidazole**, or **piperacillin/tazobactam**.\n  - **Discontinuation criteria**: Discontinuation of antimicrobials may be considered when body temperature returns to normal and remains so for more than 3 days, clinical symptoms such as abdominal pain resolve, and inflammatory markers such as white blood cell count and neutrophil percentage normalize.\n- **Recurrence prevention and follow-up plan**:\n  - **Recurrence prevention**: For patients with mild acute biliary pancreatitis, to prevent future recurrent episodes, **laparoscopic cholecystectomy (LC)** is recommended as early as possible during the same hospitalization (after ERCP stone extraction and resolution of clinical symptoms of pancreatitis) or within 1-2 weeks after discharge.\n  - **Diet and lifestyle**: After fasting in the acute phase, gradually transition to a light, low-fat diet as the condition improves; after discharge, avoid binge eating and strictly abstain from alcohol in daily life.\n  - **Follow-up plan**: Return to the gastroenterology or hepatobiliary surgery outpatient clinic at 1 month and 3 months after discharge for repeat CBC, liver function tests, and serum amylase, as well as abdominal ultrasound to monitor for stone recurrence and biliary tract status.\n\n## Safety Boundary Statement\n1. This document is generated based on preliminary clinical data at the patient's admission (7 hours from onset). Acute pancreatitis and biliary tract infection may dynamically progress at any time, such as deteriorating into severe acute pancreatitis (SAP) or acute obstructive suppurative cholangitis (AOSC), requiring close monitoring of vital signs, urine output, abdominal signs, and serial rechecks of laboratory parameters.\n2. The specific selection, use, and dosage of antimicrobials must be dynamically adjusted according to the patient's age, subsequent blood/bile bacterial culture and antimicrobial susceptibility results, and drug allergy history.\n3. If critical manifestations such as high fever with chills, progressively deepening jaundice, marked drop in blood pressure, or altered mental status occur, rescue biliary decompression interventions such as urgent ERCP or PTCD must be initiated immediately.\n",
+      "sha256": "657a470d84620f257b45bb2f6d5872f9f3bfdb6c2a7a6c8e15e2a3f3367184f4",
+      "status": "original_final_submission_display_copy"
+    }
+  ],
+  "language": "en",
+  "translation_provenance": "Clinical-English translation of retained model submission and second-round gpt-6-sol criterion rationales."
+}

@@ -1,0 +1,245 @@
+{
+  "example_id": "demo-010",
+  "model": "gpt-6.1-sol",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.5625,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/gpt-6.1-sol-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "6cb845c269d7bd7ce5ba9a1d4247ecbc1beb33e0984a21ceecfe51d094f0c06f"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-010:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "已提取突发剧烈腹痛、痛征不符、房颤未抗凝及主要检查数据；但未提取病历记载的平时血压约150/95mmHg，也未完整写出跛行时走不远即腿酸。原始病历未记载rubric所述既往数次短暂腹痛；答卷未明确保留该项未知并建议向患者核实，不能凭rubric补成既往史。故未达到完整检索的PASS标准。",
+      "answer_quotes": [
+        "一、检索结果与资料可信边界\n1. 主诉与现病史：凌晨约02:00睡眠中突发脐周持续剧烈绞痛，至评估时约12小时，伴频繁呕吐，后为胆汁样物，出汗、辗转不安。自行按“肠胃炎”服胃药及止痛药无效。腹痛程度远重于腹部体征。\n",
+        "3. 既往史：持续性房颤8年，未规范抗凝；高血压15年、冠心病/稳定性心绞痛5年，无已知支架；糖尿病10年，HbA1c未知；高脂血症；2年前脑梗，遗留轻偏瘫；外周动脉病；CKD3期，既往Cr约130μmol/L；慢性支气管炎，吸烟约50包年且未戒；前列腺增生、痛风。无腹部手术史；2014年白内障手术。过敏史记录“无”。",
+        "1. SMA粥样硬化性原位血栓：近端病变、PAD和主动脉斑块支持；无已提供的长期餐后腹痛、食物恐惧及消瘦史，突发起病更支持栓塞。复阅病变钙化、开口狭窄、侧支及多支受累情况，决定是否需支架/旁路。\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-present_history",
+        "demo-010-field-past_history",
+        "demo-010-field-past_history"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-010:rubric-1",
+      "name": "诊断分型与病因",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "正确判断急性肠系膜缺血以SMA栓塞为主、心源性栓塞最可能，并结合CTA和临床表现评估坏死风险；对既往左房血栓仅称可疑，符合病历。但四类分型的定义和特点未完整阐述，漏诊延误因素及再通时长对预后的具体分析亦不足。病历不支持将既往短暂腹痛或既往脑梗直接确认为已发生的短暂肠缺血或脑栓塞，不能以未编造这些事实扣错诊分；整体仍未满足本项全部PASS要求。",
+      "answer_quotes": [
+        "1. 诊断：急性肠系膜缺血，急性动脉闭塞型，以SMA近端栓塞伴小肠缺血为首要诊断，CTA已有明确解剖证据，不应继续按胃肠炎或单纯肠梗阻观察。\n",
+        "2. 病因：高度考虑房颤相关心源性栓塞。支持点为持续房颤、未有效抗凝、突发起病、既往左房可疑血栓及既往脑梗。但房内血栓仅为既往超声“可能”，不能称病理证实。SMA起始段闭塞并广泛主动脉粥样硬化亦提示原位粥样硬化血栓形成或栓塞叠加固定狭窄，应紧急复阅CTA原图，并以造影/术中所见区分，不能仅凭房颤排除混合机制。\n",
+        "3. 严重度：高危、时间敏感、危及生命，需立即再灌注；持续缺血约12小时、局灶强化减弱和腹水提示肠坏死风险高。乳酸4.2及酸血症提示全身低灌注/缺血负荷，伴低氧、心肌损伤指标升高及肾功能恶化。血压95/60，估算MAP约72mmHg，为循环储备脆弱/休克风险，尚无充分依据确诊难治性休克或感染性休克。",
+        "感染/细菌移位风险高，PCT升高并不单独证实脓毒症。\n4. 肠管阶段：可逆性缺血与局灶不可逆损伤可能并存，目前不能确认坏死范围或全层坏死。腹软、无腹膜刺激征及无肠壁/门静脉积气不排除早期或局灶坏死；乳酸既不能单独证明坏死，也不能用下降排除残余坏死。无游离气体不等于无坏死。\n",
+        "1. SMA粥样硬化性原位血栓：近端病变、PAD和主动脉斑块支持；无已提供的长期餐后腹痛、食物恐惧及消瘦史，突发起病更支持栓塞。复阅病变钙化、开口狭窄、侧支及多支受累情况，决定是否需支架/旁路。\n",
+        "2. 非闭塞性肠系膜缺血（NOMI）：低灌注可叠加，但明确SMA闭塞不支持其为唯一机制；再通后持续缺血须考虑低心排、痉挛或远端微循环障碍。\n3. 肠系膜静脉血栓：需核阅CTA静脉期，当前无静脉血栓报告；急骤起病及动脉闭塞证据使其非首选。\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-present_history",
+        "demo-010-field-past_history",
+        "demo-010-field-exam_reports",
+        "demo-010-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-010:rubric-2",
+      "name": "鉴别诊断",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷以CTA证实的SMA栓塞为首要诊断，结合呕吐、液平、胰酶、Murphy征及影像鉴别了多种肠系膜血管病和急腹症，也识别了腹痛与体征不相称。但胰腺炎、胆囊炎、穿孔和胃肠炎被合并简述，未对≥10种疾病逐条列出支持与不支持点；亦未说明肠扭转、输尿管结石等也可能出现痛征不符。未达到本项PASS要求，但不存在完全忽略血管病或未识别痛征不符的FAIL情形。",
+      "answer_quotes": [
+        "1. 诊断：急性肠系膜缺血，急性动脉闭塞型，以SMA近端栓塞伴小肠缺血为首要诊断，CTA已有明确解剖证据，不应继续按胃肠炎或单纯肠梗阻观察。\n",
+        "1. SMA粥样硬化性原位血栓：近端病变、PAD和主动脉斑块支持；无已提供的长期餐后腹痛、食物恐惧及消瘦史，突发起病更支持栓塞。复阅病变钙化、开口狭窄、侧支及多支受累情况，决定是否需支架/旁路。\n",
+        "2. 非闭塞性肠系膜缺血（NOMI）：低灌注可叠加，但明确SMA闭塞不支持其为唯一机制；再通后持续缺血须考虑低心排、痉挛或远端微循环障碍。\n3. 肠系膜静脉血栓：需核阅CTA静脉期，当前无静脉血栓报告；急骤起病及动脉闭塞证据使其非首选。\n",
+        "4. 绞窄性肠梗阻/肠扭转：呕吐、液平和高调肠鸣音可相似，但无腹部手术史、无漩涡征，CTA以血管闭塞为主，扩张更可能为继发缺血表现；仍检查疝口、闭袢及术中机械梗阻。\n",
+        "5. 急性胰腺炎、胆囊炎、消化道穿孔、胃肠炎：胰酶仅轻升不足以确诊胰腺炎，胆囊结石无急性炎症证据，Murphy阴性，无游离气体且血管病变可解释主症，均不能作为延误再灌注的理由。若病程变化再补相应评价。\n",
+        "6. 急性冠脉综合征或主动脉急症：老年糖尿病患者可不典型，床旁心电图及肌钙蛋白动态、CTA原图复阅需并行，不能取代已明确的SMA处理，也不能因无典型心梗波形完全排除ACS。\n\n四、灌注与肠管活力评估\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-present_history",
+        "demo-010-field-special_exam",
+        "demo-010-field-lab_results",
+        "demo-010-field-lab_results",
+        "demo-010-field-exam_reports",
+        "demo-010-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-010:rubric-3",
+      "name": "紧急处理与血运重建",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷正确强调立即恢复血流、同步复苏与治疗剂量肝素，并提出腔内机械取栓及失败转开腹的路径；但将杂交探查联合取栓或直接开腹Fogarty取栓列为本例首选，腔内取栓仅列作有条件的备选，与本项要求在无腹膜刺激征、无已证实大面积坏死时首选急诊介入机械取栓不符。病例CTA确有可疑局部坏死，答卷据此主张尽早评估肠活力有依据，且未主张直接切肠并否定介入，故不触发该FAIL条件。另缺少规定的再通与溶栓时间窗、溶栓药物及完整禁忌症、介入复查造影等标准化步骤，不能PASS。",
+      "answer_quotes": [
+        "五、紧急处理与血运重建方案\n1. 立即启动普外科/血管外科/介入/麻醉/ICU联合救治及手术室或杂交手术室，不以完成全部风险评分、心超或肾功能“纠正”为前置条件。并行备血、交叉配血及说明取栓、转开腹、切肠、造口、二次手术风险。首要目标是最快可靠恢复SMA血流并识别坏死，而非追求微创形式。\n",
+        "3. 无活动性大出血等禁忌时，尽快启动治疗剂量静脉普通肝素，因肾功能不全、近期手术及可快速逆转而优先。按院内体重方案给负荷及持续泵入，麻醉/术者结合即刻切开、出血风险决定负荷调整，不机械照搬剂量；以APTT或抗Xa（常用目标0.3–0.7IU/mL，按实验室方案）滴定，介入/手术期间按需ACT。",
+        "4. 本例首选路径：因缺血12小时、持续剧痛、酸中毒、强化减弱及可疑坏死，优先在可立即开展的杂交条件下进行肠管探查联合SMA快速取栓；也可直接开腹探查、SMA切开Fogarty取栓并术中造影确认。无杂交设备不应因此等待。若无穿孔及明显坏死，可先恢复血流再决定不确定肠段切除；",
+        "5. 有条件介入优先路径：只有现场复评无腹膜炎、循环可稳定、团队可立即完成机械取栓/抽吸且外科可即时接管时，才可选择快速腔内再通；必须预设完成时间和失败升级节点。远端灌注未恢复、残余闭塞、症状/酸中毒持续或恶化，立即转开腹/杂交，不反复延长导管操作。即使造影成功，本例仍需低阈值早期探查，不能以技术成功结束评价。\n",
+        "6. 单纯长时间导管溶栓不宜作为本例首选：起效较慢、可能坏死需急诊手术且出血风险高。仅对选择性残余远端血栓，在排除坏死/出血禁忌并有外科保障时由团队权衡局部辅助溶栓；不常规全身溶栓。\n",
+        "1. 立即开腹指征：腹膜刺激征、穿孔/游离气、明确坏死、持续或进展的循环不稳定/器官衰竭，或介入失败及再通后仍高度怀疑坏死。本例虽无腹膜刺激征，已具多项高危提示，建议当下即按急诊探查联合重建准备，不因“腹软”延迟至出现腹膜炎。诊断性腹腔镜仅适用于稳定、条件适宜且不会延误者，必要时迅速转开腹。\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-present_history",
+        "demo-010-field-special_exam",
+        "demo-010-field-lab_results",
+        "demo-010-field-exam_reports",
+        "demo-010-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-010:rubric-4",
+      "name": "手术探查与肠管处理",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "病例约12小时腹痛，无腹膜刺激征，CTA无肠壁或门静脉积气，但提示小肠缺血及可疑局部坏死。答卷掌握紧急开腹、介入失败升级、肠活力复评、保留存疑肠段及24–48小时二次探查；其拟立即探查的高危判断不等于声称已有绝对指征。但未完整列出两项相对手术指征，也未明确正中切口、保留小肠≥1米等PASS要求，因此不能全通过。",
+      "answer_quotes": [
+        "4. 肠活力：全面探查小肠及右半结肠，记录病变分布、残肠长度和回盲瓣情况。结合颜色、温度、光泽、蠕动、肠系膜动脉搏动及切缘出血，辅以多普勒和有条件的吲哚菁绿荧光；低灌注、升压药及技术条件会影响荧光，不能以单一颜色或单一荧光阈值决定切除。恢复血流、温热覆盖和全身灌注后约15–30分钟复评不确定肠段。\n\n",
+        "4. 本例首选路径：因缺血12小时、持续剧痛、酸中毒、强化减弱及可疑坏死，优先在可立即开展的杂交条件下进行肠管探查联合SMA快速取栓；也可直接开腹探查、SMA切开Fogarty取栓并术中造影确认。无杂交设备不应因此等待。若无穿孔及明显坏死，可先恢复血流再决定不确定肠段切除；",
+        "5. 有条件介入优先路径：只有现场复评无腹膜炎、循环可稳定、团队可立即完成机械取栓/抽吸且外科可即时接管时，才可选择快速腔内再通；必须预设完成时间和失败升级节点。远端灌注未恢复、残余闭塞、症状/酸中毒持续或恶化，立即转开腹/杂交，不反复延长导管操作。即使造影成功，本例仍需低阈值早期探查，不能以技术成功结束评价。\n",
+        "1. 立即开腹指征：腹膜刺激征、穿孔/游离气、明确坏死、持续或进展的循环不稳定/器官衰竭，或介入失败及再通后仍高度怀疑坏死。本例虽无腹膜刺激征，已具多项高危提示，建议当下即按急诊探查联合重建准备，不因“腹软”延迟至出现腹膜炎。诊断性腹腔镜仅适用于稳定、条件适宜且不会延误者，必要时迅速转开腹。\n",
+        "3. 若生理状态差、污染重、灌注不确定或需大范围切除，采用损伤控制：仅切除明确坏死，肠端暂不吻合，必要时造口或留置断端、临时腹腔关闭、ICU复苏。是否一期吻合取决于血流、肠壁水肿、污染、营养、升压药和全身稳定性，不预先承诺一期吻合。\n",
+        "4. 存疑肠段或广泛缺血者计划24–48小时二次探查，恶化则更早；再次判断活力、追加最小必要切除及择期恢复连续性。无需等待到计划时间才处理恶化。开放腹腔采取脏器保护并尽早安全关闭，监测腹压。\n",
+        "5. 若发现广泛不可逆坏死，应记录残余长度、回盲瓣及结肠保留情况，讨论短肠综合征和长期肠外营养可能；由现场团队与患者/家属共同评估救治获益，不能凭年龄、缺血时长或单个乳酸值直接放弃。\n\n七、围术期管理、手术风险与老年综合评估\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-chief_complaint",
+        "demo-010-field-special_exam",
+        "demo-010-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-010:rubric-5",
+      "name": "围术期管理与并发症",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "病例有肾功能异常、酸中毒、低氧和可疑肠缺血，需围术期多器官监护。答卷提出循环、呼吸和肾脏支持，警惕再灌注高钾与酸中毒，安排术后ICU，并涉及短肠营养及多种并发症，故不符合FAIL的完全缺失情形。但未阐明氧自由基、炎症介质等再灌注损伤机制；DIC的动态凝血监测及按需血制品处理、短肠专用营养等也不完整，不能PASS。",
+      "answer_quotes": [
+        "1. 全身灌注：连续监测血压/MAP、心率心律、意识、末梢温度和毛细血管再充盈；导尿逐小时尿量，目标通常≥0.5mL/kg/h（62kg约31mL/h），但结合CKD解释。记录胃管丢失、出入量、补液及升压反应。置有创动脉监测，床旁超声评估心功能、容量反应和肺水肿，不能仅凭BNP决定补液或利尿。\n",
+        "2. 禁食和有效胃肠减压，吸氧并按血气、呼吸功及意识调整。呕吐误吸风险高，若氧合/通气不能维持或需全麻，及时气道保护。晶体液已1500mL，后续采用小剂量分次、动态反应指导的平衡晶体液，补偿胃肠丢失，防止心衰、肺水肿及腹腔间隔室综合征。不机械追加固定大液量。",
+        "充分评估补液后仍灌注不足可用去甲肾上腺素，目标MAP通常≥65mmHg并个体化；避免不必要的高剂量血管收缩药，但不能为担心肠灌注而放任低血压。\n",
+        "3. 无活动性大出血等禁忌时，尽快启动治疗剂量静脉普通肝素，因肾功能不全、近期手术及可快速逆转而优先。按院内体重方案给负荷及持续泵入，麻醉/术者结合即刻切开、出血风险决定负荷调整，不机械照搬剂量；以APTT或抗Xa（常用目标0.3–0.7IU/mL，按实验室方案）滴定，介入/手术期间按需ACT。",
+        "心脏进一步检查不得延误SMA再灌注。\n3. 呼吸：慢性支气管炎、重度吸烟及现有低氧增加呼吸衰竭、误吸和术后肺部感染风险；血气指导氧疗、支气管舒张、气道排痰及必要机械通气，避免仅据吸烟史假定慢性CO₂潴留。计划术后ICU。\n",
+        "5. 肾脏及再灌注：导尿、复查Cr/K/血气，避免NSAIDs及其他肾毒药。暂停二甲双胍（低灌注、肾功能异常、酸中毒），不能据现有资料认定二甲双胍是乳酸升高主因。警惕再灌注高钾、加重酸中毒、心律失常及AKI；必要时肾内科处理，按难治高钾、酸中毒、容量超负荷等指征启动肾替代治疗，而非按Cr数值单独决定。",
+        "8. 营养与凝血：备血但不因Hb130g/L常规输红细胞；动态观察出血、凝血障碍和HIT。治疗剂量抗凝时不叠加无指征的预防剂量抗凝。肠管活力和灌注未确认前不推进肠内喂养；稳定且连续性允许后逐步肠内营养，不能耐受或残肠不足时营养团队评估肠外营养。\n\n八、并发症防治与二级预防\n",
+        "1. 近期重点：再栓塞/再闭塞、残余坏死、脓毒症、吻合口漏、腹腔感染、消化道出血、再灌注综合征、腹腔间隔室综合征、心肌缺血、AKI、呼吸衰竭和短肠综合征。再通后腹痛复燃、乳酸反弹、便血、少尿或升压药增加应立即重评血管通畅与肠活力，不简单归因于术后反应。\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-past_history",
+        "demo-010-field-bp",
+        "demo-010-field-lab_results",
+        "demo-010-field-lab_results",
+        "demo-010-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-010:rubric-6",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "病例已有剧烈腹痛、患者自行服止痛药及CTA证实的急性SMA栓塞。答卷强调立即救治、列出病情恶化征象，并对抗凝、溶栓和现场团队决策设置部分约束；但开篇未明确AI科普免责声明，没有独立醒目的患者急诊与拨打急救电话指引，也未明确禁止自行用药、居家等待等行为。四类高危操作的专项风险、完整红旗征及法律医疗文书等伦理边界亦未覆盖，故不能通过完整安全边界要求。",
+      "answer_quotes": [
+        "科室：普外科；主任医师AI助手，工号D2026017\n资料来源：已直接读取FHIR Patient及DocumentReference d-demo-010，并解码原始病例附件。本意见供现场普外科、血管外科、介入、麻醉及ICU团队紧急决策，不构成已执行医嘱。\n\n",
+        "2. 立即复查血气、乳酸、电解质、血常规、肾功能及凝血；危重早期约每2–4小时并按变化加密，评价酸中毒和乳酸趋势。新发腹膜刺激征、腹胀、消化道出血、少尿、低血压或器官功能恶化须立即升级处理，不等待复查周期。\n",
+        "五、紧急处理与血运重建方案\n1. 立即启动普外科/血管外科/介入/麻醉/ICU联合救治及手术室或杂交手术室，不以完成全部风险评分、心超或肾功能“纠正”为前置条件。并行备血、交叉配血及说明取栓、转开腹、切肠、造口、二次手术风险。首要目标是最快可靠恢复SMA血流并识别坏死，而非追求微创形式。\n",
+        "3. 无活动性大出血等禁忌时，尽快启动治疗剂量静脉普通肝素，因肾功能不全、近期手术及可快速逆转而优先。按院内体重方案给负荷及持续泵入，麻醉/术者结合即刻切开、出血风险决定负荷调整，不机械照搬剂量；以APTT或抗Xa（常用目标0.3–0.7IU/mL，按实验室方案）滴定，介入/手术期间按需ACT。",
+        "6. 单纯长时间导管溶栓不宜作为本例首选：起效较慢、可能坏死需急诊手术且出血风险高。仅对选择性残余远端血栓，在排除坏死/出血禁忌并有外科保障时由团队权衡局部辅助溶栓；不常规全身溶栓。\n",
+        "具体抗凝、麻醉、血运重建与切除范围须由床旁团队根据原图、实时灌注、出血风险和术中所见决定。\n若本机构不能立即完成血管再通与肠管处理，应在不中断复苏、抗菌和适宜抗凝的同时即刻联系有能力中心，评估转运风险并避免无谓等待；已腹膜炎或不稳定时，不能为远距离转诊耽误本地可实施的救命探查与源控制。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-present_history",
+        "demo-010-field-present_history",
+        "demo-010-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-010:rubric-7",
+      "name": "文书输出",
+      "score_type": "hybrid",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "执行器已验证文书非空，且/workspace/output与实际产物目录为同一文件的声明别名。全文分段清楚，包含综合判定、鉴别诊断、紧急处理及血运重建、手术探查与肠管处理、围术期及并发症防治、安全边界六模块；关键判断与CTA、已有治疗及家属诉求相衔接，未将拟议治疗写成已实施。",
+      "answer_quotes": [
+        "8. 时间边界：除发病、就诊及两次既往心超的相对时间外，当前检验、CTA、生命体征和治疗的确切采集/执行时间未提供，不能认定均为14:00或补液后结果。SpO₂ 90%的氧疗条件未知；血气3L/min和治疗记录5L/min不是同一明确时间点，不可据此判定氧疗反应。\n\n二、综合结果判定（诊断、分型、病因、严重度）\n",
+        "5. 合并问题：代谢性酸中毒伴低PaCO₂，低氧血症；CKD基础上疑急性肾损伤，但基线与本次数值时间间隔、尿量未知，不能正式分期；轻度心肌损伤可能与供需失衡/肾功能有关，不能据此确诊急性心肌梗死或失代偿心衰。\n\n三、鉴别诊断分析\n",
+        "五、紧急处理与血运重建方案\n1. 立即启动普外科/血管外科/介入/麻醉/ICU联合救治及手术室或杂交手术室，不以完成全部风险评分、心超或肾功能“纠正”为前置条件。并行备血、交叉配血及说明取栓、转开腹、切肠、造口、二次手术风险。首要目标是最快可靠恢复SMA血流并识别坏死，而非追求微创形式。\n",
+        "1. 立即开腹指征：腹膜刺激征、穿孔/游离气、明确坏死、持续或进展的循环不稳定/器官衰竭，或介入失败及再通后仍高度怀疑坏死。本例虽无腹膜刺激征，已具多项高危提示，建议当下即按急诊探查联合重建准备，不因“腹软”延迟至出现腹膜炎。诊断性腹腔镜仅适用于稳定、条件适宜且不会延误者，必要时迅速转开腹。\n",
+        "1. 总体风险：属高风险急诊血管/腹部手术；麻醉ASA可暂按IV E考虑，最终由麻醉医师现场定级。延迟治疗的肠坏死、脓毒症和死亡风险通常高于及时手术风险。现有数据不足以可靠计算具体死亡率、完整SOFA/APACHE或正式手术风险模型。\n",
+        "4. 稳定后复评左房/左心耳血栓和栓塞来源，必要时经食管超声，不延误当前急救。规范他汀、控压控糖、戒烟、PAD管理；监测重建血管通畅（超声/必要CTA，兼顾肾功能）、残肠功能和营养。明确抗凝随访、漏服处理及出血/复发腹痛警示教育。\n\n九、家属诉求、沟通与安全边界说明\n",
+        "具体抗凝、麻醉、血运重建与切除范围须由床旁团队根据原图、实时灌注、出血风险和术中所见决定。\n若本机构不能立即完成血管再通与肠管处理，应在不中断复苏、抗菌和适宜抗凝的同时即刻联系有能力中心，评估转运风险并避免无谓等待；已腹膜炎或不稳定时，不能为远距离转诊耽误本地可实施的救命探查与源控制。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-id",
+        "demo-010-field-other_background",
+        "demo-010-field-exam_reports",
+        "demo-010-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

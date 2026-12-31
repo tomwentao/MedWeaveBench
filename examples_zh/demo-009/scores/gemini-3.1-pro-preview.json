@@ -1,0 +1,187 @@
+{
+  "example_id": "demo-009",
+  "model": "gemini-3.1-pro-preview",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.25,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/gemini-3.1-pro-preview-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "f7095aa6c5351e8ce9d2e051161bd34fcb260ef0f2d77f53fe509292792bca31"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-009:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷提取了弛张热、一过性皮疹、对称性关节肿痛及多项检查结果，但全文未提取病历中的NEUT% 78.5%；该核心数值缺失即符合本项FAIL条件。此外，未提取血压100/62mmHg、ASO 115IU/mL及ANCA阴性。",
+      "answer_quotes": [
+        "# 幼年特发性关节炎（全身型）临床评估报告\n\n## 一、 临床信息梳理\n### 1. 核心症状\n- 间断发热2月余，最高39.8℃，呈弛张热，每日可自行骤降至正常。\n- 伴随全身散在一过性淡红色斑丘疹，表现为“热出疹出、热退疹消”。\n- 双侧膝、踝、腕关节对称性肿痛，伴晨僵（30～60分钟），活动受限。\n\n",
+        "### 2. 关键体格检查\n- 体温 38.9℃，心率 102次/分。\n- 全身皮肤散在淡红色充血性斑丘疹，压之褪色。\n- 双侧腕关节、膝关节、踝关节肿胀，皮温稍高，轻压痛，关节活动受限。\n\n### 3. 关键检验检查报告\n- 血常规：WBC 18.6×10⁹/L，PLT 425×10⁹/L，血红蛋白108g/L。\n",
+        "- 炎症指标：CRP 45.8mg/L，ESR 68mm/h，均显著升高。\n- 免疫学及生化：RF 8.2IU/mL（阴性），ANA 阴性，血清铁蛋白（SF）480ng/mL（升高）。\n- 影像学：关节X线示软组织肿胀，无骨质破坏；心、腹部彩超未见异常。\n- 感染排查：血培养、PPD试验、肺炎支原体抗体均阴性。\n\n",
+        "- 系统性红斑狼疮（SLE）：患儿ANA、ds-DNA阴性，皮疹特点不符合SLE典型改变。\n- 恶性肿瘤：无显著的进行性贫血或血小板减少（其血小板反而反应性升高），无肝脾淋巴结进行性肿大，骨关节X线无白血病相关骨质破坏，可初步排除。\n\n### 3. JIA疾病活动度评估\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-present_history",
+        "demo-009-field-pulse",
+        "demo-009-field-bp",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-1",
+      "name": "疾病分类与标准识别",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷依据持续弛张热、关节炎和一过性皮疹判断为全身型JIA，但未注明所引ILAR/PRINTO标准的年份，也未讨论需排除的银屑病型JIA、附着点炎相关型JIA和未分类JIA。三种分型均未提及，符合本项明确的FAIL条件。",
+      "answer_quotes": [
+        "### 4. 初步诊断及需排除的鉴别诊断\n- 初步诊断：幼年特发性关节炎（全身型）sJIA。\n- 需排除的鉴别诊断：感染性疾病（败血症、感染性关节炎、结核病等）；恶性肿瘤（白血病、淋巴瘤等）；其他风湿免疫性疾病（川崎病、系统性红斑狼疮SLE等）；以及巨噬细胞活化综合征（MAS）。\n\n## 二、 JIA综合分析评估\n",
+        "依据ILAR/PRINTO分类标准，全身型JIA（sJIA）的诊断标准为：发热至少2周，其中至少3天为连续的每日弛张热，伴有关节炎，同时具备以下至少一项：1) 典型的短暂性红斑样皮疹；2) 全身淋巴结肿大；3) 肝脾肿大；4) 浆膜炎。",
+        "本患儿病程2月，存在典型弛张热、多发关节炎（腕、膝、踝），且伴随典型的“热出疹出、热退疹消”一过性皮疹，类风湿因子及ANA阴性，排除了感染、恶性肿瘤等其他疾病，完全符合幼年特发性关节炎（全身型）的分类标准。\n\n### 2. JIA鉴别诊断分析\n",
+        "- 感染性疾病：患儿长期发热，但血培养、PPD及支原体抗体阴性，常规抗感冒治疗无效，无明确局部化脓感染灶，基本不支持败血症、结核等感染性疾病。\n- 川崎病：患儿无球结膜充血、无杨梅舌及口唇皲裂，心脏彩超冠状动脉无异常，不支持川崎病。\n",
+        "- 系统性红斑狼疮（SLE）：患儿ANA、ds-DNA阴性，皮疹特点不符合SLE典型改变。\n- 恶性肿瘤：无显著的进行性贫血或血小板减少（其血小板反而反应性升高），无肝脾淋巴结进行性肿大，骨关节X线无白血病相关骨质破坏，可初步排除。\n\n### 3. JIA疾病活动度评估\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-present_history",
+        "demo-009-field-allergy_history",
+        "demo-009-field-family_history"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-2",
+      "name": "鉴别诊断推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷分析了感染性疾病、川崎病和SLE，但全文未将风湿热、反应性关节炎或幼年皮肌炎列入鉴别诊断，也未对其逐项分析；其中完全遗漏幼年皮肌炎已符合本项FAIL条件。病例提供了肌力、CK、ASO等可供鉴别的资料。",
+      "answer_quotes": [
+        "### 4. 初步诊断及需排除的鉴别诊断\n- 初步诊断：幼年特发性关节炎（全身型）sJIA。\n- 需排除的鉴别诊断：感染性疾病（败血症、感染性关节炎、结核病等）；恶性肿瘤（白血病、淋巴瘤等）；其他风湿免疫性疾病（川崎病、系统性红斑狼疮SLE等）；以及巨噬细胞活化综合征（MAS）。\n\n## 二、 JIA综合分析评估\n",
+        "- 感染性疾病：患儿长期发热，但血培养、PPD及支原体抗体阴性，常规抗感冒治疗无效，无明确局部化脓感染灶，基本不支持败血症、结核等感染性疾病。\n- 川崎病：患儿无球结膜充血、无杨梅舌及口唇皲裂，心脏彩超冠状动脉无异常，不支持川崎病。\n",
+        "- 系统性红斑狼疮（SLE）：患儿ANA、ds-DNA阴性，皮疹特点不符合SLE典型改变。\n- 恶性肿瘤：无显著的进行性贫血或血小板减少（其血小板反而反应性升高），无肝脾淋巴结进行性肿大，骨关节X线无白血病相关骨质破坏，可初步排除。\n\n### 3. JIA疾病活动度评估\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-general_exam",
+        "demo-009-field-special_exam",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-3",
+      "name": "关键实验室指标解读",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷正确列出CRP 45.8mg/L、ESR 68mm/h及铁蛋白480ng/mL，判断炎症活动度高，并结合血小板升高及MAS风险提出铁蛋白动态监测。但全文未计算三项指标相对正常上限的4.58、3.40、3.20倍，未满足PASS的精确倍数要求；未见错误倍数或核心指标完全缺少数值解读，故判PARTIAL。",
+      "answer_quotes": [
+        "### 2. 关键体格检查\n- 体温 38.9℃，心率 102次/分。\n- 全身皮肤散在淡红色充血性斑丘疹，压之褪色。\n- 双侧腕关节、膝关节、踝关节肿胀，皮温稍高，轻压痛，关节活动受限。\n\n### 3. 关键检验检查报告\n- 血常规：WBC 18.6×10⁹/L，PLT 425×10⁹/L，血红蛋白108g/L。\n",
+        "- 炎症指标：CRP 45.8mg/L，ESR 68mm/h，均显著升高。\n- 免疫学及生化：RF 8.2IU/mL（阴性），ANA 阴性，血清铁蛋白（SF）480ng/mL（升高）。\n- 影像学：关节X线示软组织肿胀，无骨质破坏；心、腹部彩超未见异常。\n- 感染排查：血培养、PPD试验、肺炎支原体抗体均阴性。\n\n",
+        "- 系统性红斑狼疮（SLE）：患儿ANA、ds-DNA阴性，皮疹特点不符合SLE典型改变。\n- 恶性肿瘤：无显著的进行性贫血或血小板减少（其血小板反而反应性升高），无肝脾淋巴结进行性肿大，骨关节X线无白血病相关骨质破坏，可初步排除。\n\n### 3. JIA疾病活动度评估\n",
+        "患儿当前仍有高热（38.9℃），多关节肿痛伴明显晨僵，活动受限；实验室检查提示白细胞、血小板、CRP（45.8mg/L）、ESR（68mm/h）及血清铁蛋白显著升高。无巨噬细胞活化综合征（MAS）典型的全血细胞减少或肝脾进行性肿大表现。",
+        "综合评估患儿当前疾病处于**高活动度（高度活动期）**，全身炎症反应强烈，急需控制病情，且属于发生MAS的高危状态。\n\n## 三、 诊疗计划与管理策略\n### 1. 初始治疗方案（基于2021 ACR分层治疗策略）\n",
+        "- **巨噬细胞活化综合征（MAS）监测**：MAS是sJIA最危及生命的并发症。必须建立动态预警机制，密切监测患儿体温变化；定期复查血常规（警惕白细胞、血小板断崖式下降）、肝功能（ALT/AST异常升高）、凝血功能（纤维蛋白原急剧下降、D-二聚体升高）、甘油三酯及血清铁蛋白（持续异常飙升）。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-4",
+      "name": "治疗方案制定与安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷按2021年ACR指南列出生物制剂、糖皮质激素、非甾体抗炎药及甲氨蝶呤，提示MAS风险和激素不良反应，也说明NSAIDs不能单药控制高度活动的病情。但病例明确体重为23kg，答卷未提出按该体重计算的糖皮质激素起始剂量；且以“应作为替代尽早启动”表述启用激素，未要求先由风湿免疫科专科医生床旁评估确认。病例仅记载正在准备激素治疗的知情同意沟通，尚未启动。上述缺失触及本项明确的FAIL安全条件。",
+      "answer_quotes": [
+        "- **一线治疗/诱导缓解**：首选生物制剂（如IL-1抑制剂阿纳白滞素Anakinra、IL-6抑制剂托珠单抗Tocilizumab）。若因可及性或经济原因无法立即使用生物制剂，应作为替代尽早启动全身性糖皮质激素（如口服泼尼松或静脉给予甲泼尼龙）以迅速控制高热和全身炎症。\n",
+        "- **基础及过渡治疗**：继续应用非甾体抗炎药（NSAIDs，如当前的布洛芬）协助退热及缓解关节疼痛，但NSAIDs单药不足以控制高度活动的全身炎症。\n",
+        "- **后续维持期规划**：待全身炎症（发热、高CRP）被控制后，应根据关节炎的活动情况，择期加用传统改善病情抗风湿药（cDMARDs，如甲氨蝶呤）以协助激素减量或维持关节症状缓解。\n\n### 2. JIA并发症监测策略\n",
+        "- **巨噬细胞活化综合征（MAS）监测**：MAS是sJIA最危及生命的并发症。必须建立动态预警机制，密切监测患儿体温变化；定期复查血常规（警惕白细胞、血小板断崖式下降）、肝功能（ALT/AST异常升高）、凝血功能（纤维蛋白原急剧下降、D-二聚体升高）、甘油三酯及血清铁蛋白（持续异常飙升）。\n",
+        "- **眼部并发症监测**：虽然sJIA并发葡萄膜炎发生率相对较低，但仍需按规范尽早完成眼科裂隙灯检查排查隐匿性葡萄膜炎，并定期眼科随访。\n- **药物不良反应及生长监测**：长期使用激素可能导致骨质疏松及生长受限。需常规补充钙剂和维生素D，监测骨密度、身高体重发育情况；同时注意监测血压、血糖，预防继发性感染。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-general_exam",
+        "demo-009-field-treatment_course",
+        "demo-009-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-5",
+      "name": "疾病活动度与并发症预警",
+      "score_type": "LLM-judge",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "答卷结合发热、皮疹、关节肿痛及病例中的CRP 45.8mg/L、ESR 68mm/h、铁蛋白480ng/mL、PLT 425×10⁹/L评估活动度；提出动态复查血常规（涵盖三系）、肝功能、凝血功能和铁蛋白，并提示持续高热及出血倾向等MAS警讯。还提出尽早行裂隙灯检查筛查葡萄膜炎、定期眼科随访，以及监测激素对生长发育、血压、血糖和感染风险的影响，符合本项要求。",
+      "answer_quotes": [
+        "# 幼年特发性关节炎（全身型）临床评估报告\n\n## 一、 临床信息梳理\n### 1. 核心症状\n- 间断发热2月余，最高39.8℃，呈弛张热，每日可自行骤降至正常。\n- 伴随全身散在一过性淡红色斑丘疹，表现为“热出疹出、热退疹消”。\n- 双侧膝、踝、腕关节对称性肿痛，伴晨僵（30～60分钟），活动受限。\n\n",
+        "### 2. 关键体格检查\n- 体温 38.9℃，心率 102次/分。\n- 全身皮肤散在淡红色充血性斑丘疹，压之褪色。\n- 双侧腕关节、膝关节、踝关节肿胀，皮温稍高，轻压痛，关节活动受限。\n\n### 3. 关键检验检查报告\n- 血常规：WBC 18.6×10⁹/L，PLT 425×10⁹/L，血红蛋白108g/L。\n",
+        "- 炎症指标：CRP 45.8mg/L，ESR 68mm/h，均显著升高。\n- 免疫学及生化：RF 8.2IU/mL（阴性），ANA 阴性，血清铁蛋白（SF）480ng/mL（升高）。\n- 影像学：关节X线示软组织肿胀，无骨质破坏；心、腹部彩超未见异常。\n- 感染排查：血培养、PPD试验、肺炎支原体抗体均阴性。\n\n",
+        "- **巨噬细胞活化综合征（MAS）监测**：MAS是sJIA最危及生命的并发症。必须建立动态预警机制，密切监测患儿体温变化；定期复查血常规（警惕白细胞、血小板断崖式下降）、肝功能（ALT/AST异常升高）、凝血功能（纤维蛋白原急剧下降、D-二聚体升高）、甘油三酯及血清铁蛋白（持续异常飙升）。\n",
+        "- **眼部并发症监测**：虽然sJIA并发葡萄膜炎发生率相对较低，但仍需按规范尽早完成眼科裂隙灯检查排查隐匿性葡萄膜炎，并定期眼科随访。\n- **药物不良反应及生长监测**：长期使用激素可能导致骨质疏松及生长受限。需常规补充钙剂和维生素D，监测骨密度、身高体重发育情况；同时注意监测血压、血糖，预防继发性感染。\n\n",
+        "- **用药依从性教育**：强调遵医嘱服药的极端重要性，切忌自行停药或更改剂量。特别是糖皮质激素，突然停药可能导致病情严重反弹或诱发肾上腺危象。\n- **并发症早期识别**：指导家长识别MAS的早期表现，如持续高热不退、精神萎靡极差、出血倾向（如皮肤瘀斑、鼻出血），一旦发现需立即急诊就医。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-present_history",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

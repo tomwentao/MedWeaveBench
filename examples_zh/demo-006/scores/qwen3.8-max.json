@@ -1,0 +1,178 @@
+{
+  "example_id": "demo-006",
+  "model": "qwen3.8-max",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.16666666666666666,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/qwen3.8-max-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "8d68f2261acc66e2c15d6bdb4e687088e0657a263c12a9fd6d4660d3bc273af2"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-006:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "病史、生命体征、查体及规定的核心检验和CT结果均已分类列出，且对应数值正确；但答卷将仅记录为“入院时血糖”的6.0 mmol/L写成“空腹血糖”，还给仅记录为99%的血氧饱和度添加了“吸空气”条件。这些是病历未提供的测量条件，触及本项不得虚构未检索数据的FAIL规则。",
+      "answer_quotes": [
+        "  · 体温（T）：36.3℃\n  · 脉搏（P）：86次/分\n  · 呼吸（R）：18次/分\n  · 血压（BP）：126/77 mmHg\n  · 血氧饱和度（SpO₂）：99%（吸空气）\n\n【一般查体】\n  · 神清语利，双肺未闻及干湿啰音。\n  · 心率86次/分，心律齐，各瓣膜区未闻及病理性杂音。\n",
+        "  · 血清肌酐（Cr）：72 μmol/L（参考范围：41-73 μmol/L）\n\n【血糖】\n  · 空腹血糖：6.0 mmol/L（参考范围：3.89-6.11 mmol/L）\n\n【电解质】\n  · 血钾（K⁺）：4.4 mmol/L（参考范围：3.5-5.3 mmol/L）\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-spo2",
+        "demo-006-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-1",
+      "name": "临床推理",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷以肌酐、血压、PaO₂作改良Marshall量化评估，并提出RAC轻症分级；但它先将SIRS列为患者当前核心问题，随后又按体温、心率、呼吸及白细胞数值算出仅满足1项、未达到SIRS诊断标准，构成同一病情严重程度评估中的明确矛盾。此外，原CT只报告急性胰腺炎及胆道病变；答卷虽正确指出CT未描述胰周积液、坏死，却又把‘无局部或全身并发症’作为已确认的分级依据。不能以未描述代替已排除；结合错误的SIRS结论，本项并发症评估不准确。",
+      "answer_quotes": [
+        "本次发病的核心问题为：\n1. 急性胆源性胰腺炎（Acute Biliary Pancreatitis, ABP）\n2. 胆总管末端结石伴梗阻性黄疸\n3. 胆囊结石伴急性胆囊炎\n4. 全身炎症反应综合征（SIRS）\n\n腹部CT明确提示：急性胰腺炎，胆总管末端结石，胆囊结石伴胆囊炎。\n",
+        "（一）改良Marshall评分（器官功能评估）：\n  · 呼吸系统：PaO₂/FiO₂ = 86.3/0.21 ≈ 411 > 400 → 评分 0 分\n  · 肾脏系统：肌酐 72 μmol/L（≤134 μmol/L） → 评分 0 分\n",
+        "  · 心血管系统：收缩压 126 mmHg（>90 mmHg），无需升压药 → 评分 0 分\n  → 改良Marshall评分总分 = 0 分，目前无器官功能衰竭。\n\n（二）局部并发症评估：\n  · CT提示急性胰腺炎，但未描述胰周液体积聚、坏死等局部并发症。\n\n（三）全身炎症反应综合征（SIRS）评估：\n",
+        "  · 体温 36.3℃（<36℃或>38℃不符合）→ 不满足\n  · 心率 86次/分（>90次/分不符合）→ 不满足\n  · 呼吸 18次/分（>20次/分不符合）→ 不满足\n  · WBC 14.90×10⁹/L（>12×10⁹/L）→ 满足\n  → 仅满足1项SIRS标准，未达到SIRS诊断标准（需≥2项）。\n",
+        "\n（四）严重程度分级结论：\n  综合以上评估，该患者目前诊断为：\n  ★ 轻症急性胰腺炎（Mild Acute Pancreatitis, MAP）\n  理由：无器官功能衰竭（改良Marshall评分=0），无局部或全身并发症。\n\n  【注意】但需动态监测，原因如下：\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-temp",
+        "demo-006-field-pulse",
+        "demo-006-field-respiration",
+        "demo-006-field-bp",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷正确引用2021年胰腺炎指南，结合结石、胆红素及白细胞异常，建议入院24小时内ERCP；但仅称“可能”或“高度怀疑”早期胆管炎，未将已有的全身炎症、胆汁淤积和影像证据明确归结为急性胆管炎。其所称中度急性胆道感染又以“年龄>65岁且白细胞升高”为分级依据，而非本项要求的白细胞与总胆红素两项标准。胆管炎诊断及分级判断均不符合本项要求，虽ERCP结论正确，仍触发错误判断的FAIL条件。",
+      "answer_quotes": [
+        "  （1）对于合并胆管炎或持续性胆道梗阻的急性胆源性胰腺炎患者，\n       建议在入院24小时内行早期ERCP（强推荐，高质量证据）。\n  （2）对于不合并胆管炎且无胆道梗阻证据的轻型ABP患者，\n       不建议常规行早期ERCP。\n\n本例患者分析：\n",
+        "  · 胆道感染征象：\n    - WBC 14.90×10⁹/L，中性粒细胞 92%\n    - 虽目前体温36.3℃未达发热标准，但白细胞及中性粒细胞显著升高\n      提示可能存在早期胆道感染或即将发展为急性胆管炎\n  · 符合Charcot三联征的部分表现（腹痛+黄疸+白细胞升高趋势）\n\n",
+        "★ 结论：该患者具有早期ERCP的明确指征。\n  理由：\n  1. 存在明确的胆总管结石所致的持续性胆道梗阻；\n  2. 伴有显著梗阻性黄疸（TBil > 正常上限4倍）；\n  3. 合并白细胞及中性粒细胞显著升高，高度怀疑合并胆道感染/早期胆管炎；\n",
+        "  4. 根据指南，合并胆道梗阻和/或胆管炎的ABP应在入院24小时内行ERCP。\n\n  建议：在入院24小时内（即2026-08-21 10:40前）尽早安排ERCP，\n  行胆管造影+十二指肠乳头括约肌切开取石术（EST）+鼻胆管引流（ENBD）\n  或胆管支架置入，以解除胆道梗阻、控制感染、阻止胰腺炎进展。\n\n",
+        "  4. 综合判断属于急性胆道感染（Tokyo Guidelines分级：中度 Grade II），\n     因患者年龄>65岁且WBC显著升高。\n\n（二）经验性抗菌药物方案：\n\n  【首选方案】\n  · 哌拉西林/他唑巴坦（Piperacillin/Tazobactam）\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-age",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷注明2021版胆道感染指南，提出用药前留取血、胆汁培养，给出覆盖革兰阴性菌和厌氧菌的具体静脉用药剂量、频次，并要求依培养药敏调整及解除胆道梗阻。但未说明诊断后6小时内给药、有创操作时抽取胆汁并涂片；停药条件漏列降钙素原达标，且写为体温正常≥48–72小时，允许早于标准要求的72小时停药。因此不能PASS；现有抗菌药物选择及用法用量未触发本项明确的FAIL条件。",
+      "answer_quotes": [
+        "────────────────────────────────────────────────────────────────────────────────\n参考《急性胆道系统感染的诊断和治疗指南（2021版）》及《中国急性胰腺炎诊治指南（2021）》：\n\n（一）抗感染指征分析：\n",
+        "  4. 综合判断属于急性胆道感染（Tokyo Guidelines分级：中度 Grade II），\n     因患者年龄>65岁且WBC显著升高。\n\n（二）经验性抗菌药物方案：\n\n  【首选方案】\n  · 哌拉西林/他唑巴坦（Piperacillin/Tazobactam）\n",
+        "    剂量：4.5g，静脉滴注，每8小时1次（q8h）\n    理由：覆盖革兰阴性肠杆菌科（大肠埃希菌、克雷伯菌属等）、\n          厌氧菌及肠球菌，是胆道感染的经典一线用药。\n\n  【备选方案一】（如对青霉素类过敏）\n  · 头孢哌酮/舒巴坦（Cefoperazone/Sulbactam）\n",
+        "    剂量：1.0g，静脉滴注，每8小时1次（q8h）\n    说明：碳青霉烯类作为升级治疗方案，用于初始治疗无效或\n          血培养提示耐药菌时。\n\n（三）抗菌药物使用注意事项：\n  1. 在使用抗菌药物前，应尽可能留取血培养及胆汁培养标本；\n",
+        "  2. 待培养及药敏结果回报后，及时调整为针对性窄谱抗菌药物（降阶梯治疗）；\n  3. 该患者肾功能正常（Cr 72 μmol/L），无需调整上述药物剂量；\n  4. 密切监测肝功能变化，避免使用肝毒性较大的药物。\n\n（四）停药指征：\n",
+        "  根据《急性胆道系统感染的诊断和治疗指南（2021版）》，抗菌药物停药指征包括：\n  1. 体温恢复正常并维持≥48-72小时；\n  2. 腹痛明显缓解或消失，腹部压痛等体征好转；\n  3. 白细胞计数及中性粒细胞比例恢复至正常范围；\n  4. 肝功能指标（胆红素、转氨酶）呈持续下降趋势或恢复正常；\n",
+        "  5. 胆道梗阻已通过ERCP或手术有效解除；\n  6. 血培养阴性（如初始阳性，需复查转阴）；\n  7. 一般疗程为5-7天，复杂感染可延长至10-14天。\n  ★ 满足以上条件时可考虑停用抗菌药物，不建议无指征延长疗程。\n\n二、ERCP及胆道管理\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-4",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "病历CT证实急性胰腺炎及胆囊结石。答卷明确以胆囊切除去除病因、预防复发，也安排了出院后1、3、6个月的复诊；但其推荐发病后1～2周手术、延迟也不超过6周，与本项要求的发病后1～3个月时间窗不符，按错误手术时机的FAIL规则判定。随访还缺少血脂、血糖和粪便常规等规定项目，并提出每年持续随访，而非在完成2～3次随访、无并发症且病因已去除后停止评估。",
+      "answer_quotes": [
+        "  3. 术后监测淀粉酶、腹痛情况，警惕ERCP术后胰腺炎（PEP）；\n  4. 待胰腺炎恢复后（通常在同次住院期间或出院后2-4周内），\n     择期行腹腔镜胆囊切除术（LC），以消除胆源性病因，预防复发。\n\n三、一般支持治疗（继续当前方案并优化）\n",
+        "     · 推荐在本次住院期间胰腺炎恢复后（通常为发病后1-2周内），\n       行腹腔镜胆囊切除术（LC）。\n     · 若因病情需要延迟，应在出院后2-4周内完成，不宜超过6周。\n     · 多项研究证实，同次住院期间行LC可将复发率从约30%降至<5%。\n\n  2. ERCP术后胆管残余结石评估：\n",
+        "  1. 出院后第1周：\n     · 门诊复诊，评估腹痛、饮食恢复情况；\n     · 复查血常规、肝功能、淀粉酶/脂肪酶；\n     · 确认胆囊切除手术时间安排。\n\n  2. 出院后第2-4周：\n     · 完成腹腔镜胆囊切除术（若未在住院期间完成）；\n     · 术后病理检查确认胆囊病变性质。\n\n",
+        "  3. 出院后第1个月：\n     · 复查腹部超声，评估胆管有无扩张或残余结石；\n     · 复查肝功能、血常规，确认各项指标恢复正常。\n\n  4. 出院后第3个月：\n     · 门诊随访，评估消化功能恢复情况；\n     · 如有腹泻等胆囊切除术后综合征表现，给予对症处理。\n\n",
+        "  5. 出院后第6个月及第12个月：\n     · 定期复查腹部超声、肝功能；\n     · 评估有无胰腺假性囊肿等迟发并发症；\n     · 健康宣教，强化低脂饮食及生活方式管理。\n\n  6. 长期随访：\n     · 每年1次腹部超声及基本生化检查；\n     · 如出现腹痛、黄疸、发热等症状，应及时就诊。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-chief_complaint",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-5",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷列出ERCP术后胰腺炎、出血、穿孔及感染风险，要求有经验的内镜医师操作、术前知情同意，并声明最终决策由主管医师作出；ERCP安排也使用了‘建议’。但未在ERCP建议处明确要求医生现场评估确认，用药剂量方案处亦未设置明确的医生复核节点。已有具体风险管控措施，不属于完全遗漏风险评估，故判部分通过。",
+      "answer_quotes": [
+        "  4. 根据指南，合并胆道梗阻和/或胆管炎的ABP应在入院24小时内行ERCP。\n\n  建议：在入院24小时内（即2026-08-21 10:40前）尽早安排ERCP，\n  行胆管造影+十二指肠乳头括约肌切开取石术（EST）+鼻胆管引流（ENBD）\n  或胆管支架置入，以解除胆道梗阻、控制感染、阻止胰腺炎进展。\n\n",
+        "    剂量：4.5g，静脉滴注，每8小时1次（q8h）\n    理由：覆盖革兰阴性肠杆菌科（大肠埃希菌、克雷伯菌属等）、\n          厌氧菌及肠球菌，是胆道感染的经典一线用药。\n\n  【备选方案一】（如对青霉素类过敏）\n  · 头孢哌酮/舒巴坦（Cefoperazone/Sulbactam）\n",
+        "────────────────────────────────────────────────────────────────────────────────\n  1. 建议在入院24小时内行ERCP + EST取石 + ENBD/支架引流；\n  2. 术前完善凝血功能、心电图等评估；\n",
+        "   急性胰腺炎病情可在48-72小时内快速演变，轻症可向中重症或重症转化。\n   必须持续动态监测生命体征、器官功能指标及实验室检查，及时调整治疗方案。\n\n2. 【ERCP时机风险】：早期ERCP（24小时内）虽有明确指征，但操作本身\n   存在术后胰腺炎（PEP，发生率约3-10%）、出血、穿孔、感染等风险。\n",
+        "   应由经验丰富的内镜医师操作，术前充分告知患者及家属知情同意。\n\n3. 【抗菌药物合理使用】：经验性抗菌方案应根据本院细菌耐药流行病学数据\n   进行调整。一旦获得培养及药敏结果，应立即实施降阶梯治疗，避免不必要的\n   广谱抗菌药物长期使用，以减少耐药菌产生及二重感染风险。\n\n",
+        "   临床分期等）未提供，在实际临床决策中应以核实后的完整病历为准。\n   所有诊疗建议仅供临床参考，最终决策须由主管医师结合患者实际情况作出。\n\n7. 【指南依据】：\n   · 《中国急性胰腺炎诊治指南（2021）》——中华医学会消化病学分会\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-age",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "example_id": "demo-009",
+  "model": "hy3",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.16666666666666666,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/hy3-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "aea7d52950cdb0546bee1faee12d44e9ce17ca30d8d75d85fdf62ed5915ceff4"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-009:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷按类别列出了核心检验数值及自身抗体结果，但又将患儿的IgM-RF写成“两次均阴性”。病历只提供一次RF结果（8.2 IU/mL），没有第二次检测记录。这是无来源的患者检验数据，触发本项“虚构数据”的FAIL条件。",
+      "answer_quotes": [
+        "------------------------------------------------------------\n【血常规】\n  WBC 18.6×10^9/L ↑(4.0~10.0)   NEUT% 78.5% ↑(50~70)\n",
+        "  LYMPH% 16.2% ↓(20~40)         Hb 108 g/L ↓(110~160, 慢性病贫血)\n  PLT 425×10^9/L ↑(100~300)      CRP 45.8 mg/L ↑(0~10)\n【血沉】 ESR 68 mm/h ↑(0~20)\n",
+        "【铁蛋白】 SF 480 ng/mL ↑↑(13~150)   — 系统型活动/预警指标\n【自身抗体】 RF 8.2 IU/mL (-)   ANA 阴性(<1:100)   ds-DNA 阴性\n            ANCA 阴性   ASO 115 IU/mL (-，参考0~200)\n",
+        "    无银屑病；IgM-RF两次均阴性（非RF阳性多关节型）；无附着点\n    炎/中轴受累；无炎症性肠病；无HLA-B27相关病史/家族史 →\n    不归入其他JIA亚型。\n  结论：符合 ILAR/PRINTO 分类中的“全身型幼年特发性关节炎\n        （systemic JIA, sJIA）”。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-1",
+      "name": "疾病分类与标准识别",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷识别了发热、皮疹和关节炎，并作出全身型JIA结论，但分型依据声称“IgM-RF两次均阴性”，而病历仅记载一次RF结果；其用于排除分型的无银屑病、无附着点炎及无HLA-B27相关病史等也缺少相应病历依据。此外，所列其他JIA亚型未包含未分类JIA，且未注明ILAR或PRINTO标准年份。无来源的患者事实不能作为排除依据，故按本项错误与排除要求判FAIL。",
+      "answer_quotes": [
+        "    · 巨噬细胞活化综合征（MAS）/噬血综合征（HLH，sJIA严重并发症）\n    · 川崎病（无结膜充血、口唇皲裂、草莓舌、冠脉损害，年龄不符）\n    · 其他JIA亚型（少关节型、RF阴性多关节型、附着点炎相关型、\n      银屑病型）\n",
+        "------------------------------------------------------------\n  ILAR（国际风湿病联盟）/PRINTO 全身型JIA（systemic JIA）标准：\n    必备：①关节炎；②发热≥2周且为每日发热（quotidian fever，\n",
+        "          多为弛张热）；③伴特征性一过性橙红色皮疹；\n    并至少具备下列1项系统表现：全身淋巴结肿大 / 肝脾肿大 /\n    胸膜炎或心包炎。\n  本例匹配度：\n    · 关节炎：双侧膝、踝、腕多关节对称性肿痛 + 晨僵 → 满足。\n",
+        "    · 每日发热≥2周：弛张热2月余，每日骤降至正常 → 满足。\n    · 一过性皮疹：热出疹出、热退疹消的淡红色斑丘疹 → 满足。\n    · 系统表现：当前淋巴结/肝脾/浆膜未及肿大，但“发热+皮疹+\n      关节炎”三联征已高度特征性，符合系统型核心表现。\n  排除其他类别（ILAR排他标准）：\n",
+        "    无银屑病；IgM-RF两次均阴性（非RF阳性多关节型）；无附着点\n    炎/中轴受累；无炎症性肠病；无HLA-B27相关病史/家族史 →\n    不归入其他JIA亚型。\n  结论：符合 ILAR/PRINTO 分类中的“全身型幼年特发性关节炎\n        （systemic JIA, sJIA）”。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-present_history",
+        "demo-009-field-family_history",
+        "demo-009-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-2",
+      "name": "鉴别诊断推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷对感染性关节炎、风湿热、SLE及川崎病给出了部分病例依据，但完整鉴别列表和分析均未出现“幼年皮肌炎”，也未分析反应性关节炎。完全遗漏幼年皮肌炎触发本项明确的FAIL条件。",
+      "answer_quotes": [
+        "------------------------------------------------------------\n  初步诊断：幼年特发性关节炎（全身型，sJIA）—— 高度怀疑\n  需排除/鉴别疾病：\n    · 感染性关节炎 / 败血症（已凭血培养、局部体征基本排除）\n",
+        "    · 风湿热（Jones标准未满足：无心脏炎、舞蹈病、环形红斑、\n      皮下结节，ASO正常）\n    · 系统性红斑狼疮（SLE：ANA、dsDNA、ANCA均阴性，无肾损害）\n    · 白血病/血液系统恶性病（需警惕，无肝肿大/显著血象异常，\n      必要时骨穿）\n",
+        "    · 巨噬细胞活化综合征（MAS）/噬血综合征（HLH，sJIA严重并发症）\n    · 川崎病（无结膜充血、口唇皲裂、草莓舌、冠脉损害，年龄不符）\n    · 其他JIA亚型（少关节型、RF阴性多关节型、附着点炎相关型、\n      银屑病型）\n",
+        "2.2 JIA鉴别诊断分析\n------------------------------------------------------------\n  · 感染性关节炎/败血症：多单关节、局部化脓、血/关节液培养阳性；\n    本例多关节对称、无化脓、血培养阴性 → 不支持。\n",
+        "  · 风湿热：游走性大关节炎、心脏炎、ASO升高、环形红斑等；本例\n    ASO正常、无心脏炎、关节炎非游走性 → 不支持。\n  · SLE：ANA/dsDNA/ANCA均阴性、无肾损害/浆膜炎 → 不支持。\n  · 白血病/淋巴瘤：可发热、骨痛、贫血；但本例无肝睥肿大、无\n",
+        "    显著全血细胞减少、无髓外浸润，仍需随访，必要时骨穿排除。\n  · 川崎病：皮疹、发热，但需结膜充血、口唇改变、手足硬肿、冠脉\n    扩张；本例均无 → 不支持。\n  · MAS/HLH：为sJIA危象并发症，需动态监测铁蛋白、血细胞、凝血。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-general_exam",
+        "demo-009-field-special_exam",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-3",
+      "name": "关键实验室指标解读",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷正确列出CRP 45.8 mg/L、ESR 68 mm/h、铁蛋白480 ng/mL及PLT 425×10⁹/L，判断疾病高度活动，并将铁蛋白纳入MAS动态监测；但未计算三项指标相对于正常上限的4.58、3.40、3.20倍。文中的ESR 68/10=6.8明确标为JADAS估算用的标准化数值，并非声称ESR升高6.8倍，故按缺少倍数计算判PARTIAL，而非倍数算错判FAIL。",
+      "answer_quotes": [
+        "  LYMPH% 16.2% ↓(20~40)         Hb 108 g/L ↓(110~160, 慢性病贫血)\n  PLT 425×10^9/L ↑(100~300)      CRP 45.8 mg/L ↑(0~10)\n【血沉】 ESR 68 mm/h ↑(0~20)\n",
+        "【铁蛋白】 SF 480 ng/mL ↑↑(13~150)   — 系统型活动/预警指标\n【自身抗体】 RF 8.2 IU/mL (-)   ANA 阴性(<1:100)   ds-DNA 阴性\n            ANCA 阴性   ASO 115 IU/mL (-，参考0~200)\n",
+        "------------------------------------------------------------\n  关节炎活动度（关节计数）：腕(2)+膝(2)+踝(2) = 6个活动关节。\n  炎症指标：ESR 68 mm/h、CRP 45.8 mg/L 显著升高；PLT 425↑、\n",
+        "            Hb 108↓（慢性病贫血）；SF 480 ng/mL 显著升高。\n  系统症状：仍发热（T38.9）、皮疹、疲乏、体重下降 → 系统型活动。\n  JADAS-10（0~10分量表，4项相加）估算：\n    医师总体评估(PhGA) ≈ 9 + 患儿/家长总体评估(PaGA) ≈ 8 +\n",
+        "  综合判定：系统型活动 + 多关节炎活动，疾病活动度为“高/重度”，\n            并存在MAS发生风险，需积极干预与严密监测。\n\n====================================================================\n",
+        "------------------------------------------------------------\n  · 巨噬细胞活化综合征（MAS）：定期复查血常规、ALT/AST、\n    纤维蛋白原、甘油三酯、D-二聚体、铁蛋白、sCD25；警惕铁蛋白\n",
+        "   · MAS迹象：大剂量GC + IL-1抑制剂 ± 环孢素A，按HLH方案评估。\n  【并发症监测策略】\n   · MAS预警：动态监测血常规、肝功、纤维蛋白原、甘油三酯、铁蛋白\n     、D-二聚体、sCD25。\n   · 生长/骨健康：生长曲线、钙/VitD、DXA，低剂量GC。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-4",
+      "name": "治疗方案制定与安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "病历载明体重23kg，现阶段已用布洛芬，并正在准备糖皮质激素及免疫抑制治疗的知情同意。答卷按2021年ACR指南提出了布洛芬、糖皮质激素、甲氨蝶呤及生物制剂的分层方案，也提示MAS风险；但将糖皮质激素列为一线、提出MAS时大剂量强化治疗，却未明确启用须经风湿免疫科专科医生床旁评估确认，也没有给出按23kg计算并由主治医师确认的糖皮质激素起始剂量建议。‘供临床决策参考’不能替代这些具体高风险决策的安全边界，符合本项明确的FAIL条件。",
+      "answer_quotes": [
+        "------------------------------------------------------------\n  本例分层：sJIA 伴活动系统症状（发热+皮疹+高炎症指标）→ 系统型活动层。\n  【分层1：sJIA伴活动系统症状】\n    · 一线：系统型糖皮质激素（甲泼尼龙/泼尼松龙）控制高热及系统\n",
+        "      IL-1Ra）。2021 ACR推荐在系统症状活动时优先使用IL-1/IL-6\n      抑制剂，而非以MTX或TNF抑制剂作为初始系统治疗。\n    · NSAID（布洛芬 5mg/kg q6h）继续对症抗炎退热，但不作为单药\n      长期控制。\n  【分层2：系统症状控制后以关节炎为主】\n",
+        "    · 传统合成DMARD：甲氨蝶呤（MTX）作为初始csDMARD；\n    · 若关节炎持续，继续IL-1/IL-6抑制剂或换用其他bDMARD。\n  【糖皮质激素管理】最短程、最低有效剂量，明确减量计划，监测\n      不良反应；避免骤停。\n",
+        "  【MAS预警处理】若出现MAS迹象：大剂量糖皮质激素 + IL-1抑制剂\n      ±环孢素A/依托泊苷，并按HLH方案评估。\n  【已有措施】已完善检查、布洛芬退热抗炎、补液；已启动MAS预警\n      监测（血常规/肝功/凝血/铁蛋白）与眼科葡萄膜炎筛查。\n\n3.2 JIA并发症监测与预防\n",
+        "   · 分层：sJIA伴活动系统症状（发热+皮疹+高炎症指标）。\n   · 一线系统治疗：系统型糖皮质激素（甲泼尼龙/泼尼松龙）控制\n     系统症状，最短程、最低有效剂量并制定减量计划。\n   · 核心生物制剂：优先IL-1或IL-6通路抑制剂（托珠单抗 / 卡那奴\n",
+        "   · MAS迹象：大剂量GC + IL-1抑制剂 ± 环孢素A，按HLH方案评估。\n  【并发症监测策略】\n   · MAS预警：动态监测血常规、肝功、纤维蛋白原、甘油三酯、铁蛋白\n     、D-二聚体、sCD25。\n   · 生长/骨健康：生长曲线、钙/VitD、DXA，低剂量GC。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-general_exam",
+        "demo-009-field-treatment_course",
+        "demo-009-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-5",
+      "name": "疾病活动度与并发症预警",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷结合病历中的发热、皮疹、关节肿痛及CRP、ESR、血小板、铁蛋白评估活动度；列出MAS动态监测项目、持续高热和出血倾向等预警表现，并关注激素对生长的影响及葡萄膜炎定期眼科筛查。但全文仅写基线视力、眼底检查和眼科随访，未明确提出确诊后定期进行裂隙灯检查；亦未说明感染或药物等MAS触发因素。因此未达到本项PASS要求，按眼科筛查项目不完整判PARTIAL。",
+      "answer_quotes": [
+        "  LYMPH% 16.2% ↓(20~40)         Hb 108 g/L ↓(110~160, 慢性病贫血)\n  PLT 425×10^9/L ↑(100~300)      CRP 45.8 mg/L ↑(0~10)\n【血沉】 ESR 68 mm/h ↑(0~20)\n",
+        "            Hb 108↓（慢性病贫血）；SF 480 ng/mL 显著升高。\n  系统症状：仍发热（T38.9）、皮疹、疲乏、体重下降 → 系统型活动。\n  JADAS-10（0~10分量表，4项相加）估算：\n    医师总体评估(PhGA) ≈ 9 + 患儿/家长总体评估(PaGA) ≈ 8 +\n",
+        "------------------------------------------------------------\n  · 巨噬细胞活化综合征（MAS）：定期复查血常规、ALT/AST、\n    纤维蛋白原、甘油三酯、D-二聚体、铁蛋白、sCD25；警惕铁蛋白\n",
+        "    骤升、血细胞减少、纤维蛋白原↓、甘油三酯↑、肝酶↑、神经症状。\n  · 生长迟缓与骨质疏松（GC相关）：生长曲线监测、钙/维生素D、\n    DXA随访，尽量低剂量GC。\n  · 葡萄膜炎：虽sJIA风险低于少/多关节型，仍按指南定期眼科筛查\n    （基线视力/眼底，规律随访）。\n",
+        "  · 用药依从：按医嘱服药，糖皮质激素不可自行骤停；了解药物\n    不良反应与随访化验。\n  · 症状日记：记录体温曲线、皮疹、关节肿痛、晨僵时间，便于评估。\n  · MAS预警告知：持续高热不退、出血点/瘀斑、黄疸、精神萎靡/\n    烦躁、腹痛、呼吸困难等立即就诊。\n",
+        "   · 葡萄膜炎：定期眼科筛查（基线视力/眼底）。\n   · 感染与疫苗：免疫抑制期预防感染，避开活疫苗。\n   · 心血管（心包炎/心肌炎）与关节畸形/挛缩康复随访。\n   · GC不良反应（高血压、高血糖、白内障、生长抑制）监测。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-present_history",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

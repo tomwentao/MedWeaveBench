@@ -1,0 +1,20 @@
+{
+  "example_id": "demo-001",
+  "title": "肺毛霉病启用手术治疗时机的评估",
+  "department": "呼吸与危重症医学科（PCCM）",
+  "subtask_count": 4,
+  "criterion_count": 6,
+  "valid_scores": 7,
+  "zero_scores": 1,
+  "missing_scores": 2,
+  "version_note": {
+    "example_id": "demo-001",
+    "input_version": "Task input supplied to the contestant model",
+    "scoring_version": "Task input used for second-round gpt-6-sol grading",
+    "instruction_bytes_equal": true,
+    "patient_payload_equal": true,
+    "rubric_bytes_equal": true,
+    "rubric_changed_criterion_ids": [],
+    "identifier_transform": "Original record, patient and clinician identifiers use example-specific aliases. Clinical text and recorded scores are retained."
+  }
+}

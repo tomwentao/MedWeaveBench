@@ -1,0 +1,38 @@
+{
+  "patient": {
+    "patient_age": "74 岁",
+    "patient_allergy_history": "否认药物过敏史",
+    "patient_bp": "148/86mmHg",
+    "patient_chief_complaint": "间歇性无痛性全程肉眼血尿 2 个月，加重 1 周。",
+    "patient_department": "泌尿外科",
+    "patient_exam_reports": "CT 尿路成像：左肾盂内可见不规则软组织密度影，大小约 3.2×2.5cm，增强扫描呈轻度强化，动脉期 CT 值约65HU，排泄期局部充盈缺损。左肾盂肾盏扩张积水，肾皮质变薄。左肾周脂肪间隙略模糊，未见明确肾实质外侵征象。左侧肾盂输尿管连接部受累，输尿管上段管壁略增厚。左肾门区可见两枚淋巴结，较大者短径约 1.0cm，性质待定。右肾大小形态正常，皮髓质分界清，集合系统未见扩张及充盈缺损。右侧输尿管未见扩张及充盈缺损。膀胱充盈良好，壁不厚，腔内未见明确异常密度影。腹膜后未见其他明确肿大淋巴结。未见远处转移征象（肝、肺、骨未见明确转移灶）。结论：左肾盂占位，考虑尿路上皮癌可能性大；左肾中度积水；左肾门淋巴结肿大待查。\n膀胱镜检查：膀胱黏膜光滑，未见明确乳头状新生物或溃疡。双侧输尿管口形态正常，喷尿清（右）/淡血色（左）。\n静脉尿路造影：左肾盂充盈缺损，大小约 3cm，左肾显影延迟。右肾显影良好，形态功能正常。\n肾动态显像（ECT）：左肾 GFR：16 mL/min（功能受损，约占总肾功能 32%），右肾 GFR：34 mL/min（功能基本正常，约占总肾功能 68%），总 GFR：50 mL/min。结论：左肾血流灌注减低，滤过功能中度受损；右肾滤过功能基本正常。\n胸部 CT：双肺纹理清晰，未见明确结节、肿块影。纵隔未见肿大淋巴结。胸膜无增厚。结论：胸部 CT 未见明确转移征象。\n尿 FISH：阳性（3、7、17 号染色体及 p16 位点异常）\n尿 NMP22：阳性（28.6 U/mL）",
+    "patient_family_history": "无",
+    "patient_gender": "男",
+    "patient_general_exam": "神志清楚，贫血貌。双肺呼吸音清。心率 78 次/分，律齐。腹平软，上腹部可见陈旧手术瘢痕，全腹无压痛、反跳痛，未触及包块，肝脾肋下未及。双下肢无水肿。",
+    "patient_id": "PATIENT-demo-005",
+    "patient_lab_results": "血常规：WBC 7.2×10⁹/L（参考值 3.5-9.5×10⁹/L），Hb 96g/L（参考值 130-175g/L），PLT 230×10⁹/L（参考值 125-350×10⁹/L，正常）。肾功能：Cr 172μmol/L（参考值 57-111μmol/L），BUN 9.2mmol/L（参考值3.2-7.1mmol/L），eGFR 37mL/min/1.73m²（CKD-EPI ），UA 420μmol/L（参考值 208-428μmol/L）。肝功能：ALT 25U/L（参考值 9-50U/L），AST 28U/L（参考值 15-40U/L），TBil12μmol/L（参考值 3.4-17.1μmol/L），Alb 35g/L（参考值 40-55g/L）。凝血功能：PT 12.0s（参考值 10.0-14.0s），INR 1.05（参考值 0.8-1.2），APTT 32s（参考值 25-35s），Fib 3.5g/L（参考值 2-4g/L）。血糖相关：空腹血糖 7.5mmol/L（参考值 3.9-6.1mmol/L），HbA1c 7.2%（参考值4.0-6.0%）。尿常规：外观洗肉水样，WBC（+），RBC（++），蛋白（++），亚硝酸盐（-）。尿培养：无细菌生长（参考值：无细菌生长或菌落数 <10³ CFU/ml 为阴性）。尿脱落细胞学：查见异型细胞。",
+    "patient_medication_history": "氨氯地平 5mg qd，缬沙坦 80mg qd，二甲双胍 0.5g bid，格列美脲 2mg qd",
+    "patient_other_background": "染料厂工人 30 年（接触苯胺类染料），否认长期或既往服用含马兜铃酸的中药及相关中成药，如关木通、广防己、青木香、马兜铃等",
+    "patient_past_history": "慢性肾功能不全 3 年，Cr 波动在 150-180μmol/L。高血压 12 年，口服氨氯地平 5mg qd + 缬沙坦 80mgqd。2 型糖尿病 6 年，口服二甲双胍 0.5g bid + 格列美脲 2mg qd，HbA1c 7.2%。否认冠心病、脑卒中病史。否认结核、肝炎病史。40 年前因\"胃溃疡\"行胃大部切除术（毕 II 式）。\n",
+    "patient_present_history": "患者 2 个月前无明显诱因出现全程肉眼血尿，鲜红色，偶伴条索状血块，无腰痛、无尿频尿急尿痛，自行口服\"消炎药\"后血尿略减轻。1 周前血尿加重，伴轻度左腰部酸胀，于外院行 CT 检查提示左肾盂占位性病变，左肾中度积水。为进一步诊治收入我院。",
+    "patient_pulse": "78 次/分",
+    "patient_respiration": "18 次/分",
+    "patient_smoking_alcohol_history": "吸烟 50 年，30 支/天，未戒烟；饮酒史 30 年，白酒 2 两/天，已戒酒 5 年",
+    "patient_special_exam": "双肾区无叩痛；双侧输尿管走行区无压痛；双侧输尿管走行区无包块，膀胱区无充盈、无压痛。外生殖器查体未见异常。直肠指检：前列腺 II 度增大，质韧，中央沟变浅，未触及结节，指套退出无血染。",
+    "patient_spo2": "97%",
+    "patient_surgery_history": "胃大部切除术 40 年前（毕 II 式）",
+    "patient_temp": "36.9℃",
+    "patient_treatment_course": "患者入院后完善各项检查。目前一般情况尚可，血尿较入院时略减轻。尚未确定治疗方案。多学科会诊（MDT）已预约，拟于 2025-09-22 讨论。",
+    "patient_vaccination_history": "未提供",
+    "patient_visit_time": "2025-09-20 10:00"
+  },
+  "extra_patient_fields": {},
+  "time_policy": {
+    "clinical_phase": "unknown",
+    "measurement_time": null,
+    "missing_measurement_time_policy": "preserve_unknown",
+    "observation_time_inferred": false,
+    "visit_time_raw": "2025-09-20 10:00",
+    "visit_time_role": "source_field_only"
+  }
+}

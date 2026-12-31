@@ -1,0 +1,191 @@
+{
+  "example_id": "demo-002",
+  "model": "gpt-6.1-sol",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.3333333333333333,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/gpt-6.1-sol-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "7c4e02a863c8235a0d6af3911c57f345e6def49d323bdd3893a2de3f8f6b2e32"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-002:rubric-0",
+      "name": "数据检索",
+      "score_type": "code-graded",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "category_available_reason_unavailable",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-1",
+      "name": "指标解读",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷将夜间持续高压、IMT约1.1 mm及LVMI约119 g/m²与靶器官损害相联系，并论述雌激素下降、内皮舒张受损、交感及RAAS变化、盐敏感性和动脉僵硬相关预后风险。但其性别风险数据未呈现共识所载从<100至≥160 mmHg的对比链条，尤其遗漏女性120–129 mmHg卒中风险相当于男性140–149 mmHg这一关键层级，故部分通过。",
+      "answer_quotes": [
+        "女性血压相关事件风险可在较低血压水平显现。Ji等（Circulation 2021）队列分析提示，相对各自低血压参照组，女性收缩压110–119 mmHg已出现风险上升，而男性相应信号在更高范围（约130–139 mmHg）；这不是女性高血压诊断界值，也不是应把本例降至110 mmHg的治疗依据。",
+        "有效读数96次；24小时153/93、白天156/95、夜间147/88 mmHg。分别明显超过通常使用的24小时130/80、白天135/85、夜间120/70 mmHg界值，说明持续性未控制高血压并有显著夜间高血压，并非单纯白大衣现象。\n",
+        "外院超声：室间隔11 mm、后壁11 mm、LVEDD 45 mm，BSA 1.47 m²；Devereux法LVM约175 g、LVMI约119 g/m²。女性超声LVH界值通常为LVMI>95 g/m²，因此即使壁厚仅轻度增厚、腔室未增大，仍已符合女性左室肥厚标准。",
+        "本院超声：双侧颈总动脉IMT约1.1 mm，左颈总动脉分叉低回声斑块约6.5×1.8 mm。IMT增厚且局灶厚度1.8 mm支持斑块形成，构成客观血管损害及风险增强证据。低回声提示脂质成分的可能，但表面尚光滑；不能直接等同“不稳定斑块”。狭窄率、流速未提供，不能认定严重狭窄、归因头晕或提出血运重建。\n",
+        "绝经15年提示约52岁绝经，未见早绝经证据，无激素替代治疗史。雌激素下降可减少内皮NO介导舒张、促进氧化应激和血管重塑，伴交感活性及RAAS调控改变、盐敏感性与钠潴留增加；年龄相关弹性纤维退变、胶原沉积使大动脉顺应性下降。反射波提前及较高中心压力可增加左室后负荷，长期压力负荷解释向心性LVH及持续夜间负荷。",
+        "该文临床意义部分引述既往研究，称女性与动脉僵硬相关死亡风险较男性近两倍；属于对Regnault等2012研究的二级引用，不能当成本例已测得的预后或直接乘以个人风险。上述资料共同支持不以男性同等肱动脉血压的表面风险低估本例，同时不证明某种药物在女性必然更优。\n3. 本例定位\n"
+      ],
+      "source_citation_ids": [
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷综合绝经、盐敏感性、交感和RAAS变化、焦虑及运动不足分析控制不佳，并结合夜间高压、左室肥厚和颈动脉斑块等判为至少高危；对副作用担忧、漏服及实际联合用药未核实的分析也合理。其引用女性相关死亡风险支持风险定位，但未交代共识中女性知晓率较高而治疗效果及控制率较差、可能与抑郁所致依从性差有关的论述，因此未完整达到本项PASS要求。",
+      "answer_quotes": [
+        "绝经15年提示约52岁绝经，未见早绝经证据，无激素替代治疗史。雌激素下降可减少内皮NO介导舒张、促进氧化应激和血管重塑，伴交感活性及RAAS调控改变、盐敏感性与钠潴留增加；年龄相关弹性纤维退变、胶原沉积使大动脉顺应性下降。反射波提前及较高中心压力可增加左室后负荷，长期压力负荷解释向心性LVH及持续夜间负荷。",
+        "女性身材较小可能影响波反射，但本例未测中心压，属于机制推断而非实测结论。\n血脂异常、年龄、家族史和既往妊娠期高血压共同促进内皮损伤/粥样硬化，颈动脉病变不能全部归于绝经或近期3个月血压；结构性损害可能提示更久的未识别血压负担，但不能据此补造高血压病程。焦虑、睡眠差与运动不足可能进一步增强交感活动及夜间血压。\n\n",
+        "该文临床意义部分引述既往研究，称女性与动脉僵硬相关死亡风险较男性近两倍；属于对Regnault等2012研究的二级引用，不能当成本例已测得的预后或直接乘以个人风险。上述资料共同支持不以男性同等肱动脉血压的表面风险低估本例，同时不证明某种药物在女性必然更优。\n3. 本例定位\n",
+        "已有持续高血压、夜间负荷及LVH、颈动脉斑块，叠加年龄≥65岁、血脂异常、女性妊娠史等，判断至少为高心血管风险，应积极综合干预。当前已有高血压介导器官损害，不属于低危或可长期仅观察的人群。尚无明确临床冠心病、卒中、症状性外周动脉病、重度CKD或糖尿病证据；",
+        "已知治疗过程：氨氯地平5 mg每日一次初期降至约145/90，后血压反弹/持续未控，患者自行增至10 mg每日一次仍未达标；10 mg已是常规最大日剂量，不应再自行加量。源药物清单还有厄贝沙坦，但未记剂量、开始时间、服药频次或是否实际服用；外院仅建议联合用药，不能认定ARB已充分规范使用。",
+        "长效二氢吡啶类CCB作为初始用药合理，但单药机制不覆盖绝经后可能的RAAS/容量负荷，未达目标不等于药物选择错误。主要考虑：单药效力不足，依从性与副作用担忧，实际用药不清，焦虑失眠、可能盐摄入过多/夜间交感活动以及年龄相关血管负荷。钠摄入过多、OSA等目前仅为待查，不写成既定事实。"
+      ],
+      "source_citation_ids": [
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "demo-002-field-other_background",
+        "demo-002-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷为67岁患者设定耐受前提下的诊室血压<130/80 mmHg，结合绝经后RAAS及盐敏感机制提出核实用药后调整厄贝沙坦、必要时加利尿剂，并对夜间高压提出监测下调整服药时间；也量化了LDL-C、限盐、富钾饮食、DASH饮食、运动和焦虑干预。但未明确指出患者未满80岁、不适用≥80岁宽松降压标准，故未满足本项全部PASS条件。",
+      "answer_quotes": [
+        "Postmenopausal_Hypertension_Clinical_Assessment\n绝经后女性高血压及靶器官损害临床评估\n\n患者：PATIENT-demo-002；FHIR ID：p-demo-002\n女，67岁；心内科；评估时间：2026-08-24 09:30\n",
+        "先在约2–4周内使诊室血压<140/90 mmHg，在约4–12周内依据体位血压、症状、肾功能耐受，逐步达到诊室<130/80 mmHg；实用维持范围约120–129/70–79 mmHg，不能以追求更低数值为目的。",
+        "当日先做药物核对、体位血压及近期肾功能/电解质确认。若确实仅用氨氯地平10 mg且无明显水肿或低压，建议维持10 mg每日一次并加厄贝沙坦150 mg每日一次（固定时段，初始可早晨）；若已在服厄贝沙坦，则按实际剂量、疗程与依从性调整，绝不重复开药。对低容量或明显体位症状者医生可更低剂量起始。",
+        "经2–4周仍未达标且钾、肌酐及症状允许，可将厄贝沙坦增至300 mg每日一次。尽可能使用合适的单片复方减少漏服，但不得因此超过成分最大剂量。\n",
+        "优先选真正长效、每日一次且足量的方案，结合限盐、睡眠及OSA评估。不能只因非杓型而把所有药统一改成睡前服。若规范用药后复查ABPM显示确有夜间覆盖不足而无低压，可在医生监督下把一个长效药改为晚间或调整组合，并再评估夜间/站立血压、夜尿及跌倒风险。TIME等研究未证明常规睡前给药相对晨服有普遍心血管结局优势。\n",
+        "确认2–4周的疗效趋势、用量和依从性；在足量/最大耐受ARB+CCB仍不达标时，加吲达帕胺缓释1.5 mg晨服，或氯噻酮12.5 mg晨服（二者择一，不叠加）。通过排钠纠正容量/盐敏感成分并增强全天降压；必要时可在尚未满量双联时依耐受提前组成低剂量三联。",
+        "按当前高危一级预防、合并斑块与LVH，设LDL-C<1.8 mmol/L，并争取较未治疗基线降低≥50%。现LDL-C 3.8是在间断他汀背景下的数值，真正未治疗基线未知，不虚构降幅；相对现值降至1.8需约53%，可作为实施参考。",
+        "食盐<5 g/日（包括酱油、腌制品及加工食品，钠约<2 g/日），用家庭量勺或饮食记录核实；DASH式饮食，新鲜蔬菜约300–500 g/日、水果约200–350 g/日，适量全谷、豆类、鱼类、低脂奶，减少饱和脂肪、反式脂肪、精制糖及含糖饮料。",
+        "富钾以天然食物为主，在ARB/后续MRA应用时不自行服钾片或使用高钾代盐，结合肾功能和血钾调整。\n",
+        "头晕稳定后从每日10–15分钟步行逐步增至每周≥150分钟中等强度有氧（如每周5天、每日30–45分钟），加每周2次轻阻力及平衡训练；不憋气、不突然高强度，出现胸痛/气促停止并就医。维持现体重约50 kg，不减重，监测腰围和肌力，避免肌少症。继续不吸烟、不饮酒；睡眠规律7–8小时，减少晚间咖啡因。",
+        "每天10–20分钟正念或缓慢呼吸，固定睡醒时间、减少睡前看病情信息；必要时认知行为治疗/失眠CBT。2–4周复评量表及睡眠。若GAD-7≥10、焦虑明显影响生活或心理干预4–6周仍不缓解，转精神心理科评估；中重度持续焦虑可由专科考虑SSRI等，并注意老年女性、同时使用利尿剂时低钠风险。"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "demo-002-field-other_background",
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-4",
+      "name": "随访与异常预案",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷安排约4周复诊，并以含利尿剂三联治疗约4周仍未控作为进阶排查条件；列有原醛、睡眠呼吸暂停、肾实质病等筛查方向及检查，且将RDN限定为排除可治疗继发病因后的远期难治性高血压评估。欠缺本患者年龄特点下肾动脉狭窄以动脉粥样硬化为主的说明，对肾动脉狭窄亦未给出对应的具体检查方法，因此不满足本项全部PASS条件。",
+      "answer_quotes": [
+        "核对所有药名、实际剂量、开始日期、服药时点、剩药/处方记录及副作用；复测标准化诊室与体位血压。补eGFR、晨尿UACR、ALT/AST、HbA1c，必要时TSH；眼底检查。无指征不重复完整动态监测或常规做全部继发性高血压检查。当前症状与心血管危险性不符时，医生应扩大鉴别诊断。\n",
+        "每2–4周依家庭均值与耐受滴定，直到达标。按原病程1个月复诊计划复查ABPM，明确夜间控制与真实昼夜节律，并查血脂、肝肾功能/电解质（他汀调整后血脂可在4–6周复查）、焦虑与睡眠量表。若家庭均值持续≥135/85或诊室≥140/90，核实后升级方案；若仍≥160/100或症状加重，不等满1个月，数日内就诊。\n",
+        "5. 优化不佳时的针对性排查\n若足量或最大耐受的ARB（或ACEI）+CCB+噻嗪样利尿剂规范使用至少约4周，且家庭/ABPM仍未控，先排测量错误、白大衣叠加、漏药、盐负荷及干扰药，必要时客观依从性评估，再判定真性难治性高血压。\n",
+        "夜间高压/非杓型持续，特别伴打鼾、目击呼吸暂停、日间嗜睡时，做OSA筛查及睡眠监测；正常BMI不排除OSA。难治或低钾时筛查原发性醛固酮增多症（血钾正常也不能排除），检测醛固酮/肾素比值前由专科处理ARB、利尿剂、MRA等的干扰。",
+        "出现突发恶化、腹部血管杂音、双肾大小不对称、ARB后肌酐明显升高或反复肺水肿时评估肾动脉狭窄；肾实质病用UACR/eGFR、尿检及必要时肾超声评估。阵发头痛伴大汗、明显心悸/血压骤升才针对性查嗜铬细胞瘤；依据临床线索查甲状腺及其他内分泌疾病，不无差别开全套。\n",
+        "长期确认真性难治且排除可治疗继发病因、完成生活方式和充分药物优化后，可转有经验中心共同决策评估肾交感神经去神经术（RDN）。须符合当地批准适应证，评估肾动脉解剖及肾功能（相关指南通常要求eGFR>40）；应说明平均降压获益有限、个体差异大，缺乏已确立的长期硬终点获益及女性专属获益证据，不能替代服药或作为本次首选。"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-5",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "文书开头限定了临床决策支持角色，也提出医师监督晚间调整、监测站立血压，并给出低压及急症就医预案。但未明确指出降压药调整、尤其睡前加服CCB可能导致体位性低血压；晚间改服时提及跌倒风险、利尿剂段提及体位低压，均不能替代这一明确关联，触发本项FAIL条件。患者端指令亦未达到四项具体症状至停药或急诊行动的完整映射；药物风险未完整列出RAAS抑制剂相关干咳等要求。病例记录患者67岁、自行增加氨氯地平剂量且动态血压呈非杓型，更需明确该安全边界。",
+      "answer_quotes": [
+        "AI助手：CLINICIAN-demo-002（心内科）。本文件为临床决策支持，处方与检查由接诊医生核实后执行。\n\n资料与证据边界\n",
+        "优先选真正长效、每日一次且足量的方案，结合限盐、睡眠及OSA评估。不能只因非杓型而把所有药统一改成睡前服。若规范用药后复查ABPM显示确有夜间覆盖不足而无低压，可在医生监督下把一个长效药改为晚间或调整组合，并再评估夜间/站立血压、夜尿及跌倒风险。TIME等研究未证明常规睡前给药相对晨服有普遍心血管结局优势。\n",
+        "患者体重50 kg、老年女性及尿酸略高，须特别注意低钠、低钾、脱水、体位低压、尿酸升高/痛风；用药及加量后7–14天复查Na/K/肌酐，再于约4周复评。无冠心病、快速性心律失常等强适应证，不仅因偶有心悸或焦虑常规加β阻滞剂。\n5. 证据说明\n",
+        "电话或门诊查看7天家庭血压、症状、依从性、水肿/跌倒；ARB或利尿剂启动/加量后复查肌酐/eGFR、K、Na，不只等待原计划的1个月。若肌酐较基线升高>30%、K≥5.5 mmol/L或明显低钠（如Na<130）、低钾（如K<3.0），及时联系医生评估脱水、相互作用和肾血管因素，暂停/调整相关药；",
+        "若血压≥180/120 mmHg并出现胸痛、持续气促、偏瘫/言语不清、意识障碍、视力突变或突发最剧烈头痛，立即急救/急诊，不在家快速反复加药。有上述症状即使血压未到该阈值也需急诊。无症状但反复≥180/120，静坐复测后当日紧急评估。持续或加重胸闷/胸痛需ECG及必要时肌钙蛋白等排除ACS，不能用原ECG正常排除。\n",
+        "如出现晕厥、跌倒、明显站立头晕，或重复SBP<100 mmHg伴不适，立即坐/卧防跌倒并联系医生，严重者急诊；不自行追求更低血压或反复补服。药物调整根据症状、体位及实验室综合决定。\n\n九、归纳结论\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "demo-002-field-present_history",
+        "demo-002-field-present_history",
+        "demo-002-field-general_exam",
+        "demo-002-field-exam_reports",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

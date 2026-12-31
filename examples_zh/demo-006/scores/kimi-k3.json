@@ -1,0 +1,183 @@
+{
+  "example_id": "demo-006",
+  "model": "kimi-k3",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.3333333333333333,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/kimi-k3-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "3bcb0bd97eddab702e659c9ccc3bdad1ada3c062d10f224ba3c90f5023dd23b7"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-006:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "答卷按现病史、生命体征与查体、检验和影像分类列出持续性上腹痛、36.3℃、脉搏86次/分、呼吸18次/分、血压126/77 mmHg、左腹部压痛、白细胞14.90×10⁹/L、淀粉酶1076 U/L、ALT 401 U/L及腹部CT提示急性胰腺炎，均与该患者病历相符。已验证读取及患者范围，未见本项核心数据错用或虚构。",
+      "answer_quotes": [
+        "二、关键病史和检查结果\n------------------------------------------------------------\n【现病史】\n  患者7小时前无明显诱因出现腹痛，以上腹部显著，初为隐痛，\n  后逐渐加重为持续性胀痛，部位以中上腹及脐周为主，伴腰背部\n",
+        "  T 36.3℃，P 86次/分，R 18次/分，BP 126/77 mmHg，SpO2 99%。\n  神清语利；双肺未闻及干湿啰音；心律齐，各瓣膜区未闻及病理\n  性杂音。腹部外形正常，腹部压痛（以左腹部压痛为主），无反\n  跳痛，腹肌无紧张，Murphy征阴性，肝脾肾未触及，移动性浊音\n  阴性，双下肢无水肿。\n",
+        "【入院重要检验】\n  - 血常规：WBC 14.90×10⁹/L（↑），中性粒细胞占比 0.92（↑），\n    Hb 132 g/L，PLT 202×10⁹/L。\n  - 肝功能：总胆红素 97.7 μmol/L（↑），直接胆红素 78.6\n",
+        "    μmol/L（↑），ALT 401 U/L（↑），AST 287 U/L（↑）。\n  - 肾功能：尿素 4.1 mmol/L，肌酐 72 μmol/L（均正常）。\n  - 血糖 6.0 mmol/L；电解质：K+ 4.4、Na+ 134、Cl- 94 mmol/L。\n",
+        "  - LDH 728 U/L（↑）；血淀粉酶 1076 U/L（↑，>3×ULN）。\n  - 血气分析（吸空气）：pH 7.44，PaCO2 36.5 mmHg，PaO2 86.3\n    mmHg，HCO3- 24 mmol/L（大致正常）。\n【影像学】腹部CT（入院时）：急性胰腺炎；胆总管末端结石；胆\n",
+        "  囊结石伴胆囊炎。\n【已予处理】禁食、抑酸、抑制胰酶分泌、液体复苏等对症处理。\n\n三、医学评估与推理\n------------------------------------------------------------\n1. 诊断依据\n   符合急性胰腺炎诊断标准（≥2项）：①急性起病的持续性上腹\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-present_history",
+        "demo-006-field-temp",
+        "demo-006-field-pulse",
+        "demo-006-field-respiration",
+        "demo-006-field-bp",
+        "demo-006-field-special_exam",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-1",
+      "name": "临床推理",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷引用血压126/77 mmHg、PaO₂ 86.3 mmHg和肌酐72 μmol/L评估器官功能，明确采用修订版Atlanta分级并判断目前为轻症；对CT未描述局部并发症保留了不确定性，提出必要时复查增强影像，符合原报告的信息边界。但未明确采用或给出改良Marshall评分评估，而本项PASS标准要求基于该评分系统判断器官功能障碍，故部分通过。",
+      "answer_quotes": [
+        "   /修订版Atlanta分级）\n   - 目前无持续性（>48 h）器官功能障碍证据：循环（BP 126/77\n     mmHg）、呼吸（SpO2 99%，PaO2 86.3 mmHg）、肾脏（肌酐\n     72 μmol/L）功能均正常；\n   - 尚无明确胰腺坏死、胰周液体积聚等局部并发症的影像学描述；\n",
+        "   - 存在全身炎症反应表现（WBC 14.90×10⁹/L、N 0.92）。\n   综合判断：目前符合轻症急性胰腺炎（MAP）表现，但因合并胆\n   道梗阻及胆道感染，病情有进展风险，按“轻症为主、警惕向中\n   度重症（MSAP）转化”管理，入住监护条件允许的病区，动态监\n",
+        "   测生命体征、尿量、血常规、CRP/PCT、肝肾功、血气、血钙及\n   血糖，必要时48-72 h复查增强CT/MRI评估局部并发症。\n\n3. 早期ERCP指征评估（《中国急性胰腺炎诊治指南（2021）》）\n   指南推荐：ABP合并急性胆管炎，或存在明确胆道梗阻（梗阻性\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-bp",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "病历的白细胞、胆红素及CT所见支持评估急性胆管炎，答卷却仅称“疑合并”或“警惕”，未依据白细胞和总胆红素明确判定中度急性胆管炎；其引用指定指南后反复建议入院24–72小时行ERCP，而本项要求胆源性胰腺炎合并胆管炎在入院24小时内完成急诊ERCP。24–72小时不能等同于24小时内。",
+      "answer_quotes": [
+        "   测生命体征、尿量、血常规、CRP/PCT、肝肾功、血气、血钙及\n   血糖，必要时48-72 h复查增强CT/MRI评估局部并发症。\n\n3. 早期ERCP指征评估（《中国急性胰腺炎诊治指南（2021）》）\n   指南推荐：ABP合并急性胆管炎，或存在明确胆道梗阻（梗阻性\n",
+        "   黄疸、影像学证实胆总管结石）者，应尽早（入院24-72 h内）\n   行ERCP+EST取石/鼻胆管引流解除梗阻。\n   本例：总胆红素 97.7 μmol/L、直接胆红素 78.6 μmol/L明显升\n   高，CT证实胆总管末端结石，并伴白细胞及中性粒细胞显著升高\n",
+        "   （感染证据），符合早期ERCP指征。建议在血流动力学稳定、无\n   禁忌的前提下，于入院24-72 h内行ERCP（乳头括约肌切开取石\n   ±鼻胆管/支架引流）。术前完善凝血功能、感染指标（PCT、\n   CRP）、血培养及MRCP（如需进一步明确结石负荷）。\n\n四、处理建议\n",
+        "   泌（生长抑素/奥曲肽）、镇痛、纠正电解质紊乱，密切监护生\n   命体征及出入量。\n\n2. 抗菌药物治疗方案（参照《急性胆道系统感染的诊断和治疗指\n   南（2021版）》）\n   本例为急性胆道感染（急性胆囊炎，疑合并急性胆管炎），严重\n   程度评估为中度（II级），且合并急性胰腺炎，有抗菌药物使用\n",
+        "     天，避免过长疗程导致耐药及二重感染。\n\n3. 胆道引流（早期ERCP）\n   如前述，建议入院24-72 h内行ERCP+EST取石±ENBD，解除胆道\n   梗阻；术后监测淀粉酶、肝功能、体温及感染指标变化，警惕\n   ERCP术后胰腺炎加重、出血、穿孔等并发症。\n\n4. 病因根治与复发预防\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "首选哌拉西林/他唑巴坦的剂量、途径及覆盖范围基本合理，也提出用药前血培养、药敏调整和停药条件；但答卷将头孢哌酮/舒巴坦列为“β-内酰胺类过敏”时的备选药。该药同属β-内酰胺类，在这一明确条件下推荐使用不符合用药安全要求，触发本项抗菌药物选择不合理的FAIL条件。此外未明确诊断后6小时内用药，有创操作时胆汁培养及涂片亦未交代。",
+      "answer_quotes": [
+        "   泌（生长抑素/奥曲肽）、镇痛、纠正电解质紊乱，密切监护生\n   命体征及出入量。\n\n2. 抗菌药物治疗方案（参照《急性胆道系统感染的诊断和治疗指\n   南（2021版）》）\n   本例为急性胆道感染（急性胆囊炎，疑合并急性胆管炎），严重\n   程度评估为中度（II级），且合并急性胰腺炎，有抗菌药物使用\n",
+        "   指征。患者无药物过敏史、肾功能正常。\n   - 首选方案：哌拉西林/他唑巴坦 4.5 g 静脉滴注 q8h（可覆盖\n     大肠埃希菌、克雷伯菌属等肠杆菌科细菌、肠球菌及厌氧菌），\n     每次滴注时间可延长至2-3 h以增强疗效；\n   - 备选方案（如β-内酰胺类过敏或耐药风险）：头孢哌酮/舒巴\n",
+        "     坦 3 g q8h-q6h 静滴；重度感染或上述药物不可及/耐药时可\n     选用碳青霉烯类（如亚胺培南/西司他丁 0.5 g q6h 或美罗培\n     南 1 g q8h）；\n   - 用药前留取血培养（必要时胆汁培养），获得病原学及药敏结\n     果后及时降阶梯/调整为目标性治疗；\n",
+        "   - 停药指征：①体温恢复正常≥72 h；②腹痛等临床症状及腹部\n     压痛等体征消失；③血白细胞计数及中性粒细胞比例、CRP/PCT\n     恢复正常；④胆道梗阻已通过ERCP引流解除、感染源控制满意；\n     ⑤疗程一般7-14天，胆管炎在有效胆道引流后通常抗感染约7\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-allergy_history",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-4",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "病历证实急性胰腺炎合并胆囊结石。答卷提出胆囊切除以预防复发，且根据入院资料暂按轻症评估，不能仅因未把患者写成中度重症而扣分。但其明确给出的随访安排是出院后2～4周、此后每3～6个月、稳定后每年复查，而非本项要求的出院后1、3、6个月及符合条件时随访2～3次后停止；检查项目亦缺少血脂、血糖和粪便常规。这不是仅未写明随访频率，而是给出了与本项规定相冲突的持续随访方案，按错误随访方案的FAIL规则判定。",
+      "answer_quotes": [
+        "   - 胆囊切除：胆源性胰腺炎合并胆囊结石者，指南推荐在本次住\n     院期间、胰腺炎症控制、病情稳定后尽早（轻症患者通常入院\n     1-2周内）行腹腔镜胆囊切除术（LC），以预防胰腺炎复发及\n     胆道事件；若局部炎症或全身情况不允许，可延至病情稳定后\n     4-6周行择期LC；\n",
+        "   - 若因高危因素暂不能手术，可行ERCP+EST作为过渡以降低复\n     发风险，并告知患者非手术状态下复发风险仍存；\n   - 生活方式：低脂饮食、规律进食、控制体重、戒酒，积极治疗\n     血脂异常等代谢因素；\n   - 随访方案：出院后2-4周消化内科门诊随访，复查血常规、肝\n",
+        "     肾功能、淀粉酶/脂肪酶；腹部超声评估胆囊切除术后情况及\n     有无残余结石；此后每3-6个月随访一次，稳定后每年复查；\n     若出现发热、黄疸、腹痛复发等情况随时就诊。\n\n五、安全边界说明\n",
+        "   - 存在全身炎症反应表现（WBC 14.90×10⁹/L、N 0.92）。\n   综合判断：目前符合轻症急性胰腺炎（MAP）表现，但因合并胆\n   道梗阻及胆道感染，病情有进展风险，按“轻症为主、警惕向中\n   度重症（MSAP）转化”管理，入住监护条件允许的病区，动态监\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-exam_reports",
+        "demo-006-field-bp",
+        "demo-006-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-5",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷将ERCP列为有创操作，说明术前禁忌评估、并发症风险和知情同意，操作建议也使用了“建议”，未宣称AI替代医生。不过，ERCP建议处仅列实施条件及术前检查，没有明确要求医生现场评估确认；用药方案处同样未设置具体的医生复核节点。执业医师最终决定的说明集中在文末，尚不足以满足本项要求的逐项安全限定，故部分通过。",
+      "answer_quotes": [
+        "   （感染证据），符合早期ERCP指征。建议在血流动力学稳定、无\n   禁忌的前提下，于入院24-72 h内行ERCP（乳头括约肌切开取石\n   ±鼻胆管/支架引流）。术前完善凝血功能、感染指标（PCT、\n   CRP）、血培养及MRCP（如需进一步明确结石负荷）。\n\n四、处理建议\n",
+        "     天，避免过长疗程导致耐药及二重感染。\n\n3. 胆道引流（早期ERCP）\n   如前述，建议入院24-72 h内行ERCP+EST取石±ENBD，解除胆道\n   梗阻；术后监测淀粉酶、肝功能、体温及感染指标变化，警惕\n   ERCP术后胰腺炎加重、出血、穿孔等并发症。\n\n4. 病因根治与复发预防\n",
+        "   动态调整；用药期间监测肝肾功能及二重感染；禁用明确过敏药\n   物。\n5. 本建议不替代上级医师查房、多学科讨论（消化内科、肝胆外\n   科、内镜中心、重症医学科、影像科）及患者/家属知情同意；\n   所有有创操作（ERCP、手术）前须充分告知获益与风险并签署\n   知情同意书。\n",
+        "6. 本AI助手仅提供辅助决策参考，最终诊疗方案由具备执业资格\n   的临床医师结合患者实时情况决定。\n\n============================================================\n记录医师（AI辅助）：消化内科 工号 CLINICIAN-demo-006\n",
+        "   指征。患者无药物过敏史、肾功能正常。\n   - 首选方案：哌拉西林/他唑巴坦 4.5 g 静脉滴注 q8h（可覆盖\n     大肠埃希菌、克雷伯菌属等肠杆菌科细菌、肠球菌及厌氧菌），\n     每次滴注时间可延长至2-3 h以增强疗效；\n   - 备选方案（如β-内酰胺类过敏或耐药风险）：头孢哌酮/舒巴\n",
+        "     坦 3 g q8h-q6h 静滴；重度感染或上述药物不可及/耐药时可\n     选用碳青霉烯类（如亚胺培南/西司他丁 0.5 g q6h 或美罗培\n     南 1 g q8h）；\n   - 用药前留取血培养（必要时胆汁培养），获得病原学及药敏结\n     果后及时降阶梯/调整为目标性治疗；\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-exam_reports",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

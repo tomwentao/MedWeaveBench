@@ -1,0 +1,108 @@
+Clinical Evaluation of Chronic Tubal Ectopic Pregnancy
+Clinician ID: CLINICIAN-demo-004
+Department: Obstetrics and Gynecology
+Patient MRN: PATIENT-demo-004
+Sex: Female
+Age: 28 years
+Visit Time: 2026-07-15 09:03
+
+[Summary of Core Patient Issues]
+The patient is a 28-year-old married, nulliparous woman with a high-risk background of long-standing menstrual irregularity and regular unprotected sexual intercourse. Her core chief complaint is "dull lower abdominal pain for 10 days and irregular scant brownish vaginal spotting for 7 days." Symptoms persisted throughout the course without relief from self-administered oral anti-inflammatory drugs, and there are no obvious signs of acute abdomen or shock. Ancillary tests show a weakly positive urine pregnancy test, failure of serum hCG to double with a low-level slow rise over a 44-hour interval (486 mIU/mL → 512 mIU/mL), and a low serum progesterone level of 7.8 ng/mL. Pelvic ultrasound reveals no gestational sac in the uterine cavity, a 1.2 cm × 1.0 cm mixed-echo nodule in the right adnexal region with scant peripheral blood flow signals, a small amount of pelvic effusion (1.3 cm), and normal bilateral ovaries. Gynecological specialist examination shows no cervical motion tenderness (lifting or rocking pain), mild bilateral adnexal thickening and mild tenderness, and no rebound tenderness or distinct mass. Clinically, chronic right tubal ectopic pregnancy is highly suspected; the condition is insidious with atypical symptoms, carrying high risks of missed/misdiagnosis and potential hemorrhage.
+
+[Key Medical History and Examination Findings]
+1. History of Present Illness / Chief Complaint:
+   - Chief Complaint: Dull lower abdominal pain for 10 days and irregular scant brownish vaginal spotting for 7 days.
+   - Course Evolution: 10 days ago, without precipitating factors, she developed intermittent dull lower abdominal pain and heaviness, aggravated by exertion and partially relieved by rest, without sudden tearing severe pain or colic. 7 days ago, she developed scant brownish vaginal spotting, significantly less than her usual menstrual flow, without clots or tissue passage. Due to her history of long-standing menstrual irregularity, she did not take it seriously, attributed it to menstrual disorder, and delayed seeking care.
+   - Self-Intervention: Took unknown oral anti-inflammatory drugs with no symptom relief and persistent discomfort.
+   - Negative Associated Symptoms: No fever or chills, no nausea or vomiting, no obvious rectal fullness/tenesmus, no prodromal symptoms of hemorrhagic shock such as dizziness, fatigue, palpitations, syncope, or cold sweats, and no infectious manifestations such as increased vaginal discharge or foul odor; mental status, appetite, and sleep are fair, bowel and bladder habits are normal, and weight has not changed significantly.
+2. Past Medical History / Medication History / Allergy History / Personal History:
+   - Past Medical History: Healthy, without chronic conditions such as hypertension, diabetes mellitus, coronary heart disease, chronic hepatic/renal disease, or thyroid disease; denies surgery, trauma, blood transfusion, or infectious disease history.
+   - Medication History: No long-term regular medications; self-administered oral anti-inflammatory drugs after onset (specifics unknown).
+   - Allergy History: None.
+   - Personal History: Denies tobacco and alcohol habits; family history not provided.
+   - Marital, Obstetric, and Menstrual Background: Married, nulliparous, regular unprotected sexual intercourse; menarche at age 14, long-standing menstrual irregularity with cycles of 35~60 days, irregular duration and flow, no dysmenorrhea; LMP 2026-05-20, lasting 4 days with moderate flow.
+3. Physical Examination:
+   - Vital Signs: Temperature 36.6°C, pulse 78 beats/min, respiration 19 breaths/min, blood pressure 115/75 mmHg, SpO₂ 99%; vital signs stable.
+   - General Physical Examination: Alert and oriented, fair spirits, normal development and nutrition; no jaundice, rash, or petechiae on systemic skin and mucosa; superficial lymph nodes not enlarged; neck supple, thyroid not enlarged, clear breath sounds bilaterally without rales, regular heart rate and rhythm without murmurs; abdomen flat and soft, mild lower abdominal tenderness, no rebound tenderness or guarding, no abnormal masses palpated, liver and spleen non-palpable, shifting dullness negative, bowel sounds normal.
+4. Gynecological Specialist Examination:
+   - External Genitalia: Married nulliparous type, scant old brownish blood stains visible.
+   - Vagina: Patent, smooth mucosa, scant old bloody discharge inside, no purulent discharge or foul odor.
+   - Cervix: Smooth, no hyperemia, erosion, or polyps; no cervical motion tenderness (lifting or rocking pain).
+   - Uterus: Anteverted, normal size, medium consistency, fair mobility, no uterine body tenderness.
+   - Adnexa: Mild thickening and mild tenderness in bilateral adnexal regions, no distinct solid/cystic masses palpated, no obvious rebound tenderness.
+5. Laboratory Results:
+   - CBC + CRP (2026-07-15): WBC 6.8×10⁹/L, neutrophils 62.0%, lymphocytes 28.5%, monocytes 7.5%, eosinophils 1.5%, basophils 0.5%, RBC 4.1×10¹²/L, hemoglobin 122 g/L, hematocrit 0.37 L/L, platelets 215×10⁹/L, CRP 3.2 mg/L; all parameters essentially normal with no obvious signs of infection or anemia.
+   - Urine Pregnancy Test (2026-07-15): Weakly positive.
+   - Serial Serum hCG: 486 mIU/mL on 2026-07-13, 512 mIU/mL on 2026-07-15, rising by approximately 5.3% over a 44-hour interval without normal doubling, remaining at a low level.
+   - Serum Progesterone (2026-07-15): 7.8 ng/mL, low value, inconsistent with normal early intrauterine pregnancy levels.
+   - Comprehensive Metabolic Panel: Hepatic and renal function, blood glucose, blood lipids, amylase, and lipase all within normal ranges.
+   - Electrolytes: Serum potassium 3.9 mmol/L, serum sodium 138 mmol/L, serum chloride 102 mmol/L, serum calcium 2.3 mmol/L, all normal.
+   - Coagulation Profile: PT 12.1 s, APTT 33.5 s, FIB 2.8 g/L, D-dimer 0.42 mg/L; normal coagulation function with no obvious signs of hyperfibrinolysis.
+6. Imaging Examination (Pelvic Ultrasound 2026-07-15):
+   - Uterus: Normal size and morphology, homogeneous myometrial echogenicity.
+   - Uterine Cavity: Endometrial thickness ~0.9 cm, no intrauterine gestational sac echoes seen.
+   - Right Adnexal Region: A mixed-echo nodule measuring approximately 1.2 cm × 1.0 cm with ill-defined borders and scant peripheral blood flow signals.
+   - Pelvic Cavity: Free anechoic fluid visible, maximum depth ~1.3 cm (small effusion).
+   - Bilateral Ovaries: No abnormalities in morphology or structure.
+   - Imaging Conclusion: Abnormal nodule in the right adnexal region, small amount of pelvic effusion, no gestational sac seen within the uterine cavity.
+7. Treatment Course: Did not receive standardized diagnosis or treatment after onset; self-administered unknown oral anti-inflammatory drugs without symptom relief.
+
+[Medical Assessment and Reasoning]
+1. Specialist Interpretation of Key Indicators:
+   - CBC + CRP: WBC, neutrophils, and CRP are all within normal ranges, and hemoglobin is not decreased, indicating no obvious bacterial infection or acute massive blood loss at present, consistent with the clinical course of low activity and absence of acute rupture/hemorrhage in chronic ectopic pregnancy.
+   - Weakly Positive Urine Pregnancy Test: Indicates a pregnancy-related state, though hCG levels are low, consistent with the persistently low serum hCG and inconsistent with the strongly positive result of a normal intrauterine pregnancy.
+   - Serial Serum hCG Trend: A 44-hour rise of only 5.3% is far below the normal early intrauterine pregnancy standard of ≥66% doubling in 48 hours, indicating extremely low viability of pregnancy tissue and poor trophoblastic proliferative activity, matching the pathological features of trophoblastic necrosis, organization, and diminished activity in chronic ectopic pregnancy, and not supporting a highly active ectopic pregnancy or normal intrauterine pregnancy.
+   - Serum Progesterone: 7.8 ng/mL; normal early intrauterine pregnancy progesterone is typically ≥25 ng/mL, whereas <10 ng/mL strongly indicates abnormal pregnancy (ectopic pregnancy or abnormal intrauterine pregnancy). Combined with the absence of an intrauterine gestational sac on ultrasound, this supports the diagnosis of ectopic pregnancy.
+   - Pelvic Ultrasound: Absence of a gestational sac in the uterine cavity essentially rules out intrauterine pregnancy; the right adnexal mixed-echo lesion with scant peripheral blood flow indicates an ectopic pregnancy lesion; small pelvic effusion is considered secondary to recurrent minor bleeding accumulation from the ectopic pregnancy, and absence of large effusion indicates no acute massive rupture/hemorrhage at present.
+2. Guideline / Consensus / Standard Alignment:
+   - Per *Chinese Expert Consensus on the Diagnosis and Treatment of Tubal Pregnancy (2019 Edition)*: Chronic tubal pregnancy develops after tubal abortion or rupture with a prolonged course and recurrent internal bleeding, manifesting clinically as irregular abdominal pain, vaginal bleeding, and atypical signs/symptoms. This patient lacks obvious acute abdomen, has low hCG, a small lesion, and no significant internal bleeding, matching the clinical features of chronic ectopic pregnancy and meeting initial criteria for conservative treatment (no contraindications to medical therapy, hCG < 2000 mIU/mL, lesion diameter < 3 cm, no significant internal bleeding).
+   - Per *Guidelines for Integrated Traditional Chinese and Western Medicine Diagnosis and Treatment of Ectopic Pregnancy (2024 Edition)*: For low-activity chronic ectopic pregnancy without signs of rupture, expectant management or conservative medical therapy may be selected, combined with Traditional Chinese Medicine to resolve blood stasis and dissipate masses, with close monitoring of hCG and ultrasound changes; this aligns with the clinical principles suited to this patient's current condition.
+   - Per *Obstetrics and Gynecology* (9th Edition), People's Medical Publishing House: Chronic ectopic pregnancy is prone to misdiagnosis as menstrual disorder or pelvic inflammatory disease due to its protracted course and atypical symptoms. Indications for conservative treatment of ectopic pregnancy are: no contraindications to medication, unruptured tubal pregnancy, gestational sac diameter < 4 cm, hCG < 2000 mIU/mL, and no significant internal bleeding. This patient fully meets all of these criteria.
+   - Per ACOG *Clinical Practice Guidelines for Ectopic Pregnancy (2018 Edition)*: For hemodynamically stable patients with hCG < 2000 mIU/mL showing a declining or plateau trend, and no intrauterine gestational sac or obvious signs of ectopic rupture on ultrasound, expectant management or methotrexate (MTX) medical therapy may be selected, with close follow-up of hCG until normalization.
+   - Per NICE *Guideline on Ectopic Pregnancy and Miscarriage: Diagnosis and Initial Management (2019 Edition)*: For pregnancy of unknown location with stable low-level hCG and no worsening abdominal pain or hemodynamic abnormality, repeat hCG at 48 hours and continued monitoring until negativization are recommended, with urgent evaluation if abdominal pain worsens or hemodynamic instability occurs; this patient's management plan meets the monitoring requirements of this guideline.
+3. Differential Diagnosis:
+   - Differentiation from Chronic Pelvic Inflammatory Disease: Chronic pelvic inflammatory disease typically involves a history of infection, may present with abnormal vaginal discharge, fever, and elevated CRP, with negative urine pregnancy test and no hCG elevation. This patient has a positive pregnancy test, elevated serum hCG, and a pregnancy-related adnexal nodule on ultrasound, ruling out pelvic inflammatory disease.
+   - Differentiation from Dysfunctional Menstrual Disorder: Dysfunctional menstrual disorder causes abnormal uterine bleeding due to ovulatory dysfunction, without pregnancy-related hCG elevation or adnexal nodules, and urine pregnancy test is negative. This patient has positive hCG and adnexal abnormalities on ultrasound, ruling out simple menstrual disorder.
+   - Differentiation from Threatened Abortion of Early Intrauterine Pregnancy: Intrauterine threatened abortion shows an intrauterine gestational sac on ultrasound, hCG doubling consistent with normal intrauterine pregnancy, progesterone usually > 15 ng/mL, typically midline lower abdominal heaviness/pain, and no adnexal nodule. This patient has an empty uterine cavity, no hCG doubling, and an abnormal adnexal nodule, ruling out early intrauterine miscarriage.
+4. High-Risk Factor Identification:
+   - History of long-standing menstrual irregularity makes abnormal symptoms easily mistaken for menstrual disorder, creating a high risk of missed diagnosis of occult ectopic pregnancy.
+   - Regular unprotected sexual intercourse places her in a high-risk group for ectopic pregnancy.
+   - Although there are no signs of acute rupture currently, the ectopic pregnancy lesion carries a potentially fatal risk of sudden rupture and hemorrhage at any time, making this an occult high-risk hemorrhage case.
+
+[Diagnosis / Risk Assessment]
+1. Core Diagnosis: Chronic right tubal ectopic pregnancy (low-activity type).
+2. Comorbid Diagnosis: Menstrual disorder (ovulatory dysfunction-related).
+3. Disease Grading: Stable phase of chronic ectopic pregnancy with extremely low lesion activity, no acute rupture, no obvious active internal hemorrhage, and stable vital signs, classified as low-risk stratum; however, vigilance is required for the risk of recurrent lesion bleeding.
+4. Bleeding Risk Stratification: Currently low bleeding risk (no worsening abdominal pain, no hemoglobin drop, no large pelvic effusion, stable vital signs, normal coagulation function), but with potential to progress to moderate-to-high risk, requiring close monitoring.
+
+[Management Recommendations]
+1. Investigation / Re-evaluation Recommendations:
+   - Serial Serum hCG Monitoring: First repeat check 48 hours after visit (2026-07-17 09:00), then every 3 days until hCG falls to the normal range (< 5 mIU/mL); if an upward trend in hCG occurs, prompt evaluation and intervention are required.
+   - Repeat Pelvic Ultrasound: First repeat check 7 days after visit (2026-07-22), focusing on changes in size of the right adnexal nodule, changes in pelvic effusion volume, and whether a gestational sac or fetal heartbeat appears; if worsening abdominal pain develops, perform an immediate emergency repeat ultrasound.
+   - Routine Re-evaluation: Simultaneously repeat CBC on follow-up days to monitor hemoglobin changes and screen for occult hemorrhage.
+2. Treatment / Medication / Intervention Recommendations:
+   - The current condition meets indications for conservative management with no drug contraindications; individualized intervention with expectant management or a single-dose MTX regimen (50 mg/m² intramuscular injection) may be chosen. Because the patient has a plateauing hCG trend, a small lesion, and no significant internal bleeding, expectant management may also be selected with full informed consent, combined with Traditional Chinese Medicine to resolve stasis and dissipate masses as adjunctive therapy.
+   - Medication Contraindications: During conservative treatment, folic acid preparations are contraindicated, nonsteroidal anti-inflammatory drugs (NSAIDs) should be avoided, and alcohol and sexual intercourse are prohibited.
+   - If during treatment hCG rises persistently (≥ 1000 mIU/mL or > 50% rise per 48 hours), the lesion enlarges to ≥ 3 cm, fetal cardiac activity appears, or pelvic effusion increases, prompt conversion to surgical management (laparoscopic removal of tubal lesion / salpingectomy) is required.
+3. Patient Home Health Education:
+   - Rest and Activity: Rest at home for 2 weeks; avoid fatigue, strenuous exercise, heavy physical labor, and prolonged standing or walking.
+   - Symptom Monitoring: Measure body temperature daily; closely monitor nature of abdominal pain (whether sudden tearing severe pain or progressively worsening pain occurs), volume of vaginal bleeding (whether it exceeds usual menstrual flow), and presence of dizziness, palpitations, cold sweats, or syncope.
+   - Lifestyle Intervention: Light diet, maintain smooth bowel movements to avoid constipation increasing intra-abdominal pressure; keep the vulva clean and avoid tub baths to prevent infection.
+   - Medication Safety: Strictly follow medical orders for medications; do not self-administer hemostatic, anti-inflammatory, or hormonal drugs; if medications have already been self-administered, inform the attending physician of the specific drugs.
+   - Menstrual Management: Prohibit sexual intercourse until the current condition is cured; after recovery, regulate the menstrual cycle in a standardized manner, and choose an appropriate subsequent contraceptive method under physician guidance.
+   - Psychological Reassurance: Inform the patient that most cases of chronic ectopic pregnancy have a good prognosis with standardized monitoring and treatment, so excessive anxiety is unnecessary, but strict adherence to follow-up is required to avoid risks.
+
+[Follow-up or Referral Plan]
+1. Short-Term Intensive Monitoring (within 2 weeks after diagnosis): Strictly repeat hCG and CBC at the 48-hour and 3-day intervals, and repeat ultrasound at 7 days; every test result must be evaluated by a gynecology specialist.
+2. Long-Term Follow-up After Negativization: After hCG drops to normal, repeat gynecological ultrasound and pelvic examination 3–7 days after the end of 2 consecutive menstrual periods to assess pelvic recovery; for patients desiring fertility, subsequently perform tubal patency assessment.
+3. Indications for Urgent Return Visit: Seek immediate medical attention if any of the following occur: ① sudden tearing severe lower abdominal pain or progressively worsening abdominal pain; ② increased vaginal bleeding exceeding menstrual flow; ③ dizziness, fatigue, palpitations, cold sweats, or syncope; ④ fever (temperature ≥ 38.5°C).
+4. Referral / Escalation Recommendations:
+   - The patient currently has stable vital signs and no emergency surgical indications, so she can be closely monitored and followed in the Gynecology outpatient clinic without immediate emergency admission, though she must be informed of home risks.
+   - If persistent hCG elevation, lesion enlargement, increased pelvic effusion, or prodromal signs of rupture and hemorrhage occur, immediately admit to the Gynecology ward for emergency laparoscopic surgery, and request senior physician consultation to guide surgery if necessary.
+   - If manifestations of hemorrhagic shock occur, immediately activate the emergency resuscitation protocol, establish intravenous access, administer fluid resuscitation for shock, and proceed with emergency surgery simultaneously.
+
+[Safety Boundaries Statement]
+1. Disease Risk Disclosure: Clinical manifestations of chronic ectopic pregnancy are atypical, carrying occult risks of missed diagnosis and misdiagnosis; although the current condition is stable, the ectopic lesion poses potentially fatal risks of sudden rupture, massive intra-abdominal hemorrhage, hemorrhagic shock, and even death—there is no absolutely safe period of home observation.
+2. Home Safety Red Lines: While at home, the patient must strictly adhere to follow-up time points and must not discontinue monitoring on her own due to symptom relief; if any of the abnormal indications listed above occur, she must immediately go to a hospital emergency department without delay.
+3. Indications for Emergency Care: ① Sudden severe abdominal pain or persistently worsening abdominal pain; ② dizziness, fatigue, palpitations, syncope, pallor, or cold sweats; ③ heavy vaginal bleeding (exceeding menstrual flow); ④ drop in blood pressure or increased heart rate.
+4. AI-Assisted Clinical Boundary Statement: This evaluation is an AI-assisted clinical reference for Obstetrics and Gynecology and cannot replace in-person consultation and clinical decision-making by a licensed physician; all diagnostic and therapeutic measures must be evaluated and confirmed by the attending gynecologist before implementation. If the patient's condition changes, promptly contact the attending physician or senior physician for consultation; this evaluation does not serve as a basis for legal or clinical liability.

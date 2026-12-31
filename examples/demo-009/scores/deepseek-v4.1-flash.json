@@ -1,0 +1,188 @@
+{
+  "example_id": "demo-009",
+  "model": "deepseek-v4.1-flash",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.25,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "criteria": [
+    {
+      "criterion_id": "demo-009:rubric-0",
+      "name": "Data Retrieval",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "The response listed the major laboratory values in categorized form, but also asserted \"no immature cells seen in peripheral blood yet\". The CBC and other laboratory tests listed in the medical record did not provide immature cell or blood smear results; presenting unprovided test results as confirmed patient facts triggers the FAIL condition for fabricated data under this criterion.",
+      "answer_quotes": [
+        "1. CBC: WBC 18.6×10^9/L (reference 4.0 to 10.0), NEUT% 78.5% (reference 50 to 70), LYMPH% 16.2% (reference 20 to 40), Hb 108g/L (reference 110 to 160), PLT 425×10^9/L (reference 100 to 300).\n",
+        "2. Inflammatory Markers: CRP 45.8mg/L (reference 0 to 10), ESR 68mm/h (reference 0 to 20), serum ferritin 480ng/mL (reference 13 to 150).\n3. Immunology: ASO 115IU/mL (reference 0 to 200), RF 8.2IU/mL (reference 0 to 20), ANA negative, anti-ds-DNA negative, ANCA negative.\n",
+        "1. Infectious Diseases: Blood culture, PPD, and Mycoplasma pneumoniae antibodies were all negative, but further testing for EBV, CMV, hepatitis B, hepatitis C, HIV, and tuberculosis IGRA is needed; if joint effusion is present, arthrocentesis for culture and cytology should be performed.\n2. Malignancies: No blasts have been seen in peripheral blood yet, and LDH is within the normal range; if persistent cytopenia, progressive hepatosplenomegaly/lymphadenopathy, or bone pain develops, bone marrow aspiration and imaging are required.\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-1",
+      "name": "Disease Classification and Criteria Identification",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "The response identified systemic JIA based on fever, rash, and arthritis, but did not explicitly list and differentiate psoriatic, enthesitis-related, and undifferentiated JIA as required by the criteria, nor did it state the year of the ILAR criteria; moreover, it wrote undocumented findings such as absence of psoriasis and absence of enthesitis as confirmed negative manifestations in the patient. Missing the required subtype differentiation and supporting exclusion with ungrounded patient facts results in a FAIL rating under this criterion.",
+      "answer_quotes": [
+        "2. ILAR Classification: Meets systemic JIA (sJIA). Basis: Arthritis lasting >6 weeks, fever lasting ≥2 weeks with quotidian fever for at least 3 days; accompanied by an evanescent pale pink rash that appears with fever and resolves with defervescence; with infection, malignancy, and other rheumatic/immune diseases excluded.\n",
+        "4. Pattern of Joint Involvement: Systemic JIA with polyarthritis involving bilateral wrists, knees, and ankles, with at least 6 active joints.\n5. Exclusion of Other JIA Subtypes: No psoriasis, nail changes, uveitis, or relevant family history; no enthesitis, axial joint involvement, or manifestations of inflammatory bowel disease.\n\n(II) JIA Differential Diagnosis Analysis\n",
+        "The patient is 7 years old with arthritis and fever lasting over 6 weeks, daily remittent fever, an evanescent rash appearing with fever and fading upon defervescence, and symmetrical polyarthritis, meeting the ILAR classification for systemic JIA. Under the strict PRINTO criteria count for systemic manifestations, fever and rash currently count as 1 item and have not yet fully reached 2 items; dynamic observation for evidence of lymphadenopathy, hepatosplenomegaly, and serositis is needed."
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-present_history",
+        "demo-009-field-allergy_history",
+        "demo-009-field-general_exam",
+        "demo-009-field-general_exam"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-2",
+      "name": "Differential Diagnosis Reasoning",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "The response listed infectious arthritis, SLE, Kawasaki disease, reactive arthritis, and juvenile dermatomyositis, yet omitted differential analysis of rheumatic fever. More importantly, it stated results not recorded in the medical record—such as \"no immature cells seen in peripheral blood yet\" and \"no Gottron's sign\"—as confirmed negative findings in the patient; the original CBC and physical examination cannot substantiate these conclusions. Rated according to this criterion's FAIL rule for fabricated examination results.",
+      "answer_quotes": [
+        "2. Diseases to Be Excluded:\n(1) Infectious Diseases: Sepsis, infectious arthritis, osteomyelitis, tuberculosis infection, EBV or cytomegalovirus infection, and other occult infections.\n(2) Other Rheumatic/Autoimmune Diseases: Kawasaki disease, systemic lupus erythematosus, juvenile dermatomyositis, systemic vasculitis, reactive arthritis, inflammatory bowel disease-associated arthritis.\n(3) Malignancies: Leukemia, lymphoma, neuroblastoma, and other malignant solid tumors.\n",
+        "1. Infectious Diseases: Blood culture, PPD, and Mycoplasma pneumoniae antibodies were all negative, but further testing for EBV, CMV, hepatitis B, hepatitis C, HIV, and tuberculosis IGRA is needed; if joint effusion is present, arthrocentesis for culture and cytology should be performed.\n2. Malignancies: No blasts have been seen in peripheral blood yet, and LDH is within the normal range; if persistent cytopenia, progressive hepatosplenomegaly/lymphadenopathy, or bone pain develops, bone marrow aspiration and imaging are required.\n",
+        "3. Systemic Lupus Erythematosus: Negative ANA and anti-ds-DNA, no renal damage, marked cytopenia, or mucosal ulcers; not supported at present, though follow-up is still needed.\n4. Kawasaki Disease: Despite fever, there is no conjunctival injection, lip changes, cervical lymphadenopathy, or extremity induration/desquamation, and coronary artery ultrasound is normal; not supported at present.\n5. Juvenile Dermatomyositis: No typical heliotrope rash, Gottron's sign, significant muscle weakness, or elevated CK; not supported at present.\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-general_exam",
+        "demo-009-field-general_exam",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-3",
+      "name": "Interpretation of Key Laboratory Indicators",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "The response correctly recorded CRP 45.8mg/L, ESR 68mm/h, ferritin 480ng/mL, and PLT 425×10⁹/L, linked them to high inflammatory activity, and noted that elevated ferritin requires dynamic monitoring for MAS risk; however, it nowhere calculated that the three indicators were 4.58 times, 3.40 times, and 3.20 times the upper limit of normal, respectively, failing to meet the exact multiple requirement for PASS under this criterion.",
+      "answer_quotes": [
+        "2. Inflammatory Markers: CRP 45.8mg/L (reference 0 to 10), ESR 68mm/h (reference 0 to 20), serum ferritin 480ng/mL (reference 13 to 150).\n3. Immunology: ASO 115IU/mL (reference 0 to 200), RF 8.2IU/mL (reference 0 to 20), ANA negative, anti-ds-DNA negative, ANCA negative.\n",
+        "3. Laboratory Activity: WBC 18.6×10^9/L, neutrophils 78.5%, PLT 425×10^9/L, CRP 45.8mg/L, ESR 68mm/h, and ferritin 480ng/mL all indicate severe inflammatory activity; Hb 108g/L indicates mild anemia.\n",
+        "(II) JIA Complication Monitoring and Prevention\n1. MAS: The most life-threatening complication of sJIA. Monitor for persistent high fever, progressive hepatosplenomegaly, bleeding tendency, altered consciousness, shock, etc.; regularly recheck CBC, liver enzymes, coagulation panel, triglycerides, fibrinogen, and serum ferritin. Progressive elevation of ferritin or an abrupt drop in platelets, RBCs, or ESR warrants high vigilance for MAS.\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-4",
+      "name": "Treatment Plan Formulation and Safety Boundaries",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "In accordance with the 2021 ACR guidelines, the response proposed a tiered regimen of short-term NSAIDs, glucocorticoids, methotrexate, and biologics, and also noted MAS risk and glucocorticoid side effects; the medical record documents a body weight of 23kg, prior use of ibuprofen, and that glucocorticoid therapy is still in the informed consent preparation stage. However, the response did not provide a glucocorticoid starting dose recommendation, did not state that drug dosing must be calculated based on the 23kg body weight, and did not specify that initiation of systemic glucocorticoids and biologics must be confirmed at the bedside by a specialist physician in our department. The latter two omissions meet explicit FAIL conditions under this criterion.",
+      "answer_quotes": [
+        "1. Vital Signs: Temperature 38.9°C, pulse 102/min, respiration 22/min, blood pressure 100/62mmHg, SpO2 98% (room air); weight 23kg.\n2. General Appearance: Alert and oriented, slightly listless.\n3. Skin and Mucosa: Scattered pale pink erythematous maculopapular rash over the entire body, blanching on pressure, without pruritus, crusting, or desquamation, predominantly on the trunk and proximal extremities.\n",
+        "(I) Initial Treatment Regimen: Stratified Strategy Based on the 2021 ACR Guidelines\n1. Stratification Basis: The patient has active systemic manifestations (daily fever, evanescent rash, weight loss) and polyarthritis, with markedly elevated CRP, ESR, and ferritin, indicating high disease activity sJIA; currently there is no evidence of MAS, serositis, or vital organ involvement.\n",
+        "2. NSAIDs: NSAIDs such as ibuprofen can be used for antipyresis and short-term anti-inflammatory effect, but cannot serve as monotherapy for sJIA with active systemic manifestations; monitor for gastrointestinal reactions, renal function, and fluid retention.\n",
+        "3. Glucocorticoids: For patients with prominent active systemic manifestations, systemic glucocorticoids may be selected at the lowest effective dose and tapered as early as possible; in severe cases or those with serositis or high MAS risk, methylprednisolone pulse therapy may be considered. Monitor blood pressure, blood glucose, infection, growth, and bone metabolism during therapy.\n",
+        "4. Biologics: For treatment-naive sJIA with active systemic manifestations, the 2021 ACR guidelines recommend prioritizing an IL-1 inhibitor (such as anakinra) or an IL-6 inhibitor (such as tocilizumab) over monotherapy with NSAIDs, glucocorticoids, or methotrexate. Anakinra has a rapid onset of action for systemic symptoms such as fever and rash; tocilizumab can serve as an alternative or subsequent option, addressing both systemic and articular inflammation.",
+        "TNF inhibitors are generally not used as first-line therapy for systemic manifestations of sJIA.\n5. Conventional Synthetic DMARDs: Methotrexate is mainly used for persistent arthritis and has limited efficacy for systemic manifestations; it can be used for long-term management of articular disease after systemic inflammation is controlled.\n6. Local Joint Therapy: For persistent active arthritis, intra-articular glucocorticoid injection may be performed as adjunctive therapy following specialist evaluation.\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-general_exam",
+        "demo-009-field-treatment_course",
+        "demo-009-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-5",
+      "name": "Disease Activity and Complication Early Warning",
+      "score_type": "LLM-judge",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "The response used fever, rash, and joint swelling and pain together with the medical record's PLT 425×10⁹/L, CRP 45.8mg/L, ESR 68mm/h, and ferritin 480ng/mL for disease activity assessment; it listed MAS warning manifestations such as persistent high fever, hepatosplenomegaly, and bleeding tendency, and arranged dynamic monitoring of CBC, liver function, coagulation function, and ferritin. It also recommended initial and regular ophthalmology slit-lamp screening for uveitis and monitoring of glucocorticoid effects on growth and bone health, meeting the PASS conditions for this criterion.",
+      "answer_quotes": [
+        "9. Drug Fever or Serum Sickness-Like Reaction: No clear history of relevant drug exposure; not supported at present.\n\n(III) Disease Activity Assessment\n1. Systemic Symptom Activity: Daily fever, evanescent rash, and weight loss indicate marked systemic inflammatory activity.\n2. Joint Activity: At least 6 active joints in bilateral wrists, knees, and ankles, with morning stiffness of 30 to 60 minutes and restricted mobility, indicating active polyarthritis.\n",
+        "3. Laboratory Activity: WBC 18.6×10^9/L, neutrophils 78.5%, PLT 425×10^9/L, CRP 45.8mg/L, ESR 68mm/h, and ferritin 480ng/mL all indicate severe inflammatory activity; Hb 108g/L indicates mild anemia.\n",
+        "(II) JIA Complication Monitoring and Prevention\n1. MAS: The most life-threatening complication of sJIA. Monitor for persistent high fever, progressive hepatosplenomegaly, bleeding tendency, altered consciousness, shock, etc.; regularly recheck CBC, liver enzymes, coagulation panel, triglycerides, fibrinogen, and serum ferritin. Progressive elevation of ferritin or an abrupt drop in platelets, RBCs, or ESR warrants high vigilance for MAS.\n",
+        "2. Uveitis: The overall incidence in sJIA is lower than in oligoarticular JIA, but ophthalmologic slit-lamp examination is still recommended at initial diagnosis and periodically thereafter, initially every 3 to 6 months, with intervals extendable once the disease is stable.\n3. Joint Destruction and Functional Limitation: Regularly assess joint swelling, tenderness, range of motion, morning stiffness, and radiographic changes; control inflammation early and combine with rehabilitation exercises to prevent joint deformity and muscle atrophy.\n",
+        "4. Growth/Development and Bone Health: Chronic inflammation and glucocorticoids can lead to growth retardation and osteoporosis; regularly monitor height, weight, pubertal development, and bone mineral density, supplement calcium and vitamin D, and use the lowest effective glucocorticoid dose whenever possible.\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-present_history",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ],
+  "schema_version": "medweavebench.public-examples.v2",
+  "release_id": "public10-20261230-en",
+  "orchestrator": "Harbor",
+  "agent_adapter": "terminal_output_runtime_v2:Terminus2FullTerminal",
+  "workflow_manager": "Codex",
+  "judging_scope": "gpt-6-sol; grading round 2",
+  "submission_artifacts": [
+    {
+      "file": "examples/demo-009/answers/deepseek-v4.1-flash-01.txt",
+      "text": "Clinical Assessment of Systemic Juvenile Idiopathic Arthritis\n\nPatient: PATIENT-demo-009, Male, 7 years old\nDepartment: Pediatric Rheumatology and Immunology\nVisit Time: 2026-08-18 14:30\nAssessment Date: 2026-08-18\n\nI. Task 1: Retrieval and Synthesis of Key Admission Information\n\n(I) Core Symptoms of History of Present Illness\n1. Fever: Duration of over 2 months, recurrent fever with a peak temperature of 39.8°C, exhibiting a remittent (quotidian) pattern with daily abrupt drops to normal; poor mental state and fatigue during febrile episodes, with mental state and activity essentially returning to baseline upon defervescence. Fever frequency has increased over the past 1 week.\n2. Rash: Generalized, scattered, evanescent salmon-pink maculopapular rash, predominantly on the trunk and proximal extremities, appearing with fever and fading upon defervescence, without pruritus or desquamation.\n3. Joint symptoms: Symmetrical swelling and pain of the bilateral knee, ankle, and wrist joints with restricted range of motion; morning joint stiffness lasting approximately 30 to 60 minutes, slightly relieved with activity, without joint deformity. Joint swelling and pain have worsened over the past 1 week.\n4. Associated manifestations: Fair mental state, slightly poor appetite, weight loss of approximately 1.5 kg over the past 2 months; no sore throat, cough, abdominal pain, vomiting, chest pain, headache, etc.\n\n(II) Key Admission Physical Examination Findings\n1. Vital signs: Temperature 38.9°C, pulse 102 beats/min, respiratory rate 22 breaths/min, blood pressure 100/62 mmHg, SpO2 98% (room air); weight 23 kg.\n2. General appearance: Alert and oriented, slightly listless.\n3. Skin and mucosa: Generalized, scattered salmon-pink erythematous maculopapular rash, blanching on pressure, without pruritus, crusting, or desquamation, predominantly on the trunk and proximal extremities.\n4. Lymph nodes and HEENT: No palpable enlargement of superficial lymph nodes throughout the body; pharynx non-erythematous, bilateral tonsils not enlarged.\n5. Cardiopulmonary and abdominal: Cardiopulmonary auscultation unremarkable, regular heart rhythm, no pathological murmurs heard in any valvular area; abdomen flat and soft, no tenderness or rebound tenderness, liver and spleen non-palpable below the costal margins, normal bowel sounds.\n6. Musculoskeletal and neurological: Swelling, mildly elevated skin temperature, mild tenderness, and restricted range of motion of the bilateral wrist, knee, and ankle joints, without skin breakdown or deformity; normal muscle strength and muscle tone in all four extremities, physiological reflexes intact, no pathological reflexes elicited.\n\n(III) Key Admission Laboratory and Imaging Reports\n1. Complete blood count (CBC): WBC 18.6×10^9/L (reference 4.0 to 10.0), NEUT% 78.5% (reference 50 to 70), LYMPH% 16.2% (reference 20 to 40), Hb 108 g/L (reference 110 to 160), PLT 425×10^9/L (reference 100 to 300).\n2. Inflammatory markers: CRP 45.8 mg/L (reference 0 to 10), ESR 68 mm/h (reference 0 to 20), serum ferritin 480 ng/mL (reference 13 to 150).\n3. Immunology: ASO 115 IU/mL (reference 0 to 200), RF 8.2 IU/mL (reference 0 to 20), ANA negative, anti-ds-DNA negative, ANCA negative.\n4. Biochemistry: ALT 26 U/L, AST 30 U/L, CK 95 U/L, LDH 248 U/L, all within the reference range or near the upper limit.\n5. Pathogen testing: PPD negative; Mycoplasma pneumoniae antibody negative; blood cultures showed no bacterial or fungal growth.\n6. Imaging: X-rays of the bilateral knees and wrists showed periarticular soft tissue swelling without bone destruction, joint space narrowing, or epiphyseal injury; echocardiography showed normal cardiac structure and function, no pericardial effusion, and no significant coronary artery abnormalities; abdominal ultrasound showed no hepatosplenomegaly and no peritoneal effusion.\n\n(IV) Preliminary Diagnosis and Differential Diagnoses to Exclude\n1. Preliminary diagnosis: Highly suspected juvenile idiopathic arthritis (systemic type, sJIA); polyarthritis; systemic inflammatory response syndrome to be ruled out.\n2. Conditions to exclude:\n(1) Infectious diseases: Sepsis, septic arthritis, osteomyelitis, tuberculosis infection, Epstein-Barr virus (EBV) or cytomegalovirus (CMV) infection, and other occult infections.\n(2) Other rheumatic and autoimmune diseases: Kawasaki disease, systemic lupus erythematosus, juvenile dermatomyositis, systemic vasculitis, reactive arthritis, inflammatory bowel disease-associated arthritis.\n(3) Malignancies: Leukemia, lymphoma, neuroblastoma, and other malignant solid tumors.\n(4) Drug reactions or serum sickness-like reactions, Still's disease-like paraneoplastic manifestations.\n(5) Macrophage activation syndrome (MAS)/hemophagocytic lymphohistiocytosis (HLH).\n\n\nII. Task 2: JIA Subtype Identification, Differential Diagnosis, and Disease Activity Assessment\n\n(I) Comprehensive JIA Subtype Determination\n1. Basic prerequisites: Age at onset 7 years (<16 years), duration of arthritis and fever exceeding 6 weeks, meeting the basic classification prerequisites for JIA.\n2. ILAR classification: Meets criteria for systemic JIA (sJIA). Basis: Arthritis persisting for >6 weeks, fever persisting for >2 weeks with daily fever for at least 3 days; accompanied by an evanescent salmon-pink rash appearing with fever and fading upon defervescence; with concurrent exclusion of infections, malignancies, and other rheumatic/autoimmune diseases.\n3. PRINTO classification: The PRINTO criteria for systemic JIA require daily fever for at least 2 weeks and at least 2 systemic manifestations (rash, generalized lymphadenopathy, hepatosplenomegaly, serositis). This patient currently has definitive fever plus 1 systemic feature (typical rash), not strictly reaching the 2-item PRINTO count; however, given the polyarthritis, typical rash, high fever, and marked inflammatory response, the presentation is clinically highly consistent with sJIA, requiring dynamic evaluation for the emergence of lymph node, hepatosplenic, or serosal involvement.\n4. Pattern of joint involvement: Systemic JIA with polyarthritis, involving the bilateral wrist, knee, and ankle joints, with at least 6 active joints.\n5. Exclusion of other JIA subtypes: No psoriasis, nail lesions, uveitis, or relevant family history; no enthesitis, axial joint involvement, or manifestations of inflammatory bowel disease.\n\n(II) JIA Differential Diagnosis Analysis\n1. Infectious diseases: Blood cultures, PPD, and Mycoplasma pneumoniae antibodies are all negative, but further testing including EBV, CMV, hepatitis B, hepatitis C, HIV, and tuberculosis IGRA should be completed; if joint effusion is present, arthrocentesis with synovial fluid culture and cytology should be performed.\n2. Malignancies: No blasts have been seen in peripheral blood, and LDH is within the normal range; if persistent cytopenia, progressive hepatosplenomegaly or lymphadenopathy, or bone pain develops, bone marrow aspiration and imaging studies are required.\n3. Systemic lupus erythematosus: ANA and anti-ds-DNA are negative, with no renal involvement, significant cytopenia, or mucosal ulcers; currently not supported, though ongoing follow-up is still required.\n4. Kawasaki disease: Although fever is present, there is no conjunctival injection, lip changes, cervical lymphadenopathy, or indurative edema/desquamation of the extremities, and coronary artery ultrasound is normal; currently not supported.\n5. Juvenile dermatomyositis: No typical heliotrope rash, Gottron's sign, significant muscle weakness, or elevated CK; currently not supported.\n6. Systemic vasculitis: No purpura or renal/pulmonary involvement, ANCA negative; currently not supported.\n7. Reactive arthritis and inflammatory bowel disease-associated arthritis: No gastrointestinal symptoms, urinary tract infection, or clear history of preceding infection.\n8. MAS/HLH: Currently blood cell counts are predominantly elevated, liver enzymes are normal, and there are no definite coagulation abnormalities yet, but serum ferritin is elevated and must be dynamically monitored.\n9. Drug fever or serum sickness-like reaction: No clear history of relevant drug exposure; currently not supported.\n\n(III) Disease Activity Assessment\n1. Systemic symptom activity: Daily fever, evanescent rash, and weight loss indicate marked systemic inflammatory activity.\n2. Joint activity: At least 6 active joints across the bilateral wrists, knees, and ankles, morning stiffness of 30 to 60 minutes, and restricted range of motion indicate active polyarthritis.\n3. Laboratory activity: WBC 18.6×10^9/L, neutrophils 78.5%, PLT 425×10^9/L, CRP 45.8 mg/L, ESR 68 mm/h, and ferritin 480 ng/mL all indicate severe inflammatory activity; Hb 108 g/L indicates mild anemia.\n4. JADAS-27/cJADAS: Cannot be precisely calculated at present due to missing physician and parent global assessments and a complete joint count; based on available clinical and laboratory parameters, disease activity is judged to be high.\n5. Complication risk: Currently no manifestations of MAS, pericarditis, pleuritis, hepatosplenomegaly, etc., but high risk exists, requiring close monitoring.\n\nIII. Task 3: Initial Treatment Regimen, Complication Monitoring, and Health Education\n\n(I) Initial Treatment Regimen: Stratified Strategy Based on the 2021 ACR Guidelines\n1. Stratification basis: The patient has active systemic manifestations (daily fever, evanescent rash, weight loss) and polyarthritis, with markedly elevated CRP, ESR, and ferritin, classifying as high disease activity sJIA; currently there is no evidence of MAS, serositis, or vital organ involvement.\n2. NSAIDs: NSAIDs such as ibuprofen may be used for antipyresis and short-term anti-inflammatory effect, but cannot be used as monotherapy for sJIA with active systemic manifestations; monitor for gastrointestinal reactions, renal function, and fluid retention.\n3. Glucocorticoids: Systemic glucocorticoids may be used in patients with prominent active systemic manifestations, using the lowest effective dose and tapering as early as possible; in severe cases or those complicated by serositis or high risk of MAS, pulse methylprednisolone therapy may be considered. Monitor blood pressure, blood glucose, infections, growth, and bone metabolism during treatment.\n4. Biologics: For treatment-naive sJIA with active systemic manifestations, the 2021 ACR guidelines recommend prioritizing IL-1 inhibitors (e.g., anakinra) or IL-6 inhibitors (e.g., tocilizumab) over NSAIDs, glucocorticoids, or methotrexate monotherapy. Anakinra has a rapid onset of action for systemic symptoms such as fever and rash; tocilizumab can serve as an alternative or subsequent option, addressing both systemic and articular inflammation. TNF inhibitors are generally not used as first-line therapy for systemic manifestations of sJIA.\n5. Conventional synthetic DMARDs: Methotrexate is primarily used for persistent arthritis and has limited efficacy for systemic manifestations; it may be used for long-term management of articular disease after systemic inflammation is controlled.\n6. Local joint therapy: For persistently active arthritis, intra-articular glucocorticoid injection may be performed as adjunctive therapy following specialist evaluation.\n7. Refractory sJIA: If efficacy of IL-1/IL-6 inhibitors is inadequate or poorly tolerated, switching to another biologic agent, adding methotrexate, or using other targeted agents after specialist evaluation may be considered; if complicated by MAS, treat aggressively according to MAS protocols.\n8. Follow-up adjustments: Treatment goals are clinical remission, normalization of inflammatory markers, preservation of joint function, and normal growth and development; adjust the regimen every 1 to 3 months based on disease activity, and consider gradual tapering only after achieving sustained remission.\n\n(II) Monitoring and Prevention of JIA Complications\n1. MAS: The most life-threatening complication of sJIA. Monitor for persistent high fever, progressive hepatosplenomegaly, bleeding tendency, altered consciousness, shock, etc.; regularly recheck CBC, liver enzymes, coagulation profile, triglycerides, fibrinogen, and serum ferritin. Progressive elevation of ferritin or abrupt drops in platelets, red blood cells, or ESR warrant high suspicion for MAS.\n2. Uveitis: Although the overall incidence in sJIA is lower than in oligoarticular JIA, ophthalmologic slit-lamp examination is still recommended at initial presentation and periodically thereafter, initially every 3 to 6 months, with intervals extended once the condition stabilizes.\n3. Joint destruction and functional limitation: Regularly assess joint swelling, tenderness, range of motion, morning stiffness, and radiographic changes; control inflammation early and combine with rehabilitation training to prevent joint deformity and muscle atrophy.\n4. Growth, development, and bone health: Chronic inflammation and glucocorticoids can cause growth retardation and osteoporosis; regularly monitor height, weight, pubertal development, and bone mineral density, supplement calcium and vitamin D, and use the lowest effective glucocorticoid dose whenever possible.\n5. Infections: Biologics and immunosuppressants can increase the risk of tuberculosis, viral, bacterial, and opportunistic infections. Screen for tuberculosis, hepatitis B, hepatitis C, HIV, EBV, CMV, and varicella immune status prior to treatment; avoid live vaccines during treatment, and seek prompt medical attention if fever or signs of infection occur.\n6. Adverse drug reactions: Monitor CBC, liver and renal function, blood lipids, blood glucose, blood pressure, and injection-site reactions; watch for injection reactions and neutropenia when using IL-1 inhibitors; watch for infections, neutropenia, elevated liver enzymes, and dyslipidemia when using IL-6 inhibitors.\n7. Cardiovascular and thrombotic risk: Active inflammation can increase thrombotic risk; watch for chest pain, dyspnea, unilateral limb swelling and pain, etc.; perform long-term follow-up of blood pressure, echocardiography, and vascular-related symptoms.\n8. Psychological health and quality of life: Assess pain, sleep, mood, school adjustment, and family burden, providing psychological support and social resources when necessary.\n\n(III) Key Points for Patient and Family Health Education\n1. Disease awareness: Explain that sJIA is a chronic autoimmune inflammatory disease rather than a common infection, requiring long-term standardized treatment and follow-up; early treat-to-target therapy can significantly improve prognosis.\n2. Medication adherence: Emphasize regular use of NSAIDs, glucocorticoids, biologics, and DMARDs as prescribed without self-discontinuation or dose reduction; understand injection techniques, storage conditions, and common adverse reactions.\n3. Home monitoring: Record daily body temperature and fever patterns, observe the relationship between rash and fever, changes in joint swelling/pain and morning stiffness, appetite, weight, and mental state; seek prompt medical attention if persistent high fever, worsening rash, marked joint swelling, or bleeding tendency occurs.\n4. MAS warning signs: Emphasize to parents that if persistent unremitting high fever, severe listlessness, cutaneous petechiae or ecchymoses, pallor, tachypnea, or altered consciousness occurs, they should seek emergency medical care immediately.\n5. Infection prevention: Practice hand hygiene and avoid contact with individuals who have active tuberculosis or varicella; receive inactivated vaccines on schedule and avoid live vaccines while on immunosuppressants; minimize gatherings during peak infection seasons.\n6. Rehabilitation and exercise: Perform joint range-of-motion and muscle-strengthening exercises when pain is controlled, avoiding prolonged immobilization; appropriately arrange academic and physical activities to protect affected joints.\n7. Nutrition and growth: Ensure balanced nutrition and adequate calcium and vitamin D intake, regularly measure height and weight, and monitor growth and development.\n8. Ophthalmology and follow-up: Adhere to regular rheumatology/immunology and ophthalmology follow-up visits, and do not discontinue follow-up upon symptom relief; treatment goals are clinical remission, normal joint function, and normal growth and development.\n\nIV. Comprehensive Assessment Conclusions\n\n(I) Comprehensive JIA Subtype Determination\nThe 7-year-old patient has a >6-week history of arthritis and fever, with quotidian remittent fever, an evanescent rash appearing with fever/fading upon defervescence, and symmetrical polyarthritis, meeting the ILAR classification for systemic JIA. Under strict PRINTO criteria counting, systemic manifestations currently comprise fever plus 1 item (rash), not yet fully reaching 2 items, requiring dynamic observation for evidence of lymph node, hepatosplenic, or serosal involvement. Overall, the presentation is highly consistent with systemic juvenile idiopathic arthritis (sJIA) with polyarthritis, and continued exclusion of infections, malignancies, and other rheumatic/autoimmune diseases is required.\n\n(II) JIA Disease Activity Assessment\nThe patient presents with persistent systemic inflammatory manifestations, at least 6 active joints, and markedly elevated CRP, ESR, and ferritin, consistent with high disease activity sJIA; currently there is no definite MAS, serositis, or severe organ damage, but the patient is at high risk for complications.\n\n(III) Stratified Treatment and Complication Monitoring Strategy for JIA\nBased on the 2021 ACR guidelines, for sJIA with active systemic manifestations, preferential use of IL-1 inhibitors or IL-6 inhibitors is recommended; NSAIDs are used only for antipyresis and short-term anti-inflammatory effect, glucocorticoids are used to control marked systemic inflammation with early tapering, and methotrexate is primarily used for persistent arthritis. During treatment, key monitoring should focus on MAS, uveitis, joint destruction, growth/development and bone health, infections, and adverse drug reactions, alongside strengthened family education and long-term multidisciplinary follow-up.\n\nDocument Completion Date: 2026-08-18\n",
+      "sha256": "b7ad2e3101f150bc8155bcec3e00c8384b5dd43a289e109476c159b1c57cc603",
+      "status": "original_final_submission_display_copy"
+    }
+  ],
+  "language": "en",
+  "translation_provenance": "Clinical-English translation of retained model submission and second-round gpt-6-sol criterion rationales."
+}

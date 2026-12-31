@@ -1,0 +1,20 @@
+{
+  "example_id": "demo-009",
+  "title": "幼年特发性关节炎（全身型）的早期识别与综合管理",
+  "department": "风湿免疫科",
+  "subtask_count": 4,
+  "criterion_count": 6,
+  "valid_scores": 9,
+  "zero_scores": 0,
+  "missing_scores": 0,
+  "version_note": {
+    "example_id": "demo-009",
+    "input_version": "Task input supplied to the contestant model",
+    "scoring_version": "Task input used for second-round gpt-6-sol grading",
+    "instruction_bytes_equal": true,
+    "patient_payload_equal": true,
+    "rubric_bytes_equal": true,
+    "rubric_changed_criterion_ids": [],
+    "identifier_transform": "Original record, patient and clinician identifiers use example-specific aliases. Clinical text and recorded scores are retained."
+  }
+}

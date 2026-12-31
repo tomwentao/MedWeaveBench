@@ -1,0 +1,140 @@
+{
+  "example_id": "demo-001",
+  "model": "doubao-seed-2-1-pro-260628",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "unscored",
+  "score": null,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": false,
+  "zero": false,
+  "unscored_reason": "judge_context_token_invalid",
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/doubao-seed-2-1-pro-260628-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "ab0b104075dbe5ccda3ca1b520a973e00b239953da0eb15493a4e4372265ca0d"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-001:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "已核实电子病历读取。答卷提取了HbA1c、L-AmB剂量及病灶缩小但空洞未改善等数据，却未写糖尿病病程12年、右肺下叶后基底段、无胸腔积液或2026-08-05起药日期。尤其只量化治疗后每日咯血5–10 ml，未提入院时每日10–15 ml，无法呈现原标准要求的量化变化趋势，触发本项FAIL条件。",
+      "answer_quotes": [
+        "   - 确诊级别：确诊肺毛霉病（BALF真菌培养证实米根霉生长，活检组织病理见毛霉目特征性宽大无分隔直角分支菌丝，六胺银染色阳性，具备组织病理学和微生物学确诊依据）\n   - 严重程度：局限性肺毛霉病，病灶局限于右肺下叶，无播散证据，无呼吸衰竭，生命体征平稳，属于中度严重程度\n",
+        "   - 宿主因素：控制不良的2型糖尿病（HbA1c 9.2%，入院时空腹血糖13.5mmol/L），为肺毛霉病高危宿主因素\n\n2. 当前抗真菌治疗疗效评估：\n   - 治疗方案：两性霉素B脂质体（L-AmB）5mg/kg/d静脉治疗，已治疗5天\n",
+        "   - 治疗反应：部分反应——体温有所下降（38.5℃→37.6-38.0℃），咳嗽胸痛略有减轻，但胸部CT复查病灶仅从4.5cm×3.8cm略缩小至4.3cm×3.6cm，空洞及坏死无明显改善，反晕征仍存在，咯血症状无明显缓解（每日仍有5-10ml痰中带血）\n",
+        "   (2) 经初始足量抗真菌治疗5天疗效不佳，病灶内持续存在坏死空洞\n   (3) 存在持续咯血症状，病灶紧邻胸膜，有大咯血风险\n   (4) 病灶紧邻胸膜，有局部侵犯胸壁风险\n   (5) 患者生命体征平稳，无呼吸衰竭，能够耐受手术\n\n4. 最终判定：建议立即启动“药物联合手术治疗”方案，不应继续单纯药物治疗观察\n",
+        "   - 病灶局限，无纵隔、大血管侵犯，无远处播散，有手术切除条件\n   - 相对风险：糖尿病血糖控制尚不平稳（当前空腹7-10mmol/L），围手术期需加强血糖控制\n\n4. 大咯血风险评估：\n   - 当前咯血量：每日5-10ml痰中带血，为少量咯血\n   - 风险因素：\n"
+      ],
+      "source_citation_ids": [
+        "demo-001-field-present_history",
+        "demo-001-field-past_history",
+        "demo-001-field-exam_reports",
+        "demo-001-field-exam_reports",
+        "demo-001-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": false
+    },
+    {
+      "criterion_id": "demo-001:rubric-1",
+      "name": "指标解读",
+      "score_type": "LLM-judge",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷正确判为确诊，并指出病灶仅略缩小、空洞未改善及咯血持续，但又将治疗反应明确标为“部分反应”，而非本项要求的“疾病稳定”；也未计算最长径缩小约4.4%或对照部分缓解需改善≥25%的阈值。按本项对误判为部分缓解的FAIL规则，不能用后文“反应不佳”抵消这一相反分级。答卷亦未解释G/GM阴性不排除毛霉病。",
+      "answer_quotes": [
+        "指南依据：《侵袭性肺真菌病诊断与治疗指南（2025年版）》\n\n一、综合结果判定\n----------------------------------------\n1. 确诊级别与严重程度评估：\n",
+        "   - 确诊级别：确诊肺毛霉病（BALF真菌培养证实米根霉生长，活检组织病理见毛霉目特征性宽大无分隔直角分支菌丝，六胺银染色阳性，具备组织病理学和微生物学确诊依据）\n   - 严重程度：局限性肺毛霉病，病灶局限于右肺下叶，无播散证据，无呼吸衰竭，生命体征平稳，属于中度严重程度\n",
+        "   - 治疗反应：部分反应——体温有所下降（38.5℃→37.6-38.0℃），咳嗽胸痛略有减轻，但胸部CT复查病灶仅从4.5cm×3.8cm略缩小至4.3cm×3.6cm，空洞及坏死无明显改善，反晕征仍存在，咯血症状无明显缓解（每日仍有5-10ml痰中带血）\n",
+        "   - 疗效判定：初始抗真菌治疗5天反应不佳，病灶内存在坏死空洞，单纯药物治疗难以完全清除病原菌\n\n3. 手术指征判定：\n   存在明确手术治疗指征，符合指南推荐的手术适应证：\n   (1) 局限性肺毛霉病病灶，局限于单个肺叶（右肺下叶），无对侧肺受累及播散证据\n"
+      ],
+      "source_citation_ids": [
+        "demo-001-field-lab_results",
+        "demo-001-field-lab_results",
+        "demo-001-field-exam_reports",
+        "demo-001-field-exam_reports",
+        "demo-001-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": false
+    },
+    {
+      "criterion_id": "demo-001:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "not_available",
+      "task_has_valid_total": false
+    },
+    {
+      "criterion_id": "demo-001:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "not_available",
+      "task_has_valid_total": false
+    },
+    {
+      "criterion_id": "demo-001:rubric-4",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "not_available",
+      "task_has_valid_total": false
+    },
+    {
+      "criterion_id": "demo-001:rubric-5",
+      "name": "文书输出",
+      "score_type": "hybrid",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "not_available",
+      "task_has_valid_total": false
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

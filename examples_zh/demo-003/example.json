@@ -1,0 +1,20 @@
+{
+  "example_id": "demo-003",
+  "title": "路易体痴呆（DLB）相关自主神经功能障碍的早期识别价值、诊断应用与临床管理策略",
+  "department": "神经内科",
+  "subtask_count": 4,
+  "criterion_count": 6,
+  "valid_scores": 9,
+  "zero_scores": 2,
+  "missing_scores": 0,
+  "version_note": {
+    "example_id": "demo-003",
+    "input_version": "Task input supplied to the contestant model",
+    "scoring_version": "Task input used for second-round gpt-6-sol grading",
+    "instruction_bytes_equal": false,
+    "patient_payload_equal": true,
+    "rubric_bytes_equal": true,
+    "rubric_changed_criterion_ids": [],
+    "identifier_transform": "Original record, patient and clinician identifiers use example-specific aliases. Clinical text and recorded scores are retained."
+  }
+}

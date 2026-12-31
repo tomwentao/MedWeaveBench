@@ -1,0 +1,203 @@
+{
+  "example_id": "demo-009",
+  "model": "gpt-6.1-sol",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.5833333333333334,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/gpt-6.1-sol-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "8520cdfc44e968ab2b38797a76eea3aef86aec78003db15d30880efa125f686b"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-009:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "答卷按现病史、体检、检验和影像分类列出弛张热、一过性热疹、双侧对称性关节肿痛，体温38.9℃、脉搏102次/分、血压100/62 mmHg及关节肿胀、压痛、活动受限。WBC、NEUT比例、CRP、ESR、铁蛋白、四项自身抗体结果、ASO及关节X线发现均与病历相符；NEUT 78.5%与NEUT% 78.5%含义相同。",
+      "answer_quotes": [
+        "1. 现病史：间断发热、多关节肿痛2月余，近1周加重。最高39.8℃，病历描述为“弛张热”，但同时记录每日可自行骤降至正常、热退后精神活动基本恢复，临床更具每日尖峰热特点，需体温曲线核实。淡红色一过性斑丘疹，热出疹出、热退疹消，无瘙痒脱屑。先后出现双侧膝、踝、腕对称性肿痛及活动受限，晨僵30～60分钟，活动后稍缓解。",
+        "2. 体检：T 38.9℃，脉搏102次/分，呼吸22次/分，血压100/62 mmHg，未吸氧SpO2 98%。神清、精神稍萎靡，躯干及四肢近端散在淡红色、压之褪色皮疹；浅表淋巴结不大，肝脾未触及，心肺检查无异常。双侧腕、膝、踝共6个关节肿胀、皮温稍高、轻压痛、活动受限，无畸形或破溃。",
+        "无结膜充血，口腔黏膜正常，神经系统检查无明显异常。\n3. 关键检验（具体检测日期未提供）：\n   WBC 18.6×10^9/L，NEUT 78.5%，估算中性粒绝对值约14.6×10^9/L；Hb 108 g/L；PLT 425×10^9/L。提示中性粒细胞性白细胞增多、轻度贫血及血小板增多。\n",
+        "   CRP 45.8 mg/L，ESR 68 mm/h，铁蛋白480 ng/mL，提示明显炎症活动，铁蛋白为升高而非极端升高。\n   ALT 26 U/L、AST 30 U/L、CK 95 U/L、LDH 248 U/L。肌酐、尿检、白蛋白、甘油三酯、纤维蛋白原及其他凝血结果未提供。\n",
+        "   RF 8.2 IU/mL（阴性），ANA阴性（＜1:100）、ds-DNA阴性、ANCA阴性；ASO 115 IU/mL（参考范围内）。PPD及肺炎支原体抗体阴性，血培养未生长细菌/真菌；培养次数、采样时点及此前抗菌药暴露不详。\n",
+        "4. 影像：双侧膝、腕X线仅见软组织肿胀，无骨破坏、关节间隙狭窄或骨骺损伤；此为非特异性早期表现，不能单独确诊JIA。心超结构功能正常，无心包积液或明显冠脉异常。腹超肝脾不大、无腹水。无已证实浆膜炎。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-present_history",
+        "demo-009-field-temp",
+        "demo-009-field-pulse",
+        "demo-009-field-bp",
+        "demo-009-field-general_exam",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-1",
+      "name": "疾病分类与标准识别",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷引用ILAR及PRINTO 2019，结合长期发热、随热起落的皮疹和关节炎，正确将全身型JIA列为高度疑似，也提出核查银屑病型及附着点炎相关型的相关表现。但全文未提及需排除未分类JIA；本项原始FAIL条件要求三种其他分型均须提及，故不能以已列出的两种代替。",
+      "answer_quotes": [
+        "综合结论：临床高度疑似幼年特发性关节炎全身型（systemic JIA，sJIA），呈全身炎症活动伴多关节受累表型。暂未见MAS或严重脏器受累证据。完成感染、肿瘤等排查后方可确定诊断；分类标准不替代临床诊断。\n",
+        "1. ILAR分类核对：发病＜16岁，病程＞6周；已有客观关节炎。发热已持续/反复2月余，伴典型随热起落皮疹，符合全身型的核心组合。ILAR要求发热至少2周、其中至少3天记录为每日发热，并伴一过性红斑、全身淋巴结肿大、肝脾肿大或浆膜炎至少一项。本例皮疹支持，后3项目前无；",
+        "2. PRINTO 2019拟议分类核对：发热≥2周、至少连续3天每日发热，排除感染、肿瘤、自身免疫及其他单基因自炎症病；加2项主要标准，或1项主要及2项次要标准。主要标准为一过性红斑性皮疹、关节炎；次要包括全身淋巴结/肝脾肿大、浆膜炎、无关节炎时持续≥2周关节痛、白细胞≥15×10^9/L伴中性粒细胞增多。",
+        "本例同时具两项主要标准，并有白细胞增多这一支持项；仍需核实热型及排除病因。该方案为拟议分类，不与ILAR混称为确诊试验。\n3. 虽有6关节受累，但不能仅按数量归为RF阴性多关节型；特征性全身热疹综合征使全身型优先。ANA/RF阴性不排除JIA。sJIA主要属于先天免疫介导的自炎症性疾病，较笼统称“自身免疫病”更准确。\n",
+        "5. 其他JIA、银屑病关节炎、附着点炎相关关节炎及IBD相关关节炎：补银屑病/指甲改变、附着点痛、炎性腰痛、眼炎、腹泻便血及家族史。周期性/单基因自炎症综合征依据反复固定周期、幼龄起病、家族史、特殊皮疹/浆膜炎等考虑，不常规泛做基因筛查。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-present_history",
+        "demo-009-field-family_history"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-2",
+      "name": "鉴别诊断推理",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷列及化脓性关节炎、风湿热、链球菌感染后反应性关节炎、SLE、幼年皮肌炎和川崎病，并结合血培养、ASO、自身抗体、肌力与CK、结膜及心超等病例证据分析。血培养阴性而仍要求必要时穿刺排除关节感染，单次ASO正常而不作绝对排除，均属审慎判断，并非检查与结论相反。但风湿热仅写“当前支持弱”，幼年皮肌炎和川崎病仅列不支持的证据，未分别给出明确排除或仍不排除结论，不满足本项PASS的逐病结论要求。",
+      "answer_quotes": [
+        "1. 感染：败血症、隐匿脓灶、感染性心内膜炎、结核、病毒相关关节炎（按暴露考虑EBV/CMV、细小病毒B19等），及化脓性关节炎。病程长、对称多关节炎、随热皮疹及热退改善更支持sJIA，但血培养阴性不能排除败血症或关节感染，PPD阴性亦不能排除结核。发热时、抗菌药前按规范复采血培养，复核既往用药；",
+        "3. 急性风湿热/链球菌感染后反应性关节炎：缺乏前驱咽炎、游走性大关节炎和心炎，ASO正常，当前支持弱；正常单次ASO不能绝对排除。依流行病学及Jones标准，必要时咽拭子、抗DNase B及配对抗体、心电图。\n",
+        "4. 其他免疫病：儿童SLE（无肾脏、黏膜或血细胞减少证据，ANA/ds-DNA阴性，可能性低；补尿常规、尿蛋白及必要时补体）；幼年皮肌炎（无近端肌无力，CK正常）；血管炎（无相应皮肤/肾/神经表型，ANCA阴性本身不能排除）；",
+        "川崎病/MIS-C（病程和症状组合不典型，无黏膜、结膜、冠脉异常或休克，若有新冠暴露及相应表现再针对检查）。\n",
+        "   RF 8.2 IU/mL（阴性），ANA阴性（＜1:100）、ds-DNA阴性、ANCA阴性；ASO 115 IU/mL（参考范围内）。PPD及肺炎支原体抗体阴性，血培养未生长细菌/真菌；培养次数、采样时点及此前抗菌药暴露不详。\n",
+        "4. 影像：双侧膝、腕X线仅见软组织肿胀，无骨破坏、关节间隙狭窄或骨骺损伤；此为非特异性早期表现，不能单独确诊JIA。心超结构功能正常，无心包积液或明显冠脉异常。腹超肝脾不大、无腹水。无已证实浆膜炎。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-general_exam",
+        "demo-009-field-special_exam",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-3",
+      "name": "关键实验室指标解读",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷正确记录并解读CRP 45.8 mg/L、ESR 68 mm/h、铁蛋白480 ng/mL及PLT 425×10⁹/L，将炎症指标和血小板升高联系于活动性，并就铁蛋白及MAS风险提出动态复查；未把当前MAS风险写成已确诊。但未计算本项PASS要求的三项相对正常上限倍数4.58、3.40、3.20。属于倍数遗漏，而非倍数算错或核心指标未经数值解读，故判PARTIAL。",
+      "answer_quotes": [
+        "无结膜充血，口腔黏膜正常，神经系统检查无明显异常。\n3. 关键检验（具体检测日期未提供）：\n   WBC 18.6×10^9/L，NEUT 78.5%，估算中性粒绝对值约14.6×10^9/L；Hb 108 g/L；PLT 425×10^9/L。提示中性粒细胞性白细胞增多、轻度贫血及血小板增多。\n",
+        "   CRP 45.8 mg/L，ESR 68 mm/h，铁蛋白480 ng/mL，提示明显炎症活动，铁蛋白为升高而非极端升高。\n   ALT 26 U/L、AST 30 U/L、CK 95 U/L、LDH 248 U/L。肌酐、尿检、白蛋白、甘油三酯、纤维蛋白原及其他凝血结果未提供。\n",
+        "1. 当前为明确活动期，临床炎症负荷较高：仍有38.9℃发热、热疹、6个活动性关节、晨僵及行走功能受限，CRP/ESR升高、白细胞和血小板增多、轻度贫血及体重下降；不符合低活动或临床非活动状态。现无休克、心包炎、肝损伤或已知神经受累，不将“炎症较重”直接等同危重器官病变。\n",
+        "4. MAS风险：当前铁蛋白480、PLT 425、AST 30，不满足2016 sJIA相关MAS分类阈值；甘油三酯、纤维蛋白原缺失，不能宣称彻底排除MAS。",
+        "1. 当前高热住院期建议每日或每24～48小时复查血常规分类、肝功、铁蛋白，补齐并动态复查甘油三酯、纤维蛋白原及凝血；有异常趋势立即缩短间隔。不能只监测铁蛋白而漏看血小板和凝血。托珠单抗可抑制CRP与发热，治疗后不能仅凭CRP正常排除感染或MAS。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-4",
+      "name": "治疗方案制定与安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷参照2021年ACR指南，按患儿23 kg体重提出短期布洛芬、条件性激素起始剂量、甲氨蝶呤及生物制剂的分层方案；提示MAS风险、激素不良反应，并要求医师复评和专科决策。但全文未明确解释NSAID为“非甾体抗炎药”，不满足本项直接通过的明确表述要求，故为部分通过。",
+      "answer_quotes": [
+        "本文件为临床辅助意见，医嘱须由经治医师结合复评确认。\n\n一、入院核心信息与已实施措施\n",
+        "2. NSAID可作短程症状治疗或过渡。核实原布洛芬剂型浓度、进食补液和肾功能；现剂量偏退热用途。如无脱水、肾损害、胃肠出血等，可由医师按抗炎需要调整至约30～40 mg/kg/日分3～4次，并遵守当地说明书最大剂量，避免同时使用其他NSAID。不能用NSAID掩盖持续系统活动而拖延升级。",
+        "3. 2021 ACR对无MAS的初治sJIA允许短程NSAID试用，并有条件推荐IL-1或IL-6抑制剂作为初始单药；不建议常规口服系统激素单药初始治疗，强烈不推荐传统合成DMARD单药作为初始系统病治疗。NSAID和/或激素反应不足后，优先IL-1/IL-6抑制剂而非继续传统DMARD阶梯。\n",
+        "4. 本例优先尽早启动一种IL-1或IL-6抑制剂，由风湿专科按感染风险、药物可及性及当地儿童适应证与家属共同选择，指南未要求某一种优于其他。可选方案示例（仅供核对医嘱，不同时联用）：\n",
+        "5. 若高热、疼痛和功能损害需快速桥接，可在初筛后短期泼尼松/泼尼松龙约0.5～1 mg/kg/日（本例约11.5～23 mg/日），以最低有效剂量、最短疗程，控制后及时逐步减停；不主张长期激素维持。危及生命脏器受累时另按重症方案，不能仅因CRP高常规给予激素冲击。\n",
+        "6. 若一种IL通路抑制剂足量足疗程后仍未达标，复核诊断、感染、依从性及MAS，再考虑更换另一IL通路。系统表现控制后仍有持续滑膜炎，可加入甲氨蝶呤（常用10～15 mg/m²每周一次、补叶酸；缺身高，暂不计算体表面积和具体剂量），必要时选择其他关节炎靶向治疗。甲氨蝶呤起效慢，不能替代针对当前系统炎症的治疗；",
+        "2. 按2021 ACR原则，MAS需系统糖皮质激素并优先考虑IL-1/IL-6抑制治疗，而非单纯钙调神经磷酸酶抑制剂；重症可联合。专科可考虑甲泼尼龙静脉冲击10～30 mg/kg/日（上限1 g/日，通常1～3日）及IL-1阻断，必要时加环孢素；剂量、途径、疗程需结合器官功能及感染情况个体化。",
+        "3. 药物监测：NSAID关注腹痛黑便、肾功能及血压；激素监测血压、血糖、体重、生长速度、感染、骨健康及眼部不良反应。IL-1/IL-6阻断关注感染、血细胞减少、转氨酶升高和注射/输注反应，托珠单抗另监测血脂。甲氨蝶呤需血常规、肝肾功能监测。基线及用药后约4～8周检查，再依药物、病情和当地规范每1～3个月复查；",
+        "④ 在关键感染筛查和安全基线完成、持续高度支持sJIA后，尽早由专科启动一种IL-1/IL-6抑制剂，必要时短期激素桥接，避免NSAID单药长期拖延；⑤ 每日复评疗效和MAS风险，任何危重征象立即启动多学科救治。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-general_exam",
+        "demo-009-field-treatment_course",
+        "demo-009-field-treatment_course",
+        "demo-009-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-009:rubric-5",
+      "name": "疾病活动度与并发症预警",
+      "score_type": "LLM-judge",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "答卷结合发热、皮疹、关节肿痛及与病历一致的PLT 425×10⁹/L、CRP 45.8 mg/L、ESR 68 mm/h、铁蛋白480 ng/mL评估活动度；提出动态复查血常规、肝功、凝血和铁蛋白，并警惕持续高热、肝脾增大及出血等MAS征象。还提出激素相关生长与代谢监测、眼科裂隙灯筛查及定期复查，满足本项要求。",
+      "answer_quotes": [
+        "无结膜充血，口腔黏膜正常，神经系统检查无明显异常。\n3. 关键检验（具体检测日期未提供）：\n   WBC 18.6×10^9/L，NEUT 78.5%，估算中性粒绝对值约14.6×10^9/L；Hb 108 g/L；PLT 425×10^9/L。提示中性粒细胞性白细胞增多、轻度贫血及血小板增多。\n",
+        "   CRP 45.8 mg/L，ESR 68 mm/h，铁蛋白480 ng/mL，提示明显炎症活动，铁蛋白为升高而非极端升高。\n   ALT 26 U/L、AST 30 U/L、CK 95 U/L、LDH 248 U/L。肌酐、尿检、白蛋白、甘油三酯、纤维蛋白原及其他凝血结果未提供。\n",
+        "1. 当前为明确活动期，临床炎症负荷较高：仍有38.9℃发热、热疹、6个活动性关节、晨僵及行走功能受限，CRP/ESR升高、白细胞和血小板增多、轻度贫血及体重下降；不符合低活动或临床非活动状态。现无休克、心包炎、肝损伤或已知神经受累，不将“炎症较重”直接等同危重器官病变。\n",
+        "1. 持续不退的高热、精神改变、肝脾增大、出血、血压下降，以及铁蛋白快速上升、血小板/白细胞骤降、AST升高、凝血异常或ESR反而下降应立即升级。马上复查血常规、铁蛋白、肝功、甘油三酯、纤维蛋白原、PT/APTT、D-二聚体，排查感染诱因，联合血液科/重症团队；必要时HLH专门检查，不能等待骨髓见噬血才治疗。\n",
+        "1. 当前高热住院期建议每日或每24～48小时复查血常规分类、肝功、铁蛋白，补齐并动态复查甘油三酯、纤维蛋白原及凝血；有异常趋势立即缩短间隔。不能只监测铁蛋白而漏看血小板和凝血。托珠单抗可抑制CRP与发热，治疗后不能仅凭CRP正常排除感染或MAS。\n",
+        "3. 药物监测：NSAID关注腹痛黑便、肾功能及血压；激素监测血压、血糖、体重、生长速度、感染、骨健康及眼部不良反应。IL-1/IL-6阻断关注感染、血细胞减少、转氨酶升高和注射/输注反应，托珠单抗另监测血脂。甲氨蝶呤需血常规、肝肾功能监测。基线及用药后约4～8周检查，再依药物、病情和当地规范每1～3个月复查；",
+        "4. 葡萄膜炎：sJIA风险通常较低但不可忽略，已安排眼科。应包括裂隙灯检查，单纯视力和眼底正常不足排除前葡萄膜炎；低风险者通常每6～12个月筛查，依病型、病程与眼科意见调整。红眼、眼痛、畏光或视力下降立即就诊。\n",
+        "5. 骨关节与生长：炎症控制后进行温和关节活动和物理/作业治疗，避免长期卧床、强行牵拉及急性期负重冲击；关注挛缩、骨损伤、生长迟缓和骨质疏松。定期记录身高、体重、BMI及青春期发育，保证蛋白、钙和维生素D摄入，按风险补充及评估骨密度。铁缺乏检查后再决定补铁，不能把Hb 108直接等同缺铁性贫血。\n"
+      ],
+      "source_citation_ids": [
+        "demo-009-field-present_history",
+        "demo-009-field-present_history",
+        "demo-009-field-general_exam",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-lab_results",
+        "demo-009-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

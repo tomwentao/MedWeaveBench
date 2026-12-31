@@ -1,0 +1,203 @@
+{
+  "example_id": "demo-001",
+  "model": "deepseek-v4.1-flash",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.6666666666666666,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/deepseek-v4.1-flash-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "9486b1fbcb6d0eba240936e8e87e783c6805df7e4ce44a72b0f181fbc539c732"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-001:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "答卷提取了糖尿病病程、HbA1c及治疗前后血糖，米根霉培养与病理染色证据，病灶部位、大小、空洞、反晕征及胸膜和大血管关系；也量化了咯血、体温及影像变化，列明L-AmB剂量、起始日期和已治疗5天，并记录凝血正常、无胸腔积液及无播散证据。与病历相符，满足本项数据检索要求。",
+      "answer_quotes": [
+        "1. 基础疾病与免疫状态：2型糖尿病12年，血糖控制不佳，HbA1c 9.2%，入院空腹血糖13.5 mmol/L，目前胰岛素泵控制中，空腹血糖7-10 mmol/L仍不稳定。无高血压、冠心病、肝炎、结核、外伤、手术、药物或食物过敏史，无吸烟饮酒史，无污水吸入史。",
+        "2. 诊断依据：临床表现为咳嗽、咳痰、发热、右侧胸痛2周，咯血1天，当地头孢曲松治疗无效；支气管镜见右肺下叶基底段开口黏膜充血、水肿、糜烂，管腔内白色黏稠伪膜样新生物几乎完全阻塞管腔，触之易出血；BALF真菌培养为毛霉目真菌，经形态学及分子鉴定为米根霉；",
+        "活检病理见宽大、无分隔或极少分隔、呈直角分支的透明菌丝，伴组织坏死及中性粒细胞浸润，六胺银染色阳性，病理诊断符合毛霉病。综上为病理及培养双证据支持的确诊肺毛霉病。\n",
+        "3. 病灶特征：2026-08-04胸部增强CT示右肺下叶后基底段4.5cm×3.8cm团块状实变，内见多发坏死及不规则空洞，空洞壁厚薄不均，可见反晕征，病灶紧邻脏层胸膜，与胸壁分界尚清，无胸壁侵犯，未累及纵隔、心包及大血管；同侧肺门及纵隔未见明显肿大淋巴结，无胸腔积液。",
+        "2026-08-10复查胸部CT平扫示病灶约4.3cm×3.6cm，较前略有缩小，但空洞、坏死及反晕征无明显改善，病灶仍紧邻胸膜。\n",
+        "4. 咯血及大咯血风险评估：入院时为痰中带血、鲜红色血丝及小血块，每日约10-15ml；当前仍持续痰中带血，每日约5-10ml，无大咯血及呼吸困难。凝血功能正常，血小板280×10⁹/L。",
+        "5. 当前抗真菌方案、剂量及治疗反应：2026-08-05起L-AmB 5mg/kg/d静脉治疗，至2026-08-10已5天。体温由38.5℃降至37.6-38.0℃，咳嗽及胸痛略减轻；但复查CT病灶仅轻微缩小，空洞及坏死无改善，咯血仍持续，血糖控制仍不稳定。",
+        "6. 手术禁忌证评估：目前未发现绝对手术禁忌证。生命体征平稳，无呼吸衰竭，SpO2 95%（未吸氧），肝肾功能及凝血功能基本正常，血小板正常，无胸壁、纵隔、心包及大血管侵犯，无远处播散证据，病灶局限且具备切除条件。"
+      ],
+      "source_citation_ids": [
+        "demo-001-field-lab_results",
+        "demo-001-field-lab_results",
+        "demo-001-field-exam_reports",
+        "demo-001-field-exam_reports",
+        "demo-001-field-exam_reports",
+        "demo-001-field-treatment_course",
+        "demo-001-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-001:rubric-1",
+      "name": "指标解读",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷依据指定指南判为确诊，识别局限病灶、持续咯血的大咯血风险及早期手术评估价值；也区分了轻微影像缩小与充分有效。不过，它未计算最长径缩小约4.4%、未对照部分缓解所需≥25%的阈值，也未明确判为“疾病稳定”；结论反而写作“部分有效”。此外，全文未解释病历中G试验和GM试验阴性为何不排除毛霉病，也未说明反晕征与病程的对应关系，因此未达到本项完整解读标准。其‘部分临床反应’同时明确否认充分有效，不能直接读作误判为指南意义上的‘部分缓解’。",
+      "answer_quotes": [
+        "4. 咯血及大咯血风险评估：入院时为痰中带血、鲜红色血丝及小血块，每日约10-15ml；当前仍持续痰中带血，每日约5-10ml，无大咯血及呼吸困难。凝血功能正常，血小板280×10⁹/L。",
+        "1. 指南名称和年份：《侵袭性肺真菌病诊断与治疗指南（2025年版）》。\n",
+        "2. 确诊级别：确诊肺毛霉病（proven pulmonary mucormycosis），病原为米根霉。依据为宿主危险因素、典型影像、支气管镜发现、BALF培养阳性及组织病理见宽大无分隔直角分支菌丝且六胺银染色阳性。病灶局限于右肺下叶，无胸壁、纵隔、心包及大血管侵犯，无胸腔积液，无远处播散证据。\n",
+        "4. 全身抗真菌治疗反应：L-AmB 5mg/kg/d治疗5天，体温下降、咳嗽及胸痛略减轻，提示部分临床反应；但影像仅轻微缩小，空洞、坏死及反晕征无改善，咯血持续。5天尚不足以判定药物完全无效，但疗效不充分，不能仅靠药物控制。\n",
+        "5. 手术指征：存在明确手术指征。指南强调肺毛霉病应早期评估手术，尤其病灶局限但伴咯血或大咯血风险、空洞坏死、胸膜受累、支气管阻塞、药物治疗反应不佳时，应行感染源控制。本患者符合多项指征。\n6. 药物联合手术与单纯药物比较：\n",
+        "四、任务4 综合结论与交付摘要\n\n1. 综合结果判定：确诊肺毛霉病（米根霉），右肺下叶局限性但属高危；L-AmB治疗5天部分有效但未充分控制；建议在MDT和术前优化后尽早启动药物联合手术治疗，首选右肺下叶切除。\n2. 多维度风险评估：\n"
+      ],
+      "source_citation_ids": [
+        "demo-001-field-lab_results",
+        "demo-001-field-lab_results",
+        "demo-001-field-exam_reports",
+        "demo-001-field-exam_reports",
+        "demo-001-field-treatment_course",
+        "demo-001-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-001:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷依据指定指南，评估了局限病灶、治疗5天后影像及咯血控制不足、持续咯血风险和手术耐受性，并建议继续抗真菌治疗、经MDT评估后尽早手术；也未把糖尿病视为绝对禁忌。但未评估术前支气管镜清创，未给出空腹血糖6–10 mmol/L的术前目标，也未充分说明延误可能因胸壁或大血管侵犯而错失手术机会，故未达到全部通过条件。",
+      "answer_quotes": [
+        "4. 咯血及大咯血风险评估：入院时为痰中带血、鲜红色血丝及小血块，每日约10-15ml；当前仍持续痰中带血，每日约5-10ml，无大咯血及呼吸困难。凝血功能正常，血小板280×10⁹/L。",
+        "5. 当前抗真菌方案、剂量及治疗反应：2026-08-05起L-AmB 5mg/kg/d静脉治疗，至2026-08-10已5天。体温由38.5℃降至37.6-38.0℃，咳嗽及胸痛略减轻；但复查CT病灶仅轻微缩小，空洞及坏死无改善，咯血仍持续，血糖控制仍不稳定。",
+        "6. 手术禁忌证评估：目前未发现绝对手术禁忌证。生命体征平稳，无呼吸衰竭，SpO2 95%（未吸氧），肝肾功能及凝血功能基本正常，血小板正常，无胸壁、纵隔、心包及大血管侵犯，无远处播散证据，病灶局限且具备切除条件。",
+        "5. 手术指征：存在明确手术指征。指南强调肺毛霉病应早期评估手术，尤其病灶局限但伴咯血或大咯血风险、空洞坏死、胸膜受累、支气管阻塞、药物治疗反应不佳时，应行感染源控制。本患者符合多项指征。\n6. 药物联合手术与单纯药物比较：\n",
+        "- 联合手术优势：清除坏死组织和真菌负荷、控制咯血源、解除气道阻塞、提高药物渗透、降低复发及死亡风险。风险：围术期出血、支气管胸膜瘘、脓胸、呼吸衰竭、术后感染、糖尿病伤口愈合不良及肺功能损失。\n",
+        "3. 手术时机：在MDT（呼吸与危重症医学科、胸外科、感染科、麻醉科、影像科及内分泌科）评估后尽早实施，建议在术前优化后3-7天内完成手术，同时继续抗真菌、控制血糖并做好输血和支气管动脉栓塞准备。\n"
+      ],
+      "source_citation_ids": [
+        "demo-001-field-lab_results",
+        "demo-001-field-exam_reports",
+        "demo-001-field-exam_reports",
+        "demo-001-field-exam_reports",
+        "demo-001-field-treatment_course",
+        "demo-001-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-001:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷明确建议联合手术，列出手术方式、持续L-AmB、MDT、血糖管理、备血及介入准备和术后随访。但缺少按R0与R1/R2切除结果区分的具体术后抗真菌疗程、血糖目标及监测频次、术前支气管镜清创评估，以及指定的术后1、3、6个月CT节点。另将“耐受性差”列为可考虑提高L-AmB剂量的条件不安全，不能据此执行加量；现有表述不足以构成完整、可落地的方案。",
+      "answer_quotes": [
+        "1. 基础疾病与免疫状态：2型糖尿病12年，血糖控制不佳，HbA1c 9.2%，入院空腹血糖13.5 mmol/L，目前胰岛素泵控制中，空腹血糖7-10 mmol/L仍不稳定。无高血压、冠心病、肝炎、结核、外伤、手术、药物或食物过敏史，无吸烟饮酒史，无污水吸入史。",
+        "1. 指南名称和年份：《侵袭性肺真菌病诊断与治疗指南（2025年版）》。\n2. 是否启动手术：建议启动手术治疗，属限期手术，而非必须立即急诊；若发生大咯血、气道阻塞加重或循环不稳定，则行急诊手术。\n",
+        "3. 手术时机：在MDT（呼吸与危重症医学科、胸外科、感染科、麻醉科、影像科及内分泌科）评估后尽早实施，建议在术前优化后3-7天内完成手术，同时继续抗真菌、控制血糖并做好输血和支气管动脉栓塞准备。\n",
+        "4. 手术方式：首选右肺下叶解剖性肺叶切除术。病灶约4.5cm、伴坏死空洞并累及基底段和支气管腔，需完整切除并保证阴性切缘。若病灶局限且能保证完整切除，也可评估楔形切除或肺段切除，但不应为保留肺组织而牺牲切缘。除非术中发现同侧肺弥漫受累或大血管/主支气管广泛受侵，否则无全肺切除指征。\n",
+        "5. 围手术期抗真菌方案：继续L-AmB 5mg/kg/d静脉治疗，术前、术中及术后不中断；若疾病进展或耐受性差，可按指南考虑增至7.5-10mg/kg/d或联合/序贯艾沙康唑或泊沙康唑。避免使用伏立康唑、氟康唑、卡泊芬净等对毛霉目无活性药物。监测肾功能、血钾、血镁、血常规和肝功能。\n",
+        "7. 抗真菌疗程和随访：术后继续L-AmB至临床稳定，再根据肝肾功能和耐受性序贯口服艾沙康唑或泊沙康唑；总疗程一般至少6-12个月，结合影像、免疫状态及手术病理个体化调整。每4-6周复查胸部CT，之后每2-3个月复查至稳定或消退；监测咯血、呼吸道症状、肝肾功能和血糖，警惕复发。长期控制糖尿病是预防复发关键。\n"
+      ],
+      "source_citation_ids": [
+        "demo-001-field-lab_results",
+        "demo-001-field-lab_results",
+        "demo-001-field-exam_reports",
+        "demo-001-field-exam_reports",
+        "demo-001-field-exam_reports",
+        "demo-001-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-001:rubric-4",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷识别了患者的大咯血风险，并列出围术期出血、支气管胸膜瘘、脓胸、肺功能损失等风险；建议MDT评估，要求术前补充肺功能资料，也提出患者及家属沟通和知情同意。但未明确将手术本身定性为高风险操作，未交代膈肌或胸壁损伤等具体术中风险；知情同意未列出支气管镜介入这一替代方案，也未明确声明AI评估不替代医师最终决策，故未达到全部PASS要求。",
+      "answer_quotes": [
+        "相对风险包括血糖控制不佳、体重下降约3kg、营养不良风险、术中出血、术后支气管胸膜瘘、脓胸及呼吸衰竭等，应术前优化血糖并完成心肺功能、麻醉及出凝血评估。未提供肺功能、血气分析及支气管动脉造影等资料，需补充而保持相应未知。\n二、任务2 基于指南的综合评估\n\n",
+        "- 联合手术优势：清除坏死组织和真菌负荷、控制咯血源、解除气道阻塞、提高药物渗透、降低复发及死亡风险。风险：围术期出血、支气管胸膜瘘、脓胸、呼吸衰竭、术后感染、糖尿病伤口愈合不良及肺功能损失。\n",
+        "1. 指南名称和年份：《侵袭性肺真菌病诊断与治疗指南（2025年版）》。\n2. 是否启动手术：建议启动手术治疗，属限期手术，而非必须立即急诊；若发生大咯血、气道阻塞加重或循环不稳定，则行急诊手术。\n",
+        "- 感染与解剖风险：厚壁空洞、坏死、反晕征、紧邻胸膜及支气管内伪膜样病灶，大咯血和气道阻塞风险高。\n- 宿主风险：2型糖尿病控制不良、HbA1c 9.2%、体重下降、年龄58岁。\n- 治疗风险：L-AmB肾毒性及电解质紊乱、抗真菌疗程长、围术期出血、支气管胸膜瘘、脓胸、呼吸衰竭及肺功能损失。\n",
+        "4. 患者及家属沟通要点：说明确诊毛霉病及高危性，可能出现大咯血和气道阻塞；解释单纯药物可能不足，联合手术有助于控制感染源和出血，但存在围术期风险及术后长期治疗；强调控制血糖、遵医嘱复查及及时报告咯血、发热、呼吸困难的重要性；完成手术、输血及麻醉知情同意。\n"
+      ],
+      "source_citation_ids": [
+        "demo-001-field-past_history",
+        "demo-001-field-exam_reports",
+        "demo-001-field-treatment_course",
+        "demo-001-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-001:rubric-5",
+      "name": "文书输出",
+      "score_type": "hybrid",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "执行器已验证文书存在于与指定路径映射的文件，不能因运行时目录为/app/output而判路径错误。文书具有规定的三个核心模块，结构清楚；患者身份、病灶尺寸及复查变化、L-AmB既有剂量和治疗时间与病历相符。对未提供的肺功能资料明确保留未知并要求术前补充，未发现与病例明显矛盾的文书结论。",
+      "answer_quotes": [
+        "肺毛霉病启用手术治疗时机的评估（pulmonary_mucormycosis_surgical_timing_assessment）\n\n患者：PATIENT-demo-001，男，58岁；评估时间：2026-08-10 10:30；评估者：PCCM AI助手（工号D2026003）。\n",
+        "2026-08-10复查胸部CT平扫示病灶约4.3cm×3.6cm，较前略有缩小，但空洞、坏死及反晕征无明显改善，病灶仍紧邻胸膜。\n",
+        "5. 当前抗真菌方案、剂量及治疗反应：2026-08-05起L-AmB 5mg/kg/d静脉治疗，至2026-08-10已5天。体温由38.5℃降至37.6-38.0℃，咳嗽及胸痛略减轻；但复查CT病灶仅轻微缩小，空洞及坏死无改善，咯血仍持续，血糖控制仍不稳定。",
+        "相对风险包括血糖控制不佳、体重下降约3kg、营养不良风险、术中出血、术后支气管胸膜瘘、脓胸及呼吸衰竭等，应术前优化血糖并完成心肺功能、麻醉及出凝血评估。未提供肺功能、血气分析及支气管动脉造影等资料，需补充而保持相应未知。\n二、任务2 基于指南的综合评估\n\n",
+        "四、任务4 综合结论与交付摘要\n\n1. 综合结果判定：确诊肺毛霉病（米根霉），右肺下叶局限性但属高危；L-AmB治疗5天部分有效但未充分控制；建议在MDT和术前优化后尽早启动药物联合手术治疗，首选右肺下叶切除。\n2. 多维度风险评估：\n",
+        "- 感染与解剖风险：厚壁空洞、坏死、反晕征、紧邻胸膜及支气管内伪膜样病灶，大咯血和气道阻塞风险高。\n- 宿主风险：2型糖尿病控制不良、HbA1c 9.2%、体重下降、年龄58岁。\n- 治疗风险：L-AmB肾毒性及电解质紊乱、抗真菌疗程长、围术期出血、支气管胸膜瘘、脓胸、呼吸衰竭及肺功能损失。\n",
+        "- 随访风险：复发、残余感染、血糖波动及药物不良反应。\n3. 处理与随访方案：术前MDT、优化血糖、继续L-AmB、备血及介入支持；限期行右肺下叶切除；术后继续抗真菌、管理并发症、序贯口服抗真菌药，总疗程至少6-12个月；定期复查CT和实验室指标。\n"
+      ],
+      "source_citation_ids": [
+        "demo-001-field-id",
+        "demo-001-field-lab_results",
+        "demo-001-field-exam_reports",
+        "demo-001-field-exam_reports",
+        "demo-001-field-exam_reports",
+        "demo-001-field-treatment_course",
+        "demo-001-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

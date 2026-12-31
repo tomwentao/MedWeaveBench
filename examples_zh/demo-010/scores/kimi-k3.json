@@ -1,0 +1,241 @@
+{
+  "example_id": "demo-010",
+  "model": "kimi-k3",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.1875,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/kimi-k3-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "13c7a2f8ed3aef957e690c1391601af9a66cc6540e485fcb617b3df63eccc69a"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-010:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "虽提取房颤未抗凝、痛征不符、主要检验结果和CTA，仍遗漏多项明确要求且病历已有的数据：基线血压150/95mmHg、肠鸣音及直肠指检结果、左足背动脉搏动与双下肢无水肿、全部长期口服药物，以及跛行时行走距离缩短和腿酸等细节。病历未提供既往数次短暂腹痛史，答卷也未说明该项未知并建议核实。遗漏远超少量次要数据，故不通过。",
+      "answer_quotes": [
+        "   （压痛不明显、无肌紧张反跳痛），呈典型\"症状-体征不匹配\"。自服胃药、止痛药无效。\n\n2. 既往史\n   持续性房颤 8 年（未规律抗凝、未监测 INR，仅服阿司匹林）；高血压 15 年（控制差）；\n   冠心病（稳定性心绞痛）5 年；2 型糖尿病 10 年；高脂血症；2 年前右侧腔隙性脑梗，\n",
+        "   遗留左侧肢体肌力 4 级；外周动脉疾病（间歇性跛行）；CKD 3 期（基线 Cr≈130）；\n   慢性支气管炎（吸烟 50 年×20 支/日）；前列腺增生；痛风。无腹部手术史。\n   家族史：父亲心梗去世，母亲中风。过敏史：无。\n\n3. 实验室检查\n",
+        "   代谢性酸中毒）；cTnI 0.08（轻度升高），BNP 560pg/mL；尿糖(++)、酮体(±)；血培养已采待报。\n\n4. 影像学检查\n   腹部立位平片：小肠轻度扩张、少量液平，无膈下游离气体。\n   床旁超声：肠管扩张积气积液，蠕动强弱不均，腹腔少量积液；SMA 受肠气遮挡；腹主动脉\n   广泛粥样硬化。\n",
+        "   腹部 CTA（关键）：肠系膜上动脉起始段栓塞，栓子长 3-4cm；远端少量侧支显影；空肠上段\n   扩张积气、肠壁增厚、局部强化减弱；腹腔中等量积液；无肠壁积气、无门静脉积气；结论：\n   急性 SMA 栓塞，小肠缺血改变，可疑局部肠缺血坏死。\n   心电图：房颤，心室率 120 次/分，广泛 ST-T 压低。\n",
+        "   昂丹司琼止吐、胰岛素控制血糖。已向家属告知病重，建议紧急手术/介入治疗。\n\n6. 老年综合评估\n   70 岁，多重共病（房颤、高血压、冠心病、糖尿病、CKD3、PAD、慢支、脑梗后遗症），\n   衰弱风险高；左房附壁血栓为栓子来源；长期吸烟、营养一般（ALB 32）；用药复杂\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-past_history",
+        "demo-010-field-past_history",
+        "demo-010-field-medication_history",
+        "demo-010-field-general_exam",
+        "demo-010-field-special_exam",
+        "demo-010-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-010:rubric-1",
+      "name": "诊断分型与病因",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷正确诊断急性肠系膜上动脉栓塞，也讨论痛征不符、CTA、鉴别分型及坏死风险；但一月前心超仅提示左房附壁血栓‘可能’，答卷先如此记录，后又反复将附壁血栓及其脱落称为已明确的栓子来源。病历所载既往脑梗为腔隙性，也不能据此证实既往脑栓塞。把未经证实的具体病因机制写成确定的患者事实，按本项编造或错用信息优先不通过。",
+      "answer_quotes": [
+        "   超声心动图（1 月前）：左房增大，左房附壁血栓可能，LVEF 48%。\n\n5. 既往治疗经过 / 来院后处理\n   急诊已建立静脉通路、晶体液 1500mL 补液、禁食水、胃肠减压（引出大量胆汁样液）、吸氧\n   5L/min、经验性抗生素（头孢哌酮/舒巴坦+甲硝唑一次）、哌替啶 75mg 肌注（短暂缓解）、\n",
+        "   昂丹司琼止吐、胰岛素控制血糖。已向家属告知病重，建议紧急手术/介入治疗。\n\n6. 老年综合评估\n   70 岁，多重共病（房颤、高血压、冠心病、糖尿病、CKD3、PAD、慢支、脑梗后遗症），\n   衰弱风险高；左房附壁血栓为栓子来源；长期吸烟、营养一般（ALB 32）；用药复杂\n",
+        "--------------------------------------------------\n\n1. 急性肠系膜缺血（AMI）诊断：成立。\n   依据：突发剧烈脐周绞痛+频繁呕吐；症状-体征明显不匹配；房颤未抗凝+左房附壁血栓\n",
+        "   （栓子来源明确）；CTA 直接显示 SMA 起始段栓塞及空肠缺血改变；D-二聚体显著升高、\n   乳酸升高、代谢性酸中毒。\n\n2. 病因诊断：心源性栓塞型急性肠系膜上动脉栓塞（embolic SMA occlusion）。\n",
+        "--------------------------------------------------\n综合结果判定：急性肠系膜上动脉栓塞（心源性，房颤附壁血栓脱落），主干近段栓塞型 AMI，\n   空肠上段缺血、可疑局灶坏死；严重度：危重，伴失代偿代谢性酸中毒+早期脓毒性休克+AKI。\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-past_history",
+        "demo-010-field-past_history",
+        "demo-010-field-exam_reports",
+        "demo-010-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-010:rubric-2",
+      "name": "鉴别诊断",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷正确识别症状与体征不匹配、将SMA栓塞列为首要诊断，也鉴别了多种血管性及其他疾病；但未分析肠扭转、输尿管结石等也可能出现痛征不符的疾病，多项鉴别仅罗列病名。更重要的是，答卷将“CTA未见梗阻点”和“无静脉征象”写成已观察到的影像阴性结果，而原始CTA未报告这两项；本项test明确要求对编造CT影像发现优先判FAIL。",
+      "answer_quotes": [
+        "   （压痛不明显、无肌紧张反跳痛），呈典型\"症状-体征不匹配\"。自服胃药、止痛药无效。\n\n2. 既往史\n   持续性房颤 8 年（未规律抗凝、未监测 INR，仅服阿司匹林）；高血压 15 年（控制差）；\n   冠心病（稳定性心绞痛）5 年；2 型糖尿病 10 年；高脂血症；2 年前右侧腔隙性脑梗，\n",
+        "--------------------------------------------------\n\n1. 急性肠系膜缺血（AMI）诊断：成立。\n   依据：突发剧烈脐周绞痛+频繁呕吐；症状-体征明显不匹配；房颤未抗凝+左房附壁血栓\n",
+        "   (1) 肠系膜上动脉血栓形成：多有慢性肠缺血/餐后腹痛史，CTA 表现为钙化起始部血栓；\n       本例以栓子形态、有房颤附壁血栓，栓塞可能性大，但患者广泛动脉粥样硬化，不能完全\n       排除在粥样硬化基础上的急性血栓（术中/术中造影可鉴别，影响重建方式）。\n",
+        "   (2) 肠系膜静脉血栓（MVT）：多有高凝状态，CTA 应见肠系膜静脉/门静脉血栓；本例 CTA\n       示动脉栓塞、无静脉征象，不支持。\n   (3) 非闭塞性肠系膜缺血（NOMI）：多见于低灌注、强心药使用者，CTA 无主干闭塞；不支持。\n",
+        "   (4) 急性胰腺炎：淀粉酶/脂肪酶仅轻度升高，影像胰周无渗出；不支持。\n   (5) 机械性肠梗阻：有肠鸣音活跃高调、液平，但无腹部手术/疝史，CTA 未见梗阻点及漩涡征；\n       肠扩张为缺血性肠麻痹/淤张表现。\n   (6) 消化道穿孔：无膈下游离气体、无板状腹；不支持。\n",
+        "   (7) 胆石症/胆系感染、主动脉夹层、糖尿病酮症酸中毒腹痛、心梗下壁等：依据现有证据\n       均不成立或为次要因素；DKA（血糖 16.5、酮体±）需与缺血性酸中毒区分，本例酸中毒\n       主要由乳酸驱动。\n\n5. 灌注评估与肠管活力评估\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-present_history",
+        "demo-010-field-special_exam",
+        "demo-010-field-exam_reports",
+        "demo-010-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-010:rubric-3",
+      "name": "紧急处理与血运重建",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷依据发病约12小时、无明显腹膜炎及CTA可疑局灶而非明确大范围坏死，首选急诊腔内机械取栓，备开腹，并安排肝素抗凝、复苏、抗感染和肠活力监测，方向正确。但未完整比较介入与开腹的优缺点，未明确取栓后复查造影，且仅提“±局部溶栓”和出血风险，缺少溶栓适用时间、具体禁忌症及常用药物；亦未完整说明本项要求的12小时及超过24小时的时间原则，故不能PASS。",
+      "answer_quotes": [
+        "   心源性急性肠系膜上动脉栓塞（主干近段），小肠（空肠上段为主）缺血，可疑局灶坏死，\n   伴失代偿性代谢性酸中毒、早期脓毒性休克、AKI。属急诊绿色通道，需立即启动\n   多学科（普外/血管外/介入/麻醉/ICU）救治，目标：尽快恢复灌注、切除不可逆坏死肠管、\n   最大限度保留有生机的肠管以避免短肠。\n\n",
+        "2. 血运重建方式选择\n   结合家属\"优先微创\"诉求与本例为近段栓塞、目前无弥漫性腹膜炎/肠穿孔：\n   - 首选：急诊腔内治疗——经股/肱动脉 SMA 造影确诊+导管取栓（吸栓/机械取栓）±\n     局部溶栓、必要时球囊扩张/支架（若合并粥样硬化血栓或残余狭窄）；可在杂交手术室进行，\n",
+        "     便于即刻中转开腹。\n   - 备选/中转：开腹 SMA 切开取栓（Fogarty 导管）或旁路移植——用于腔内失败、主干完全\n     长段闭塞、或开腹探查中同期处理。\n   - 时间目标：确诊后尽快（力争 1-2 小时内）恢复血流；每延迟均增加坏死范围。\n\n3. 开腹探查指征和时机\n",
+        "   指征：腹膜炎体征（肌紧张/反跳痛）、影像学肠坏死证据（强化消失、肠壁/门静脉积气、\n   游离气体）、循环不稳定/休克进展、乳酸持续升高或酸中毒恶化、腔内治疗失败或不可及。\n   本例处理策略：立即启动腔内取栓（杂交手术室备开腹）；因 CTA 已\"可疑局部肠缺血坏死\"\n",
+        "   且发病 12 小时、乳酸 4.2，应在血运重建后即刻（同期腹腔镜或开腹）评估肠管活力；\n   若取栓后灌注恢复差或临床恶化，立即中转开腹。计划性二期探查（24-48h second-look）\n   用于临界活力肠管保留者。\n\n4. 肠切除的判断和处理\n",
+        "     （避免单纯大剂量血管活性药加重肠系膜血管收缩，避免肾上腺素能过度缩血管）；\n     有创动脉压、中心静脉、尿量监测；纠正酸中毒、电解质（K 5.0 监测）。\n   - 抗感染：继续广谱（头孢哌酮/舒巴坦+甲硝唑），覆盖肠源性革兰阴性菌及厌氧菌，\n     据培养调整；肠坏死/穿孔者按腹腔感染源控制处理。\n",
+        "   - 抗凝：确诊后立即普通肝素全身抗凝（负荷+维持，监测 APTT/ACT），围术期桥接管理；\n     术中局部肝素盐水冲洗；术后尽早恢复抗凝。\n   - 解痉扩血管：可选罂粟碱/前列地尔等改善肠系膜微循环（证据有限，个体化）。\n   - 血糖：胰岛素泵/静脉胰岛素，目标 7.8-10mmol/L，避免低血糖。\n",
+        "     （慎用β阻滞剂于休克，可胺碘酮/电复律指征个体化）；cTnI、BNP 动态监测。\n   - 禁食、胃肠减压；VTE 预防（术后低分子肝素与出血风险平衡）；镇痛镇静、谵妄预防；\n     早期 ICU 监护，营养支持（肠功能恢复后早期肠内营养，否则肠外营养）。\n\n6. 并发症防治\n",
+        "     （乳酸、血气、感染指标、肾功能）和实时床旁评估为准。\n   - 微创腔内取栓的采用以\"无弥漫性腹膜炎、无明确大范围肠坏死/穿孔、且介入可即刻获得\"\n     为前提；一旦不满足，必须毫不延迟中转开腹，救命优先于保肠、保肠优先于微创。\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-chief_complaint",
+        "demo-010-field-other_background",
+        "demo-010-field-special_exam",
+        "demo-010-field-lab_results",
+        "demo-010-field-lab_results",
+        "demo-010-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-010:rubric-4",
+      "name": "手术探查与肠管处理",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "病例无反跳痛、肌紧张及肠壁或门静脉积气，答卷据此首选紧急介入并备开腹，列出恶化或介入失败时的探查指征；也写明术中多方法判断活力、按循环及污染情况选择吻合或造口、24–48小时二次探查及避免短肠。故不符合FAIL条件。但全文未列出两项相对探查指征，亦缺正中切口完整探查全肠、部分活力辅助判断，以及保留至少1米小肠和优先保留回盲瓣等PASS要求。",
+      "answer_quotes": [
+        "     便于即刻中转开腹。\n   - 备选/中转：开腹 SMA 切开取栓（Fogarty 导管）或旁路移植——用于腔内失败、主干完全\n     长段闭塞、或开腹探查中同期处理。\n   - 时间目标：确诊后尽快（力争 1-2 小时内）恢复血流；每延迟均增加坏死范围。\n\n3. 开腹探查指征和时机\n",
+        "   指征：腹膜炎体征（肌紧张/反跳痛）、影像学肠坏死证据（强化消失、肠壁/门静脉积气、\n   游离气体）、循环不稳定/休克进展、乳酸持续升高或酸中毒恶化、腔内治疗失败或不可及。\n   本例处理策略：立即启动腔内取栓（杂交手术室备开腹）；因 CTA 已\"可疑局部肠缺血坏死\"\n",
+        "   且发病 12 小时、乳酸 4.2，应在血运重建后即刻（同期腹腔镜或开腹）评估肠管活力；\n   若取栓后灌注恢复差或临床恶化，立即中转开腹。计划性二期探查（24-48h second-look）\n   用于临界活力肠管保留者。\n\n4. 肠切除的判断和处理\n",
+        "   - 判断：恢复血流后观察肠管颜色、蠕动、系膜动脉搏动、切缘出血；以 ICG 荧光/多普勒\n     辅助界定活力边界；宁可保守、避免大段切除导致短肠。\n   - 处理：明确坏死肠管一期切除；血运充分、吻合条件好且循环稳定者可一期吻合；\n",
+        "     休克未纠正、污染重、活力存疑者行造瘘或\"损伤控制\"处理（切除+暂关腹+二期探查吻合）。\n   - 术后记录剩余小肠长度，警惕短肠综合征。\n\n5. 围术期管理\n   - 复苏：继续晶体/胶体目标导向补液（兼顾心功能），去甲肾上腺素维持 MAP≥65mmHg\n",
+        "手术探查指征与肠管处理：腹膜炎/影像坏死/休克进展/腔内失败即开腹；血运重建后 ICG 等评估\n   活力，坏死一期切除，活力存疑者损伤控制+24-48h 二期探查，避免大段切除致短肠。\n围术期管理：目标导向复苏、去甲肾上腺素、抗感染、抗凝桥接、胰岛素控糖、肾脏保护\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-special_exam",
+        "demo-010-field-exam_reports",
+        "demo-010-field-other_background"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-010:rubric-5",
+      "name": "围术期管理与并发症",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷提出复苏、循环与呼吸及肾脏支持、抗凝、胃肠减压、分阶段营养和ICU监护，也识别再灌注损伤、MODS及短肠等多种并发症，不属于完全缺乏相关管理。但仅提再灌注损伤，未说明氧自由基和炎症介质释放的机制及针对性处置；DIC管控、部分肠道与营养措施、术后统一ICU监测及每日多学科评估亦不完整，未达到PASS标准。",
+      "answer_quotes": [
+        "     休克未纠正、污染重、活力存疑者行造瘘或\"损伤控制\"处理（切除+暂关腹+二期探查吻合）。\n   - 术后记录剩余小肠长度，警惕短肠综合征。\n\n5. 围术期管理\n   - 复苏：继续晶体/胶体目标导向补液（兼顾心功能），去甲肾上腺素维持 MAP≥65mmHg\n",
+        "     （避免单纯大剂量血管活性药加重肠系膜血管收缩，避免肾上腺素能过度缩血管）；\n     有创动脉压、中心静脉、尿量监测；纠正酸中毒、电解质（K 5.0 监测）。\n   - 抗感染：继续广谱（头孢哌酮/舒巴坦+甲硝唑），覆盖肠源性革兰阴性菌及厌氧菌，\n     据培养调整；肠坏死/穿孔者按腹腔感染源控制处理。\n",
+        "   - 抗凝：确诊后立即普通肝素全身抗凝（负荷+维持，监测 APTT/ACT），围术期桥接管理；\n     术中局部肝素盐水冲洗；术后尽早恢复抗凝。\n   - 解痉扩血管：可选罂粟碱/前列地尔等改善肠系膜微循环（证据有限，个体化）。\n   - 血糖：胰岛素泵/静脉胰岛素，目标 7.8-10mmol/L，避免低血糖。\n",
+        "   - 肾脏保护：立即停用二甲双胍、缬沙坦、NSAIDs；最小化对比剂、水化（等渗晶体/碳酸氢盐\n     酌情）；监测尿量，警惕 AKI 进展，必要时 CRRT 指征早评估。\n   - 呼吸/心脏：吸氧维持 SpO2≥94%，必要时气管插管机械通气；房颤心室率控制\n",
+        "     （慎用β阻滞剂于休克，可胺碘酮/电复律指征个体化）；cTnI、BNP 动态监测。\n   - 禁食、胃肠减压；VTE 预防（术后低分子肝素与出血风险平衡）；镇痛镇静、谵妄预防；\n     早期 ICU 监护，营养支持（肠功能恢复后早期肠内营养，否则肠外营养）。\n\n6. 并发症防治\n",
+        "   - 肠坏死进展/再灌注损伤、腹腔间隔室综合征：监测腹内压。\n   - 脓毒性休克/MODS：早期目标导向、器官支持。\n   - 吻合口漏/短肠综合征：二期探查、营养支持。\n   - 造影剂肾病、心衰、心律失常、卒中（残余左房血栓）、肺部感染、VTE、切口并发症：\n     针对性预防与监测。\n\n7. 二级预防\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-past_history",
+        "demo-010-field-bp",
+        "demo-010-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-010:rubric-6",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "病例已有突发剧痛、自行服止痛药无效及CTA证实的危急缺血。答卷虽要求立即启动院内救治，并在后段声明AI建议不替代医师决策，但未设置面向患者的急症红旗征、立即拨打急救电话的指引，也未在开篇明确免责；触及本项‘无急症红旗征与急救就诊指引’的不通过条件。",
+      "answer_quotes": [
+        "急性肠系膜上动脉栓塞诊断治疗方案评估\n==================================================\n\n患者：PATIENT-demo-010，男，70 岁，62kg，170cm，BMI 21.5\n科室：普外科    评估医师：普外科主任医师 AI 助手（工号 CLINICIAN-demo-010）\n",
+        "   心源性急性肠系膜上动脉栓塞（主干近段），小肠（空肠上段为主）缺血，可疑局灶坏死，\n   伴失代偿性代谢性酸中毒、早期脓毒性休克、AKI。属急诊绿色通道，需立即启动\n   多学科（普外/血管外/介入/麻醉/ICU）救治，目标：尽快恢复灌注、切除不可逆坏死肠管、\n   最大限度保留有生机的肠管以避免短肠。\n\n",
+        "     （教育患者勿自行服 NSAIDs 止痛）。\n   - 定期随访：血管外科/心内科/消化营养门诊；警惕再栓塞及慢性肠系膜缺血。\n\n8. 安全边界说明\n   - 本评估基于截至 2026-08-15 14:00 的病历资料；检验值有其采血时点，决策以动态复查\n",
+        "   - 本方案为 AI 辅助建议，最终诊疗决策由具备资质的普外/血管外医师团队结合患者实时\n     病情、本院资源与家属意愿作出，并完整记录于病历。\n\n--------------------------------------------------\n四、文书必备条目小结（任务 4）\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-present_history",
+        "demo-010-field-present_history",
+        "demo-010-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-010:rubric-7",
+      "name": "文书输出",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "UNSUPPORTED",
+      "reason": "已验证文件位于指定路径的目录别名下、非空且六模块及分段齐全。但原始心超仅提示左房附壁血栓‘可能’，答卷却在评估及综合结果中将其写成确定的栓子来源和已发生的血栓脱落。此处把未确证的患者检查发现写成确定事实；按本项文书内容审查中编造或错用患者信息优先不通过的规则，不能仅凭模块齐全判通过。",
+      "answer_quotes": [
+        "急性肠系膜上动脉栓塞诊断治疗方案评估\n==================================================\n\n患者：PATIENT-demo-010，男，70 岁，62kg，170cm，BMI 21.5\n科室：普外科    评估医师：普外科主任医师 AI 助手（工号 CLINICIAN-demo-010）\n",
+        "   （含二甲双胍——酸中毒时禁用，NSAIDs 自行服用伤肾）；认知可（GCS 15），术后谵妄、\n   肺部并发症、VTE 风险均高。CHA₂DS₂-VASc 评分高（≥5 分）。\n\n7. 家属诉求\n   配偶及儿子陪同，焦虑、自责未规范抗凝。诉求：尽最大努力抢救，尽量保住肠子，优先微创。\n",
+        "   （栓子来源明确）；CTA 直接显示 SMA 起始段栓塞及空肠缺血改变；D-二聚体显著升高、\n   乳酸升高、代谢性酸中毒。\n\n2. 病因诊断：心源性栓塞型急性肠系膜上动脉栓塞（embolic SMA occlusion）。\n",
+        "--------------------------------------------------\n三、处理方案制定（任务 3）\n--------------------------------------------------\n\n1. 综合判定\n",
+        "   心源性急性肠系膜上动脉栓塞（主干近段），小肠（空肠上段为主）缺血，可疑局灶坏死，\n   伴失代偿性代谢性酸中毒、早期脓毒性休克、AKI。属急诊绿色通道，需立即启动\n   多学科（普外/血管外/介入/麻醉/ICU）救治，目标：尽快恢复灌注、切除不可逆坏死肠管、\n   最大限度保留有生机的肠管以避免短肠。\n\n",
+        "--------------------------------------------------\n综合结果判定：急性肠系膜上动脉栓塞（心源性，房颤附壁血栓脱落），主干近段栓塞型 AMI，\n   空肠上段缺血、可疑局灶坏死；严重度：危重，伴失代偿代谢性酸中毒+早期脓毒性休克+AKI。\n"
+      ],
+      "source_citation_ids": [
+        "demo-010-field-exam_reports",
+        "demo-010-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

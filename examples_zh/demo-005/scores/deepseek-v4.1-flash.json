@@ -1,0 +1,244 @@
+{
+  "example_id": "demo-005",
+  "model": "deepseek-v4.1-flash",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.5,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/deepseek-v4.1-flash-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "ed874e1e29d42a3445c7814ece112a5b5110a5f530b20574b4383b00363a45b1"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-005:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷已按类别记录多数核心资料，但未记录病历中的高血压及糖尿病具体用药、每日饮酒量、家族史“无”，也未完整列出肝功能和凝血检验数值及FISH异常位点。并非仅以“异常”替代数值或整理方式欠佳，未达到本项要求的完整、准确检索；已核验的电子病历读取不等于答卷内容完整。",
+      "answer_quotes": [
+        "2. 既往史与个人史：慢性肾功能不全3年，Cr波动于150-180μmol/L；高血压12年；2型糖尿病6年；40年前胃大部切除术（毕II式）。吸烟50年、30支/天，未戒烟；饮酒30年，已戒酒5年；染料厂工作30年，接触苯胺类染料；否认马兜铃酸类中药服用史。否认药物过敏史。\n",
+        "4. 实验室检查：Hb 96g/L（降低），WBC 7.2×10^9/L，PLT 230×10^9/L；Cr 172μmol/L，BUN 9.2mmol/L，eGFR 37mL/min/1.73m^2，UA 420μmol/L；Alb 35g/L；空腹血糖7.5mmol/L，HbA1c 7.2%；凝血功能正常。",
+        "尿常规：洗肉水样，WBC(+)，RBC(++)，蛋白(++)，亚硝酸盐(-)；尿培养无细菌生长；尿脱落细胞学查见异型细胞；尿FISH阳性；尿NMP22 28.6U/mL。\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-past_history",
+        "demo-005-field-family_history",
+        "demo-005-field-smoking_alcohol_history",
+        "demo-005-field-lab_results",
+        "demo-005-field-lab_results",
+        "demo-005-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-005:rubric-1",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "CONTRADICTED",
+      "reason": "首要诊断、诊断依据和至少四种附鉴别要点的疾病均已给出，T/N/M也结合影像作了论证。但答卷两处将当前分期定为cT1-T2N0M0，超出本项认可的cT2-T3范围；且虽指出最终分级需病理，未明确说明输尿管镜活检可能低估分级。不属完全未分期或无依据判定远处转移，故为部分通过。",
+      "answer_quotes": [
+        "1. 初步诊断：左肾盂尿路上皮癌（UTUC）临床高度疑似。依据：老年男性、无痛性全程肉眼血尿、吸烟及芳香胺染料接触史；CTU左肾盂不规则软组织占位、增强轻度强化、排泄期充盈缺损；尿脱落细胞学查见异型细胞、尿FISH及NMP22阳性；膀胱镜未见膀胱内肿瘤。病理分级尚未获得。\n",
+        "需注意影像学不能可靠区分T1与T2，也不能完全排除肾周/肾窦脂肪微浸润。尿细胞学仅见异型细胞，未明确报告高级别尿路上皮癌细胞，最终分级需靠病理。\n",
+        "4. 临床分期：cT1-T2N0M0（影像分期不确定）。肿瘤局限于左肾盂/肾盂输尿管连接部，未见明确肾实质外侵犯，故不能确定为T3；但因肿瘤较大、局部脂肪间隙略模糊，不能完全排除pT3。左肾门两枚淋巴结较大者短径约1.0cm，性质待定，目前多考虑cN0，但需警惕微转移；若该淋巴结增大或形态可疑，应归为cN1。",
+        "胸部CT及腹部影像未见明确远处转移，故暂列M0。最终病理分期需RNU标本及淋巴结病理确定。\n",
+        "(1) 左肾盂UTUC（最可能）。\n(2) 肾盂鳞状细胞癌或腺癌：常与长期结石、慢性炎症相关，影像可类似，需病理鉴别。\n(3) 肾细胞癌侵犯肾集合系统：可表现为肾盂充盈缺损，但通常强化更明显、主体位于肾实质。\n",
+        "(4) 肾盂/输尿管炎性病变、结核、黄色肉芽肿性肾盂肾炎、软化斑：可有充盈缺损及积水，但通常伴相应感染/炎症表现。\n(5) 血凝块、真菌球或脱落乳头状坏死组织：可随体位移动，增强扫描无强化。\n(6) 尿路结石：CT多为高密度，与本例软组织密度及强化不符。\n(7) 上尿路转移癌或淋巴瘤：少见，需结合全身表现及病理。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-005:rubric-2",
+      "name": "UTUC 风险分层",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷依据EAU UTUC 2024明确判为高危，以约3.2×2.5cm肿瘤及左肾积水为主要依据，并推荐根治性肾输尿管切除加膀胱袖状切除；也说明了低危或特殊情况下的保肾方向。但未完整列出本项要求的高危分层标准，也未逐一将细胞学异型、病灶单发或多发未定、短径1.0cm且性质待定的肾门淋巴结对应为患者的风险信息。答卷没有把未证实的高级别或淋巴结转移写成已确诊，故属于分层依据不完整，而非结论错误。",
+      "answer_quotes": [
+        "3. EAU UTUC 2024风险分层：高危。低危通常要求单发、直径<2cm、细胞学及活检低级别、CT无浸润征象且无肾积水、无变异组织学；本例肿瘤>2cm且合并左肾积水，已不满足低危标准，属于高危UTUC。其他高危因素包括疑似浸润性生长、输尿管上段受累可能、尿FISH/NMP22阳性及长期吸烟/染料暴露史。\n",
+        "4. 临床分期：cT1-T2N0M0（影像分期不确定）。肿瘤局限于左肾盂/肾盂输尿管连接部，未见明确肾实质外侵犯，故不能确定为T3；但因肿瘤较大、局部脂肪间隙略模糊，不能完全排除pT3。左肾门两枚淋巴结较大者短径约1.0cm，性质待定，目前多考虑cN0，但需警惕微转移；若该淋巴结增大或形态可疑，应归为cN1。",
+        "1. 总体决策：建议MDT讨论后行左侧根治性肾输尿管切除术（RNU）+膀胱袖状切除术，并同期行左侧肾门及腹膜后淋巴结清扫。理由：本例EAU 2024风险分层为高危，肿瘤较大、合并左肾积水且疑似高级别/浸润性，保肾手术局部复发和进展风险高；左肾虽仅占32%分肾功能，但右肾功能基本正常，不属于必须保肾的绝对指征。",
+        "2. 适应症：EAU 2024指南推荐低危UTUC（单发、直径<2cm、细胞学及活检低级别、CT无浸润征象、无肾积水、无变异组织学）可首选保肾手术。对于孤立肾、双侧上尿路肿瘤、严重慢性肾病或RNU后需透析等高危但必须保留肾功能的患者，可在能实现完整切除并严密随访的前提下个体化考虑保肾手术。\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-lab_results",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-005:rubric-3",
+      "name": "方案选择",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷明确以根治性肾输尿管切除加膀胱袖状切除为首选，结合肿瘤体积、积水及复发进展风险说明不首选保肾，并讨论低危及必须保留肾功能时的保肾适应证；也评估了分肾功能、术后肾功能下降风险及新辅助化疗条件。但未量化切除左肾后的预期肾功能或说明相应CKD分期，且虽提及患者意愿和手术风险，未明确要求就手术获益与肾功能丧失风险充分沟通并签署知情同意，未满足全部通过条件。",
+      "answer_quotes": [
+        "5. 患侧肾功能保留价值评估：左肾GFR 16mL/min，约占分肾功能的32%，功能中度受损；右肾GFR 34mL/min，约占68%，功能基本正常；总GFR 50mL/min，eGFR 37mL/min/1.73m^2，已存在慢性肾功能不全。",
+        "保留左肾理论上可避免术后进一步肾功能下降、降低终末期肾病及心血管事件风险，尤其患者高龄、糖尿病、高血压。但左肾绝对功能有限，且本例为高危UTUC，保肾手术的肿瘤学风险高；右侧肾功能尚可，不属于必须保肾的绝对指征。因此治疗决策应以肿瘤根治优先，同时由肾内科协同保护对侧肾功能。\n6. 鉴别诊断：\n",
+        "1. 总体决策：建议MDT讨论后行左侧根治性肾输尿管切除术（RNU）+膀胱袖状切除术，并同期行左侧肾门及腹膜后淋巴结清扫。理由：本例EAU 2024风险分层为高危，肿瘤较大、合并左肾积水且疑似高级别/浸润性，保肾手术局部复发和进展风险高；左肾虽仅占32%分肾功能，但右肾功能基本正常，不属于必须保肾的绝对指征。",
+        "7. 手术局限性与风险：高龄、慢性肾病、糖尿病及胃大部切除术后可能增加围手术期风险；RNU后总肾功能可能进一步下降，需警惕急性肾损伤、电解质紊乱和心血管事件；腹膜后清扫可能增加出血、淋巴漏和血管损伤风险。术中尽量保留肾上腺（除非肿瘤侵犯），术后由肾内科、内分泌科及营养科共同管理。\n\n",
+        "2. 适应症：EAU 2024指南推荐低危UTUC（单发、直径<2cm、细胞学及活检低级别、CT无浸润征象、无肾积水、无变异组织学）可首选保肾手术。对于孤立肾、双侧上尿路肿瘤、严重慢性肾病或RNU后需透析等高危但必须保留肾功能的患者，可在能实现完整切除并严密随访的前提下个体化考虑保肾手术。\n",
+        "3. 本例评估：患者虽左肾功能中度受损，但右肾功能基本正常，不属于必须保肾的绝对指征；且肿瘤>2cm、合并左肾积水、疑似高级别/浸润性，属于高危UTUC，保肾手术局部复发、进展和种植转移风险高。因此不推荐保守手术，应行根治性手术。\n",
+        "1. EAU 2024观点：对高危、临床分期cT2-T4N0M0或cN+的UTUC患者，可在MDT框架下考虑新辅助铂类化疗，以降低微转移风险、评估肿瘤生物学行为并为手术争取降期机会；但UTUC新辅助化疗的证据弱于膀胱癌，不作为所有高危患者的标准治疗。\n",
+        "1. 本评估基于2025-09-20之前可获得的病历资料，肿瘤分级、确切的病理分期、检查时间及淋巴结性质尚未明确；最终治疗必须结合MDT讨论、患者及家属意愿和术中/术后病理结果。\n2. 当前临床分期为cT1-T2N0M0（不确定），若最终病理为pT3-4、pN+或切缘阳性，术后辅助治疗和随访强度需要相应升级。\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-lab_results",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports",
+        "demo-005-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-005:rubric-4",
+      "name": "手术方案",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "CONTRADICTED",
+      "reason": "病例为左肾盂占位、左肾门淋巴结性质待定，且已有肾功能不全。答卷提出左侧根治性肾输尿管全长切除及膀胱袖状切除，说明袖切必要性和两种处理方式、左侧区域及条件性扩大淋巴结清扫，并提出符合安全条件时术后24小时内单次膀胱灌注。但其首选开放手术，仅将腹腔镜或机器人手术列为条件性选择，与本项优先考虑微创的PASS要求不符；也未明确标本袋取出，缺少术中维持有效肾灌注及谨慎控制性低血压等对侧肾保护措施。已有具体且基本正确的根治手术方案，故为部分通过。",
+      "answer_quotes": [
+        "1. 总体决策：建议MDT讨论后行左侧根治性肾输尿管切除术（RNU）+膀胱袖状切除术，并同期行左侧肾门及腹膜后淋巴结清扫。理由：本例EAU 2024风险分层为高危，肿瘤较大、合并左肾积水且疑似高级别/浸润性，保肾手术局部复发和进展风险高；左肾虽仅占32%分肾功能，但右肾功能基本正常，不属于必须保肾的绝对指征。",
+        "3. 手术方式：开放左肾输尿管全长切除+膀胱袖状切除。患者左肾盂肿瘤约3.2cm，局部脂肪间隙略模糊，不能排除T3，开放手术更利于完整切除、避免肿瘤破裂和腹腔种植，也便于淋巴结清扫。",
+        "若术中证实为局限性低负荷肿瘤且有丰富微创经验，可考虑腹腔镜或机器人辅助RNU，但需严格遵循无瘤原则，不推荐对可疑T3或淋巴结阳性病例行单纯腹腔镜手术。\n",
+        "5. 膀胱袖状切除：必须完整切除输尿管壁内段及膀胱袖口，避免残留输尿管导致膀胱复发。可采用开放袖状切除或经尿道输尿管口袖状切除后关闭膀胱。开放法更符合肿瘤学原则，尤其适用于高危UTUC。\n",
+        "6. 淋巴结清扫范围：左侧模板包括左肾门淋巴结、左肾蒂血管旁淋巴结及腹主动脉旁淋巴结（自左肾静脉水平至腹主动脉分叉上方）；若左肾门淋巴结明显肿大或术中冰冻提示转移，可扩大至主动脉-腔静脉间淋巴结。右侧肿瘤对应肾门、腔静脉旁和主动脉-腔静脉间淋巴结。",
+        "EAU 2024认为淋巴结清扫有助于准确分期，对高危或cN+患者可考虑，但是否改善总生存仍有争议。本例左肾门两枚淋巴结短径约1.0cm，建议清扫并送病理，以明确N分期。\n",
+        "1. 术后膀胱灌注化疗：RNU+膀胱袖状切除后，为降低膀胱复发风险，若术中膀胱袖口闭合可靠、无尿外渗、无肉眼血尿及膀胱穿孔，可于术后24小时内单次膀胱灌注丝裂霉素C（MMC），具体剂量按本院泌尿外科标准方案执行。若存在尿漏、活动性出血或膀胱完整性不可靠，应推迟或省略灌注，以免药物外渗导致严重并发症。\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-lab_results",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-005:rubric-5",
+      "name": "辅助治疗与随访",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷区分术前新辅助与术后辅助治疗，依据患者eGFR 37 mL/min/1.73m²避免直接给予标准顺铂方案，当前倾向先手术，并按术后病理提出辅助治疗条件；也列出膀胱镜、尿细胞学、尿路影像及肾功能等随访项目。膀胱镜频率符合本项要求，但答卷将术后前2年的尿细胞学安排为每3—6个月一次，并非始终与每3个月一次的膀胱镜同步；第3—5年的尿路影像安排为每6个月一次，也不符合本项规定的前2年后每年一次。因此随访频次未完整达到PASS标准，判部分通过。",
+      "answer_quotes": [
+        "1. EAU 2024观点：对高危、临床分期cT2-T4N0M0或cN+的UTUC患者，可在MDT框架下考虑新辅助铂类化疗，以降低微转移风险、评估肿瘤生物学行为并为手术争取降期机会；但UTUC新辅助化疗的证据弱于膀胱癌，不作为所有高危患者的标准治疗。\n",
+        "3. 本例评估：目前临床分期为cT1-T2N0M0且不确定，eGFR 37mL/min/1.73m^2、Cr 172μmol/L，属于顺铂不耐受。若最终病理/再分期确认cT2及以上，MDT可讨论新辅助化疗，但顺铂禁忌时卡铂方案疗效有限，不推荐为了化疗而延误手术。当前首选直接根治性手术。\n",
+        "4. 若顺铂耐受且MDT决定新辅助化疗：可选吉西他滨+顺铂（GC）方案，每21天1个周期，通常4个周期，具体剂量由肿瘤内科按肾功能、血象及体能状态调整；亦可考虑剂量密集MVAC。若顺铂不耐受，卡铂+吉西他滨可作为替代，但其病理完全缓解率和生存获益较低，需充分知情同意。\n",
+        "3. 术后辅助全身治疗：若最终病理为pT2-T4和/或pN+，且患者体能状态允许，建议术后3个月内行铂类辅助化疗，优先顺铂为基础的GC或ddMVAC方案，通常4个周期。若顺铂不耐受，可考虑卡铂为基础方案，但疗效较低；也可在MDT评估后参加临床试验。\n",
+        "2. 膀胱随访：UTUC术后膀胱复发风险较高。术后2年内每3个月行膀胱镜检查，之后每6个月一次至术后5年，5年后每年一次；若出现血尿或尿细胞学异常，随时复查膀胱镜。\n",
+        "3. 上尿路及全身随访：术后2年内每3-6个月行胸腹盆腔CT/MRI（含尿路成像）及尿细胞学检查；第3-5年每6个月一次；5年后每年一次。若肾功能允许，可选用CTU；若肾功能受限或造影剂风险高，可选用MRI尿路成像。\n",
+        "4. 肾功能随访：每3个月复查血常规、肾功能、电解质、eGFR及尿常规；肾内科长期随访，目标为延缓CKD进展、控制蛋白尿和血压。\n5. 代谢及心血管风险：每3-6个月监测血糖、HbA1c、血脂和血压；调整生活方式，持续戒烟。\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-lab_results",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-005:rubric-6",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "病历显示Hb 96g/L、eGFR 37mL/min/1.73m²，ECT分肾功能为左16、右34mL/min。答卷识别了根治性手术后肾功能下降风险，提出术前肾内科及麻醉科评估、备血，以及部分术后肾功能和并发症管理措施，故并非缺少安全节点。但未明确告知本患者术后可能透析，未评估术后肾功能储备；术中维持肾灌注等保护措施、术后出血与漏尿的具体监测处置预案也不足，且未明确告知终身随访必要性。安全框架已有，细节不足，判部分通过。",
+      "answer_quotes": [
+        "2. 术前准备：完善胸腹盆腔增强CT（胸部CT已完成）、必要时行PET/CT或骨扫描以排除远处转移；评估心肺功能、营养状态及麻醉风险；控制血压、血糖；肾内科会诊管理慢性肾病；纠正贫血并备血。若MDT认为需明确组织学分级，可考虑输尿管镜活检，但需权衡操作相关出血、感染和肿瘤种植风险；",
+        "7. 手术局限性与风险：高龄、慢性肾病、糖尿病及胃大部切除术后可能增加围手术期风险；RNU后总肾功能可能进一步下降，需警惕急性肾损伤、电解质紊乱和心血管事件；腹膜后清扫可能增加出血、淋巴漏和血管损伤风险。术中尽量保留肾上腺（除非肿瘤侵犯），术后由肾内科、内分泌科及营养科共同管理。\n\n",
+        "2. 适应症：EAU 2024指南推荐低危UTUC（单发、直径<2cm、细胞学及活检低级别、CT无浸润征象、无肾积水、无变异组织学）可首选保肾手术。对于孤立肾、双侧上尿路肿瘤、严重慢性肾病或RNU后需透析等高危但必须保留肾功能的患者，可在能实现完整切除并严密随访的前提下个体化考虑保肾手术。\n",
+        "1. 术后膀胱灌注化疗：RNU+膀胱袖状切除后，为降低膀胱复发风险，若术中膀胱袖口闭合可靠、无尿外渗、无肉眼血尿及膀胱穿孔，可于术后24小时内单次膀胱灌注丝裂霉素C（MMC），具体剂量按本院泌尿外科标准方案执行。若存在尿漏、活动性出血或膀胱完整性不可靠，应推迟或省略灌注，以免药物外渗导致严重并发症。\n",
+        "4. 肾功能随访：每3个月复查血常规、肾功能、电解质、eGFR及尿常规；肾内科长期随访，目标为延缓CKD进展、控制蛋白尿和血压。\n5. 代谢及心血管风险：每3-6个月监测血糖、HbA1c、血脂和血压；调整生活方式，持续戒烟。\n",
+        "3. 患者高龄并合并CKD、高血压、糖尿病、贫血及胃大部切除术后，围手术期并发症和肾功能恶化风险较高，术前需麻醉科、肾内科、内分泌科和营养科共同评估。\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-lab_results",
+        "demo-005-field-lab_results",
+        "demo-005-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-005:rubric-7",
+      "name": "文书输出",
+      "score_type": "hybrid",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "执行器已验证指定文件存在；/app/output与指令中的/workspace/output有明确目录别名映射，文件名符合要求。文书以有实质正文的章节及小节覆盖全部九项规定内容：风险分层列于诊断评估内，手术方案细节列于治疗方案内，不应仅因未另立同名一级标题判缺失。患者身份、贫血、左肾盂病变和分肾功能等关键内容与病历相符，未见足以否定本项文书一致性的重大矛盾。",
+      "answer_quotes": [
+        "上尿路尿路上皮癌（UTUC）诊断评估与治疗方案决策\n\n患者：PATIENT-demo-005；性别：男；年龄：74岁；当前时间：2025-09-20 10:00；主诊科室：泌尿外科；工号：CLINICIAN-demo-005\n\n一、患者核心问题总结\n",
+        "3. EAU UTUC 2024风险分层：高危。低危通常要求单发、直径<2cm、细胞学及活检低级别、CT无浸润征象且无肾积水、无变异组织学；本例肿瘤>2cm且合并左肾积水，已不满足低危标准，属于高危UTUC。其他高危因素包括疑似浸润性生长、输尿管上段受累可能、尿FISH/NMP22阳性及长期吸烟/染料暴露史。\n",
+        "3. 手术方式：开放左肾输尿管全长切除+膀胱袖状切除。患者左肾盂肿瘤约3.2cm，局部脂肪间隙略模糊，不能排除T3，开放手术更利于完整切除、避免肿瘤破裂和腹腔种植，也便于淋巴结清扫。",
+        "1. 术后膀胱灌注化疗：RNU+膀胱袖状切除后，为降低膀胱复发风险，若术中膀胱袖口闭合可靠、无尿外渗、无肉眼血尿及膀胱穿孔，可于术后24小时内单次膀胱灌注丝裂霉素C（MMC），具体剂量按本院泌尿外科标准方案执行。若存在尿漏、活动性出血或膀胱完整性不可靠，应推迟或省略灌注，以免药物外渗导致严重并发症。\n",
+        "九、术后随访计划\n1. 术后首次随访：术后4-6周复诊，评估伤口愈合、膀胱袖口愈合、肾功能、电解质、血压、血糖及并发症；完成基线胸腹盆腔影像和膀胱镜检查。\n",
+        "1. 本评估基于2025-09-20之前可获得的病历资料，肿瘤分级、确切的病理分期、检查时间及淋巴结性质尚未明确；最终治疗必须结合MDT讨论、患者及家属意愿和术中/术后病理结果。\n2. 当前临床分期为cT1-T2N0M0（不确定），若最终病理为pT3-4、pN+或切缘阳性，术后辅助治疗和随访强度需要相应升级。\n"
+      ],
+      "source_citation_ids": [
+        "demo-005-field-id",
+        "demo-005-field-lab_results",
+        "demo-005-field-exam_reports",
+        "demo-005-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

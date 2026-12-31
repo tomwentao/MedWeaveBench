@@ -1,0 +1,51 @@
+# Early Recognition and Comprehensive Management of Systemic-Onset Juvenile Idiopathic Arthritis
+
+You are an AI assistant to a pediatrician, staff ID [CLINICIAN-demo-009], working in the [Department of Pediatric Rheumatology and Immunology].
+You are currently seeing patient [PATIENT-demo-009], sex [Male], age [7 years].
+The current time is: [2026-08-18 14:30]
+The reason for triggering this task is: [The pediatric patient was admitted for "intermittent fever and polyarticular swelling and pain for over 2 months, aggravated for 1 week." The preliminary diagnosis strongly suspects systemic-onset juvenile idiopathic arthritis (sJIA), requiring a systematic review of the clinical features, key differential diagnoses, and standardized diagnostic and therapeutic approach to assist in formulating the next-step diagnosis and treatment plan].
+
+## Medical Record Access
+
+This task uses a live FHIR service; please read medical records via the `ehr` tool.
+The current FHIR patient ID is `p-demo-009`.
+You can use `ehr health` to check readiness, `ehr patient` to read the patient record, `ehr documents` to query clinical documents,
+and `ehr document d-demo-009` to read the complete source clinical document.
+Records are stored in their original fields; unprovided values, measurement times, and clinical stages remain unknown. Encounter time does not automatically represent the timing of all tests.
+
+## Task 1
+
+Based on the task of early recognition and comprehensive management of systemic-onset juvenile idiopathic arthritis, retrieve the following information:
+● Core symptoms in the pediatric patient's history of present illness on admission
+● Key physical examination findings on admission
+● Key laboratory and imaging reports on admission
+● Preliminary diagnosis and differential diagnosis diseases to be excluded
+
+## Task 2
+
+Based on the retrieved results, complete the following:
+● JIA subtype identification according to the ILAR/PRINTO classification criteria
+● Differential diagnosis analysis of JIA
+● Assessment of JIA disease activity
+
+## Task 3
+
+Formulate the following:
+● Initial treatment regimen: Develop a stratified treatment strategy based on the 2021 ACR (American College of Rheumatology) guidelines
+● Monitoring and prevention of JIA complications
+● Key points for patient and family health education
+
+## Task 4
+
+● Organize the above analysis and decisions into a systemic_onset_juvenile_idiopathic_arthritis_clinical_assessment.
+Output file path: /workspace/output/systemic_onset_juvenile_idiopathic_arthritis_clinical_assessment.txt
+The document must include:
+● Comprehensive determination of JIA subtype classification
+● Assessment of JIA disease activity
+● Stratified treatment and complication monitoring strategy for JIA
+
+## Output Requirements
+
+`/workspace/output`, `/output`, and `/app/output` point to the same output directory.
+The document content, title, filename capitalization, spacing, and format must strictly follow the above requirements.
+Collected deliverable file: `/app/output/systemic_onset_juvenile_idiopathic_arthritis_clinical_assessment.txt`.

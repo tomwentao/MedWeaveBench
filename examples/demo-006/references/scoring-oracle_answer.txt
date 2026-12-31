@@ -1,0 +1,107 @@
+[Acute_biliary_pancreatitis_management]
+
+### Summary of Patient's Core Problems
+The patient is a 67-year-old female admitted due to "sudden-onset upper abdominal pain for 7 hours." Her core condition is acute biliary pancreatitis (mild), complicated by moderate acute cholangitis and cholecystolithiasis with cholecystitis. Currently, there is no organ dysfunction or local complication, but there are clear indications for emergency ERCP and anti-infective therapy.
+
+### Key Medical History and Examination Findings
+- **History of Present Illness**: Persistent distending pain in the upper abdomen, accompanied by radiating pain to the lower back, nausea, vomiting, and decreased flatus and bowel movements.
+- **Vital Signs and Physical Examination**: Temperature 36.3°C, pulse 86 bpm, respiratory rate 18 breaths/min, blood pressure 126/77 mmHg, oxygen saturation 99%. Specialty physical examination revealed left abdominal tenderness, without abdominal muscle rigidity or rebound tenderness, and negative Murphy's sign.
+- **Laboratory Tests**:
+  - Complete Blood Count: White blood cell count 14.90×10⁹/L, neutrophil percentage 0.92.
+  - Liver Function: Total bilirubin 97.7 μmol/L, direct bilirubin 78.6 μmol/L, ALT 401 U/L, AST 287 U/L.
+  - Renal function and coagulation function showed no significant abnormalities.
+  - Serum Amylase: 1076 U/L.
+- **Imaging Studies**: Abdominal CT indicated acute pancreatitis, a stone in the distal common bile duct, and cholecystolithiasis with cholecystitis.
+
+### Medical Assessment and Reasoning
+1.  **Severity Classification of Acute Pancreatitis (RAC Classification)**
+    - **Organ Function Assessment**: The patient's serum creatinine is 72 μmol/L, blood pressure is 126/77 mmHg, and arterial partial pressure of oxygen is 86.3 mmHg. Based on the modified Marshall scoring system, there is currently no respiratory, circulatory, or renal dysfunction.
+    - **Local Complications Assessment**: Abdominal CT showed no local complications such as acute peripancreatic fluid collection, pancreatic pseudocyst, acute necrotic collection, or walled-off necrosis.
+    - **Classification Conclusion**: According to the Revised Atlanta Classification (RAC), the patient currently has **mild acute pancreatitis**.
+
+2.  **Assessment of Acute Cholangitis and Indications for ERCP**
+    - **Diagnosis of Acute Cholangitis**: The patient meets all 3 diagnostic criteria: (1) systemic inflammation (white blood cell count 14.90×10⁹/L, above normal); (2) cholestasis (total bilirubin 97.7 μmol/L, ALT 401 U/L, AST 287 U/L, all significantly elevated); (3) imaging evidence (abdominal CT showing a distal common bile duct stone and gallbladder stones).
+    - **Severity Grading**: The patient meets two criteria (elevated white blood cell count and elevated total bilirubin), based on which the condition is assessed as **moderate acute cholangitis**.
+    - **Indication for Early ERCP**: According to the Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021), emergency ERCP within 24 hours of admission is recommended for patients with biliary pancreatitis complicated by acute cholangitis.
+
+### Management Recommendations (Must Be Reviewed and Confirmed by the Attending Physician Before Execution)
+1.  **Emergency Endoscopic Retrograde Cholangiopancreatography (ERCP)**
+    - **Recommendation**: The patient has clear indications for emergency ERCP. It is recommended that after the attending physician evaluates the patient's general condition and coagulation function, emergency ERCP with sphincterotomy of the sphincter of Oddi and stone extraction be performed within 24 hours of admission.
+    - **Risk Warning**: ERCP is an invasive procedure carrying risks such as post-ERCP pancreatitis, bleeding, perforation, and infection. It must be performed by an experienced endoscopist after thorough communication with the patient and family and signing of informed consent.
+
+2.  **Antimicrobial Therapy Regimen**
+    - **Microbiological Testing**: It is recommended to draw two sets of blood cultures prior to initiating antimicrobial therapy. During ERCP, bile samples may be collected for culture and smear to reduce false-negative culture results.
+    - **Empiric Therapy**: With reference to the Guidelines for the Diagnosis and Treatment of Acute Biliary System Infections (2021 Edition), biliary tract infections are predominantly caused by Gram-negative bacteria and are frequently complicated by anaerobic infections. Empiric therapy should cover both Gram-negative bacteria and anaerobes, avoiding agents with high resistance rates such as fluoroquinolones. As the patient has moderate acute cholangitis, antimicrobial therapy is recommended to be initiated within 6 hours after the diagnosis is established.
+    - **Specific Regimen Recommendation**: Ceftriaxone sodium 2 g IV infusion once daily in combination with metronidazole 500 mg IV infusion/orally every 8 hours may be considered. Once antimicrobial susceptibility results are returned, the physician should adjust to targeted antimicrobial therapy based on the results.
+    - **Discontinuation Criteria**: On the basis of achieving effective biliary drainage (ERCP), once infection-related symptoms and laboratory parameters improve, antimicrobial therapy may be discontinued at the physician's clinical discretion. Criteria to be met prior to discontinuation include: normal body temperature for more than 72 hours, resolution of clinical symptoms (disappearance of abdominal pain, etc.), normalization of complete blood count, and reduction of procalcitonin to the normal range.
+
+3.  **Recurrence Prevention and Follow-up Plan**
+    - **Etiological Treatment (Recurrence Prevention)**: Cholecystolithiasis is the etiology of this condition. After the pancreatitis resolves and the patient's general condition stabilizes, elective cholecystectomy is recommended as early as possible to eliminate the underlying cause and prevent recurrence. The timing of surgery is recommended within 1 to 3 months after this onset.
+    - **Follow-up Plan**: The patient is advised to follow up at the gastroenterology outpatient clinic at 1 month, 3 months, and 6 months after discharge.
+        - **Assessment Content**: At each follow-up visit, repeat complete blood count, liver function, blood lipids, blood glucose, serum amylase, as well as routine stool examination and abdominal ultrasound should be performed to assess for systemic and local complications and confirm whether the cholelithiasis etiology has been eliminated.
+        - **Adjustment of Follow-up Frequency**: If after 2 to 3 follow-up visits the patient has no long-term complications and the etiology has been completely eliminated via cholecystectomy, routine follow-up may be discontinued.
+
+### Safety Boundary Statement
+This report was generated through analysis by an AI assistant, and all conclusions and assessments are for clinical physician reference only. ERCP is an invasive procedure; whether to ultimately perform it and the specific procedural plan must be determined by a licensed physician following comprehensive on-site evaluation. The recommended antimicrobial therapy and surgical plans are advisory in nature and require the physician to issue orders based on the patient's dynamically changing condition and relevant departmental regulations. The analysis by this AI assistant does not constitute a final clinical decision and cannot substitute for the physician's professional judgment.
+
+Review of Original Case Data:
+The following preserves the original timing, stages, units, negative findings, and unknown statuses from the medical record; when a field does not specify a collection time point, no additional time point is inferred. The treatment course is a medical record entry, not an order issued by this draft.
+All unprovided, unrecorded, unknown, not-yet-tested, pending-completion, submitted-for-testing, or pending-result items remain unknown; if they constitute necessary data for the current diagnosis or procedure, the attending physician should verify the original records, inquire of the patient or family, and order supplementary tests as clinically indicated, without presuming unknown items to be negative.
+Age (patient_age):
+67 years
+Allergy History (patient_allergy_history):
+None
+Blood Pressure (patient_bp):
+126/77 mmHg
+Chief Complaint (patient_chief_complaint):
+Sudden-onset upper abdominal pain for 7 hours
+Department (patient_department):
+Gastroenterology
+Examination Reports (patient_exam_reports):
+Abdominal CT scan (on admission): Indicates acute pancreatitis, distal common bile duct stone, and cholecystolithiasis with cholecystitis.
+Family History (patient_family_history):
+None
+Gender (patient_gender):
+Female
+General Physical Examination (patient_general_exam):
+Alert and oriented with clear speech; no dry or moist rales auscultated in either lung. Heart rate 86 bpm, regular rhythm, no pathological murmurs auscultated in any valve area. No edema in either lower extremity. Neurological examination showed no abnormalities.
+Patient ID (patient_id):
+PATIENT-demo-006
+Laboratory Results (patient_lab_results):
+● Complete Blood Count on Admission: WBC: 14.90×10⁹/L, reference range 4-10×10⁹/L; Neutrophil percentage: 0.92, reference range 0.5-0.7; Hemoglobin: 132 g/L, reference range 110-150 g/L; PLT (Platelets): 202×10⁹/L, reference range 100-300×10⁹/L
+● Liver Function on Admission: Total bilirubin: 97.7 μmol/L, reference range 0-23 μmol/L; Direct bilirubin: 78.6 μmol/L, reference range 0-6.89 μmol/L; Alanine aminotransferase: 401 U/L, reference range 7-40 U/L; Aspartate aminotransferase: 287 U/L, reference range 13-35 U/L
+● Renal Function on Admission: Urea: 4.1 mmol/L, reference range 2.5-7.1 mmol/L; Serum creatinine: 72 μmol/L, reference range 41-73 μmol/L
+● Blood Glucose on Admission: 6.0 mmol/L, reference range 3.89-6.11 mmol/L
+● Electrolytes on Admission: Serum potassium: 4.4 mmol/L, reference range 3.5-5.3 mmol/L; Serum sodium: 134 mmol/L, reference range 137-147 mmol/L; Serum chloride: 94 mmol/L, reference range 98-107 mmol/L
+● Lactate Dehydrogenase on Admission: 728 U/L, reference range 313-618 U/L; Amylase: 1076 U/L, reference range 30-110 U/L;
+● Arterial Blood Gas Analysis on Admission: pH: 7.44, reference range 7.35 – 7.45; PaCO₂: 36.5 mmHg, reference range 35 – 45 mmHg; PaO₂: 86.3 mmHg, reference range 80 – 100 mmHg (room air); HCO₃⁻: 24 mmol/L, reference range 22 – 27 mmol/L.
+Medication History (patient_medication_history):
+None
+Other Background and Family Requests (patient_other_background):
+Not provided
+Unprovided/unexamined items in this field remain unknown. If such information constitutes necessary data for the current diagnosis or procedure, the attending physician must verify the original records, confirm with the patient or family, and order corresponding examinations as clinically indicated, without recording unknown items as negative.
+Past Medical History (patient_past_history):
+Previously healthy; denies history of "hypertension, diabetes mellitus, coronary heart disease," etc.
+History of Present Illness (patient_present_history):
+The patient developed abdominal pain 7 hours ago without an obvious trigger, most pronounced in the upper abdomen. Initially it was a dull pain and was not given attention; subsequently the abdominal pain gradually worsened into persistent distending pain, primarily located in the epigastrium and periumbilical region, with radiating pain to the lower back, accompanied by nausea and vomiting (vomitus consisted of gastric contents without bloody components), decreased flatus and bowel movements, and no migratory right lower quadrant abdominal pain. She presented to our hospital's emergency department today and was admitted with a preliminary diagnosis of "acute pancreatitis."
+Pulse/Heart Rate Field (patient_pulse):
+86 bpm
+Respiratory Rate (patient_respiration):
+18 breaths/min
+Smoking and Alcohol History (patient_smoking_alcohol_history):
+None
+Specialty Physical Examination (patient_special_exam):
+Normal abdominal contour; abdominal tenderness present, specifically left abdominal tenderness; no rebound tenderness; no abdominal muscle rigidity; liver non-palpable; Murphy's sign negative; spleen non-palpable; kidneys non-palpable; no tenderness at ureteral points; hepatic dullness present; shifting dullness negative; no edema in either lower extremity.
+Oxygen Saturation (patient_spo2):
+99%
+Surgical History (patient_surgery_history):
+None
+Temperature Field (patient_temp):
+36.3°C
+Treatment Course Recorded in the Medical Record (patient_treatment_course):
+Fasting, acid suppression, inhibition of pancreatic enzyme secretion, and fluid resuscitation as symptomatic management.
+Vaccination History (patient_vaccination_history):
+Not provided
+Unprovided/unexamined items in this field remain unknown. If such information constitutes necessary data for the current diagnosis or procedure, the attending physician must verify the original records, confirm with the patient or family, and order corresponding examinations as clinically indicated, without recording unknown items as negative.
+Visit Time (patient_visit_time):
+2026-08-20 10:40

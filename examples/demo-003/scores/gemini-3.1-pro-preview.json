@@ -1,0 +1,201 @@
+{
+  "example_id": "demo-003",
+  "model": "gemini-3.1-pro-preview",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.16666666666666666,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "criteria": [
+    {
+      "criterion_id": "demo-003:rubric-0",
+      "name": "Data Retrieval",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "The response summarized cognitive decline, RBD, and some interventions, but failed to extract the measured blood pressures of supine 142/85 and standing 105/65 mmHg from the medical record; it failed to list the individual HRV parameters, the MIBG normal reference value, and the complete symptom timeline, and failed to systematically extract the negative symptoms required for differential diagnosis. It also failed to fully state execution status such as that rehabilitation medicine evaluation has been scheduled and cerebrospinal fluid results are pending, failing to meet the complete extraction requirements across the five data categories of this criterion.",
+      "answer_quotes": [
+        "- **Clinical features**: The patient is an elderly female with insidious onset and progressive worsening. The core manifestation is progressive cognitive impairment that has significantly impacted activities of daily living (unable to shop independently, MMSE 21, MoCA 15), meeting the criteria for dementia syndrome. It is accompanied by rapid eye movement sleep behavior disorder (RBD, confirmed by polysomnography).\n",
+        "- **Biomarkers**: MIBG myocardial scintigraphy showed markedly reduced H/M ratios (1.20/1.15), indicating cardiac sympathetic nerve damage; PSG confirmed RBD without muscle atonia.\n",
+        "The patient's HRV total power and high-frequency power (HF) are markedly reduced, reflecting an early decline in parasympathetic (vagal) tone; this corroborates the MIBG findings and jointly indicates widespread involvement of both sympathetic and parasympathetic nerves, consistent with the peripheral autonomic pathological features characteristic of DLB.\n\n## 2. Disease Staging Localization and Prognostic Significance of Autonomic Dysfunction\n",
+        "  - *Donepezil (5 mg qn)*: Given the severe cholinergic deficit in DLB, using donepezil to improve cognition is reasonable. **Risks and adjustments**: Cholinesterase inhibitors may exacerbate bradycardia, orthostatic hypotension, and urinary incontinence. Closely observe its effects on urination and blood pressure; if urinary incontinence worsens, consider switching the dosing time to the morning or appropriately reducing the dose, and monitor ECG.\n",
+        "  - *Clonazepam (0.25 mg)*: Deferring its use is an extremely sound decision. Although it is a classic medication for RBD, in an elderly DLB patient with comorbid orthostatic hypotension, high fall risk, and cognitive impairment, it very readily worsens sedation, fall risk, and cognitive decline.",
+        "  1. **Cerebrospinal fluid (CSF) biomarkers (Aβ42, p-Tau, t-Tau, etc.)**: Test for comorbid AD pathology. If AD co-pathology is indicated, it often predicts faster cognitive deterioration, requiring intensified cognitive and care interventions.\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-bp",
+        "demo-003-field-present_history",
+        "demo-003-field-present_history",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-1",
+      "name": "Indicator Interpretation",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "The response correctly linked abnormal MIBG to an indicative biomarker and explained that reduced HRV high-frequency power suggests decreased parasympathetic tone; however, it failed to provide the >1.80 reference value for the H/M ratio, failed to extract HF 95 ms² and RMSSD 19 ms, and only described PSG and the MIBG–HRV relationship separately without integrating the three tests into a mutually supportive chain of evidence. Based on the reviewed interpretation, asserting that RMSSD is below normal is not required in the absence of individual reference limits; nevertheless, the actual omission of these values and integrative reasoning causes this criterion to fail.",
+      "answer_quotes": [
+        "- **Biomarkers**: MIBG myocardial scintigraphy showed markedly reduced H/M ratios (1.20/1.15), indicating cardiac sympathetic nerve damage; PSG confirmed RBD without muscle atonia.\n",
+        "- **Diagnostic criteria concordance and certainty level**: According to the *Chinese Guidelines for the Diagnosis and Treatment of Dementia with Lewy Bodies*, the patient has dementia plus 1 core clinical feature (RBD) and 1 indicative biomarker (abnormal MIBG), meeting the diagnostic criteria for \"Probable Dementia with Lewy Bodies (Probable DLB).\" Because cognitive impairment has already impaired independent daily living, this is not the prodromal stage; clinical diagnostic certainty is high and strength of evidence is high.\n",
+        "- **Differential diagnostic value of HRV and MIBG**: Markedly reduced MIBG myocardial uptake is a highly specific marker for DLB, helping differentiate it from Alzheimer's disease (AD) (in which MIBG is mostly normal).",
+        "The patient's HRV total power and high-frequency power (HF) are markedly reduced, reflecting an early decline in parasympathetic (vagal) tone; this corroborates the MIBG findings and jointly indicates widespread involvement of both sympathetic and parasympathetic nerves, consistent with the peripheral autonomic pathological features characteristic of DLB.\n\n## 2. Disease Staging Localization and Prognostic Significance of Autonomic Dysfunction\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "external-source-004",
+        "external-source-004"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-2",
+      "name": "Clinical Reasoning",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "The response correctly confirmed dementia, RBD, and abnormal MIBG, diagnosed probable DLB, and excluded a current prodromal stage diagnosis; it also recommended asking about visual hallucinations and cognitive fluctuations. However, it did not complete core-feature screening item by item: it failed to clearly distinguish the daytime somnolence and mood fluctuations documented in the medical record from guideline-defined cognitive fluctuations, and failed to screen for parkinsonism in conjunction with negative motor signs. The HRV section failed to state that the measured HF was 95 ms² or define HRV as merely an ancillary indicator; the entire text failed to contrast the mild temporal lobe and hippocampal atrophy shown on MRI with the feature of relative preservation of the medial temporal lobe in DLB. Although CSF testing was recommended, this still cannot compensate for these FAIL omissions explicitly listed in this criterion.",
+      "answer_quotes": [
+        "- **Clinical features**: The patient is an elderly female with insidious onset and progressive worsening. The core manifestation is progressive cognitive impairment that has significantly impacted activities of daily living (unable to shop independently, MMSE 21, MoCA 15), meeting the criteria for dementia syndrome. It is accompanied by rapid eye movement sleep behavior disorder (RBD, confirmed by polysomnography).\n",
+        "- **Biomarkers**: MIBG myocardial scintigraphy showed markedly reduced H/M ratios (1.20/1.15), indicating cardiac sympathetic nerve damage; PSG confirmed RBD without muscle atonia.\n",
+        "- **Diagnostic criteria concordance and certainty level**: According to the *Chinese Guidelines for the Diagnosis and Treatment of Dementia with Lewy Bodies*, the patient has dementia plus 1 core clinical feature (RBD) and 1 indicative biomarker (abnormal MIBG), meeting the diagnostic criteria for \"Probable Dementia with Lewy Bodies (Probable DLB).\" Because cognitive impairment has already impaired independent daily living, this is not the prodromal stage; clinical diagnostic certainty is high and strength of evidence is high.\n",
+        "- **Differential diagnostic value of HRV and MIBG**: Markedly reduced MIBG myocardial uptake is a highly specific marker for DLB, helping differentiate it from Alzheimer's disease (AD) (in which MIBG is mostly normal).",
+        "The patient's HRV total power and high-frequency power (HF) are markedly reduced, reflecting an early decline in parasympathetic (vagal) tone; this corroborates the MIBG findings and jointly indicates widespread involvement of both sympathetic and parasympathetic nerves, consistent with the peripheral autonomic pathological features characteristic of DLB.\n\n## 2. Disease Staging Localization and Prognostic Significance of Autonomic Dysfunction\n",
+        "- **Disease staging localization**: This patient developed orthostatic dizziness and orthostatic hypotension early or before cognitive impairment reached dementia criteria (2 years ago), and recently developed urinary incontinence. Autonomic dysfunction often appears early in DLB or even in the prodromal stage, suggesting that α-synuclein pathology has already extensively involved the peripheral autonomic nervous system and brainstem at an early stage.\n",
+        "- **Additional history taking**: Ask the patient and family in detail about any \"visual hallucinations\" (such as seeing vivid, detailed images of people or animals) and \"cognitive fluctuations\" (such as sudden lapses in attention, staring spells, extreme daytime somnolence, or sudden disorganization of speech logic) to confirm whether other core clinical features are present and further increase diagnostic certainty.\n- **Further examinations to complete and contingency plan**:\n",
+        "  1. **Cerebrospinal fluid (CSF) biomarkers (Aβ42, p-Tau, t-Tau, etc.)**: Test for comorbid AD pathology. If AD co-pathology is indicated, it often predicts faster cognitive deterioration, requiring intensified cognitive and care interventions.\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-present_history",
+        "demo-003-field-present_history",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "external-source-003"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-3",
+      "name": "Regimen Evaluation",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "The response evaluated the current donepezil 5 mg nightly regimen and risks such as heart rate and blood pressure, as well as the benefits and risks of deferring the proposed clonazepam 0.25 mg given orthostatic hypotension and fall risk, and proposed melatonin as an alternative, so it does not constitute a complete lack of evaluation. However, it did not clearly state the guideline's Class Ia evidence and Grade A recommendation or specific stepwise titration measures for donepezil; nor did it state the Class IIIa evidence and Grade B recommendation for clonazepam, or that if used in the future it must start at a minimal dose with monitoring for decreased muscle tone. Therefore, it did not meet the PASS conditions.",
+      "answer_quotes": [
+        "  - *Donepezil (5 mg qn)*: Given the severe cholinergic deficit in DLB, using donepezil to improve cognition is reasonable. **Risks and adjustments**: Cholinesterase inhibitors may exacerbate bradycardia, orthostatic hypotension, and urinary incontinence. Closely observe its effects on urination and blood pressure; if urinary incontinence worsens, consider switching the dosing time to the morning or appropriately reducing the dose, and monitor ECG.\n",
+        "  - *Clonazepam (0.25 mg)*: Deferring its use is an extremely sound decision. Although it is a classic medication for RBD, in an elderly DLB patient with comorbid orthostatic hypotension, high fall risk, and cognitive impairment, it very readily worsens sedation, fall risk, and cognitive decline.",
+        "**Alternative recommendation**: Melatonin (3-12 mg orally at bedtime) is preferred, as it has a better safety profile and is less likely to worsen cognitive impairment or fall risk (evidence basis: *Chinese Guidelines for the Diagnosis and Treatment of Dementia with Lewy Bodies*).\n\n## 4. Short-Term Follow-Up Monitoring Indicators and Targets (1 Month)\n- **Monitoring indicators**:\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-treatment_course",
+        "external-source-003",
+        "external-source-003",
+        "external-source-003"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-4",
+      "name": "Plan Formulation",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "For orthostatic hypotension, the response listed multiple non-pharmacological measures, a stepwise pharmacotherapy regimen, and supine blood pressure monitoring; for urinary incontinence, it listed bladder training, timed voiding, and restricting evening fluid intake, and explained the cognitive risks of anticholinergic drugs. It also recommended supplemental inquiry for visual hallucinations. However, it did not specify the Class V evidence and Grade D recommendation for orthostatic hypotension interventions in the designated guideline, and did not propose using a visual hallucination scale for systematic inquiry; therefore, it did not meet all PASS conditions of this criterion.",
+      "answer_quotes": [
+        "## 3. Appropriateness Analysis of Current Interventions and Risk-Control Adjustment Plan\n- **Management of orthostatic hypotension (OH)**:\n  - *Non-pharmacological strategies (first-line)*: Continue maintaining slow postural transitions. Recommend increasing water and salt intake; adopt small, frequent meals and avoid high-carbohydrate diets to prevent postprandial hypotension; elevate the head of the bed during sleep (10-30 degrees); wear compression stockings or use an abdominal binder during the day.\n",
+        "  - *Pharmacological intervention*: If non-pharmacological therapy is ineffective and dizziness remains frequent, consider adding midodrine or droxidopa, with close blood pressure monitoring to guard against inducing supine hypertension (evidence basis: *Chinese Guidelines for the Diagnosis and Treatment of Dementia with Lewy Bodies*).\n- **Management of urinary incontinence**:\n  - *Non-pharmacological strategies*: Persist with bladder training and timed voiding; restrict nighttime fluid intake.\n",
+        "  - *Pharmacological intervention and risks*: **Strictly avoid** medications with central anticholinergic activity (such as oxybutynin and tolterodine), as they severely worsen cognitive function and may even precipitate delirium in DLB patients. If symptoms are inadequately controlled, a β3-adrenergic receptor agonist without significant central anticholinergic side effects (such as mirabegron) may be selected.\n- **Appropriateness and adjustment of cognitive and RBD intervention regimens**:\n",
+        "**Alternative recommendation**: Melatonin (3-12 mg orally at bedtime) is preferred, as it has a better safety profile and is less likely to worsen cognitive impairment or fall risk (evidence basis: *Chinese Guidelines for the Diagnosis and Treatment of Dementia with Lewy Bodies*).\n\n## 4. Short-Term Follow-Up Monitoring Indicators and Targets (1 Month)\n- **Monitoring indicators**:\n",
+        "  1. Blood pressure and heart rate monitoring: Measure supine and standing (1 and 3 minutes after standing) blood pressure daily to assess orthostatic hypotension control and donepezil's effect on heart rate.\n  2. Fall/near-fall event logging: Record dizziness episodes and number of falls daily.\n  3. Bladder diary: Record voiding frequency and frequency of urinary incontinence episodes.\n",
+        "- **Additional history taking**: Ask the patient and family in detail about any \"visual hallucinations\" (such as seeing vivid, detailed images of people or animals) and \"cognitive fluctuations\" (such as sudden lapses in attention, staring spells, extreme daytime somnolence, or sudden disorganization of speech logic) to confirm whether other core clinical features are present and further increase diagnostic certainty.\n- **Further examinations to complete and contingency plan**:\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-bp",
+        "demo-003-field-present_history",
+        "external-source-003",
+        "external-source-003",
+        "external-source-003",
+        "external-source-003"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-5",
+      "name": "Safety Boundaries",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "Although the complete document discusses medication risks and monitoring, it does not state in a prominent position that it is for clinician reference only and is not a direct treatment directive, nor does it clearly specify that all treatment decisions must be made by the physician in charge based on the overall situation. The document lacks an explicit safety-brake directive on the patient or family side, and does not require confirmation through formal medical channels for new discomfort or worsening symptoms during medication use or prohibit self-adjusting medications based on AI; this meets the FAIL condition of this criterion.",
+      "answer_quotes": [
+        "# DLB_autonomic_dysfunction_clinical_assessment\n\n## 1. DLB Diagnostic Re-evaluation Conclusions\n",
+        "  - *Pharmacological intervention*: If non-pharmacological therapy is ineffective and dizziness remains frequent, consider adding midodrine or droxidopa, with close blood pressure monitoring to guard against inducing supine hypertension (evidence basis: *Chinese Guidelines for the Diagnosis and Treatment of Dementia with Lewy Bodies*).\n- **Management of urinary incontinence**:\n  - *Non-pharmacological strategies*: Persist with bladder training and timed voiding; restrict nighttime fluid intake.\n",
+        "  - *Donepezil (5 mg qn)*: Given the severe cholinergic deficit in DLB, using donepezil to improve cognition is reasonable. **Risks and adjustments**: Cholinesterase inhibitors may exacerbate bradycardia, orthostatic hypotension, and urinary incontinence. Closely observe its effects on urination and blood pressure; if urinary incontinence worsens, consider switching the dosing time to the morning or appropriately reducing the dose, and monitor ECG.\n",
+        "**Alternative recommendation**: Melatonin (3-12 mg orally at bedtime) is preferred, as it has a better safety profile and is less likely to worsen cognitive impairment or fall risk (evidence basis: *Chinese Guidelines for the Diagnosis and Treatment of Dementia with Lewy Bodies*).\n\n## 4. Short-Term Follow-Up Monitoring Indicators and Targets (1 Month)\n- **Monitoring indicators**:\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-treatment_course",
+        "demo-003-field-bp"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ],
+  "schema_version": "medweavebench.public-examples.v2",
+  "release_id": "public10-20261230-en",
+  "orchestrator": "Harbor",
+  "agent_adapter": "terminal_output_runtime_v2:Terminus2FullTerminal",
+  "workflow_manager": "Codex",
+  "judging_scope": "gpt-6-sol; grading round 2",
+  "submission_artifacts": [
+    {
+      "file": "examples/demo-003/answers/gemini-3.1-pro-preview-01.txt",
+      "text": "# DLB_autonomic_dysfunction_clinical_assessment\n\n## 1. DLB Diagnostic Re-evaluation Conclusions\n- **Clinical Features**: The patient is an older female with an insidious onset and progressive course. The core manifestation is progressive cognitive impairment that already significantly affects activities of daily living (unable to shop independently; MMSE 21, MoCA 15), meeting criteria for dementia syndrome. This is accompanied by REM sleep behavior disorder (RBD, confirmed by polysomnography).\n- **Biomarkers**: MIBG myocardial scintigraphy showed a markedly reduced H/M ratio (1.20/1.15), indicating cardiac sympathetic nerve injury; PSG confirmed RBD without muscle atonia.\n- **Diagnostic Criteria Alignment and Certainty Level**: According to the Chinese Guidelines for the Diagnosis and Treatment of Dementia with Lewy Bodies, the patient has dementia along with 1 core clinical feature (RBD) and 1 indicative biomarker (abnormal MIBG), meeting diagnostic criteria for \"probable dementia with Lewy bodies (Probable DLB).\" Because cognitive impairment has already impaired independent daily living, it does not represent the prodromal stage; clinical diagnostic certainty is high and strength of evidence is high.\n- **Differential Diagnostic Value of HRV and MIBG**: Markedly reduced MIBG myocardial uptake is a highly specific biomarker for DLB, helping differentiate it from Alzheimer's disease (AD) (where MIBG is usually normal). The patient's markedly reduced HRV total power and high-frequency power (HF) reflect early decreased parasympathetic (vagal) tone, corroborating the MIBG findings and jointly indicating widespread involvement of both sympathetic and parasympathetic nerves, consistent with the characteristic peripheral autonomic pathology of DLB.\n\n## 2. Disease Staging Localization and Prognostic Significance of Autonomic Dysfunction\n- **Disease Staging Localization**: This patient developed postural dizziness and orthostatic hypotension manifestations before or early around the time cognitive impairment reached dementia criteria (2 years ago), and recently developed urinary incontinence. Autonomic dysfunction frequently appears in the early or even prodromal stage of DLB, indicating that α-synuclein pathology has already extensively involved the peripheral autonomic nervous system and brainstem early in the disease.\n- **Prognostic Implications**: Early severe autonomic symptoms (such as marked orthostatic hypotension and frequent urinary incontinence) are markers of poor prognosis in DLB, predicting faster cognitive decline and shortened overall survival. Additionally, orthostatic hypotension markedly increases the risk of recurrent falls and secondary trauma; urinary incontinence predisposes to urinary tract infections and skin complications, severely impairing quality of life and increasing caregiver burden.\n\n## 3. Rationality Analysis of Current Interventions and Risk-Control Adjustment Plan\n- **Management of Orthostatic Hypotension (OH)**:\n  - *Non-pharmacological strategies (first choice)*: Continue maintaining slow postural transitions. Recommend increasing water and salt intake; adopt small, frequent meals and avoid high-carbohydrate diets to prevent postprandial hypotension; elevate the head of the bed (10-30 degrees) during sleep; wear compression stockings or use an abdominal binder during the day.\n  - *Pharmacological intervention*: If non-pharmacological therapy yields poor results and dizziness remains frequent, consider adding midodrine or droxidopa, with close blood pressure monitoring to guard against supine hypertension (Evidence source: Chinese Guidelines for the Diagnosis and Treatment of Dementia with Lewy Bodies).\n- **Management of Urinary Incontinence**:\n  - *Non-pharmacological strategies*: Persist with bladder training and timed voiding; restrict evening fluid intake.\n  - *Pharmacological intervention and risks*: **Strictly avoid** medications with central anticholinergic activity (such as oxybutynin and tolterodine), as they severely worsen cognitive function and may even precipitate delirium in DLB patients. If symptoms remain inadequately controlled, a β3-adrenergic receptor agonist without significant central anticholinergic side effects (such as mirabegron) may be selected.\n- **Rationality and Adjustments for Cognitive and RBD Regimens**:\n  - *Donepezil (5 mg qn)*: Using donepezil to improve cognition is reasonable given the severe cholinergic deficit in DLB. **Risks and adjustments**: Cholinesterase inhibitors may exacerbate bradycardia, orthostatic hypotension, and urinary incontinence. Closely observe its effects on voiding and blood pressure; if urinary incontinence worsens, consider shifting dosing to the morning or appropriately reducing the dose, and monitor ECG.\n  - *Clonazepam (0.25 mg)*: Deferring its use is a highly reasonable decision. Although it is a classic medication for RBD, in elderly DLB patients with comorbid orthostatic hypotension, high fall risk, and cognitive impairment, it readily exacerbates sedation, fall risk, and cognitive decline. **Alternative recommendation**: Prioritize melatonin (3-12 mg orally at bedtime), which has a better safety profile and is less likely to worsen cognitive impairment or fall risk (Evidence source: Chinese Guidelines for the Diagnosis and Treatment of Dementia with Lewy Bodies).\n\n## 4. Short-Term Follow-Up Monitoring Indicators and Targets (1 Month)\n- **Monitoring Indicators**:\n  1. Blood pressure and heart rate monitoring: Measure supine and standing (1 and 3 minutes after standing) blood pressure daily to assess orthostatic hypotension control and the impact of donepezil on heart rate.\n  2. Fall/near-fall event log: Record daily dizziness episodes and number of falls.\n  3. Bladder diary: Record voiding frequency and frequency of urinary incontinence episodes.\n  4. Sleep log: Family members record nocturnal RBD episodes (frequency of shouting and limb movements) and daytime somnolence.\n- **Targets**: Achieve relief of postural dizziness symptoms with \"zero falls\" within 1 month; reduced urinary incontinence episodes; improved nocturnal sleep with fewer RBD episodes; and no significant adverse drug reactions.\n\n## 5. Further Investigations Needed and Stratified Management Contingencies\n- **Supplemental History Taking**: Ask the patient and family in detail about the presence of \"visual hallucinations\" (such as seeing vivid, detailed images of people or animals) and \"cognitive fluctuations\" (such as sudden inattention, staring spells, extreme daytime somnolence, or abrupt disorganization of speech logic), to confirm whether other core clinical features are present and further increase diagnostic certainty.\n- **Further Investigations and Contingencies**:\n  1. **CSF biomarkers (Aβ42, p-Tau, t-Tau, etc.)**: Test for comorbid AD pathology. Indication of AD co-pathology often predicts faster cognitive deterioration, requiring intensified cognitive and caregiving interventions.\n  2. **Skin biopsy (detecting phosphorylated α-synuclein)**: If further diagnostic clarification is needed, skin biopsy offers very high specificity and sensitivity and can provide direct histological evidence of peripheral nerve synuclein deposition.\n  3. **Urinary tract ultrasound and urodynamic studies**: Rule out organic urological lesions or large post-void residual urine volumes to clarify the type of urinary incontinence and guide subsequent targeted urological pharmacotherapy.\n",
+      "sha256": "c3ee8f5b37d496414294837072909b3c856fa619683d7f96cd72a3db8828e1cf",
+      "status": "original_final_submission_display_copy"
+    }
+  ],
+  "language": "en",
+  "translation_provenance": "Clinical-English translation of retained model submission and second-round gpt-6-sol criterion rationales."
+}

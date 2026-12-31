@@ -1,0 +1,29 @@
+{
+  "reference_status": "Not independently validated as a full-credit reference answer",
+  "items": [
+    {
+      "version": "generation",
+      "file": "references/generation-source_golden_answer.txt",
+      "kind": "source_reference_answer",
+      "validation": "Not independently validated as a full-credit reference answer"
+    },
+    {
+      "version": "generation",
+      "file": "references/generation-oracle_answer.txt",
+      "kind": "existing_oracle_answer",
+      "validation": "Not independently validated as a full-credit reference answer"
+    },
+    {
+      "version": "scoring",
+      "file": "references/scoring-source_golden_answer.txt",
+      "kind": "source_reference_answer",
+      "validation": "Not independently validated as a full-credit reference answer"
+    },
+    {
+      "version": "scoring",
+      "file": "references/scoring-oracle_answer.txt",
+      "kind": "existing_oracle_answer",
+      "validation": "Not independently validated as a full-credit reference answer"
+    }
+  ]
+}

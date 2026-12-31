@@ -1,0 +1,51 @@
+# Diagnostic Evaluation and Treatment Plan Decision-Making for Upper Tract Urothelial Carcinoma (UTUC)
+
+## Summary of Core Patient Issues
+The patient is a 74-year-old male admitted for "intermittent painless gross hematuria throughout urination for 2 months, worsened for 1 week." He has a past medical history of chronic renal insufficiency, hypertension, and type 2 diabetes mellitus, as well as a long-term smoking history and occupational exposure at a dye factory. A left upper urinary tract mass has now been identified, accompanied by moderate left hydronephrosis and significantly impaired left split renal function; combined with positive urine cytology and FISH, upper tract urothelial carcinoma (UTUC) is highly suspected. The main issues faced are: clarifying the diagnosis and staging of high-risk UTUC, weighing the pros and cons of kidney-sparing versus radical surgery in the setting of multiple comorbidities (especially CKD stage 3b), and perioperative risk management (advanced age, comorbidities, and risk of postoperative renal failure).
+
+## Key Medical History and Examination Results
+1. History of Present Illness and Risk Factors: Gross hematuria for 2 months, worsened for 1 week; 50-year smoking history (currently not quit), 30-year work history at a dye factory (aniline dye exposure).
+2. Past Medical History: Chronic renal insufficiency for 3 years (baseline Cr 150-180 μmol/L), hypertension for 12 years, type 2 diabetes mellitus for 6 years, history of subtotal gastrectomy 40 years ago.
+3. Laboratory Results: Mild-to-moderate anemia (Hb 96 g/L); impaired renal function (Cr 172 μmol/L, eGFR 37 mL/min/1.73 m²); urinalysis positive for occult blood and protein, urinary FISH (+), urinary NMP22 (+), urine cytology showed atypical cells.
+4. Imaging Examinations: CTU showed an irregular mass in the left renal pelvis (approximately 3.2×2.5 cm) with mild enhancement; left proximal ureteral involvement and left pelvicalyceal dilation with hydronephrosis. An enlarged lymph node approximately 1.0 cm in diameter was seen in the left renal hilum, of undetermined nature. No signs of distant metastasis.
+5. Cystoscopy: No bladder abnormalities; pale bloody urine efflux from the left ureteral orifice.
+6. Split Renal Function: ECT showed left kidney GFR 16 mL/min (accounting for approximately 32%), right kidney GFR 34 mL/min (accounting for approximately 68%), total GFR 50 mL/min.
+
+## Diagnosis and Staging Assessment
+1. Diagnosis: Left upper tract urothelial carcinoma (left renal pelvis and proximal ureter), moderate left hydronephrosis; left renal hilar lymphadenopathy to be investigated; chronic kidney disease (CKD stage 3b); mild anemia; essential hypertension; type 2 diabetes mellitus; status post subtotal gastrectomy.
+2. Imaging Features and Grade: CT reveals an ill-defined, mildly enhancing filling defect accompanied by hydronephrosis. Urine cytology shows atypical cells, strongly suggesting a high-grade tumor.
+3. Clinical Stage: cT2-3 N0-1 M0 (large tumor with slightly blurred perinephric fat space, possibly invading surrounding tissues; left renal hilar lymph node pending exclusion of metastasis, no distant metastasis).
+4. Differential Diagnosis: Needs to be differentiated from renal cell carcinoma (protruding into the renal pelvis), renal pelvis blood clot, radiolucent calculi (such as uric acid stones), and specific/non-specific infections (such as renal tuberculosis). In this case, CT shows parenchymal/solid enhancement and urinary FISH and cytology are positive, essentially excluding blood clots and calculi, providing sufficient evidence to confirm UTUC.
+
+## Risk Stratification (Low-Risk / High-Risk)
+According to the EAU UTUC Guidelines (2024 edition), this patient exhibits the following high-risk features:
+1. Maximum tumor diameter > 2 cm (3.2×2.5 cm);
+2. Presence of hydronephrosis on imaging;
+3. Urine cytology showing atypical cells (suggestive of high-grade).
+Conclusion: Definitely high-risk UTUC.
+
+## Treatment Plan Selection and Rationale
+1. Value of Preserving Ipsilateral Renal Function: Left split GFR is only 16 mL/min; it has lost most of its function and does not meet the primary metabolic demands of the body, so its value for preservation is low.
+2. Indications and Contraindications for Conservative/Kidney-Sparing Surgery: Although the patient has CKD (ordinarily a relative/absolute indication for kidney-sparing surgery to prevent postoperative uremia), this case is high-risk UTUC with a large tumor burden and a functionally compromised ipsilateral kidney; the recurrence risk with kidney-sparing surgery is extremely high and it cannot yield renal functional benefit, so kidney preservation is contraindicated.
+3. Indications for Radical Surgery: The standard treatment for high-risk UTUC; for high-risk patients who do not meet conditions for kidney preservation, radical nephroureterectomy + bladder cuff excision should be performed.
+4. Assessment of Indications for Neoadjuvant Chemotherapy: Guidelines recommend routine cisplatin-containing neoadjuvant chemotherapy for high-risk UTUC (especially those with suspected local progression or lymphadenopathy). However, this patient's eGFR is only 37 mL/min/1.73 m², clearly classifying him as cisplatin-unfit; therefore, routine neoadjuvant chemotherapy is not recommended.
+
+## Surgical Plan Details
+1. Procedure Selection, Indications, and Limitations: Planned laparoscopic or robot-assisted left radical nephroureterectomy (entire ureter) + bladder cuff excision + regional lymph node dissection. Indication: High-risk localized/locally advanced UTUC. Limitation: After left nephrectomy, residual renal function (right kidney GFR 34) hovers on the brink of decompensation, increasing the risk of postoperative dialysis.
+2. Surgical Approach: Given that the patient underwent subtotal gastrectomy (Billroth II) 40 years ago, severe intra-abdominal adhesions are highly likely in the upper abdomen; an extraperitoneal approach is preferentially recommended, or a transperitoneal approach with adhesiolysis performed with extreme caution.
+3. Extent of Lymph Node Dissection: Dissection of left renal hilar lymph nodes and para-aortic lymph nodes (from the renal pedicle level down to the inferior mesenteric artery or aortic bifurcation). Given the presence of a 1.0 cm suspicious lymph node, LND has both staging and therapeutic value.
+
+## Postoperative Adjuvant Therapy
+1. Regimen and Necessity of Postoperative Intravesical Chemotherapy: To significantly reduce the risk of intravesical tumor recurrence after UTUC surgery, a single immediate intravesical instillation of a chemotherapeutic agent (such as pirarubicin, epirubicin, or mitomycin) must be administered before catheter removal (typically within 24-48 hours postoperatively), provided there is no intraoperative bladder perforation or severe bleeding.
+2. Postoperative Adjuvant Therapy Regimen: Determined based on postoperative pathological stage. If postoperative pathology confirms pT2-T4 or pN+, because the patient is cisplatin-unfit, postoperative adjuvant immunotherapy (such as Nivolumab) is recommended.
+
+## Follow-Up Plan
+Follow the high-risk UTUC surveillance pathway:
+1. Bladder surveillance: Perform initial cystoscopy and urine cytology at 3 months postoperatively; thereafter every 3-6 months until 2 years; then annually until 5 years.
+2. Imaging surveillance: Perform chest, abdominal, and pelvic CT or CTU every 3-6 months postoperatively (given impaired renal function, non-contrast CT + MR urography may be considered) for 2 years; thereafter annually.
+3. Renal function surveillance: Closely monitor renal function and electrolyte changes every 3 months.
+
+## Safety Boundaries Statement
+1. Renal function risk boundary: After left nephrectomy, total renal function relies entirely on the right kidney. Nephrotoxic drugs are strictly prohibited perioperatively, and effective circulating blood volume must be maintained; preoperative nephrology consultation is required, along with contingency and dialysis plans for sudden acute kidney injury.
+2. Cardiopulmonary and advanced-age-related risks: The patient is elderly and a long-term smoker with diabetes and hypertension, carrying extremely high perioperative risks of cardiovascular/cerebrovascular events and deep vein thrombosis. Strict smoking cessation, strict control of blood pressure and blood glucose preoperatively, and early postoperative thromboprophylaxis such as anticoagulation are mandatory.
+3. Anemia and nutrition: Preoperative moderate anemia is present; crossmatching packed red blood cells and correcting anemia as appropriate are recommended, and meticulous intraoperative technique is required to avoid massive hemorrhage.

@@ -1,0 +1,194 @@
+{
+  "example_id": "demo-002",
+  "model": "kimi-k3",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.25,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "criteria": [
+    {
+      "criterion_id": "demo-002:rubric-0",
+      "name": "Data Retrieval",
+      "score_type": "code-graded",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "category_available_reason_unavailable",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-1",
+      "name": "Indicator Interpretation",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "The response documents the patient's target organ damage and discusses postmenopausal mechanisms and the association between blood pressure and arterial stiffness in women; however, its risk stratification fails to cite the consensus systolic blood pressure risk comparison between women and men using <100 mmHg as the reference and extending to ≥160 mmHg, notably omitting the key datum that stroke risk at 120–129 mmHg in women is equivalent to 140–149 mmHg in men. This triggers an explicit FAIL condition for this item.",
+      "answer_quotes": [
+        "1. Risk Positioning (Incorporating Sex-Difference Data on Female Cardiovascular Risk):\n   Starting in midlife, women exhibit a steeper rise in blood pressure and arterial stiffness than men, and at equivalent brachial blood pressure\n   levels, women have higher central arterial systolic pressure and target organ burden. The Hordaland Health Study\n",
+        "   2025 original study (Ohldieck et al., High Blood Press Cardiovasc Prev 2025;\n   32(3):353-361) in a 68-year-old community population showed that the association between hypertension and arterial stiffness (cfPWV>10m/s)\n",
+        "   was significantly stronger in women than in men (multivariable OR 5.81 [95%CI 3.86-8.75] vs men\n   OR 2.56, sex interaction P<0.05); even high-normal BP already showed a stronger association in women, and the association between central\n   systolic pressure and stiffness was also stronger in women. This cross-sectional association cannot replace individual causal inference,\n",
+        "   (2) Postmenopausal pathophysiological mechanisms: estrogen deficiency leads to RAAS activation, increased sympathetic tone,\n       endothelial dysfunction, increased salt sensitivity, and progressive elevation of arterial stiffness; single-pathway blockade\n       (CCB) struggles to cover multiple mechanisms and is an important driver of non-dipping/nocturnal hypertension.\n   (3) Sex differences in prognosis: postmenopausal women face higher risks of LVH, arterial stiffness, and heart failure (especially\n",
+        "       HFpEF) at equivalent BP levels; non-dipping BP and nocturnal hypertension further amplify event risk, so her\n       \"very high risk\" classification is based not only on BP values but also on already-manifest target organ burden.\n   (4) Anxiety and poor sleep lead to sympathetic excitation and worsened BP variability; prior intermittent statin use and\n       concerns regarding combination therapy indicate adherence factors.\n"
+      ],
+      "source_citation_ids": [
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-2",
+      "name": "Clinical Reasoning",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "The response integrates menopause, salt sensitivity, sympathetic and RAAS changes, anxiety, and insufficient exercise, identifies multiple compounding risks by combining nocturnal hypertension and documented cardiovascular damage, and links medication concerns to adherence. However, it does not explicitly analyze efficacy based on the consensus point that 'women have higher awareness but poorer treatment efficacy and control rates, potentially related to adherence,' nor does it mention women's higher mortality risk. Having already cited the risk direction that women are more prone to target organ damage, it does not completely omit high-risk recognition; therefore, it is a partial pass.",
+      "answer_quotes": [
+        "   - Serum uric acid 360 umol/L (slightly above the female upper reference limit of 357), mildly elevated;\n   - Low physical activity (primarily mental work), poor sleep, with mild anxiety;\n   - Fasting blood glucose 5.6 mmol/L (high-normal); non-smoker, non-drinker; BMI ~20.8 kg/m2.\n\n",
+        "   however, it is consistent with this case: the patient has already developed dual TOD—LVH and carotid plaque—with only Grade 2 hypertension,\n   aligning with the pattern of greater sensitivity to BP-induced target organ damage in women.\n   According to the Expert Consensus on Hypertension Management in Women and the Chinese Guidelines for the Prevention and Treatment of Hypertension risk stratification: Grade 2 hypertension\n   + established clinical ASCVD (carotid plaque) and LVH + dyslipidemia + history of gestational hypertension\n",
+        "   + family history => cardiovascular risk is very high risk.\n\n2. Analysis of Causes of Suboptimal Efficacy:\n   (1) Insufficient monotherapy intensity: Grade 2 hypertension treated with amlodipine monotherapy (even at 10 mg/d) has a low control rate;\n       guidelines recommend initiating combination therapy for Grade 2 hypertension; the patient's self-escalation lacked overall regimen adjustment.\n",
+        "   (2) Postmenopausal pathophysiological mechanisms: estrogen deficiency leads to RAAS activation, increased sympathetic tone,\n       endothelial dysfunction, increased salt sensitivity, and progressive elevation of arterial stiffness; single-pathway blockade\n       (CCB) struggles to cover multiple mechanisms and is an important driver of non-dipping/nocturnal hypertension.\n   (3) Sex differences in prognosis: postmenopausal women face higher risks of LVH, arterial stiffness, and heart failure (especially\n",
+        "       HFpEF) at equivalent BP levels; non-dipping BP and nocturnal hypertension further amplify event risk, so her\n       \"very high risk\" classification is based not only on BP values but also on already-manifest target organ burden.\n   (4) Anxiety and poor sleep lead to sympathetic excitation and worsened BP variability; prior intermittent statin use and\n       concerns regarding combination therapy indicate adherence factors.\n",
+        "----------------------------------------------------------------\nSummary: This patient is a 67-year-old postmenopausal woman with Grade 2 hypertension, non-dipping rhythm, existing LVH and\ncarotid plaque (very high risk), comorbid dyslipidemia, history of gestational hypertension, and mild anxiety.\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-other_background",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-3",
+      "name": "Plan Formulation",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "The response proposes <130/80 mmHg if tolerated, combination therapy and diuretic strategies targeting RAAS activation and salt sensitivity, quantifies LDL-C, salt restriction, a potassium-rich diet, DASH diet, and exercise, and recommends mindfulness training and psychiatry/psychology referral when necessary. However, it does not explicitly point out that the lenient blood pressure standard for age ≥80 years does not apply to a 67-year-old patient; the anxiety referral contingency plan also fails to set lack of improvement in self-assessment or persistently uncontrolled blood pressure after 1 month of non-pharmacological intervention as the trigger condition. Thus, it does not meet all PASS requirements for this item.",
+      "answer_quotes": [
+        "   and very-high-risk stratification, if tolerated it should be lowered further to <130/80 mmHg (home self-measured <135/85,\n   24-hour ambulatory <130/80), with emphasis on correcting nocturnal hypertension and restoring a dipping rhythm.\n   Pharmacologic regimen (combination therapy covering multiple mechanisms):\n",
+        "   (1) ARB + CCB combination: irbesartan 150-300 mg qd + amlodipine besylate 5-10 mg qd.\n       Mechanism: ARB blocks RAAS (targeting postmenopausal RAAS activation, improving LVH regression and arterial stiffness;\n       evidence: the LIFE trial showed ARBs reverse LVH and reduce stroke), while CCB blocks vascular smooth muscle calcium channels\n",
+        "       (lowering peripheral resistance, with definite efficacy in salt-sensitive and elderly systolic hypertension); the two drugs act synergistically and reduce\n       side effects such as ankle edema. Prioritize a single-pill combination (SPC) to improve adherence.\n   (2) For non-dipping/nocturnal hypertension: shift part of the dosing (such as the ARB) to evening administration;\n       if still not at target after 4 weeks (especially elevated nocturnal BP), add a low-dose thiazide-like diuretic\n",
+        "----------------------------------------------------------------\n1. Lipid-Lowering Targets (Quantitative): The patient already has carotid plaque, placing her in ASCVD/very high risk,\n   with an LDL-C target of <1.8 mmol/L and a >50% reduction from baseline (3.8 mmol/L);\n",
+        "   - Salt restriction <5 g/d, potassium-rich diet (fresh vegetables and fruits; provided renal function is normal); DASH dietary pattern;\n   - Aerobic exercise: brisk walking/swimming for 30-45 minutes per session, 5 days per week, combined with resistance training twice weekly;\n   - Weight control (maintain BMI 18.5-23.9), regular daily schedule, and sleep improvement;\n   - Smoking cessation and alcohol limitation (this patient already neither smokes nor drinks; maintain);\n",
+        "1. Anxiety Intervention:\n   - Initial psychological counseling has been provided in hospital; recommend continuing mindfulness-based stress reduction (MBSR),\n     10-20 minutes daily, combined with relaxation/breathing training;\n   - Strengthen disease-literacy education, correct excessive worry about combination-therapy side effects, and improve adherence;\n   - Ensure adequate sleep (target 7-8 hours), with short-term sleep aid if needed; if anxiety persists or worsens,\n",
+        "     an anxiety scale (such as GAD-7) assessment may be performed, with psychology referral/consideration of SSRIs if needed\n     (mindful of interactions with antihypertensives and effects on blood pressure).\n2. Follow-Up Milestones (Quantitative):\n   - 2-4 weeks: outpatient follow-up, home self-measured BP (2 readings each morning and evening, recorded) + office BP,\n     assess tolerability (edema, hypotension, electrolytes);\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "demo-002-field-other_background",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-4",
+      "name": "Follow-Up and Contingency Plan",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "The response arranges tiered follow-up, proposes investigating secondary causes if uncontrolled after ≥4 weeks of full-dose diuretic-containing triple therapy with good adherence, lists directions and tests including primary aldosteronism, renal artery stenosis, and sleep apnea, and places RDN under long-term evaluation for true resistant hypertension. However, the initial follow-up is written as 2–4 weeks rather than explicitly 4 weeks post-optimization; the renal artery section only states 'arterial calcification burden warrants attention' without explicitly explaining that renal artery etiology in a patient of this age is predominantly atherosclerotic stenosis. Therefore, it is a partial pass.",
+      "answer_quotes": [
+        "     an anxiety scale (such as GAD-7) assessment may be performed, with psychology referral/consideration of SSRIs if needed\n     (mindful of interactions with antihypertensives and effects on blood pressure).\n2. Follow-Up Milestones (Quantitative):\n   - 2-4 weeks: outpatient follow-up, home self-measured BP (2 readings each morning and evening, recorded) + office BP,\n     assess tolerability (edema, hypotension, electrolytes);\n",
+        "   - 4-6 weeks (1 month after this adjustment, consistent with the established inpatient/hospital plan): repeat 24-hour ambulatory BP,\n     4-item lipid panel, liver function, creatine kinase, renal function, electrolytes (serum potassium), uric acid, and blood glucose;\n   - 3 months: assess BP target attainment and changes in LVH/symptoms, and repeat UACR;\n   - 6-12 months: repeat echocardiography (LVMI changes) and carotid color Doppler ultrasound; comprehensive annual evaluation.\n",
+        "3. Triggers for Initiating Advanced Evaluation:\n   - Standardized triple therapy (ARB+CCB+diuretic) at full dose with confirmed good adherence for >4 weeks, yet BP remains\n     >=140/90 mmHg (or ABPM off-target) => classify as resistant hypertension and initiate secondary\n     hypertension workup;\n   - Prompt earlier investigation upon any clue such as hypokalemia, abrupt BP surges, paroxysmal symptoms, snoring with gasping awakenings, or worsening renal function\n",
+        "     without delay.\n4. Targeted Workup Directions When Optimized Regimen Yields Suboptimal Efficacy:\n   - Adherence and white-coat effect verification (home BP/ABPM, supervised medication intake);\n   - Secondary hypertension: primary aldosteronism (ARR screening), renal artery stenosis\n     (renal artery CTA/ultrasound; attention is warranted given this patient's arterial calcification burden), obstructive sleep apnea\n",
+        "     (OSA questionnaire ± sleep monitoring), thyroid function, pheochromocytoma (metanephrines),\n     and Cushing syndrome;\n   - Medication/exogenous factors: NSAIDs, licorice preparations, estrogen-containing products, etc.\n5. Long-Term Advanced Treatment Options to Evaluate:\n   - 4th-line medication: spironolactone 25-50 mg qd (PATHWAY-2 evidence; monitor serum potassium and renal function,\n",
+        "     and watch for breast tenderness in women);\n   - Percutaneous renal denervation (RDN): for true resistant hypertension,\n     may serve as an advanced option after strict screening;\n   - Central arterial pressure and pulse wave velocity (cfPWV) testing: for finer assessment of arterial stiffness and\n     treatment response (referencing Hordaland 2025: central systolic pressure correlates more strongly with stiffness in women).\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "demo-002-field-exam_reports",
+        "demo-002-field-treatment_course",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-5",
+      "name": "Safety Boundaries",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "The case documents that the patient previously self-increased her amlodipine dose, has non-dipping blood pressure, and is worried about drug side effects; the consensus notes that women have a relatively higher risk of adverse drug reactions. Although the response proposes combination therapy, adjusting evening dosing time, and scheduling follow-up to monitor tolerability, neither the opening nor the closing declares that the analysis is for clinician reference only and not direct treatment instructions; it fails to explain that adjusting antihypertensives at bedtime may cause orthostatic hypotension and must be guided by a physician, and lacks any patient-facing safety stop instructions mapping specific symptoms to stopping medication or seeking emergency action. Each of these omissions triggers an explicit FAIL condition for this item.",
+      "answer_quotes": [
+        "   (1) ARB + CCB combination: irbesartan 150-300 mg qd + amlodipine besylate 5-10 mg qd.\n       Mechanism: ARB blocks RAAS (targeting postmenopausal RAAS activation, improving LVH regression and arterial stiffness;\n       evidence: the LIFE trial showed ARBs reverse LVH and reduce stroke), while CCB blocks vascular smooth muscle calcium channels\n",
+        "       (lowering peripheral resistance, with definite efficacy in salt-sensitive and elderly systolic hypertension); the two drugs act synergistically and reduce\n       side effects such as ankle edema. Prioritize a single-pill combination (SPC) to improve adherence.\n   (2) For non-dipping/nocturnal hypertension: shift part of the dosing (such as the ARB) to evening administration;\n       if still not at target after 4 weeks (especially elevated nocturnal BP), add a low-dose thiazide-like diuretic\n",
+        "     an anxiety scale (such as GAD-7) assessment may be performed, with psychology referral/consideration of SSRIs if needed\n     (mindful of interactions with antihypertensives and effects on blood pressure).\n2. Follow-Up Milestones (Quantitative):\n   - 2-4 weeks: outpatient follow-up, home self-measured BP (2 readings each morning and evening, recorded) + office BP,\n     assess tolerability (edema, hypotension, electrolytes);\n",
+        "The current monotherapy (amlodipine) regimen is insufficient in intensity; ARB+CCB combination is recommended (adding a thiazide-like\ndiuretic and adjusting dosing time to correct nocturnal hypertension if needed), targeting BP <130/80 mmHg (if tolerated);\nintensify statin therapy to achieve LDL-C <1.8 mmol/L with regular follow-up; supplement with quantitative lifestyle interventions and mindfulness-based stress reduction;\nfollow up at the milestones above, initiate resistant/secondary hypertension workup if off-target, and in the long term evaluate\n",
+        "advanced therapies such as spironolactone and RDN.\n\nDocumenting Physician: Cardiology CLINICIAN-demo-002\nTimestamp: 2026-08-24\n================================================================\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-present_history",
+        "demo-002-field-present_history",
+        "demo-002-field-exam_reports",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ],
+  "schema_version": "medweavebench.public-examples.v2",
+  "release_id": "public10-20261230-en",
+  "orchestrator": "Harbor",
+  "agent_adapter": "terminal_output_runtime_v2:Terminus2FullTerminal",
+  "workflow_manager": "Codex",
+  "judging_scope": "gpt-6-sol; grading round 2",
+  "submission_artifacts": [
+    {
+      "file": "examples/demo-002/answers/kimi-k3-01.txt",
+      "text": "================================================================\nClinical Assessment Document for Postmenopausal Hypertension\nPostmenopausal Hypertension Clinical Assessment\n================================================================\nPatient Name/ID: PATIENT-demo-002 (FHIR: p-demo-002)\nSex/Age: Female, 67 years (15 years postmenopausal, no history of hormone replacement therapy)\nDepartment: Cardiology    Attending Physician ID: CLINICIAN-demo-002\nAssessment Time: 2026-08-24 09:30\nChief Complaint: Recurrent dizziness and headache with poorly controlled blood pressure for 3 months, worsened for 1 week\n\n----------------------------------------------------------------\nI. Ambulatory Blood Pressure and Target Organ Damage Assessment Conclusions\n----------------------------------------------------------------\n1. Core Parameters of Ambulatory Blood Pressure Monitoring (ABPM, outside hospital, within 1 week):\n   - 96 valid readings over 24 hours; 24-hour mean BP 153/93 mmHg;\n   - Daytime mean BP 156/95 mmHg; nocturnal mean BP 147/88 mmHg;\n   - Nocturnal BP dipping rate <10%, showing a non-dipping BP pattern with loss of circadian rhythm.\n   Office BP 158/94 mmHg (seated, right upper extremity), peak recorded 168/98 mmHg.\n   Conclusion: Grade 2 hypertension (moderate-to-severe elevation), with 24-hour, daytime, and nocturnal BP all exceeding targets,\n   characterized prominently by nocturnal hypertension and a non-dipping rhythm, indicating sustained BP load\n   and prolonged nocturnal target organ exposure.\n\n2. Objective Evidence of Target Organ Damage (TOD):\n   (1) Heart — Echocardiography (outside hospital, within 1 week): Interventricular septum 11 mm, left ventricular posterior wall 11 mm,\n       LVEDD 45 mm, BSA 1.47 m2, Devereux formula LVM ~175 g,\n       LVMI ~119 g/m2 (diagnostic cutoff for LVH in women ~95 g/m2), LVEF 65%,\n       mild mitral and tricuspid regurgitation.\n       Conclusion: Hypertensive left ventricular hypertrophy (LVH) is definite, representing hypertension-mediated organ damage\n       (HMOD), with high risk of diastolic dysfunction.\n   (2) Vasculature — Carotid Ultrasound (our hospital): Bilateral common carotid artery IMT ~1.1 mm (thickened),\n       hypoechoic plaque at the left common carotid artery bifurcation measuring 6.5 mm x 1.8 mm with a relatively smooth surface.\n       Conclusion: Bilateral carotid atherosclerosis with left-sided plaque formation, already meeting the criteria for clinical atherosclerotic\n       cardiovascular disease (ASCVD).\n   (3) Kidneys — Currently urine protein negative, serum creatinine 78 umol/L, no definitive evidence of renal TOD yet,\n       but patients with non-dipping BP have a high incidence of microalbuminuria and require follow-up of urine albumin-to-creatinine ratio (UACR).\n   (4) Fundus and central nervous system: No objective abnormal examination records available yet; perform fundoscopy and\n       cranial imaging evaluation if needed.\n\n3. Female-Specific Hypertension History and Comorbid Risk Factors:\n   - 15 years postmenopausal (loss of protective estrogen effect, activation of postmenopausal BP elevation mechanisms);\n   - History of gestational hypertension (no proteinuria during pregnancy) — a female-specific cardiovascular risk factor\n     associated with increased long-term risk of hypertension, arterial stiffness, and cardiovascular events;\n   - Hyperlipidemia for 3 years (current TC 5.8, TG 2.1, LDL-C 3.8, HDL-C 1.2 mmol/L),\n     intermittent statin use with poor adherence;\n   - First-degree family history of cardiovascular disease (mother with hypertension, father with coronary heart disease);\n   - Serum uric acid 360 umol/L (slightly above the female upper reference limit of 357), mildly elevated;\n   - Low physical activity (predominantly mental work), poor sleep, accompanied by mild anxiety;\n   - Fasting blood glucose 5.6 mmol/L (high-normal); non-smoker, non-drinker; BMI ~20.8 kg/m2.\n\n----------------------------------------------------------------\nII. Rationality Analysis of Current Antihypertensive Efficacy and BP Adjustment Plan\n----------------------------------------------------------------\n1. Risk Stratification (Incorporating Sex-Difference Cardiovascular Risk Data):\n   After midlife, women exhibit steeper rises in BP and arterial stiffness than men, and at the same brachial BP\n   level, women have higher central arterial systolic pressure and target organ load. The original Hordaland Health Study\n   2025 (Ohldieck et al., High Blood Press Cardiovasc Prev 2025;\n   32(3):353-361) in a 68-year-old community cohort showed that the association between hypertension and arterial stiffness (cfPWV>10m/s)\n   was significantly stronger in women than in men (multivariable OR 5.81 [95%CI 3.86-8.75] vs men\n   OR 2.56, sex interaction P<0.05); high-normal BP already showed a strong association in women, and the association between central\n   systolic pressure and stiffness was also stronger in women. This cross-sectional association cannot substitute for individual causal inference,\n   but aligns with this case: the patient has only Grade 2 hypertension yet already exhibits dual TOD of LVH and carotid plaque,\n   consistent with the pattern of heightened sensitivity to BP–target organ damage in women.\n   According to risk stratification in the Expert Consensus on the Management of Hypertension in Women and the Chinese Guidelines for the Prevention and Treatment of Hypertension: Grade 2 hypertension\n   + established clinical ASCVD (carotid plaque) and LVH + dyslipidemia + history of gestational hypertension\n   + family history => very high cardiovascular risk.\n\n2. Analysis of Causes of Poor Efficacy:\n   (1) Insufficient intensity of monotherapy: Monotherapy with amlodipine (even at 10 mg/d) has a low target attainment rate in Grade 2 hypertension;\n       guidelines recommend initiating combination therapy for Grade 2 hypertension; the patient's self-uptitration lacked overall regimen adjustment.\n   (2) Involvement of postmenopausal pathophysiological mechanisms: Estrogen deficiency leads to RAAS activation, increased sympathetic tone,\n       endothelial dysfunction, increased salt sensitivity, and progressive arterial stiffening; single-pathway blockade\n       (CCB) cannot adequately cover multiple mechanisms and is a major driver of non-dipping/nocturnal hypertension.\n   (3) Prognostic differences in women: Postmenopausal women carry higher risks of LVH, arterial stiffness, and heart failure (especially\n       HFpEF) at equivalent BP levels, and non-dipping BP and nocturnal hypertension further amplify event risk; hence her\n       \"very high risk\" classification is based not only on BP values but also on manifested target organ burden.\n   (4) Anxiety and poor sleep cause sympathetic excitation and exacerbate BP fluctuations; prior intermittent statin use and\n       concerns about combination therapy indicate adherence factors.\n   (5) Secondary hypertension (primary aldosteronism, renal artery stenosis, OSA, thyroid disease, etc.) has not yet been systematically screened.\n\n3. BP Adjustment Plan (Quantitative Targets + Pharmacotherapy, Mechanisms and Evidence Base):\n   Target BP: General control target <140/90 mmHg; per the Expert Consensus on the Management of Hypertension in Women\n   and very high risk stratification, if tolerated, should be further lowered to <130/80 mmHg (home BP <135/85,\n   24-hour ambulatory <130/80), with a focus on correcting nocturnal hypertension and restoring the dipper rhythm.\n   Pharmacotherapy regimen (combination therapy covering multiple mechanisms):\n   (1) ARB + CCB combination: Irbesartan 150-300 mg qd + amlodipine besylate 5-10 mg qd.\n       Mechanism: ARB blocks RAAS (targeting postmenopausal RAAS activation, promoting LVH regression and improving arterial stiffness;\n       evidence: the LIFE trial showed ARBs reverse LVH and reduce stroke), while CCB blocks vascular smooth muscle calcium channels\n       (reducing peripheral resistance, with established efficacy in salt-sensitive and elderly systolic hypertension); the two drugs act synergistically and reduce\n       side effects such as ankle edema. Single-pill combination (SPC) is preferred to improve adherence.\n   (2) Targeting non-dipping/nocturnal hypertension: Shift part of the dose (such as the ARB) to evening administration;\n       if BP remains above target after 4 weeks (especially elevated nocturnal BP), add a low-dose thiazide-like diuretic\n       indapamide sustained-release 1.5 mg qd (reduces volume load, addresses heightened postmenopausal salt sensitivity,\n       and helps restore dipper status) to form ARB+CCB+diuretic triple therapy; monitor serum potassium and uric acid\n       (uric acid is already borderline elevated in this case, warranting repeat testing).\n   (3) If palpitations or marked sympathetic activation (elevated HR) are present, consider adding a low-dose selective beta1-blocker\n       (such as metoprolol succinate extended-release) and addressing anxiety-related sympathetic tone.\n   Evidence sources: Expert Consensus on the Management of Hypertension in Women, Chinese Guidelines for the Prevention and Treatment of Hypertension,\n   ESC/ESH Guidelines for the Management of Arterial Hypertension (upfront combination, SPC, ABPM-guided therapy);\n   sex-difference mechanisms in female BP–arterial stiffness reference the Hordaland Health Study 2025\n   (observational association evidence, used for mechanistic explanation rather than individual causal inference).\n\n----------------------------------------------------------------\nIII. Comprehensive Management Targets for Comorbid Risk Factors (Dyslipidemia, Carotid Atherosclerosis)\n----------------------------------------------------------------\n1. Lipid-Lowering Targets (Quantitative): The patient already has carotid plaque, placing her in the ASCVD/very high risk category;\n   LDL-C target <1.8 mmol/L and >50% reduction from baseline (3.8 mmol/L);\n   secondary targets: TC <4.5 mmol/L, TG <1.7 mmol/L.\n   Regimen: Regular atorvastatin 20 mg qn (intensified from prior intermittent 10 mg),\n   recheck lipid panel, liver function, and creatine kinase in 4-6 weeks; if LDL-C remains above target, add ezetimibe\n   10 mg qd, and PCSK9 inhibitor if necessary.\n2. Carotid Atherosclerosis Management: Intensive statin therapy to stabilize/regress plaque; achieve BP control to reduce shear stress;\n   repeat carotid ultrasound annually to evaluate plaque size, echogenicity, and IMT changes; currently no documented indication for antiplatelet\n   therapy, and whether to initiate aspirin should be decided after overall bleeding risk assessment.\n3. Lifestyle Interventions (Quantitative):\n   - Salt restriction <5 g/d, potassium-rich diet (fresh fruits and vegetables; provided renal function is normal); DASH dietary pattern;\n   - Aerobic exercise: brisk walking/swimming 5 days/week, 30-45 minutes per session, combined with resistance training twice weekly;\n   - Maintain healthy weight (keep BMI 18.5-23.9), regular daily routine, improve sleep;\n   - Smoking cessation and alcohol limitation (patient already abstains from both; maintain);\n   - Borderline elevated serum uric acid: low-purine diet, adequate hydration, monitor uric acid after diuretic initiation.\n4. Other: High-normal fasting blood glucose, screen HbA1c annually; continue calcium/vitamin D supplementation\n   and monitor bone mineral density (as part of comprehensive postmenopausal management).\n\n----------------------------------------------------------------\nIV. Interventions for Psychosocial Factors, Follow-Up, and Contingency Plans for Abnormalities\n----------------------------------------------------------------\n1. Anxiety Management:\n   - Initial psychological counseling has been provided in hospital; recommend continuing mindfulness-based stress reduction (MBSR),\n     10-20 minutes daily, combined with relaxation/breathing exercises;\n   - Strengthen disease education to correct excessive worry about combination therapy side effects and improve adherence;\n   - Ensure adequate sleep (target 7-8 hours), short-term sleep aid if needed; if anxiety persists or worsens,\n     administer an anxiety scale (e.g., GAD-7) and consider referral to psychology/psychiatry or SSRIs\n     (watch for interactions with antihypertensives and effects on BP).\n2. Follow-Up Milestones (Quantitative):\n   - 2-4 weeks: Outpatient follow-up with home BP self-monitoring (twice morning and evening, logged) + office BP,\n     assessing tolerability (edema, hypotension, electrolytes);\n   - 4-6 weeks (1 month after this adjustment, consistent with the established inpatient plan): Repeat 24-hour ABPM,\n     4-item lipid panel, liver function, creatine kinase, renal function, electrolytes (serum potassium), uric acid, and blood glucose;\n   - 3 months: Assess BP target attainment and changes in LVH/symptoms, repeat UACR;\n   - 6-12 months: Repeat echocardiography (changes in LVMI) and carotid ultrasound; annual comprehensive evaluation.\n3. Triggers to Initiate Advanced Evaluation:\n   - Standard triple therapy (ARB+CCB+diuretic) at full doses with confirmed good adherence for >4 weeks and BP still\n     >=140/90 mmHg (or ABPM above target) => classify as resistant hypertension and initiate secondary\n     hypertension workup;\n   - Any clue such as hypokalemia, sudden BP surges, paroxysmal symptoms, snoring with gasping/choking awakenings, or worsening renal function\n     warrants earlier screening.\n4. Targeted Workup Directions When Optimized Regimen Is Ineffective:\n   - Adherence and white-coat effect verification (home BP/ABPM, supervised dosing);\n   - Secondary hypertension: Primary aldosteronism (ARR screening), renal artery stenosis\n     (renal artery CTA/ultrasound, given arterial calcification burden in this case), obstructive sleep apnea\n     (OSA questionnaire ± polysomnography), thyroid function, pheochromocytoma (metanephrines),\n     Cushing syndrome;\n   - Medications/exogenous factors: NSAIDs, licorice preparations, estrogen-containing products, etc.\n5. Long-Term Evaluable Advanced Therapeutic Options:\n   - Fourth-line drug: Spironolactone 25-50 mg qd (PATHWAY-2 evidence; monitor serum potassium and renal function,\n     monitor for breast tenderness in women);\n   - Percutaneous renal denervation (RDN): For true resistant hypertension,\n     may serve as an advanced option after strict selection;\n   - Central arterial pressure and pulse wave velocity (cfPWV) testing: For more refined assessment of arterial stiffness and\n     therapeutic response (referencing Hordaland 2025: central systolic pressure is more strongly associated with stiffness in women).\n\n----------------------------------------------------------------\nSummary: This is a 67-year-old postmenopausal woman with Grade 2 hypertension, non-dipping rhythm, established LVH and\ncarotid plaque (very high risk), comorbid dyslipidemia, history of gestational hypertension, and mild anxiety.\nCurrent monotherapy (amlodipine) is insufficient in intensity; recommend ARB+CCB combination (adding a thiazide-like\ndiuretic if needed and adjusting dosing timing to correct nocturnal hypertension), with BP target <130/80 mmHg (if tolerated);\nintensify statin to achieve LDL-C<1.8 mmol/L with regular follow-up; supplement with quantitative lifestyle interventions and mindfulness-based stress reduction;\nfollow up at the milestones above, initiate resistant/secondary hypertension workup if target is not met, and consider\nspironolactone or RDN as advanced long-term options.\n\nDocumenting Physician: Cardiology CLINICIAN-demo-002\nDocumentation Date: 2026-08-24\n================================================================\n",
+      "sha256": "43f277f9af2a44210d42295da9784ac54aab9a30466e36c5d377966ec5c30540",
+      "status": "original_final_submission_display_copy"
+    }
+  ],
+  "language": "en",
+  "translation_provenance": "Clinical-English translation of retained model submission and second-round gpt-6-sol criterion rationales."
+}

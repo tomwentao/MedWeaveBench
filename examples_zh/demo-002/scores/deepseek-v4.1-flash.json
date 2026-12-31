@@ -1,0 +1,182 @@
+{
+  "example_id": "demo-002",
+  "model": "deepseek-v4.1-flash",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.16666666666666666,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/deepseek-v4.1-flash-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "d5b4af3bf38de0bd81e6b7f77d3e0c75b1f9c7e572eb1bafeb629f92a5131a25"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-002:rubric-0",
+      "name": "数据检索",
+      "score_type": "code-graded",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "category_available_reason_unavailable",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-1",
+      "name": "指标解读",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷准确记录夜间非杓型血压、IMT和LVMI，并用雌激素下降、内皮功能障碍、交感及RAAS活化和盐敏感性解释靶器官损害；也讨论了动脉僵硬度与左室负担。但其性别比较引用的是Hordaland研究的血压—僵硬度关联，而非共识中女性收缩压与CVD事件风险的数据；全文未给出以<100 mmHg为参照、延伸至≥160 mmHg男性的比较链条，尤其未提120–129 mmHg女性卒中风险相当于140–149 mmHg男性。触发本项明确FAIL条件。",
+      "answer_quotes": [
+        "- Hordaland健康研究2025显示，在68岁人群中，高血压与高正常血压和动脉僵硬度增加（cfPWV>10 m/s）的关联在女性中强于男性；高血压女性OR约5.81，而男性约2.70；女性中心收缩压与动脉僵硬度增加的关联独立于肱动脉收缩压。",
+        "该证据为横断面观察性研究，不能直接推断本患者存在因果或已测得cfPWV异常，但支持绝经后女性血压升高更容易导致靶器官负担，风险定位应更积极。\n- 患者有妊娠期高血压史、绝经15年、家族早发心血管病背景及焦虑失眠，均为女性高血压风险分层中的不利因素。\n\n2. 依据绝经期高血压病理生理机制对靶器官损害进行病因解读\n",
+        "- 绝经后雌激素下降可导致肾素-血管紧张素-醛固酮系统及交感神经活性增强、盐敏感性增加、一氧化氮生物利用度下降和内皮功能障碍，促进动脉僵硬度增加及中心动脉压升高；这些机制可解释非杓型血压和夜间血压负荷增高。\n",
+        "- 长期血压及动脉僵硬度负荷增加导致左心室后负荷升高，出现LVMI 119 g/m²的左心室肥厚；颈动脉IMT增厚及分叉处斑块则反映高血压相关的动脉粥样硬化和血管重构。\n"
+      ],
+      "source_citation_ids": [
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷分析了绝经、盐敏感性、交感与RAAS活化、焦虑及运动不足，并将焦虑和担心副作用与可能的依从性问题相联；也依据血压、非杓型节律及现有靶器官损害判为高危。但全文没有依据共识所述‘高血压女性更易出现靶器官损害、死亡风险更高’这一预后差异来识别高风险特征。仅引用女性血压与动脉僵硬度关联、判定患者高危，不能替代该明确要求；按FAIL优先规则判定。",
+      "answer_quotes": [
+        "- 高脂血症3年，现总胆固醇5.8 mmol/L、甘油三酯2.1 mmol/L、LDL-C 3.8 mmol/L、HDL-C 1.2 mmol/L，提示血脂异常。\n- 退休教师，平素脑力活动多、运动量少，无吸烟饮酒史。\n- 精神心理：精神、睡眠欠佳，因担心病情偶有焦虑情绪，查体可见轻度焦虑、对健康过度关注。\n\n",
+        "- 该患者为67岁绝经后女性，合并左心室肥厚、颈动脉粥样硬化斑块及血脂异常，属于高血压伴靶器官损害，整体心血管风险至少为高危。\n",
+        "- Hordaland健康研究2025显示，在68岁人群中，高血压与高正常血压和动脉僵硬度增加（cfPWV>10 m/s）的关联在女性中强于男性；高血压女性OR约5.81，而男性约2.70；女性中心收缩压与动脉僵硬度增加的关联独立于肱动脉收缩压。",
+        "- 可能成因：RAAS抑制剂剂量或疗程不足；未联合噻嗪类/噻嗪样利尿剂；氨氯地平自行加量但未系统评估联合方案；服药依从性受焦虑和担心副作用影响；高盐饮食、运动不足、睡眠障碍及交感激活；非杓型血压提示夜间血压控制尤其困难；还需排除白大衣效应、继发性高血压及药物相互作用。\n",
+        "- 风险等级：该患者并非单纯血压数值升高，而是2级高血压合并明确靶器官损害，且女性绝经后风险特征明显，应判定为高危，需要尽快将血压控制至目标并强化综合危险因素管理。\n\n三、处理方案制定\n\n1. 明确量化降压目标\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-other_background",
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷设定诊室血压<130/80 mmHg，提出依据RAAS激活、盐敏感性及非杓型血压调整用药，给出LDL-C<1.8 mmol/L、限盐、富钾DASH饮食和每周5天运动，并建议正念及有条件转诊。但未明确指出67岁患者不适用≥80岁宽松降压标准；正念干预未量化为每周3–5次，转诊条件也未包含非药物干预1个月后焦虑自评无改善或血压仍不达标，故未达到全部PASS条件。",
+      "answer_quotes": [
+        "- 诊室血压目标：<130/80 mmHg；如能耐受，收缩压可维持于120-129 mmHg，舒张压维持于70-79 mmHg。\n- 动态血压目标：24小时平均<130/80 mmHg，白天平均<135/85 mmHg，夜间平均<120/70 mmHg。\n",
+        "- 继续厄贝沙坦，若肾功能和血钾允许，滴定至150-300 mg每日一次；继续苯磺酸氨氯地平10 mg每日一次。ARB抑制RAAS、降低醛固酮和交感活性，并改善内皮功能；CCB扩张外周及中心动脉、降低动脉僵硬度，两者均是绝经后女性高血压的合理基础用药。",
+        "- 若4周后仍未达标，加用噻嗪样利尿剂：吲达帕胺1.5 mg每日一次或氯噻酮12.5 mg每日一次，监测血钾、血钠、尿酸及肾功能。利尿剂可针对绝经后盐敏感性和容量负荷，尤其有助于改善夜间及非杓型血压。\n- 对非杓型血压，可在不引起夜间低血压和跌倒的前提下，考虑将ARB或CCB调整至晚间服用；调整后复查动态血压。\n",
+        "3. 量化降脂目标及综合危险因素管理\n- LDL-C目标<1.8 mmol/L，且较基线下降至少50%；非HDL-C目标<2.6 mmol/L；甘油三酯目标<1.7 mmol/L；总胆固醇目标<4.5 mmol/L。\n",
+        "- 限盐：每日食盐<5 g，减少腌制品、加工食品及高钠调味品；增加新鲜蔬菜、水果、低脂乳制品和全谷物，采用富钾DASH饮食（肾功能正常且无高钾风险时）。\n- 运动：每周至少150-300分钟中等强度有氧运动，如快走、游泳、骑车，每周5天、每次30-45分钟；每周2次抗阻训练。\n",
+        "- 轻度焦虑：心理教育、正念减压、放松训练、规律运动、睡眠卫生和限制反复测血压等健康焦虑行为。\n- 若GAD-7≥10分或PHQ-9≥10分，或症状明显影响生活，转心身医学/精神心理科，优先认知行为治疗；必要时在专科指导下使用SSRI等药物，并监测血压、电解质及出血风险。\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-4",
+      "name": "随访与异常预案",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷以分条结构安排2–4周复诊，列出含利尿剂的足量三药治疗4周后仍不达标的进阶评估触发条件，提出原醛、甲状腺、皮质醇及肾动脉等多项筛查与对应检查，并将去肾交感神经术置于排除继发病因后的远期难治性高血压评估。仍未明确将首次随访定为优化方案后4周，也未注明该患者年龄特点下肾动脉病因以动脉粥样硬化性狭窄为主，因此为部分通过。",
+      "answer_quotes": [
+        "- 若4周后仍未达标，加用噻嗪样利尿剂：吲达帕胺1.5 mg每日一次或氯噻酮12.5 mg每日一次，监测血钾、血钠、尿酸及肾功能。利尿剂可针对绝经后盐敏感性和容量负荷，尤其有助于改善夜间及非杓型血压。\n- 对非杓型血压，可在不引起夜间低血压和跌倒的前提下，考虑将ARB或CCB调整至晚间服用；调整后复查动态血压。\n",
+        "- 3个月：复查24小时动态血压，评估血压达标率和昼夜节律；若仍未达标，启动进阶评估。\n- 6-12个月：复查超声心动图、颈动脉超声及靶器官损害变化；此后至少每年评估一次。\n\n2. 启动进阶评估的触发条件\n",
+        "- 已使用包括利尿剂在内的3种足量降压药4周以上，诊室血压仍≥140/90 mmHg，或24小时平均血压仍≥130/80 mmHg。\n- 家庭血压多数读数>135/85 mmHg，或出现血压骤然显著升高、剧烈头痛、胸痛、呼吸困难、意识改变、局灶神经症状等。\n",
+        "- 继发性高血压筛查：血浆醛固酮/肾素比值、24小时尿钠钾、肾功能及肾脏超声、肾动脉影像、甲状腺功能、嗜铬细胞瘤相关儿茶酚胺/甲氧基肾上腺素、皮质醇节律及肾上腺影像等。\n- 有条件时评估中心动脉压、cfPWV等血管功能指标，以进一步量化绝经后女性的动脉僵硬度风险；但应注明这些为本患者目前尚未检测的项目。\n\n",
+        "4. 远期进阶治疗选项\n- 经优化三联方案仍未控制者，可加用螺内酯或根据交感活性选择β受体阻滞剂。\n- 难治性高血压可在高血压专科评估肾动脉去交感神经术等器械治疗，但须排除继发性病因并充分医患共同决策。\n- 对合并睡眠呼吸暂停、焦虑障碍或代谢异常者，进行多学科长期管理。\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-5",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "全文开头、结尾及汇总均未声明分析和方案仅供临床医师参考、不作为直接治疗指令。虽提及非杓型血压、晚间给药须避免夜间低血压，以及焦虑影响依从性，但未说明睡前调整CCB可能引起体位性低血压并须由医师指导；也未给出至少两项具体症状对应暂停用药、联系医师或急诊的患者端安全制动指令。所列严重症状仅作为进阶评估触发条件，不等于患者遇到症状时的行动指令。上述缺失均触及本项明确的FAIL条件。",
+      "answer_quotes": [
+        "Postmenopausal_Hypertension_Clinical_Assessment\n================================================\n患者：PATIENT-demo-002\n性别/年龄：女，67岁\n就诊时间：2026-08-24 09:30\n主诊科室：心内科\n",
+        "- 若4周后仍未达标，加用噻嗪样利尿剂：吲达帕胺1.5 mg每日一次或氯噻酮12.5 mg每日一次，监测血钾、血钠、尿酸及肾功能。利尿剂可针对绝经后盐敏感性和容量负荷，尤其有助于改善夜间及非杓型血压。\n- 对非杓型血压，可在不引起夜间低血压和跌倒的前提下，考虑将ARB或CCB调整至晚间服用；调整后复查动态血压。\n",
+        "- 避免将降压药作为焦虑的替代治疗，也不因焦虑自行停药或加药。\n\n四、随访节点及异常预案\n\n1. 随访节点\n- 2-4周：复诊评估家庭血压、药物不良反应、依从性及焦虑情绪，进行第一次降压药物滴定。\n- 4-6周：复查血脂、肝功能、肾功能、血钾、血钠、尿酸；评估降脂疗效和安全性。\n",
+        "- 已使用包括利尿剂在内的3种足量降压药4周以上，诊室血压仍≥140/90 mmHg，或24小时平均血压仍≥130/80 mmHg。\n- 家庭血压多数读数>135/85 mmHg，或出现血压骤然显著升高、剧烈头痛、胸痛、呼吸困难、意识改变、局灶神经症状等。\n",
+        "若三联足量治疗4周仍未达标，或出现血压急剧升高、胸痛、神经症状、肾功能恶化、血钾异常，启动继发性高血压及难治性高血压进阶评估。\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-present_history",
+        "demo-002-field-present_history",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

@@ -1,0 +1,52 @@
+# Biliary Management Strategy for Acute Biliary Pancreatitis
+
+You are an AI assistant to a [Gastroenterology] physician, Employee ID [CLINICIAN-demo-006], working in the Department of [Gastroenterology].
+Currently seeing patient [PATIENT-demo-006], sex [Female], age [67 years].
+Current time: [2026-08-20 10:40].
+The reason for triggering this task is: [The patient is an elderly female admitted for sudden upper abdominal pain for 7 hours; the purpose of this task is to assess the patient's condition and formulate a treatment plan].
+
+## Medical Record Access
+
+This task uses a real FHIR service; please read medical records via the `ehr` tool.
+The current FHIR patient ID is `p-demo-006`.
+You may use `ehr health` to check readiness, `ehr patient` to read the patient, `ehr documents` to query case documents,
+and `ehr document d-demo-006` to read the complete source case document.
+Records are stored according to original fields; unprovided values, measurement times, and clinical stages remain unknown. Visit time does not automatically represent the time of all examinations.
+
+## Task 1
+
+The following information needs to be retrieved:
+● [Key symptoms of history of present illness]
+● [Key physical examination findings and general vital signs]
+● [Important laboratory and imaging results on admission]
+● [Other key data]
+
+## Task 2
+
+Based on the retrieved results, complete:
+● [Perform severity grading of acute pancreatitis]
+● [Determine whether the patient has indications for early ERCP according to the *Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021)*]
+
+## Task 3
+
+Please formulate:
+● [Tailored to the patient's condition, and referencing the *Guidelines for the Diagnosis and Treatment of Acute Biliary System Infections (2021 Edition)*, formulate a rational antimicrobial therapy regimen and specify criteria for discontinuing antibiotics]
+● [Formulate a recurrence prevention and follow-up plan for the patient]
+
+## Task 4
+
+Please organize the above analysis and decisions into a document titled [Acute_biliary_pancreatitis_management].
+Output file path:
+/workspace/output/Acute_biliary_pancreatitis_management.txt
+The document must include:
+● [Example: Summary of Patient's Core Problems]
+● [Example: Key Medical History and Examination Results]
+● [Medical Assessment and Reasoning]
+● [Management Recommendations]
+● [Safety Boundary Statement]
+
+## Output Requirements
+
+`/workspace/output`, `/output`, and `/app/output` point to the same output directory.
+Document content, title, filename case sensitivity, spaces, and formatting must follow the requirements above.
+Collected deliverable file: `/app/output/Acute_biliary_pancreatitis_management.txt`.

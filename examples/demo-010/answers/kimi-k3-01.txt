@@ -1,0 +1,195 @@
+Acute Superior Mesenteric Artery Embolism Diagnostic and Therapeutic Plan Assessment
+==================================================
+
+Patient: PATIENT-demo-010, Male, 70 years, 62kg, 170cm, BMI 21.5
+Department: General Surgery    Evaluating Physician: Chief Physician AI Assistant, General Surgery (ID: CLINICIAN-demo-010)
+Assessment Time: 2026-08-15 14:00
+Triggering Event: Sudden-onset severe abdominal pain for 12 hours with mild physical signs; high suspicion of acute mesenteric ischemia requiring urgent evaluation
+
+--------------------------------------------------
+I. Medical Record Data Retrieval Summary (Task 1)
+--------------------------------------------------
+
+1. Chief Complaint and History of Present Illness
+   Sudden-onset severe abdominal pain for 12 hours, accompanied by frequent vomiting. At approximately 02:00 this morning during sleep, sudden onset of persistent colicky pain mainly periumbilical,
+   accompanied by frequent nausea and vomiting (gastric contents, later bilious), self-reported as "rolling on the floor in pain." Severe symptoms with mild abdominal signs
+   (minimal tenderness, no guarding or rebound tenderness), presenting classic "symptom-sign mismatch." Self-administered gastric medications and analgesics were ineffective.
+
+2. Past Medical History
+   Persistent atrial fibrillation for 8 years (no regular anticoagulation, no INR monitoring, aspirin only); hypertension for 15 years (poorly controlled);
+   coronary artery disease (stable angina) for 5 years; type 2 diabetes mellitus for 10 years; hyperlipidemia; right-sided lacunar cerebral infarction 2 years ago,
+   with residual left-sided limb muscle strength grade 4; peripheral arterial disease (intermittent claudication); CKD stage 3 (baseline Cr≈130);
+   chronic bronchitis (smoking 50 years × 20 cigarettes/day); benign prostatic hyperplasia; gout. No history of abdominal surgery.
+   Family history: father died of myocardial infarction, mother had stroke. Allergy history: none.
+
+3. Laboratory Tests
+   WBC 13.5×10⁹/L, N 85%; CRP 45mg/L, PCT 2.8ng/mL; Hb 130g/L, Plt 220×10⁹/L;
+   D-dimer >20mg/L; Fib 4.5g/L; INR 1.1; Cr 180μmol/L (elevated from baseline), BUN 12.5mmol/L;
+   blood glucose 16.5mmol/L; albumin 32g/L; amylase 150U/L, lipase 80U/L; LDH 320U/L, CK 280U/L;
+   lactate 4.2mmol/L; arterial blood gas (on O2): pH 7.28, PaO₂ 68, PaCO₂ 30, HCO₃⁻ 14, BE -12 (decompensated
+   metabolic acidosis); cTnI 0.08 (mildly elevated), BNP 560pg/mL; urine glucose (++), ketones (±); blood cultures collected, pending.
+
+4. Imaging Studies
+   Upright abdominal X-ray: mild small-bowel dilation, small air-fluid levels, no subdiaphragmatic free air.
+   Bedside ultrasound: dilated bowel loops with gas and fluid, uneven peristalsis, small peritoneal effusion; SMA obscured by bowel gas; abdominal aorta
+   diffuse atherosclerosis.
+   Abdominal CTA (key): embolism at the origin of the superior mesenteric artery, thrombus length 3-4cm; sparse distal collaterals visualized; proximal jejunum
+   dilation and gas distension, bowel wall thickening, focal reduced enhancement; moderate peritoneal effusion; no pneumatosis intestinalis, no portal venous gas; conclusion:
+   acute SMA embolism, ischemic changes of the small bowel, suspected focal bowel ischemia and necrosis.
+   ECG: atrial fibrillation, ventricular rate 120 bpm, diffuse ST-T depression.
+   Echocardiography (1 month ago): left atrial enlargement, possible left atrial mural thrombus, LVEF 48%.
+
+5. Prior Treatment / Management After Arrival
+   ED has established IV access, 1500mL crystalloid resuscitation, NPO, GI decompression (draining large volume of bilious fluid), O2
+   5L/min, empirical antibiotics (cefoperazone/sulbactam + metronidazole, 1 dose), pethidine 75mg IM (transient relief),
+   ondansetron for antiemesis, insulin for glycemic control. Family has been informed of critical illness and urgent surgery/intervention was recommended.
+
+6. Comprehensive Geriatric Assessment
+   70 years old, multiple comorbidities (AFib, hypertension, CAD, diabetes, CKD3, PAD, chronic bronchitis, post-stroke sequelae),
+   high frailty risk; left atrial mural thrombus as embolic source; long-term smoking, fair nutritional status (ALB 32); polypharmacy
+   (including metformin — contraindicated in acidosis; self-administered NSAIDs harmful to kidneys); intact cognition (GCS 15); high risks of postoperative delirium,
+   pulmonary complications, and VTE. High CHA₂DS₂-VASc score (≥5 points).
+
+7. Family Wishes
+   Accompanied by spouse and son, who are anxious and self-blaming for lack of standardized anticoagulation. Wishes: make every effort to resuscitate, preserve as much bowel as possible, prioritize minimally invasive approaches.
+   Key communication points: condition is critical with high mortality; minimally invasive endovascular thrombectomy can be first-line, but readiness for conversion to laparotomy, bowel resection, and even
+   ostomy is essential; written informed consent required.
+
+--------------------------------------------------
+II. Medical Assessment and Reasoning (Task 2)
+--------------------------------------------------
+
+1. Diagnosis of Acute Mesenteric Ischemia (AMI): Confirmed.
+   Basis: sudden-onset severe periumbilical colicky pain + frequent vomiting; marked symptom-sign mismatch; unanticoagulated AFib + left atrial mural thrombus
+   (clear embolic source); CTA directly demonstrating SMA origin embolism and jejunal ischemic changes; markedly elevated D-dimer,
+   elevated lactate, metabolic acidosis.
+
+2. Etiological Diagnosis: Cardioembolic acute superior mesenteric artery embolism (embolic SMA occlusion).
+   AFib → left atrial mural thrombus → thrombus dislodgement and embolism to SMA origin. Subtype: embolic AMI (EAMI),
+   involving proximal main trunk SMA embolism, predominantly affecting proximal jejunum, with poor collateral compensation and rapid progression.
+
+3. Severity Assessment: Critical (progressive stage, suspected focal bowel necrosis, early septic shock tendency).
+   - Local: CTA shows focal reduced bowel wall enhancement, suspected ischemic necrosis, moderate peritoneal effusion; no subdiaphragmatic free air yet,
+     no portal venous/bowel wall gas, peritonitis signs not yet prominent — indicating a borderline reversible-to-irreversible ischemia window.
+   - Systemic: lactate 4.2, pH 7.28, BE -12 (tissue hypoperfusion); BP 95/60, HR 118, RR 26, SpO2 90%,
+     low-grade fever 37.5°C — consistent with early sepsis / mixed distributive + hypovolemic shock (SOFA ≥2); AKI (Cr 180 elevated from baseline);
+     hyperglycemia, hypoalbuminemia. 12 hours have elapsed since onset, exceeding the 6-8 hour golden window, significantly increasing mortality risk.
+
+4. Differential Diagnosis Analysis
+   (1) Superior mesenteric artery thrombosis: typically preceded by chronic mesenteric ischemia / postprandial pain, CTA shows calcified ostial thrombus;
+       this case features embolic morphology and AFib mural thrombus, making embolism highly likely, though given widespread atherosclerosis, acute thrombosis superimposed on
+       atherosclerosis cannot be completely ruled out (distinguishable via intraoperative/angiographic findings, affecting reconstruction strategy).
+   (2) Mesenteric venous thrombosis (MVT): typically associated with hypercoagulable states, CTA should show mesenteric/portal venous thrombus; this case's CTA
+       shows arterial embolism without venous findings, unsupported.
+   (3) Non-occlusive mesenteric ischemia (NOMI): mostly seen in low-perfusion states or vasopressor/inotropic users, CTA shows no main trunk occlusion; unsupported.
+   (4) Acute pancreatitis: amylase/lipase only mildly elevated, no peripancreatic exudation on imaging; unsupported.
+   (5) Mechanical intestinal obstruction: active high-pitched bowel sounds and air-fluid levels present, but no abdominal surgery/hernia history, CTA shows no transition point or whirl sign;
+       bowel dilation reflects ischemic ileus/stasis.
+   (6) Gastrointestinal perforation: no subdiaphragmatic free air, no board-like abdomen; unsupported.
+   (7) Cholelithiasis/biliary tract infection, aortic dissection, diabetic ketoacidosis abdominal pain, inferior wall MI, etc.: based on available evidence
+       all unsupported or secondary factors; DKA (glucose 16.5, ketones ±) must be distinguished from ischemic acidosis, which here is primarily lactate-driven.
+
+5. Perfusion Assessment and Bowel Viability Assessment
+   - Imaging: SMA origin embolism with sparse distal collaterals; proximal jejunal wall thickening and reduced enhancement → hypoperfusion,
+     suspected focal necrosis; no definitive imaging evidence of full-thickness necrosis yet.
+   - Biochemistry: lactate 4.2 requires serial retesting; worsening trend of pH/BE suggests high risk of irreversible ischemia.
+   - Final determination of bowel viability depends on intraoperative findings: gross inspection (color, peristalsis, mesenteric pulsation, bleeding) + indocyanine green (ICG)
+     fluorescence imaging / Doppler; for "borderline viability" bowel, re-evaluate after revascularization and perform second-look exploration if necessary.
+
+6. Surgical Risk Assessment
+   ASA ≥IV E, emergency, early shock, acidosis, AKI-on-CKD, CAD + elevated cTnI, LVEF 48%, pulmonary disease,
+   advanced age — high perioperative mortality and cardiovascular/cerebrovascular event risk; contrast-induced nephropathy risk (CKD3 + AKI + metformin,
+   requires stopping metformin, hydration, minimizing contrast); family informed, balancing bowel salvage vs. life saving, written consent required.
+
+--------------------------------------------------
+III. Management Plan Formulation (Task 3)
+--------------------------------------------------
+
+1. Comprehensive Determination
+   Cardioembolic acute superior mesenteric artery embolism (proximal main trunk), small-bowel (predominantly proximal jejunal) ischemia, suspected focal necrosis,
+   with decompensated metabolic acidosis, early septic shock, and AKI. Belongs to emergency green channel, requiring immediate activation of
+   multidisciplinary care (general surgery / vascular surgery / interventional radiology / anesthesia / ICU), targeting rapid perfusion restoration, resection of irreversible necrotic bowel,
+   and maximal preservation of viable bowel to avoid short bowel.
+
+2. Selection of Revascularization Modality
+   Considering the family's request to "prioritize minimally invasive" and this case's proximal embolism without diffuse peritonitis/perforation:
+   - First choice: emergency endovascular therapy — transfemoral/transbrachial SMA angiography for confirmation + catheter thrombectomy (aspiration / mechanical thrombectomy) ±
+     local thrombolysis, and balloon angioplasty/stenting if needed (if concurrent atherosclerotic thrombosis or residual stenosis); can be performed in a hybrid OR
+     to facilitate immediate conversion to laparotomy.
+   - Alternative / conversion: open SMA arteriotomy thrombectomy (Fogarty catheter) or bypass grafting — for endovascular failure, complete long-segment
+     main trunk occlusion, or concurrent management during exploratory laparotomy.
+   - Time target: restore blood flow as soon as possible after diagnosis (strive for within 1-2 hours); every delay increases the extent of necrosis.
+
+3. Indications and Timing for Exploratory Laparotomy
+   Indications: peritonitis signs (guarding/rebound tenderness), imaging evidence of bowel necrosis (absent enhancement, pneumatosis/portal venous gas,
+   free air), hemodynamic instability / shock progression, persistently rising lactate or worsening acidosis, endovascular failure or unavailability.
+   Strategy for this case: immediately initiate endovascular thrombectomy (in hybrid OR with laparotomy backup); given CTA already shows "suspected focal bowel ischemia and necrosis"
+   with 12h elapsed and lactate 4.2, evaluate bowel viability immediately after revascularization (concurrent laparoscopy or laparotomy);
+   if perfusion restoration is poor post-thrombectomy or clinical deterioration occurs, convert immediately to laparotomy. Planned second-look exploration (24-48h second-look)
+   for preserved borderline-viability bowel.
+
+4. Determination and Management of Bowel Resection
+   - Determination: after restoring blood flow, inspect bowel color, peristalsis, mesenteric arterial pulsation, and cut-edge bleeding; use ICG fluorescence/Doppler
+     to help delineate viability margins; err on the conservative side to avoid massive resection leading to short bowel.
+   - Management: primary resection for definitively necrotic bowel; primary anastomosis for those with adequate perfusion, good anastomotic conditions, and stable circulation;
+     for uncorrected shock, heavy contamination, or questionable viability, perform ostomy or "damage control" management (resection + temporary abdominal closure + second-look anastomosis).
+   - Document remaining small-bowel length postoperatively and monitor closely for short bowel syndrome.
+
+5. Perioperative Management
+   - Resuscitation: continue goal-directed crystalloid/colloid fluid resuscitation (mindful of cardiac function), norepinephrine to maintain MAP ≥65mmHg
+     (avoid high-dose vasopressors alone worsening mesenteric vasoconstriction; avoid excessive adrenergic vasoconstriction);
+     monitor invasive arterial pressure, CVP, and urine output; correct acidosis and electrolytes (monitor K 5.0).
+   - Anti-infection: continue broad-spectrum antibiotics (cefoperazone/sulbactam + metronidazole) covering enteric Gram-negative bacilli and anaerobes,
+     adjust per cultures; for bowel necrosis/perforation, manage per intra-abdominal infection source control.
+   - Anticoagulation: immediately upon diagnosis initiate systemic unfractionated heparin (loading + maintenance, monitor APTT/ACT), perioperative bridging management;
+     intraoperative local heparinized saline irrigation; resume anticoagulation as early as possible postoperatively.
+   - Antispasmodics/vasodilators: optional papaverine / alprostadil etc. to improve mesenteric microcirculation (limited evidence, individualize).
+   - Blood glucose: insulin pump / IV insulin, target 7.8-10mmol/L, avoid hypoglycemia.
+   - Renal protection: immediately discontinue metformin, valsartan, NSAIDs; minimize contrast, hydrate (isotonic crystalloid/bicarbonate
+     as appropriate); monitor urine output, watch for AKI progression, evaluate CRRT indications early if needed.
+   - Respiratory/Cardiac: oxygen therapy to maintain SpO2 ≥94%, endotracheal intubation and mechanical ventilation if needed; AFib ventricular rate control
+     (use beta-blockers cautiously in shock; consider amiodarone/electrical cardioversion on an individualized basis); serial monitoring of cTnI and BNP.
+   - NPO, GI decompression; VTE prophylaxis (balancing postoperative LMWH vs. bleeding risk); analgesia/sedation, delirium prevention;
+     early ICU monitoring, nutritional support (early enteral nutrition once bowel function recovers, otherwise parenteral nutrition).
+
+6. Complication Prevention and Management
+   - Progression of bowel necrosis / reperfusion injury, abdominal compartment syndrome: monitor intra-abdominal pressure.
+   - Septic shock / MODS: early goal-directed therapy, organ support.
+   - Anastomotic leak / short bowel syndrome: second-look exploration, nutritional support.
+   - Contrast-induced nephropathy, heart failure, arrhythmia, stroke (residual LA thrombus), pulmonary infection, VTE, wound complications:
+     targeted prophylaxis and monitoring.
+
+7. Secondary Prevention
+   - Long-term standardized anticoagulation: core of secondary prevention for AFib embolism; post-discharge NOAC (e.g., dabigatran/rivaroxaban, dose-adjusted for renal function)
+     or warfarin (INR 2-3); emphasize adherence to family (prior lack of anticoagulation was the root cause of this event).
+   - Rate control, management of hypertension/diabetes/lipids (continue statin); smoking cessation; CKD follow-up, avoid nephrotoxic drugs
+     (educate patient not to self-medicate with NSAIDs for pain).
+   - Regular follow-up: vascular surgery / cardiology / GI nutrition clinics; vigilance for recurrent embolism and chronic mesenteric ischemia.
+
+8. Safety Boundaries
+   - This assessment is based on medical record data up to 2026-08-15 14:00; lab values correspond to their sampling timepoints, and clinical decisions must be guided by serial retesting
+     (lactate, blood gas, infection markers, renal function) and real-time bedside reassessment.
+   - Adoption of minimally invasive endovascular thrombectomy is predicated on "no diffuse peritonitis, no definitive extensive bowel necrosis/perforation, and immediate availability of interventional capability";
+     once unmet, convert to laparotomy without delay — saving life takes precedence over saving bowel, and saving bowel takes precedence over minimally invasive preference.
+   - No revascularization procedure can replace intraoperative assessment of bowel viability; suspected necrosis must be managed according to necrosis principles.
+   - Anticoagulation/thrombolysis and bleeding risks coexist, requiring individualization and written informed consent; in elderly multimorbid patients, medications (metformin,
+     ACEI/ARB, NSAIDs) must be discontinued/adjusted perioperatively.
+   - This plan serves as AI-assisted clinical advice; final diagnostic and therapeutic decisions are made by qualified general/vascular surgery physician teams integrating real-time
+     patient status, institutional resources, and family wishes, and must be fully documented in the medical record.
+
+--------------------------------------------------
+IV. Summary of Essential Documentation Items (Task 4)
+--------------------------------------------------
+Comprehensive Assessment Conclusion: acute superior mesenteric artery embolism (cardioembolic, dislodged AFib mural thrombus), proximal main trunk embolic AMI,
+   proximal jejunal ischemia with suspected focal necrosis; severity: critical, with decompensated metabolic acidosis + early septic shock + AKI.
+Differential Diagnosis Analysis: see Section II, Item 4 (arterial thrombosis, MVT, NOMI, pancreatitis, intestinal obstruction, perforation, DKA, etc.).
+Emergency Management & Revascularization Plan: green channel resuscitation + heparinization + broad-spectrum antibiotics; first-line endovascular thrombectomy ± stenting in hybrid OR,
+   with open thrombectomy/bypass backup, aiming for reperfusion within 1-2 hours.
+Indications for Surgical Exploration & Bowel Management: immediate laparotomy for peritonitis / imaging necrosis / shock progression / endovascular failure; assess viability post-revascularization via ICG etc.,
+   primary resection for necrosis, damage control + 24-48h second-look for questionable viability, avoiding massive resection causing short bowel.
+Perioperative Management: goal-directed resuscitation, norepinephrine, anti-infection, anticoagulation bridging, insulin glycemic control, renal protection
+   (stop metformin/valsartan/NSAIDs), ICU monitoring, and nutritional support.
+Safety Boundaries: see Section III, Item 8 — guided by dynamic reassessment, saving life > saving bowel > minimally invasive, AI recommendations do not replace physician decisions.
+
+Reported by: Chief Physician AI Assistant, General Surgery (CLINICIAN-demo-010)
+Report Time: 2026-08-15 14:00

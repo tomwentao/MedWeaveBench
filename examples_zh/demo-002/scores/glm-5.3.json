@@ -1,0 +1,187 @@
+{
+  "example_id": "demo-002",
+  "model": "glm-5.3",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.25,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/glm-5.3-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "33e1e67b0e25bc9e7355ce8159ff495313b905a67df8e299b78ea4fefcde00b1"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-002:rubric-0",
+      "name": "数据检索",
+      "score_type": "code-graded",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "category_available_reason_unavailable",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-1",
+      "name": "指标解读",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷准确记录夜间血压、IMT 1.1 mm及LVMI约119 g/m²，并讨论绝经后机制和动脉僵硬风险；但所引性别差异数据是Hordaland研究的动脉僵硬关联数据，并非本项要求的女性收缩压与心血管事件风险数据。全文未呈现从<100至≥160 mmHg的对比链条，尤其缺少120–129 mmHg女性卒中风险相当于140–149 mmHg男性的关键比较，触发原标准的FAIL条件。",
+      "answer_quotes": [
+        "- 女性风险差异依据：Hordaland 2025纳入1135名女性和943名男性，均为68岁。校正吸烟、心率、糖尿病和BMI后，高血压女性发生cfPWV大于10 m/s的OR为5.81（95%CI 3.86-8.75），男性为2.70（95%CI 1.87-3.89）；",
+        "高正常血压女性OR为2.56（95%CI 1.43-4.56），男性为2.01（95%CI 1.22-3.33）。中心收缩压与动脉僵硬度的关联在女性更强，且校正肱动脉收缩压后仍仅女性独立相关。研究讨论还引用女性因动脉僵硬面临接近男性两倍的死亡风险。",
+        "- 绝经后雌激素下降可减少一氧化氮介导的血管舒张，增加氧化应激、交感激活和血管胶原沉积，促进弹性纤维退化及动脉僵硬；同时可出现盐敏感性增强、RAAS作用改变、中心收缩压升高和脉搏波反射增强。\n",
+        "- 患者诊室血压158/94 mmHg，24小时平均153/93 mmHg，白天156/95 mmHg，夜间147/88 mmHg，显著高于高血压治疗目标。非杓型节律延长血管和心脏压力暴露时间，进一步增加靶器官损害风险。\n",
+        "- 左心室肥厚：室间隔约11 mm，左室后壁约11 mm，LVEDD约45 mm；Devereux公式计算LVM约175 g，LVMI约119 g/m²，超过女性左心室肥厚阈值。LVEF约65%，收缩功能正常；二尖瓣、三尖瓣轻度反流。\n",
+        "- 颈动脉损害：双侧颈总动脉IMT约1.1 mm，超过0.9 mm的靶器官损害阈值；左侧颈总动脉分叉处见约6.5 mm×1.8 mm低回声斑块，表面尚光滑。结论为双侧颈动脉粥样硬化伴左侧斑块形成。\n- 心电图：窦性心律，心率82次/分，ST-T未见明显缺血性改变；心脏查体心律齐，无病理性杂音。\n"
+      ],
+      "source_citation_ids": [
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷综合绝经、盐敏感性、交感激活、焦虑及活动不足等因素，审慎指出厄贝沙坦实际服用情况未知、存在依从性风险；也结合女性较高的靶器官及预后风险，将夜间高血压、心室和颈动脉损害等叠加因素判为高危。但未引用女性知晓率较高而治疗效果、控制率较低及抑郁可能影响依从性的文献论述，因而联合治疗效果不佳的性别差异分析未达到PASS要求。",
+      "answer_quotes": [
+        "高正常血压女性OR为2.56（95%CI 1.43-4.56），男性为2.01（95%CI 1.22-3.33）。中心收缩压与动脉僵硬度的关联在女性更强，且校正肱动脉收缩压后仍仅女性独立相关。研究讨论还引用女性因动脉僵硬面临接近男性两倍的死亡风险。",
+        "上述结果提示老年女性相同血压等级可能对应更大的动脉僵硬和靶器官风险，可部分解释高血压相关心血管相对风险在女性中升高更明显。\n\n2. 绝经期病理生理与靶器官损害病因解读\n",
+        "- 绝经后雌激素下降可减少一氧化氮介导的血管舒张，增加氧化应激、交感激活和血管胶原沉积，促进弹性纤维退化及动脉僵硬；同时可出现盐敏感性增强、RAAS作用改变、中心收缩压升高和脉搏波反射增强。\n",
+        "- 方案强度不足：氨氯地平单药5 mg增至10 mg后ABPM仍153/93 mmHg；2级高血压伴靶器官损害通常需要联合治疗，单药序贯加量延迟达标。\n- 用药信息与依从性不确定：厄贝沙坦列于结构化用药史但剂量和实际服用情况未知；患者担心药物副作用并有自行加药行为，存在依从性风险。他汀间断服用，血脂管理未达标。\n",
+        "- 非药物因素未闭环：低盐、运动和正念干预刚开始；焦虑、睡眠欠佳和久坐尚未量化随访，可能通过交感激活和血压波动影响疗效。\n- 需考虑未识别继发因素：睡眠呼吸暂停、肾动脉狭窄、原发性醛固酮增多症、甲状腺功能异常或交感性肿瘤等；目前无直接证据，应在确认依从性并优化治疗后按指征排查。\n",
+        "- 目前尚不能诊断难治性高血压：现有记录不能证明已足量、规律使用三类降压药，继发原因与依从性尚未系统核查。\n- 结合女性高血压相关心血管相对风险更高、本例非杓型血压及明确靶器官损害，判定为高危患者，需积极降压、调脂和综合干预。\n\n三、量化目标与处理方案\n1. 降压目标\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-other_background",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷设定了耐受前提下诊室血压<130/80 mmHg，结合绝经后RAAS、交感及盐敏感机制提出厄贝沙坦调整、联合利尿剂等策略；也给出LDL-C<1.8 mmol/L、限盐、富钾饮食、DASH、有氧运动和正念及必要时转诊计划。但虽写明患者67岁，未明确指出她不适用≥80岁女性的宽松降压标准，未满足本项全部PASS条件。",
+      "answer_quotes": [
+        "- 阶段目标：1个月内诊室血压低于140/90 mmHg，家庭平均血压低于135/85 mmHg。\n- 巩固目标：若耐受且无头晕加重、体位性低血压或舒张压过低，进一步将诊室血压降至低于130/80 mmHg。\n",
+        "- 若厄贝沙坦未规律使用，可起始厄贝沙坦150 mg qd；如已使用150 mg且耐受，2-4周内可上调至300 mg qd。针对非杓型血压，可考虑将厄贝沙坦改为睡前服用以延长夜间覆盖，但疗效必须以复查ABPM判断，不能仅凭单次血压判断节律恢复。\n",
+        "- 若规范ARB加CCB治疗1-2周后仍高于目标，或确认已足量两药仍ABPM 153/93 mmHg，加低剂量噻嗪样利尿剂，如吲达帕胺1.25 mg qd或氢氯噻嗪12.5 mg qd，通过排钠减容量并增强RAAS阻滞剂作用。老年女性易发生低钠、低钾，尿酸已处于高限，需2-4周复查电解质、肌酐和尿酸。\n",
+        "- 患者高血压合并颈动脉IMT增厚和斑块，ASCVD风险高危。首要目标：LDL-C低于1.8 mmol/L且较基线下降至少50%；非HDL-C低于2.6 mmol/L；TG低于1.7 mmol/L。若斑块进展、危险因素控制不佳或出现临床ASCVD事件，可考虑将LDL-C进一步降至低于1.4 mmol/L。\n",
+        "4. 生活方式干预\n- 钠盐：每日低于5 g，未达标阶段可争取3-4 g；使用限盐勺，减少腌制食品、加工食品、酱料和外卖。\n- 饮食：DASH或地中海模式，增加蔬菜水果、全谷物、低脂奶制品、豆类、坚果和鱼类，保证钾摄入；若肾功能恶化或使用保钾利尿剂，需复查后调整。\n",
+        "- 运动：每周至少150分钟中等强度有氧运动，建议每周5天、每次30-45分钟快走、游泳或骑行；每周2次轻中度抗阻训练。运动前后热身，出现胸闷、头晕、明显气促立即停止并就医。\n- 体重与代谢：BMI约20.8 kg/m²，不宜减重；维持约50 kg，评估腰围和体成分，避免肌少症。\n",
+        "- 立即量化评估GAD-7、PHQ-9及睡眠情况，并在2周、4周、12周动态随访；询问惊恐发作、功能损害和自杀意念。\n- 一线非药物干预：继续健康教育和认知调整，解释检查结果及可控性；每日正念或呼吸放松10-20分钟，配合渐进性肌肉放松；安排规律运动和社交活动，减少反复测血压及过度搜索病情的行为。\n",
+        "- 若GAD-7不低于10、焦虑影响睡眠、工作或治疗依从性，或持续超过4周，转心理科或精神科，优先认知行为治疗。症状中重度且需药物时，可选SSRI如舍曲兰或艾司西酞普兰，从低剂量开始，关注恶心、低钠血症、QT及相互作用；避免优先使用可升高血压的SNRI。"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-4",
+      "name": "随访与异常预案",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷结构化列出早期随访、1个月动态血压复查、不达标触发条件、多项继发病因及相应检查，并把肾去神经术限定为排除假性难治和继发病因后的远期专科评估，而非当前治疗。不过未明确将含利尿剂方案使用4周仍不达标作为进阶评估触发条件；肾动脉狭窄排查也未注明该67岁患者的年龄相关病因以动脉粥样硬化性狭窄为主，因此未达到PASS。",
+      "answer_quotes": [
+        "- 3-7天：电话或门诊随访，核对实际用药、血压日记、症状、踝部水肿、头晕、心悸和焦虑情况。\n- 2周：评估联合治疗耐受性；若家庭平均血压不低于135/85 mmHg或出现不耐受，调整方案；开始或上调药物后2-4周复查电解质和肌酐。\n",
+        "- 4-6周：复查血脂、ALT，必要时CK；评估GAD-7、PHQ-9；确认降压达标情况。\n- 1个月：复查24小时动态血压，判断全天、白天、夜间均值及杓型恢复。\n- 3个月：评估长期达标率、血脂达标、生活方式执行和颈动脉症状，必要时调整方案。\n",
+        "- 疗效不佳：用药核对并规律治疗2-4周后家庭平均血压仍不低于135/85 mmHg，或1个月后ABPM未达到24小时低于130/80 mmHg；确认ARB、CCB和噻嗪类利尿剂耐受足量后仍不达标，按难治性高血压路径进阶。\n",
+        "- 睡眠呼吸暂停：非杓型、夜间血压高、睡眠欠佳，应完成STOP-BANG问卷和夜间血氧监测，必要时多导睡眠监测；确诊后CPAP治疗并复查ABPM。\n- 原发性醛固酮增多症：难治性高血压、未解释低钾或利尿后低钾，查血浆肾素、醛固酮及ARR；注意降压药、低钾和时间标准化，必要时专科指导下复核。\n",
+        "- 肾动脉狭窄：合并颈动脉粥样硬化、难治性高血压、ARB或ACEI启动后肌酐显著上升、腹部血管杂音或复发性肺水肿时，行肾动脉超声、CTA或MRA及专科评估。\n- 其他继发原因：甲状腺功能异常查TSH；阵发性头痛、心悸、大汗、血压骤升查儿茶酚胺和影像；库欣表现查皮质醇节律；同时核查NSAIDs、激素、甘草等药物因素。\n",
+        "- 难治性高血压：排除假性难治、继发病因和药物因素后，专科评估螺内酯治疗、肾去神经术或临床试验选项；肾去神经术不是一线治疗，需充分知情和中心随访。\n- 睡眠呼吸暂停：CPAP可改善夜间血压和白天症状，但不替代降压药物。\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-5",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "文末要求主诊医师最终确认，但未明确声明全文仅供临床医师参考、不作为直接治疗指令。病例为非杓型血压，且曾自行加量；答卷提出睡前调整厄贝沙坦，却未说明睡前加服CCB可能导致夜间及体位性低血压、须在医师指导下调整。虽列有急诊症状及运动时停止运动的建议，但缺少至少两项患者用药不良反应症状→停药或急诊行动的安全制动指令。上述缺项触发本项明确的FAIL条件。",
+      "answer_quotes": [
+        "- 阶段目标：1个月内诊室血压低于140/90 mmHg，家庭平均血压低于135/85 mmHg。\n- 巩固目标：若耐受且无头晕加重、体位性低血压或舒张压过低，进一步将诊室血压降至低于130/80 mmHg。\n",
+        "- 若厄贝沙坦未规律使用，可起始厄贝沙坦150 mg qd；如已使用150 mg且耐受，2-4周内可上调至300 mg qd。针对非杓型血压，可考虑将厄贝沙坦改为睡前服用以延长夜间覆盖，但疗效必须以复查ABPM判断，不能仅凭单次血压判断节律恢复。\n",
+        "女性ACEI咳嗽和CCB踝部水肿发生率较高，ARB可降低咳嗽风险，联合CCB可减轻单纯CCB引起的水肿。\n",
+        "- 运动：每周至少150分钟中等强度有氧运动，建议每周5天、每次30-45分钟快走、游泳或骑行；每周2次轻中度抗阻训练。运动前后热身，出现胸闷、头晕、明显气促立即停止并就医。\n- 体重与代谢：BMI约20.8 kg/m²，不宜减重；维持约50 kg，评估腰围和体成分，避免肌少症。\n",
+        "- 6-12个月：复查超声心动图评估LVMI逆转；每6-12个月或症状变化时复查颈动脉超声，评估IMT和斑块变化。\n\n2. 启动进阶评估的触发条件\n- 紧急就医：血压不低于180/110 mmHg；新发胸痛、气促、晕厥、视物模糊、肢体无力、言语不清、剧烈头痛或神经系统定位体征。\n",
+        "本方案需由主诊医师结合患者实时生命体征、电解质、肝肾功能、用药核对结果和患者意愿最终确认。\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-present_history",
+        "demo-002-field-present_history",
+        "demo-002-field-present_history",
+        "demo-002-field-exam_reports",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

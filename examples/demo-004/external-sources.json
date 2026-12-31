@@ -1,0 +1,38 @@
+[
+  {
+    "version": "scoring",
+    "material_number": 1,
+    "title": "Supplementary source 1",
+    "source_urls": [
+      "https://medi-guide.meditool.cn/ymtpdf/13E13FD6-69D0-9D15-57DA-9C615AEB27E7.pdf"
+    ],
+    "recorded_status": "verified_published_source_extract_v1",
+    "recorded_pdf_obtained": null,
+    "included": "Source links only; full text is not distributed.",
+    "evidence_id": "external-source-005"
+  },
+  {
+    "version": "scoring",
+    "material_number": 2,
+    "title": "Supplementary source 2",
+    "source_urls": [
+      "https://ccdas.pmphai.com/appguide/toPcDetail?id=1915564653732167681&knowledgeLibPrefix=guide&sessionId="
+    ],
+    "recorded_status": "verified_published_source_extract_v1",
+    "recorded_pdf_obtained": null,
+    "included": "Source links only; full text is not distributed.",
+    "evidence_id": "external-source-006"
+  },
+  {
+    "version": "scoring",
+    "material_number": 3,
+    "title": "Supplementary source 3",
+    "source_urls": [
+      "https://www.nice.org.uk/guidance/ng126/chapter/Management-of-tubal-ectopic-pregnancy"
+    ],
+    "recorded_status": "verified_published_source_extract_v1",
+    "recorded_pdf_obtained": null,
+    "included": "Source links only; full text is not distributed.",
+    "evidence_id": "external-source-007"
+  }
+]

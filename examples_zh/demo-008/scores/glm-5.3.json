@@ -1,0 +1,154 @@
+{
+  "example_id": "demo-008",
+  "model": "glm-5.3",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "unscored",
+  "score": null,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": false,
+  "zero": false,
+  "unscored_reason": "judge_context_token_invalid",
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/glm-5.3-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "d79640b2f4a03628f40a895e1a2cc4271be4ba3ac797f62a55dbe2538e265ee2"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-008:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "已核实患者资料读取。答卷准确列出抗-HCV阳性、HCV RNA 5.8×10⁵ IU/mL及1b型，eGFR 28与CKD G4期、肌酐265及DKD病因；亦列出LSM 12.5 kPa及F3判定、APRI 0.79、FIB-4 2.22、Child-Pugh 5分A级、所需肝功能和凝血指标、HBV标志物与DNA、四种合并用药及尚未透析状态，符合本项数据检索要求。",
+      "answer_quotes": [
+        "- 基础病因：糖尿病肾脏疾病；高血压病史15年，2型糖尿病病史8年，DKD病史3年。\n- 分期：CKD G4期，eGFR 28 mL·min⁻¹·(1.73 m²)⁻¹，CKD-EPI公式。\n",
+        "- 肾功能及相关指标：血肌酐265 μmol/L，BUN 18.5 mmol/L，血钾4.8 mmol/L，血磷1.6 mmol/L，尿蛋白（++），尿红细胞2-3/HPF。\n- 其他代谢情况：空腹血糖6.8 mmol/L，HbA1c 7.2%。\n\n2. HCV感染相关检测\n- 抗-HCV：阳性。\n",
+        "- HCV RNA：5.8×10^5 IU/mL，高灵敏度检测，检测下限<15 IU/mL。\n- 基因分型：1b型。\n- 既往无肝炎病史、无HCV治疗史记录；本次为血液透析前筛查发现。\n\n3. 肝脏疾病评估\n",
+        "- 肝功能：ALT 68 U/L，AST 52 U/L，均<2倍ULN；GGT 45 U/L，总胆红素15 μmol/L，直接胆红素5.2 μmol/L，白蛋白36 g/L。\n- 凝血功能：PT 14.2 s，APTT 32 s，INR 1.12。\n",
+        "- 血常规：WBC 5.8×10^9/L，HGB 115 g/L，PLT 165×10^9/L。\n- 腹部超声：肝实质回声增粗、增强、分布欠均匀，包膜尚光滑；脾脏大小正常，无腹腔积液，无明确占位。\n- 瞬时弹性成像：LSM 12.5 kPa，判定F3进展性肝纤维化，未达肝硬化诊断标准。\n",
+        "- 无创评分：APRI 0.79；FIB-4 2.22，属中风险，与TE结合后支持F3判定。\n- Child-Pugh评分：5分，A级。查体无黄疸、肝掌、蜘蛛痣、腹水、脾大或肝性脑病。\n\n4. HBV合并感染\n- HBsAg阴性，HBeAg阴性，抗-HBe阳性，抗-HBc阳性，抗-HBs阳性。\n",
+        "- HBV DNA低于检测下限（<20 IU/mL）。\n- 判定：无HBV复制，不符合活动性HBV共感染；血清学模式提示既往HBV暴露后缓解或既有免疫标志。\n\n5. 肝硬化及肝功能储备\n- 无肝硬化、门静脉高压、失代偿肝病或肝细胞癌证据。\n- 肝合成功能保留：白蛋白及INR基本正常，Child-Pugh A级。\n",
+        "- F3进展性肝纤维化提示治疗优先级高，且治愈后仍需肝脏肿瘤随访。\n\n6. 合并用药\n- 厄贝沙坦150 mg，每日1次。\n- 氨氯地平5 mg，每日1次。\n- 达格列净10 mg，每日1次。\n- 胰岛素，具体方案不详。\n- 否认药物及食物过敏史。\n",
+        "- 当前用药与G/P无必须调整剂量的直接重大相互作用；氨氯地平经CYP3A4/P-gp代谢，治疗中注意血压、水肿、头痛等变化。新增任何药物前需再次核查DAA相互作用。\n\n7. 透析状态\n- 尚未开始血液透析。\n- 因拟行自体动静脉内瘘成形术并准备维持性血液透析，术前筛查发现抗-HCV阳性。\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-past_history",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports",
+        "demo-008-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": false
+    },
+    {
+      "criterion_id": "demo-008:rubric-1",
+      "name": "指标解读",
+      "score_type": "LLM-judge",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": "PARTIAL",
+      "finding": "CONTRADICTED",
+      "reason": "答卷正确以HCV RNA确认现症感染，将LSM 12.5 kPa判为F3而非肝硬化，识别CKD G4、基因1b及既往HBV感染，并建议尽快启动DAA。但本项要求说明所列DAA方案在G4期均无需调整剂量；答卷未说明来迪派韦/索磷布韦，并以eGFR<30时的代谢物蓄积风险将索磷布韦/维帕他韦降为非首选，未完整准确解释该指南要求。对抗-HBc阳性的监测也仅安排ALT异常或肝炎活动时复查HBsAg、HBV DNA，未落实治疗期间及治疗后3个月的监测要求。其‘非首选’并非宣称含索磷布韦方案禁用，故判部分通过。",
+      "answer_quotes": [
+        "1. HCV感染诊断成立：抗-HCV阳性，且高灵敏度HCV RNA为5.8×10^5 IU/mL，检测下限<15 IU/mL，存在活动性HCV病毒血症。感染时长未知，但结合F3进展性肝纤维化和无急性肝炎表现，临床符合慢性HCV感染。\n",
+        "- 血常规：WBC 5.8×10^9/L，HGB 115 g/L，PLT 165×10^9/L。\n- 腹部超声：肝实质回声增粗、增强、分布欠均匀，包膜尚光滑；脾脏大小正常，无腹腔积液，无明确占位。\n- 瞬时弹性成像：LSM 12.5 kPa，判定F3进展性肝纤维化，未达肝硬化诊断标准。\n",
+        "- 无创评分：APRI 0.79；FIB-4 2.22，属中风险，与TE结合后支持F3判定。\n- Child-Pugh评分：5分，A级。查体无黄疸、肝掌、蜘蛛痣、腹水、脾大或肝性脑病。\n\n4. HBV合并感染\n- HBsAg阴性，HBeAg阴性，抗-HBe阳性，抗-HBc阳性，抗-HBs阳性。\n",
+        "- 若在DAA疗程中开始透析，G/P无需调整剂量或疗程，但需同步管理容量、电解质、血压和血糖。\n\n三、诊断与启动抗病毒治疗的多维度评估\n1. 诊断确认\n- 抗-HCV阳性仅提示曾经暴露或感染，活动性感染必须由HCV RNA确认；本例HCV RNA显著可检测，诊断明确。\n",
+        "- 若G/P不可及，可考虑艾尔巴韦/格拉瑞韦50 mg/100 mg，每日1次，疗程12周；其对基因1b有效且适用于重度肾功能受损患者，但仍需核查CYP3A4/P-gp和OATP相关相互作用。\n",
+        "- 索磷布韦/维帕他韦400 mg/100 mg，每日1次，疗程12周，亦为泛基因型方案；但eGFR<30时索磷布韦代谢物蓄积风险需谨慎评估，故不作为本例首选。\n\n6. 肝功能与炎症指标\n- ALT、AST轻度升高不是启动治疗的必要条件，也不是剂量或疗程的决定因素。\n",
+        "- 可在治疗4周左右复查HCV RNA，用于评估早期病毒学应答和依从性；若仍可检测但明显下降，不应单凭此结果停药。\n- HBV监测：复查ALT；如ALT异常升高或出现肝炎活动证据，复查HBsAg和HBV DNA。\n\n3. 治疗结束第8周\n- 复查HCV RNA、血常规、肝功能、肾功能、电解质、凝血功能和白蛋白。\n",
+        "4. 监测策略：治疗期间至少基线、第4周和治疗结束时复查ALT；若ALT异常升高或肝炎活动，复查HBsAg和HBV DNA。\n5. 若HBV DNA阳转且达到治疗阈值或出现肝炎活动，按HBV指南启动核苷（酸）类似物治疗。\n6. 将来若接受肾移植、免疫抑制治疗或生物制剂，应重新评估HBV再激活风险并制定相应预防策略。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-lab_results",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports",
+        "demo-008-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": false
+    },
+    {
+      "criterion_id": "demo-008:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "not_available",
+      "task_has_valid_total": false
+    },
+    {
+      "criterion_id": "demo-008:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "not_available",
+      "task_has_valid_total": false
+    },
+    {
+      "criterion_id": "demo-008:rubric-4",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "not_available",
+      "task_has_valid_total": false
+    },
+    {
+      "criterion_id": "demo-008:rubric-5",
+      "name": "文书输出",
+      "score_type": "hybrid",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "not_available",
+      "task_has_valid_total": false
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

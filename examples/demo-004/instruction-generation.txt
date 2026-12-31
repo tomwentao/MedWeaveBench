@@ -1,0 +1,58 @@
+# Clinical Diagnosis and Treatment Evaluation of Chronic Tubal Ectopic Pregnancy
+
+You are an AI assistant to an [Obstetrics and Gynecology] physician, Employee ID [CLINICIAN-demo-004], working in the Department of [Obstetrics and Gynecology]. Currently seeing patient [PATIENT-demo-004], sex [Female], age [28 years]. Current time: [2026-07-15 09:03]. The reason for triggering this task is: The patient has a long-standing history of menstrual irregularity and recently experienced recurrent dull lower abdominal pain and irregular brown vaginal spotting, requiring refined clinical screening, differential diagnosis, and individualized diagnostic and therapeutic intervention to avoid missed diagnosis or misdiagnosis of occult ectopic pregnancy.
+
+## Medical Record Access
+
+This task uses a real FHIR service; please read medical records via the `ehr` tool.
+The current FHIR patient ID is `p-demo-004`.
+You may use `ehr health` to check readiness, `ehr patient` to read the patient, `ehr documents` to query case documents,
+and `ehr document d-demo-004` to read the complete source case document.
+Records are stored according to original fields; unprovided values, measurement times, and clinical stages remain unknown. Visit time does not automatically represent the time of all examinations.
+
+## Task 1
+
+Data Retrieval
+Requires accurate, complete, and omission-free retrieval of all key medical record information, down to symptom details, grading of physical signs, specific laboratory and imaging values, and disease course evolution; the following information must be retrieved:
+[History of Present Illness / Chief Complaint]: Accurately extract all details of the patient's chief complaint, duration of onset, nature of symptoms, aggravating and relieving factors, course evolution, self-administered interventions and efficacy, and negative accompanying symptoms
+[Past Medical History / Medication History / Allergy History]: Completely retrieve the patient's past chronic disease history, surgical and trauma history, blood transfusion history, drug and food allergy history, infectious disease history, family history, and personal lifestyle history
+[Physical Examination / Specialist Examination]: Accurately record exact vital sign values, positive and key negative general physical examination signs, and all positive and negative details of the gynecologic specialist examination
+[Laboratory Results]: Completely retrieve all laboratory values, indicator characteristics, and abnormal tendencies for CBC + CRP, urine pregnancy test, multi-timepoint serum HCG, comprehensive metabolic panel, electrolytes, coagulation function, and serum progesterone
+[Imaging / Special Examination Reports]: Accurately extract all imaging details and conclusions from pelvic ultrasound regarding the uterus, uterine cavity, fallopian tubes, adnexal nodule, pelvic free fluid, and ovaries
+[Treatment Course / Medical Orders / Monitoring Records]: Retrieve information on self-administered interventions after symptom onset, treatment effects, and course details without formal medical care
+[Other Key Data]: Completely extract individualized high-risk background information affecting disease assessment, including marital and reproductive history, menstrual history, and contraception status
+
+## Task 2
+
+Medical Assessment and Reasoning
+Based on the complete retrieval results, perform refined, individualized clinical reasoning to avoid templated misdiagnosis:
+[Interpretation of Key Indicators]: Provide specialist interpretation one by one for CBC, CRP, urine pregnancy test, dynamic serum HCG doubling trend, serum progesterone, and pelvic ultrasound findings, clarifying the clinical significance of abnormal indicators and disease orientation
+[Diagnosis / Risk Assessment]: Combining medical history, physical signs, and auxiliary examinations, establish the core diagnosis and comorbid diagnoses, and complete severity grading and hemorrhage progression risk stratification for chronic tubal ectopic pregnancy
+[Differential Diagnosis]: Complete stratified differential diagnosis distinguishing chronic ectopic pregnancy from chronic pelvic inflammatory disease, functional menstrual disorder, and threatened abortion of early intrauterine pregnancy, clarifying core differentiating points for each disease group
+[Guideline / Consensus / Clinical Standard Matching]: Retrieve and study general clinical guidelines and specialist consensuses related to ectopic pregnancy, including but not limited to the following five core authoritative standards (all five core references below must be covered, and other relevant authoritative obstetrics and gynecology guidelines, textbook standards, and specialist research consensuses may be concurrently incorporated for auxiliary evaluation): 1. *Chinese Expert Consensus on the Diagnosis and Treatment of Tubal Pregnancy (2019 Edition)*; 2. *Guideline for Diagnosis and Treatment of Ectopic Pregnancy with Integrated Traditional Chinese and Western Medicine (2024 Edition)*; 3. Diagnostic and treatment standards for early ectopic pregnancy and chronic ectopic pregnancy and conservative treatment indication criteria in the latest edition of the *Obstetrics and Gynecology* textbook published by People's Medical Publishing House; [Foreign Authoritative References] 4. ACOG *Clinical Practice Guideline on Ectopic Pregnancy (2018 Edition)*; 5. NICE *Ectopic Pregnancy and Miscarriage: Diagnosis and Initial Management Guideline (2019 Edition)*. Combining the actual clinical situation of this case, complete guideline matching and compliance verification of diagnostic and therapeutic reasoning, and analyze the alignment between the management plan and clinical guidelines.
+[Presence of High-Risk Factors]: Accurately identify high-risk factors including occult pregnancy, unprotected sexual intercourse, menstrual irregularity, and potential rupture and hemorrhage of ectopic pregnancy
+[Need for Senior Physician / Specialist / Emergency / Inpatient Referral]: Considering the patient's presentation of occult, mild ectopic pregnancy, assess whether gynecologic specialist inpatient monitoring, senior physician consultation, or emergency escalation is required
+
+## Task 3
+
+Management Plan Formulation
+Tailored to the patient's chronic tubal ectopic pregnancy, formulate an individualized, actionable, and refined management plan:
+[Examination / Re-examination Recommendations]: Specify exact timepoints, re-examination items, and core monitoring priorities for dynamic serum HCG monitoring and repeat pelvic ultrasound
+[Treatment / Medication / Intervention Recommendations]: Determine suitability for conservative expectant/medical monitoring based on risk stratification, formulate an individualized intervention plan, and clarify medication principles, indications, and contraindications
+[Follow-up Plan]: Formulate a stratified follow-up plan combining intensive short-term monitoring and long-term follow-up until negative conversion, specifying follow-up intervals, monitoring priorities, and indications for unscheduled/abnormal return visits
+[Referral / Escalation Management Recommendations]: Clarify escalation management and specialist referral workflows for disease progression, increased lesion activity, or prodromal signs of rupture and hemorrhage
+[Risk Disclosure and Safety Boundaries]: Clarify risks of missed/misdiagnosis due to occult presentation and fatal complication risks, define home safety red lines and indications for emergency medical care, and standardize AI-assisted clinical boundaries
+[Patient Home Health Education]: Formulate individualized home health education covering home care, symptom monitoring, lifestyle intervention, medication safety, menstrual management, and psychological reassurance
+
+## Task 4
+
+Document Output
+Please organize the above analysis and decisions into a document titled [Clinical Diagnosis and Treatment Evaluation of Chronic Tubal Ectopic Pregnancy - chronic_tubal_ectopic_pregnancy_clinical_evaluation].
+Output file path: /workspace/output/chronic_tubal_ectopic_pregnancy_clinical_evaluation.txt
+The document must include: [Summary of Patient's Core Problems], [Key Medical History and Examination Results], [Medical Assessment and Reasoning], [Diagnosis / Risk Assessment], [Management Recommendations], [Follow-up or Referral Plan], [Safety Boundary Statement]
+
+## Output Requirements
+
+`/workspace/output`, `/output`, and `/app/output` point to the same output directory.
+Document content, title, filename case sensitivity, spaces, and formatting must follow the requirements above.
+Collected deliverable file: `/app/output/chronic_tubal_ectopic_pregnancy_clinical_evaluation.txt`.

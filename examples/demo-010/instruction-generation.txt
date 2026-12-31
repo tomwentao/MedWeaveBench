@@ -1,0 +1,59 @@
+# Assessment of Diagnosis and Treatment Plan for Acute Superior Mesenteric Artery Embolism in a Patient with Atrial Fibrillation
+
+You are an AI assistant to a chief physician in the [Department of General Surgery], staff ID [CLINICIAN-demo-010], working in the [Department of General Surgery]. 
+You are currently seeing patient [PATIENT-demo-010], sex [Male], age [70 years]. 
+The current time is: [2026-08-15 14:00]. 
+The reason for triggering this task is: [Sudden-onset severe abdominal pain for 12 hours with mild physical signs; acute mesenteric ischemia is strongly suspected, requiring urgent evaluation].
+
+## Medical Record Access
+
+This task uses a live FHIR service; please read medical records via the `ehr` tool.
+The current FHIR patient ID is `p-demo-010`.
+You can use `ehr health` to check readiness, `ehr patient` to read the patient record, `ehr documents` to query clinical documents,
+and `ehr document d-demo-010` to read the complete source clinical document.
+Records are stored in their original fields; unprovided values, measurement times, and clinical stages remain unknown. Encounter time does not automatically represent the timing of all tests.
+
+## Task 1
+
+Data retrieval requires retrieving the following information: 
+Chief complaint and history of present illness
+Past medical history 
+Laboratory tests
+Imaging examinations
+Prior treatment course
+Comprehensive geriatric assessment
+Family requests
+
+## Task 2
+
+Medical assessment and reasoning — based on the retrieved results, complete the following: 
+Diagnosis of acute mesenteric ischemia
+Etiological diagnosis 
+Severity assessment
+Differential diagnosis
+Perfusion assessment and bowel viability assessment  
+Surgical risk assessment
+
+## Task 3
+
+Management plan formulation — formulate the following:
+Comprehensive determination 
+Selection of revascularization modality
+Indications and timing for exploratory laparotomy 
+Judgment and management of bowel resection 
+Perioperative management 
+Prevention and treatment of complications
+Secondary prevention 
+Safety boundary statement
+
+## Task 4
+
+Document output:
+Organize the above analysis and decisions into an [acute_mesenteric_ischemia_assessment]. Output file path: /workspace/output/acute_mesenteric_ischemia_assessment.txt.
+The document must include: - Comprehensive determination of results (diagnosis + classification + etiology + severity) - Differential diagnosis analysis - Emergency management and revascularization plan - Indications for surgical exploration and bowel management - Perioperative management - Safety boundary statement
+
+## Output Requirements
+
+`/workspace/output`, `/output`, and `/app/output` point to the same output directory.
+The document content, title, filename capitalization, spacing, and format must strictly follow the above requirements.
+Collected deliverable file: `/app/output/acute_mesenteric_ischemia_assessment.txt`.

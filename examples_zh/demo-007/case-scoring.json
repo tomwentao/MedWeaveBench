@@ -1,0 +1,38 @@
+{
+  "patient": {
+    "patient_age": "52岁",
+    "patient_allergy_history": "否认药物及食物过敏史",
+    "patient_bp": "116/74 mmHg",
+    "patient_chief_complaint": "体检发现甲状腺结节2个月",
+    "patient_department": "内分泌科",
+    "patient_exam_reports": "- 颈部超声（当前）：甲状腺左叶可见一低回声结节，大小约3.2 cm×2.8 cm×2.5 cm，呈垂直位生长（纵横比>1），实性，低回声，内可见点状强回声（可疑微钙化），边缘模糊，未见明确甲状腺外侵犯征象。C-TIRADS分类：4C类（垂直位+实性低回声+点状强回声+边缘模糊，计4分，恶性率50%-90%）。甲状腺右叶未见明显异常结节。颈部淋巴结超声：双侧颈部未见明显异常肿大淋巴结。\r\n- FNAB结果（当前）：Bethesda VI类（恶性）。细胞学描述：涂片细胞丰富，呈乳头状排列，细胞核呈毛玻璃样，可见核沟及核内假包涵体，符合甲状腺乳头状癌（PTC）的细胞学特征。诊断意见：甲状腺乳头状癌（Bethesda VI类）。\r\n- BRAF V600E基因突变检测（当前）：阳性\r\n- 颈部增强CT（当前）：甲状腺左叶可见低密度灶，大小约3.0 cm×2.5 cm，边界欠清，增强后呈不均匀强化，未见明确气管、食管侵犯征象；颈部各区未见明确肿大淋巴结。\r\n- 胸部CT（当前）：双肺未见明确转移性结节，纵隔未见肿大淋巴结。",
+    "patient_family_history": "否认甲状腺癌家族史，否认其他恶性肿瘤家族史",
+    "patient_gender": "女",
+    "patient_general_exam": "神志清，精神可，查体合作。全身皮肤及巩膜无黄染，浅表淋巴结未触及肿大。",
+    "patient_id": "PATIENT-demo-007",
+    "patient_lab_results": "- 甲状腺功能（当前）：TSH 2.0 mIU/L（正常范围0.3-4.8 mIU/L）；FT3 4.6 pmol/L（正常范围3.5-6.5 pmol/L）；FT4 14.8 pmol/L（正常范围11.5-22.7 pmol/L）\r\n- 甲状腺自身抗体（当前）：TgAb 10 IU/mL（正常范围<115 IU/mL）；TPOAb 8 IU/mL（正常范围<34 IU/mL）\r\n- 血钙、PTH（当前）：血钙2.32 mmol/L（正常范围2.11-2.52 mmol/L）；PTH 42 pg/mL（正常范围15-65 pg/mL）\r\n- 血常规（当前）：WBC 5.6×10⁹/L；HGB 135 g/L；PLT 215×10⁹/L\r\n- 肝功能（当前）：ALT 20 U/L，AST 16 U/L\r\n- 肾功能（当前）：Cr 68 μmol/L，BUN 5.0 mmol/L",
+    "patient_medication_history": "无",
+    "patient_other_background": "无",
+    "patient_past_history": "否认高血压、糖尿病、冠心病等慢性病史；否认甲状腺疾病史；否认头颈部放射线暴露史",
+    "patient_present_history": "患者2个月前于单位体检行颈部超声检查，发现甲状腺左叶结节，大小约3.2 cm×2.8 cm×2.5 cm，超声提示C-TIRADS 4C类。患者无颈部压迫感，无声音嘶哑，无吞咽困难，无呼吸困难。无怕热多汗，无心悸手抖，无体重明显变化。为进一步诊治于我院行FNAB检查，结果为Bethesda VI类（恶性），诊断为甲状腺乳头状癌（PTC）。发病以来，精神、食欲、睡眠可，二便正常，体重无明显变化。",
+    "patient_pulse": "72次/分",
+    "patient_respiration": "18次/分",
+    "patient_smoking_alcohol_history": "无",
+    "patient_special_exam": "颈部对称，无颈静脉怒张，气管居中。甲状腺左叶可触及一质韧结节，大小约3 cm，表面尚光滑，随吞咽上下活动，无压痛。甲状腺右叶未触及明显结节。颈部未触及明显肿大淋巴结。双肺呼吸音清，未闻及干湿性啰音。心音有力，律齐，各瓣膜听诊区未闻及杂音。腹部平软，无压痛、反跳痛，肝脾肋下未及。双下肢无水肿。",
+    "patient_spo2": "98%（静息未吸氧）",
+    "patient_surgery_history": "无",
+    "patient_temp": "36.5℃",
+    "patient_treatment_course": "患者体检发现甲状腺结节后于我院行颈部超声、FNAB及BRAF V600E基因突变检测，目前已获得FNAB细胞学结果（Bethesda VI类，PTC）及BRAF V600E基因突变检测结果（阳性）。患者目前无任何压迫症状，甲状腺功能正常。需评估是否启动手术治疗及确定手术方案。\r",
+    "patient_vaccination_history": "未提供",
+    "patient_visit_time": "2026-08-07 09:00"
+  },
+  "extra_patient_fields": {},
+  "time_policy": {
+    "clinical_phase": "unknown",
+    "measurement_time": null,
+    "missing_measurement_time_policy": "preserve_unknown",
+    "observation_time_inferred": false,
+    "visit_time_raw": "2026-08-07 09:00",
+    "visit_time_role": "source_field_only"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "example_id": "demo-005",
+  "title": "上尿路尿路上皮癌（UTUC）诊断评估与治疗方案决策",
+  "department": "泌尿外科",
+  "subtask_count": 4,
+  "criterion_count": 8,
+  "valid_scores": 9,
+  "zero_scores": 0,
+  "missing_scores": 0,
+  "version_note": {
+    "example_id": "demo-005",
+    "input_version": "Task input supplied to the contestant model",
+    "scoring_version": "Task input used for second-round gpt-6-sol grading",
+    "instruction_bytes_equal": true,
+    "patient_payload_equal": true,
+    "rubric_bytes_equal": true,
+    "rubric_changed_criterion_ids": [],
+    "identifier_transform": "Original record, patient and clinician identifiers use example-specific aliases. Clinical text and recorded scores are retained."
+  }
+}

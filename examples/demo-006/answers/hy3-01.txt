@@ -1,0 +1,89 @@
+Acute_biliary_pancreatitis_management
+Biliary Management Strategy for Acute Biliary Pancreatitis
+================================================================
+
+I. Summary of Core Patient Issues
+----------------------------------------------------------------
+- Patient, female, 67 years old, PATIENT-demo-006, admitted on 2026-08-20 10:40 (Department of Gastroenterology) for "sudden-onset epigastric pain for 7 hours."
+- Diagnosis: Acute biliary pancreatitis (ABP); distal common bile duct stone; cholecystolithiasis with cholecystitis; suspected biliary obstruction/acute cholangitis.
+- Core issues: Elderly female developing acute pancreatitis on a background of gallstone disease, accompanied by marked manifestations of biliary obstruction (jaundice, markedly elevated transaminases and bilirubin). Need to assess disease severity, determine indications for early ERCP, and formulate anti-infective and recurrence-prevention plans accordingly.
+
+II. Key Medical History and Examination Findings
+----------------------------------------------------------------
+(A) Key Symptoms of Present Illness
+- 7 hours ago, developed epigastric pain without an obvious trigger, initially dull pain, then progressively worsening to distending pain, predominantly mid-epigastric and periumbilical, accompanied by pain radiating to the lower back.
+- Accompanied by nausea and vomiting (gastric contents, non-bloody), with decreased passage of flatus and stool.
+- No migratory right lower quadrant abdominal pain, no fever or chills (subjective).
+
+(B) Key Physical Examination and General Vital Signs
+- Vital signs: T 36.3°C, P 86 beats/min, R 18 breaths/min, BP 126/77 mmHg, SpO2 99%.
+- General physical examination: Alert and oriented with fluent speech, no dry or moist rales auscultated in either lung, heart rate 86 beats/min with regular rhythm and no pathological murmurs, no lower extremity edema, neurological examination unremarkable.
+- Abdominal examination: Left abdominal tenderness, no rebound tenderness or muscle guarding; Murphy's sign negative; liver dullness preserved, shifting dullness negative.
+
+(C) Important Admission Examinations and Laboratory Results
+- Abdominal CT (on admission): Acute pancreatitis; distal common bile duct stone; cholecystolithiasis with cholecystitis.
+- Complete blood count: WBC 14.90×10^9/L↑ (reference 4-10); neutrophil percentage 0.92↑ (reference 0.5-0.7); Hb 132 g/L (reference 110-150); PLT 202×10^9/L (reference 100-300).
+- Liver function: TBIL 97.7 μmol/L↑ (reference 0-23); DBIL 78.6 μmol/L↑ (reference 0-6.89); ALT 401 U/L↑ (reference 7-40); AST 287 U/L↑ (reference 13-35).
+- Amylase 1076 U/L↑ (reference 30-110, >3× upper limit); LDH 728 U/L↑ (reference 313-618).
+- Renal function and blood glucose essentially normal; electrolytes: serum sodium 134 mmol/L, mildly low (reference 137-147).
+- Blood gas (room air): pH 7.44, PaO2 86.3 mmHg, PaCO2 36.5 mmHg, HCO3- 24 mmol/L, essentially normal.
+
+(D) Other Key Data
+- Previously healthy, denies history of hypertension, diabetes mellitus, or coronary heart disease; no surgical history, no drug allergy history, no smoking or alcohol history.
+- Management already performed: Fasting, acid suppression, inhibition of pancreatic enzyme secretion, and fluid resuscitation as symptomatic treatment.
+
+III. Medical Assessment and Clinical Reasoning
+----------------------------------------------------------------
+(A) Severity Grading of Acute Pancreatitis (per the Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021))
+- Grading criteria:
+  1) Mild acute pancreatitis (MAP): No organ failure and no local/systemic complications;
+  2) Moderately severe acute pancreatitis (MSAP): Accompanied by transient organ failure (≤48h) and/or local/systemic complications, without persistent organ failure;
+  3) Severe acute pancreatitis (SAP): Accompanied by persistent organ failure (>48h).
+- Assessment of this case:
+  1) Organ failure (modified Marshall score): Respiratory PaO2 86.3≥60 (no respiratory failure); Renal Cr 72<134 (no renal failure); Circulatory BP stable, no vasoactive drugs required (no circulatory failure)—no organ failure at present.
+  2) SIRS: Only 1 criterion met (WBC 14.9>12), does not meet ≥2 SIRS criteria.
+  3) Local complications: CT indicates pancreatitis with no definite pancreatic necrosis/fluid collection described; requires dynamic reassessment.
+- Conclusion: Assessed as mild acute pancreatitis (MAP) based on available data. However, onset was only about 7 hours ago and significant biliary obstruction and systemic inflammation are present; close monitoring is required (vigilance for progression to MSAP/SAP), with repeat laboratory tests within 24-48h and contrast-enhanced CT as indicated.
+
+(B) Determination of Indications for Early ERCP (per the Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021))
+- Guideline recommendation: When acute biliary pancreatitis is complicated by cholangitis or biliary obstruction, perform urgent ERCP (within 24h, and no later than 72h); early ERCP is not recommended in those without cholangitis or biliary obstruction.
+- This case: ABP diagnosis is established (typical abdominal pain + amylase >3× + CT showing distal common bile duct stone and cholecystolithiasis); definite evidence of biliary obstruction is present (distal common bile duct stone, markedly elevated TBIL/DBIL, markedly elevated ALT/AST); and WBC and neutrophils are markedly elevated with obvious jaundice, consistent with suspected/coexisting acute cholangitis (incomplete Charcot's triad lacking fever, but obstruction + jaundice + leukocytosis indicate high risk of biliary-origin infection).
+- Conclusion: Indications for early ERCP are met. Recommend performing ERCP+EST stone extraction and biliary drainage within 24h of admission (and no later than 72h) to relieve obstruction and control biliary tract infection.
+
+IV. Management Recommendations
+----------------------------------------------------------------
+(A) Antimicrobial Therapy Regimen (per the Guidelines for the Diagnosis and Treatment of Acute Biliary Tract Infections (2021 Edition))
+- Treatment principles: Biliary tract infection requires coverage of Gram-negative bacilli and anaerobes; the patient has no history of drug allergies.
+- Empiric regimen (IV administration, choose any one):
+  1) Cefoperazone sodium and sulbactam sodium for injection 3.0g IV infusion q12h;
+  2) Or piperacillin-tazobactam 4.5g IV infusion q8h;
+  3) If severe disease/high risk of resistance is considered, ertapenem 1.0g q24h or meropenem (adjusted for renal function) may be selected.
+- If a third-generation cephalosporin (e.g., ceftriaxone) is selected, combine with metronidazole 0.5g IV infusion q12h for anaerobic coverage.
+- Critical "source control": Perform early ERCP to relieve obstruction; send bile/blood cultures and PCT when available, and adjust the regimen based on susceptibility and procalcitonin.
+- Discontinuation criteria:
+  1) Body temperature normalized for ≥48-72h;
+  2) White blood cell count and neutrophil percentage normalized;
+  3) PCT decreased to normal (<0.25 ng/mL) or decreased by ≥80% from peak;
+  4) Bilirubin/liver function showing a downward trend, with unobstructed bile drainage and relief of obstruction after ERCP;
+  5) Stable vital signs without new signs of infection;
+  6) Total duration is generally 4-7 days; discontinue once the above criteria are met, and prolongation is not recommended (short-course therapy after source control).
+
+(B) Recurrence Prevention and Follow-up Plan
+- Etiology and recurrence prevention:
+  1) Early ERCP stone extraction + EST to relieve common bile duct obstruction, with biliary stent/nasobiliary drainage if necessary.
+  2) Perform laparoscopic cholecystectomy (LC) once pancreatitis stabilizes and recovers (usually once the current episode is controlled, before discharge or 4-8 weeks after discharge) to remove the source of recurrent stones—the key to preventing ABP recurrence.
+  3) Diet: Low-fat diet, small frequent meals, avoiding greasy foods and binge eating; abstain from alcohol.
+  4) Weight control and lipid management; regular assessment of cholecystolithiasis.
+- Follow-up plan:
+  1) During hospitalization: Dynamically monitor vital signs, complete blood count, liver and renal function, amylase/LDH, electrolytes, and blood gases; repeat abdominal imaging (contrast-enhanced CT/ultrasound) within 24-48h if necessary.
+  2) Outpatient follow-up 1-2 weeks after discharge: Recheck complete blood count, liver function, serum amylase, and abdominal ultrasound; evaluate timing for LC.
+  3) MRCP if necessary to assess whether common bile duct stones have been completely cleared; long-term regular ultrasound follow-up of cholecystolithiasis and gallbladder status.
+
+V. Safety Boundary Statement
+----------------------------------------------------------------
+- Timing of early ERCP: Based on the indication of "coexisting cholangitis/biliary obstruction." If subsequent evaluation excludes obstruction and confirms ABP without cholangitis, early ERCP is not recommended to avoid over-intervention.
+- Antibiotic use: Acute pancreatitis itself does not warrant routine prophylactic anti-infective therapy; in this case, it is initiated only due to coexisting biliary obstruction/suspected cholangitis, and indications and duration (4-7 days) must be strictly observed to avoid overuse.
+- Dynamic severity assessment: Currently classified as MAP, but in a very early stage (approx. 7h) with advanced age and marked biliary obstruction, carrying a risk of progression to MSAP/SAP; if new-onset organ failure (respiratory/renal/circulatory) develops or persists >48h, escalate to severe disease requiring ICU/intensive monitoring and transfer if necessary.
+- Timing of cholecystectomy: LC should be performed after acute pancreatic inflammation is controlled and the condition stabilizes, avoiding surgery during the severe acute phase; specific timing should be evaluated by surgery.
+- Medication safety: The patient's renal function is normal, so antimicrobials are dosed conventionally; if renal function changes, dose adjustment is needed (e.g., carbapenems adjusted per CrCl); despite no allergy history, monitor for allergic reactions during administration.
+- Multidisciplinary collaboration: ERCP/stone extraction is performed by the GI endoscopy team; LC is performed by hepatobiliary surgery; involve ICU if severe disease develops.

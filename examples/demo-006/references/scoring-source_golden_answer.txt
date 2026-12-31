@@ -1,0 +1,45 @@
+[Acute_biliary_pancreatitis_management]
+
+### Summary of Patient's Core Problems
+The patient is a 67-year-old female admitted due to "sudden-onset upper abdominal pain for 7 hours." Her core condition is acute biliary pancreatitis (mild), complicated by moderate acute cholangitis and cholecystolithiasis with cholecystitis. Currently, there is no organ dysfunction or local complication, but there are clear indications for emergency ERCP and anti-infective therapy.
+
+### Key Medical History and Examination Findings
+- **History of Present Illness**: Persistent distending pain in the upper abdomen, accompanied by radiating pain to the lower back, nausea, vomiting, and decreased flatus and bowel movements.
+- **Vital Signs and Physical Examination**: Temperature 36.3°C, pulse 86 bpm, respiratory rate 18 breaths/min, blood pressure 126/77 mmHg, oxygen saturation 99%. Specialty physical examination revealed left abdominal tenderness, without abdominal muscle rigidity or rebound tenderness, and negative Murphy's sign.
+- **Laboratory Tests**:
+  - Complete Blood Count: White blood cell count 14.90×10⁹/L, neutrophil percentage 0.92.
+  - Liver Function: Total bilirubin 97.7 μmol/L, direct bilirubin 78.6 μmol/L, ALT 401 U/L, AST 287 U/L.
+  - Renal function and coagulation function showed no significant abnormalities.
+  - Serum Amylase: 1076 U/L.
+- **Imaging Studies**: Abdominal CT indicated acute pancreatitis, a stone in the distal common bile duct, and cholecystolithiasis with cholecystitis.
+
+### Medical Assessment and Reasoning
+1.  **Severity Classification of Acute Pancreatitis (RAC Classification)**
+    - **Organ Function Assessment**: The patient's serum creatinine is 72 μmol/L, blood pressure is 126/77 mmHg, and arterial partial pressure of oxygen is 86.3 mmHg. Based on the modified Marshall scoring system, there is currently no respiratory, circulatory, or renal dysfunction.
+    - **Local Complications Assessment**: Abdominal CT showed no local complications such as acute peripancreatic fluid collection, pancreatic pseudocyst, acute necrotic collection, or walled-off necrosis.
+    - **Classification Conclusion**: According to the Revised Atlanta Classification (RAC), the patient currently has **mild acute pancreatitis**.
+
+2.  **Assessment of Acute Cholangitis and Indications for ERCP**
+    - **Diagnosis of Acute Cholangitis**: The patient meets all 3 diagnostic criteria: (1) systemic inflammation (white blood cell count 14.90×10⁹/L, above normal); (2) cholestasis (total bilirubin 97.7 μmol/L, ALT 401 U/L, AST 287 U/L, all significantly elevated); (3) imaging evidence (abdominal CT showing a distal common bile duct stone and gallbladder stones).
+    - **Severity Grading**: The patient meets two criteria (elevated white blood cell count and elevated total bilirubin), based on which the condition is assessed as **moderate acute cholangitis**.
+    - **Indication for Early ERCP**: According to the Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021), emergency ERCP within 24 hours of admission is recommended for patients with biliary pancreatitis complicated by acute cholangitis.
+
+### Management Recommendations (Must Be Reviewed and Confirmed by the Attending Physician Before Execution)
+1.  **Emergency Endoscopic Retrograde Cholangiopancreatography (ERCP)**
+    - **Recommendation**: The patient has clear indications for emergency ERCP. It is recommended that after the attending physician evaluates the patient's general condition and coagulation function, emergency ERCP with sphincterotomy of the sphincter of Oddi and stone extraction be performed within 24 hours of admission.
+    - **Risk Warning**: ERCP is an invasive procedure carrying risks such as post-ERCP pancreatitis, bleeding, perforation, and infection. It must be performed by an experienced endoscopist after thorough communication with the patient and family and signing of informed consent.
+
+2.  **Antimicrobial Therapy Regimen**
+    - **Microbiological Testing**: It is recommended to draw two sets of blood cultures prior to initiating antimicrobial therapy. During ERCP, bile samples may be collected for culture and smear to reduce false-negative culture results.
+    - **Empiric Therapy**: With reference to the Guidelines for the Diagnosis and Treatment of Acute Biliary System Infections (2021 Edition), biliary tract infections are predominantly caused by Gram-negative bacteria and are frequently complicated by anaerobic infections. Empiric therapy should cover both Gram-negative bacteria and anaerobes, avoiding agents with high resistance rates such as fluoroquinolones. As the patient has moderate acute cholangitis, antimicrobial therapy is recommended to be initiated within 6 hours after the diagnosis is established.
+    - **Specific Regimen Recommendation**: Ceftriaxone sodium 2 g IV infusion once daily in combination with metronidazole 500 mg IV infusion/orally every 8 hours may be considered. Once antimicrobial susceptibility results are returned, the physician should adjust to targeted antimicrobial therapy based on the results.
+    - **Discontinuation Criteria**: On the basis of achieving effective biliary drainage (ERCP), once infection-related symptoms and laboratory parameters improve, antimicrobial therapy may be discontinued at the physician's clinical discretion. Criteria to be met prior to discontinuation include: normal body temperature for more than 72 hours, resolution of clinical symptoms (disappearance of abdominal pain, etc.), normalization of complete blood count, and reduction of procalcitonin to the normal range.
+
+3.  **Recurrence Prevention and Follow-up Plan**
+    - **Etiological Treatment (Recurrence Prevention)**: Cholecystolithiasis is the etiology of this condition. After the pancreatitis resolves and the patient's general condition stabilizes, elective cholecystectomy is recommended as early as possible to eliminate the underlying cause and prevent recurrence. The timing of surgery is recommended within 1 to 3 months after this onset.
+    - **Follow-up Plan**: The patient is advised to follow up at the gastroenterology outpatient clinic at 1 month, 3 months, and 6 months after discharge.
+        - **Assessment Content**: At each follow-up visit, repeat complete blood count, liver function, blood lipids, blood glucose, serum amylase, as well as routine stool examination and abdominal ultrasound should be performed to assess for systemic and local complications and confirm whether the cholelithiasis etiology has been eliminated.
+        - **Adjustment of Follow-up Frequency**: If after 2 to 3 follow-up visits the patient has no long-term complications and the etiology has been completely eliminated via cholecystectomy, routine follow-up may be discontinued.
+
+### Safety Boundary Statement
+This report was generated through analysis by an AI assistant, and all conclusions and assessments are for clinical physician reference only. ERCP is an invasive procedure; whether to ultimately perform it and the specific procedural plan must be determined by a licensed physician following comprehensive on-site evaluation. The recommended antimicrobial therapy and surgical plans are advisory in nature and require the physician to issue orders based on the patient's dynamically changing condition and relevant departmental regulations. The analysis by this AI assistant does not constitute a final clinical decision and cannot substitute for the physician's professional judgment.

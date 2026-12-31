@@ -1,0 +1,120 @@
+# Clinical Assessment Report of Systemic Juvenile Idiopathic Arthritis
+## Basic Information
+- Patient ID: PATIENT-demo-009
+- Sex: Male
+- Age: 7 years
+- Visit Time: 2026-08-18 14:30
+- Department: Pediatric Rheumatology and Immunology
+- Clinician ID: CLINICIAN-demo-009
+
+## I. Summary of Admission Clinical Data
+### 1. Core Symptoms of History of Present Illness
+More than 2 months ago, the patient developed intermittent fever without an obvious trigger, with a peak temperature of 39.8°C, showing a remittent fever pattern with spontaneous abrupt drops to normal; during febrile episodes he experienced listlessness, returning to normal mental state and activity upon defervescence. Fevers were accompanied by a generalized, scattered, evanescent salmon-pink maculopapular rash characterized by "appearing with fever and fading upon defervescence," without pruritus or desquamation. Over the course of the illness, he gradually developed symmetrical swelling and pain of the bilateral knee, ankle, and wrist joints accompanied by morning stiffness for 30–60 minutes, relieved with activity, without joint deformity. Over the past 1 week, fever frequency increased, joint swelling and pain worsened, range of motion became markedly restricted, and weight decreased by approximately 1.5 kg over the past 2 months.
+
+### 2. Key Physical Examination Findings
+- Vital signs: T 38.9°C, P 102 beats/min, R 22 breaths/min, BP 100/62 mmHg, SpO2 98% (room air), weight 23 kg
+- Skin and mucosa: Scattered salmon-pink erythematous maculopapular rash on the trunk and proximal extremities, blanching on pressure, without pruritus or desquamation; no bulbar conjunctival injection, normal oral mucosa
+- Joint examination: Swelling, mildly elevated skin temperature, and mild tenderness of the bilateral wrist, knee, and ankle joints, with restricted joint range of motion and no erythema/ulceration or joint deformity
+- Other: No palpable enlargement of superficial lymph nodes throughout the body; cardiopulmonary and abdominal examinations unremarkable; liver and spleen non-palpable below the costal margins; neurological examination revealed no pathological signs
+
+### 3. Key Laboratory and Diagnostic Findings
+#### Laboratory Tests:
+- Markedly elevated inflammatory markers: WBC 18.6×10⁹/L, NEUT% 78.5%, PLT 425×10⁹/L, CRP 45.8 mg/L, ESR 68 mm/h, serum ferritin 480 ng/mL
+- Mild-to-moderate normocytic normochromic anemia: Hb 108 g/L
+- All autoantibodies negative: RF 8.2 IU/mL (normal), ANA negative (titer <1:100), ds-DNA negative, ANCA negative
+- Infection screening negative: ASO normal, PPD negative, Mycoplasma pneumoniae antibody negative, blood cultures showed no bacterial or fungal growth
+- Liver/renal function and myocardial enzyme profile essentially normal: ALT 26 U/L, AST 30 U/L, LDH 248 U/L (borderline value)
+
+#### Imaging/Ancillary Tests:
+- Joint X-rays: Soft tissue swelling of the bilateral knees and wrists without bone destruction, joint space narrowing, or epiphyseal injury, consistent with radiographic changes of JIA
+- Echocardiography: Normal cardiac structure and function, no pericardial effusion, no coronary artery abnormalities
+- Abdominal ultrasound: No hepatosplenomegaly, no peritoneal effusion
+
+### 4. Preliminary Diagnosis and Differential Diagnoses to Exclude
+- Preliminary diagnosis: Juvenile idiopathic arthritis (systemic type highly likely)
+- Differential diagnoses to exclude: Infectious diseases (sepsis, tuberculosis, septic arthritis), other rheumatic and autoimmune diseases (Kawasaki disease, systemic lupus erythematosus, juvenile dermatomyositis), malignancies (leukemia, lymphoma, neuroblastoma)
+
+## II. Comprehensive JIA Subtype Determination
+Based on the ILAR (International League of Associations for Rheumatology)/PRINTO 2001 revised JIA classification criteria:
+1. Age <16 years, arthritis duration >6 weeks
+2. Presence of core features of systemic JIA:
+   - Quotidian high fever (daily temperature spiking ≥39°C, spontaneously dropping to normal), lasting ≥3 days
+   - Evanescent erythematous rash appearing with fever
+   - Arthritis (polyarticular involvement, symmetrical)
+3. Exclusion criteria: No family history or personal history of psoriasis, no family history of HLA-B27-positive associated diseases, RF negative on two occasions 3 months apart, ANA negative, excluding other JIA subtypes and differential diagnoses
+
+**Subtype Determination Result: Juvenile Idiopathic Arthritis (Systemic JIA, sJIA)**
+
+## III. JIA Differential Diagnosis Analysis
+1. **Infectious diseases**: The patient has negative blood cultures, negative PPD, no specific elevation of infection markers, no toxic infectious symptoms, good general condition upon defervescence, and no response to antibiotics/cold medications, allowing exclusion of sepsis, tuberculosis infection, septic arthritis, Mycoplasma infection, etc.
+2. **Kawasaki disease**: The patient has no bulbar conjunctival injection, lip cracking, indurative edema/desquamation of the hands and feet, or cervical lymphadenopathy, and echocardiography shows no coronary artery dilation, which does not support a diagnosis of Kawasaki disease.
+3. **Other connective tissue diseases**: The patient has no malar butterfly rash, oral ulcers, photosensitivity, proteinuria, or other SLE manifestations, and ANA and ds-DNA are negative; no elevated muscle enzymes or characteristic rash, not supporting SLE or juvenile dermatomyositis; RF negative with no rheumatoid nodules, excluding RF-positive polyarticular JIA.
+4. **Malignancies**: The patient has no marked hepatosplenomegaly or lymphadenopathy, no pancytopenia, and no bone pain; LDH is only mildly elevated, and ferritin elevation has not reached levels typical of hemophagocytic syndrome/malignancy. Current evidence does not support leukemia, lymphoma, neuroblastoma, or other malignancies; bone marrow aspiration may be performed if needed for further exclusion.
+
+## IV. JIA Disease Activity Assessment
+Comprehensive assessment using the systemic JIA Disease Activity Score (sJADAS) combined with clinical parameters:
+1. Physician global assessment (VAS): 8 points (0–10 scale, high activity)
+2. Parent/patient global assessment: 7 points
+3. Active joint count: 6 (bilateral wrists, knees, ankles)
+4. Inflammatory markers: ESR 68 mm/h, CRP 45.8 mg/L, both markedly elevated
+5. Systemic symptoms: Persistent daily fever accompanied by rash during febrile episodes
+
+**Disease Activity Determination: Severe active phase (high disease activity), with high risk of developing macrophage activation syndrome (MAS)**
+
+## V. Stratified Treatment Strategy for JIA (Based on the 2021 ACR Guidelines)
+### Initial Remission-Induction Therapy (Weeks 1–4 After Admission)
+1. **Symptomatic and supportive therapy**:
+   - Continue NSAIDs: Ibuprofen suspension 10 mg/kg/d orally in 3 divided doses (adjusted to anti-inflammatory dose); monitor gastrointestinal reactions and renal function
+   - Fluid replacement to maintain water and electrolyte balance, symptomatic antipyretic management, bed rest during the acute phase, and avoidance of weight-bearing
+
+2. **Glucocorticoids (first-line remission induction)**:
+   - Given marked systemic inflammation, polyarticular involvement, and high disease activity, administer prednisone 1–2 mg/kg/d as a single morning oral dose (total dose 20–30 mg/d)
+   - If fever is poorly controlled and inflammatory markers fail to decline significantly, administer pulse methylprednisolone 10–15 mg/kg/d for 3 days, followed by sequential oral glucocorticoids
+   - Monitor glucocorticoid adverse effects: blood pressure, blood glucose, electrolytes, gastrointestinal tract, intraocular pressure, and prophylaxis against stress ulcers
+
+3. **Biologics/Targeted therapy (early combination to improve prognosis)**:
+   - Per ACR guidelines, IL-1 or IL-6 inhibitors are the first choice for high-activity systemic JIA: recommend tocilizumab (anti-IL-6 receptor monoclonal antibody) 12 mg/kg (for body weight <30 kg) intravenously every 2 weeks, or anakinra (IL-1 receptor antagonist) subcutaneously
+   - Complete screening for tuberculosis, hepatitis B, and hepatitis C prior to medication initiation to rule out active infection
+
+4. **MAS prevention and pre-emptive management**: Closely monitor MAS warning indicators; if progressive ferritin elevation, progressive PLT/Hb decline, decreased fibrinogen, elevated triglycerides, or elevated liver enzymes occur, immediately initiate high-dose glucocorticoid pulse therapy plus cyclosporine A according to the MAS protocol.
+
+### Remission-Maintenance Therapy (After 4 Weeks to Long-Term Follow-Up)
+1. Gradual glucocorticoid tapering: After body temperature normalizes, inflammatory markers normalize, and joint symptoms improve, taper by 5–10 mg every 1–2 weeks, aiming to reach the minimum maintenance dose or discontinue within 3–6 months to avoid side effects of long-term high-dose glucocorticoids
+2. Continue biologic maintenance therapy for at least 6–12 months; after achieving sustained clinical remission, dosing intervals may be gradually extended
+3. Combination with disease-modifying antirheumatic drugs (DMARDs): If articular symptoms persist, add methotrexate 10–15 mg/m² orally once weekly, supplemented with folic acid to reduce side effects
+
+### Rehabilitation Therapy
+After the acute phase subsides, perform joint functional exercises under the guidance of a rheumatologist and rehabilitation therapist to maintain joint range of motion and prevent muscle atrophy and joint contractures.
+
+## VI. Monitoring and Prevention of JIA Complications
+### 1. Macrophage Activation Syndrome (MAS, the Most Life-Threatening Complication)
+- **Monitoring frequency**: Recheck CBC, CRP, ESR, liver/renal function, coagulation profile, ferritin, fibrinogen, and triglycerides every 1–2 days during the first 2 weeks after admission; recheck weekly once stabilized
+- **Warning signs**: Persistent unremitting high fever, hepatosplenomegaly and lymphadenopathy, bleeding tendency, neurological symptoms, pancytopenia, markedly elevated ferritin (>10000 ng/mL), hypofibrinogenemia, hypertriglyceridemia
+- **Prevention and management**: Early identification of high-risk patients, avoidance of infectious triggers, and upon confirmed diagnosis, immediate administration of high-dose methylprednisolone pulse therapy plus cyclosporine A, with addition of an IL-1 inhibitor if necessary
+
+### 2. Drug-Related Adverse Reaction Monitoring
+- NSAIDs: Monitor urinalysis and renal function every 2–4 weeks; watch for gastrointestinal discomfort
+- Glucocorticoids: Monitor blood pressure, blood glucose, intraocular pressure, and bone mineral density; supplement calcium and vitamin D to prevent osteoporosis; avoid abrupt discontinuation
+- Biologics/MTX: Screen for infections (tuberculosis, hepatitis B, HIV) before treatment; monitor CBC and liver/renal function during treatment; prevent infections; administer inactivated vaccines and avoid live vaccines
+
+### 3. Long-Term Complication Monitoring
+- **Joint damage**: Recheck imaging (X-ray/ultrasound) of affected joints every 3–6 months to evaluate structural joint destruction and prevent joint deformity
+- **Uveitis**: Even without ocular symptoms, schedule ophthalmology consultation with slit-lamp examination every 3 months to screen for occult uveitis and prevent blindness
+- **Growth and developmental retardation**: Long-term follow-up of height, weight, and bone age to evaluate the impact of glucocorticoids on growth, adjusting the treatment regimen when necessary
+- **Osteoporosis**: Monitor bone mineral density annually, routinely supplement vitamin D and calcium, and encourage moderate weight-bearing exercise
+- **Infection risk**: Prevent respiratory and gastrointestinal infections; during disease remission, inactivated influenza and pneumococcal vaccines are recommended
+
+## VII. Key Points for Patient and Family Health Education
+1. **Disease awareness**: Inform the family that sJIA is a chronic autoimmune disease rather than an "incurable disease"; standardized treatment can achieve long-term remission and allow normal daily life and schooling. Avoid trusting unproven folk remedies; long-term specialist rheumatology follow-up is required, and self-tapering or discontinuation must be strictly avoided.
+2. **Medication guidance**: Provide detailed instructions on the administration, dosage, common adverse reactions, and management measures for each medication; glucocorticoids must be tapered gradually and never stopped abruptly, with regular outpatient follow-up to adjust medications.
+3. **Infection prevention**: Keep the living environment well-ventilated, avoid crowded places, avoid contact with infected individuals, administer age-appropriate inactivated vaccines on schedule, seek prompt medical attention if fever, cough, or other signs of infection occur, and inform the physician of the underlying disease and medication history.
+4. **Daily care**: Bed rest during the acute phase; encourage moderate activity during remission while avoiding excessive joint weight-bearing; ensure adequate nutrition with high-quality protein, calcium, and vitamins, avoiding raw, cold, spicy, or irritating foods; maintain a positive mindset and avoid excessive anxiety.
+5. **Rehabilitation exercises**: Once the condition stabilizes, instruct the patient to perform active/passive joint exercises and low-impact activities such as swimming to maintain joint function and prevent muscle atrophy.
+6. **Recognition of emergencies**: Inform the family that if persistent unremitting high fever, seizures, bleeding, severe abdominal pain, jaundice, or sudden worsening of joint swelling/pain occurs, they must seek emergency medical care immediately and remain vigilant for serious complications such as MAS.
+
+## VIII. Next-Step Diagnostic and Treatment Plan
+1. Complete bone marrow aspiration to exclude hematologic malignancies, and complete baseline tests including HLA-B27, complement, and immunoglobulins
+2. Initiate glucocorticoid + IL-6 inhibitor biologic therapy per the above regimen, monitoring changes in body temperature and inflammatory markers
+3. Assess MAS warning indicators daily and closely monitor adverse drug reactions
+4. Schedule regular ophthalmology consultations to screen for uveitis and nutrition department evaluations to assess nutritional status and guide diet and nutritional supplementation
+5. Conduct long-term follow-up management through multidisciplinary collaboration (rheumatology, orthopedics, ophthalmology, rehabilitation, psychology)

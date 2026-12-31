@@ -1,0 +1,516 @@
+===============================================================================
+      Assessment Report on Timing of Surgical Initiation for Pulmonary Mucormycosis
+       Pulmonary Mucormycosis Surgical Timing Assessment
+===============================================================================
+
+Report ID: CLINICIAN-demo-001-SURG-20260810
+Assessing Physician: AI Assistant (Staff ID CLINICIAN-demo-001), Attending Physician, Department of Pulmonary and Critical Care Medicine (PCCM)
+Patient Name/ID: PATIENT-demo-001
+Sex: Male
+Age: 58 years
+Assessment Time: 2026-08-10 10:30
+FHIR Patient ID: p-demo-001
+Reference Guideline: Guidelines for the Diagnosis and Treatment of Invasive Pulmonary Fungal Diseases (2025 Edition)
+
+===============================================================================
+Part 1: Task 1 — Medical Record Retrieval and Organization
+===============================================================================
+
+I. Underlying Diseases and Immune Status of the Patient
+───────────────────────────────────────────────────────────────────────────────
+1. Underlying Diseases:
+   - 12-year history of type 2 diabetes mellitus with poor glycemic control.
+   - Current hypoglycemic regimen: metformin extended-release tablets 0.5g twice daily, glimepiride 2mg once daily;
+     insulin pump added after admission for glycemic control.
+   - HbA1c: 9.2% (indicating severely poor glycemic control over the past 2–3 months).
+   - Fasting blood glucose on admission was 13.5 mmol/L; following insulin pump therapy, current fasting blood glucose fluctuates between
+     7–10 mmol/L, still not at target.
+2. Immune Status Assessment:
+   - The patient has no history of long-term glucocorticoid or immunosuppressant use.
+   - No classic immunodeficiency factors such as HIV infection, chemotherapy for malignancy, or organ transplantation.
+   - However, poorly controlled long-term diabetes mellitus itself constitutes a significant immunocompromised state; a hyperglycemic environment
+     impairs neutrophil chemotaxis, phagocytosis, and bactericidal function, and is an independent risk factor for mucormycosis.
+   - Denies history of smoking or alcohol use; denies history of trauma or aspiration of contaminated water.
+   - Denies history of drug or food allergies.
+   - No prior surgical history.
+
+II. Diagnostic Basis for Pulmonary Mucormycosis
+───────────────────────────────────────────────────────────────────────────────
+According to the Guidelines for the Diagnosis and Treatment of Invasive Pulmonary Fungal Diseases (2025 Edition), this case meets the following criteria for a proven diagnosis:
+1. Clinical Evidence:
+   - Symptoms: cough, sputum production, fever (peak 39.2°C), right-sided chest pain for 2 weeks, and hemoptysis for 1 day.
+   - Signs: body temperature 38.5°C (on admission), decreased breath sounds in the right lower lung, with a few moist rales audible.
+   - Host factor: poorly controlled type 2 diabetes mellitus (HbA1c 9.2%).
+2. Microbiological Evidence:
+   - BALF fungal culture (reported 2026-08-09): growth of Mucorales fungus, identified morphologically and molecularly
+     as Rhizopus oryzae.
+3. Histopathological Evidence:
+   - Bronchoscopic biopsy histopathology (reported 2026-08-09): microscopy showed necrotic tissue and abundant broad,
+     non-septate or pauci-septate hyaline hyphae branching at right angles, accompanied by surrounding tissue necrosis and neutrophilic
+     infiltration, with positive Gomori methenamine silver (GMS) staining. Pathological diagnosis is consistent with mucormycosis.
+4. Adjunctive Serological Testing:
+   - G test negative (<80 pg/mL), GM test negative (<0.5), consistent with mucormycosis
+     (Mucorales do not produce β-D-glucan or galactomannan).
+5. Diagnostic Level: Proven case — simultaneously meeting host factor, clinical features,
+   microbiological evidence, and histopathological evidence.
+
+III. Lesion Characteristics
+───────────────────────────────────────────────────────────────────────────────
+1. Location: Posterior basal segment of the right lower lobe.
+2. Size: Initially approximately 4.5cm×3.8cm (contrast-enhanced CT on 2026-08-04); repeat scan approximately 4.3cm×3.6cm
+   (non-contrast CT on 2026-08-10), showing no significant shrinkage.
+3. Imaging Features:
+   - Mass-like consolidation with multiple internal areas of necrosis and irregular cavitation.
+   - Uneven cavity wall thickness.
+   - Typical "reversed halo sign" visible: central low-attenuation ground-glass opacity
+     surrounded by a high-attenuation rim, which is one of the characteristic imaging manifestations of pulmonary mucormycosis.
+4. Anatomical Relationships:
+   - The lesion is immediately adjacent to the visceral pleura, but its boundary with the chest wall remains clear, with no chest wall invasion.
+   - No involvement of the mediastinum, pericardium, or great vessels.
+   - No significantly enlarged ipsilateral hilar or mediastinal lymph nodes; no pleural effusion.
+5. Bronchoscopic Findings (2026-08-05):
+   - Mucosal hyperemia, edema, and erosion at the orifice of the basal segmental bronchus of the right lower lobe.
+   - Abundant white, viscous, pseudomembranous proliferative material within the lumen, nearly completely obstructing the lumen, bleeding easily on contact.
+   - No abnormalities in other lobes or segments, indicating the lesion is localized to the right lower lobe.
+
+IV. Assessment of Hemoptysis, Hemoptysis Volume, and Risk of Massive Hemoptysis
+───────────────────────────────────────────────────────────────────────────────
+1. Current Status of Hemoptysis:
+   - Blood-streaked sputum appeared 1 day before onset, consisting of bright red blood streaks and small clots, approximately 10–15ml per day.
+   - Following admission and treatment through 2026-08-10, hemoptysis has persisted, with blood-streaked sputum of approximately 5–10ml per day.
+   - Currently classified as mild hemoptysis (<100ml/24h).
+2. Risk Assessment for Massive Hemoptysis:
+   - High-risk factors present:
+     a) Multiple areas of necrosis and irregular cavitation with uneven wall thickness within the lesion, suggesting possible vascular erosion;
+     b) Bronchoscopy demonstrated mucosal erosion and easy bleeding on contact, indicating local vascular fragility;
+     c) The lesion is immediately adjacent to the visceral pleura; erosion into pleural vessels could lead to fatal hemorrhage or hemopneumothorax;
+     d) Mucorales exhibit high angioinvasiveness, readily invading vessel walls to cause thrombosis and vascular rupture;
+     e) After 5 days of antifungal therapy, lesion shrinkage is minimal and necrosis persists.
+   - Comprehensive assessment: Although hemoptysis is currently mild, there is a high risk of progression to massive hemoptysis,
+     requiring close monitoring and emergency preparedness.
+
+V. Current Antifungal Regimen, Dosage, and Treatment Response
+───────────────────────────────────────────────────────────────────────────────
+1. Treatment Regimen:
+   - Liposomal amphotericin B (L-AmB) 5 mg/kg/d, intravenous infusion.
+   - Start date: 2026-08-05; treated for 5 days as of the assessment date.
+2. Treatment Response Assessment:
+   - Body temperature: decreased from 38.5°C on admission to 37.6–38.0°C, showing a reduction but persistent low-grade fever.
+   - Symptoms: cough and chest pain slightly alleviated, but hemoptysis has not significantly decreased.
+   - Imaging: repeat CT showed the lesion decreased slightly from 4.5×3.8cm to 4.3×3.6cm, a reduction
+     of <5%, with no improvement in cavitation or necrosis; the reversed halo sign remains visible and the lesion remains closely adjacent to the pleura.
+   - Laboratory markers: WBC 15.8×10⁹/L, NEUT% 90%, CRP 120 mg/L (on admission),
+     indicating persistent marked inflammatory response.
+   - Overall evaluation: After 5 days of standard-dose L-AmB therapy, clinical symptoms partially resolved (temperature decreased),
+     but radiological improvement is minimal and hemoptysis persists, indicating a suboptimal response to medical therapy alone
+     and a risk of medical treatment failure.
+
+VI. Presence or Absence of Surgical Contraindications
+───────────────────────────────────────────────────────────────────────────────
+1. General Condition Assessment:
+   - Vital signs stable: BP 138/82 mmHg, HR 96 beats/min, RR 22 breaths/min,
+     SpO₂ 95% (at rest on room air), T 37.6–38.0°C.
+   - No manifestations of respiratory failure.
+   - Alert and oriented, cooperative during physical examination.
+2. Cardiopulmonary Function:
+   - Heart sounds strong and regular, no pathological murmurs auscultated in any valvular area, no history of coronary heart disease or hypertension.
+   - The lesion is localized to the right lower lobe with normal remaining lung fields; residual lung function is expected to compensate postoperatively.
+3. Hepatic and Renal Function:
+   - ALT 45 U/L, AST 38 U/L (mildly elevated, possibly related to L-AmB),
+     Cr 85 μmol/L, BUN 7.2 mmol/L, all within acceptable ranges.
+4. Coagulation Function: Normal.
+5. Complete Blood Count: HGB 112 g/L (mild anemia), PLT 280×10⁹/L (normal).
+6. Conclusion: No absolute surgical contraindications identified at present. Relative precautions include:
+   - Unstable glycemic control (fasting 7–10 mmol/L), requiring intensified perioperative glycemic management;
+   - Mild anemia (HGB 112 g/L), which may be appropriately corrected preoperatively;
+   - Continuous monitoring of hepatic and renal function during L-AmB therapy is required.
+
+===============================================================================
+Part 2: Task 2 — Comprehensive Evaluation and Analysis
+===============================================================================
+
+Reference Guideline: Guidelines for the Diagnosis and Treatment of Invasive Pulmonary Fungal Diseases (2025 Edition)
+
+I. Diagnostic Certainty Level and Severity Assessment of Pulmonary Mucormycosis
+───────────────────────────────────────────────────────────────────────────────
+1. Diagnostic Certainty Level: Proven Case (Proven Invasive Pulmonary Mucormycosis)
+   According to guideline diagnostic criteria, the following conditions are simultaneously met:
+   - Host factor: poorly controlled type 2 diabetes mellitus (HbA1c 9.2%);
+   - Clinical features: cough, fever, chest pain, hemoptysis, with CT showing a right lower lobe mass with cavitation
+     and reversed halo sign;
+   - Microbiological evidence: BALF culture confirmed Rhizopus oryzae;
+   - Histopathological evidence: biopsy showed typical broad, non-septate, right-angle branching hyphae, GMS-positive,
+     with tissue necrosis.
+   All four criteria above are fulfilled, reaching the "Proven" level.
+
+2. Severity Assessment: Moderate-to-severe localized pulmonary mucormycosis
+   - Lesion extent: localized to the right lower lobe, solitary lesion (approx. 4.5cm), with no evidence of dissemination,
+     classified as localized disease.
+   - However, it exhibits the following severe features:
+     a) Multiple areas of necrosis and cavity formation within the lesion;
+     b) Persistent hemoptysis with risk of massive hemoptysis;
+     c) Lesion immediately adjacent to the visceral pleura;
+     d) Pseudomembranous proliferative material nearly completely obstructing the bronchial lumen;
+     e) Marked systemic inflammatory response (WBC↑, CRP↑);
+     f) Persistent impairment of host immune function (poorly controlled blood glucose).
+   - No respiratory failure, no distant dissemination, and no mediastinal/great vessel involvement.
+
+II. Assessment of Response to Current Systemic Antifungal Therapy
+───────────────────────────────────────────────────────────────────────────────
+1. Appropriateness of Regimen:
+   - L-AmB 5 mg/kg/d is the guideline-recommended first-line regimen, with an appropriate dosage.
+   - Treated for 5 days; although the duration is still short, an initial trend toward efficacy should be observable.
+2. Efficacy Determination: Partial response, overall suboptimal efficacy
+   - Positive aspects: body temperature decreased somewhat (38.5°C→37.6–38.0°C), and cough and chest pain slightly alleviated.
+   - Negative aspects:
+     a) Minimal radiological improvement (shrinkage <5%), with no change in cavitation or necrosis;
+     b) Persistent hemoptysis (5–10ml/d) without reduction;
+     c) Glycemic control remains suboptimal (fasting 7–10 mmol/L), impairing antifungal efficacy;
+     d) Inflammatory markers remain markedly elevated.
+3. Analysis of Causes for Suboptimal Efficacy:
+   - Drug penetration into necrotic tissue infected by Mucorales is poor, making it difficult for L-AmB to reach cavitary and necrotic areas;
+   - Hyperglycemia impairs neutrophil function and reduces host immune clearance capacity;
+   - The angioinvasive property of Mucorales causes local thrombosis and tissue ischemia, further impeding drug distribution.
+
+III. Assessment of Indications for Surgical Treatment
+───────────────────────────────────────────────────────────────────────────────
+According to the Guidelines for the Diagnosis and Treatment of Invasive Pulmonary Fungal Diseases (2025 Edition), surgical indications
+for pulmonary mucormycosis include the following points, evaluated item by item for this case:
+
+1. ✅ Localized lesion amenable to complete resection:
+   The lesion is localized to the posterior basal segment of the right lower lobe, approx. 4.3×3.6cm, without involvement of the mediastinum, pericardium, or
+   great vessels, and without distant dissemination, meeting conditions for complete resection.
+
+2. ✅ Poor response to medical therapy:
+   After 5 days of standardized L-AmB therapy, radiological improvement is minimal and hemoptysis persists, indicating that medical therapy alone
+   is unlikely to effectively control the disease.
+
+3. ✅ Risk of massive hemoptysis:
+   Intralesional necrotic cavitation, mucosal erosion, and the angioinvasive nature of Mucorales are all high-risk factors for massive hemoptysis.
+   Surgical resection of the lesion can fundamentally eliminate the risk of fatal massive hemoptysis.
+
+4. ✅ Lesion immediately adjacent to the pleura:
+   There is a risk of pleural erosion leading to empyema, hemopneumothorax, or chest wall dissemination; early surgery can prevent
+   these complications.
+
+5. ✅ Necrotic tissue and cavity formation:
+   Necrotic tissue provides a favorable growth environment for Mucorales and is poorly penetrated by antifungal agents;
+   surgical debridement/resection of necrotic tissue is a key therapeutic measure.
+
+6. ✅ Patient's general condition can tolerate surgery:
+   Vital signs are stable, no respiratory failure is present, cardiopulmonary function is basically normal, and there are no absolute surgical contraindications.
+
+Conclusion: This patient has clear indications for surgical treatment.
+
+IV. Risk-Benefit Analysis of "Medical Therapy Combined with Surgery" vs. "Medical Therapy Alone"
+───────────────────────────────────────────────────────────────────────────────
+
+[Option A: Medical Therapy Combined with Surgery]
+Advantages:
+  1. Thoroughly removes the infectious focus and necrotic tissue, eliminating the infectious core that is difficult for drugs to penetrate;
+  2. Effectively prevents fatal massive hemoptysis;
+  3. Prevents dissemination of the lesion to the pleura, chest wall, or mediastinum;
+  4. Shortens the overall treatment course and reduces the risk of nephrotoxicity and electrolyte disturbances associated with prolonged L-AmB use;
+  5. Guidelines explicitly state: for localized pulmonary mucormycosis, combined medical and surgical therapy
+     is superior to medical therapy alone and significantly improves survival (literature reports survival rates with combined therapy
+     reaching 70–80%, compared with only about 40–50% with medical therapy alone);
+  6. Obtains a complete specimen for pathological evaluation to confirm whether resection margins are clear.
+Disadvantages/Risks:
+  1. Inherent surgical risks: anesthesia accidents, intraoperative bleeding, postoperative infection, bronchopleural fistula, etc.;
+  2. Difficulty in perioperative glycemic management and risk of infection spread;
+  3. Loss of pulmonary function (FEV₁ is expected to decrease by approximately 15–20% after right lower lobectomy);
+  4. Postoperative recovery period prolongs hospital stay.
+
+[Option B: Medical Therapy Alone]
+Advantages:
+  1. Avoids surgical trauma and complications;
+  2. Preserves full pulmonary function;
+  3. Avoids perioperative risks.
+Disadvantages/Risks:
+  1. Insufficient drug concentrations within necrotic tissue and cavities, making eradication of infection difficult;
+  2. Fatal massive hemoptysis may occur at any time;
+  3. The lesion may spread to the pleura or mediastinum, and once disseminated, the opportunity for surgery is lost;
+  4. Cumulative toxicity of long-term L-AmB therapy (renal injury, hypokalemia, etc.);
+  5. Under poor glycemic control, the failure rate of medical therapy alone is high;
+  6. Evidence of suboptimal response after 5 days of therapy already exists.
+
+[Comprehensive Risk-Benefit Conclusion]:
+Given that this patient has localized pulmonary mucormycosis, suboptimal response to medical therapy, high risk of massive hemoptysis,
+a lesion immediately adjacent to the pleura with necrotic cavitation, and a general condition capable of tolerating surgery,
+the benefits of "medical therapy combined with surgery" clearly outweigh the risks. Guidelines strongly recommend performing early surgery combined with antifungal therapy in eligible patients with pulmonary mucormycosis.
+
+V. Assessment of Comorbidities or Complications Affecting Surgical Decision-Making
+───────────────────────────────────────────────────────────────────────────────
+1. Type 2 Diabetes Mellitus (Poorly Controlled):
+   - HbA1c 9.2%, current fasting blood glucose 7–10 mmol/L; although improved with insulin pump therapy,
+     still not at optimal target.
+   - Impact: increases risks of postoperative wound infection and poor anastomotic healing; hyperglycemia favors
+     Mucorales growth.
+   - Countermeasure: intensify perioperative insulin therapy targeting blood glucose of 7.8–10.0 mmol/L,
+     avoiding hypoglycemia. Surgery should not be indefinitely delayed due to suboptimal glycemic control, as the infection itself
+     is a major reason blood glucose is difficult to control.
+2. Mild Anemia (HGB 112 g/L):
+   - Impact: reduces tissue oxygenation and impairs wound healing.
+   - Countermeasure: preoperative iron supplementation, blood crossmatching/preparation as needed, and meticulous intraoperative hemostasis.
+3. Mildly Abnormal Liver Function (ALT 45 U/L):
+   - Possibly related to L-AmB; requires monitoring.
+   - Does not affect surgical decision-making, though hepatic metabolism of perioperative medications warrants attention.
+4. Persistent Hemoptysis:
+   - Increases difficulty of intraoperative airway management.
+   - Countermeasure: anesthesiology should prepare for double-lumen endotracheal intubation to prevent blood from flooding the healthy contralateral lung.
+5. No Other Major Comorbidities:
+   - No hypertension, coronary heart disease, COPD, etc.; cardiopulmonary reserve is fair.
+   - No coagulation dysfunction.
+   - No renal insufficiency (Cr 85 μmol/L is normal).
+
+===============================================================================
+Part 3: Task 3 — Treatment Decision and Regimen Formulation
+===============================================================================
+
+Reference Guideline: Guidelines for the Diagnosis and Treatment of Invasive Pulmonary Fungal Diseases (2025 Edition)
+
+I. Comprehensive Determination: Recommend Initiating Surgical Treatment
+───────────────────────────────────────────────────────────────────────────────
+Based on the following core reasons, surgical treatment is explicitly recommended for this patient:
+1. Proven pulmonary mucormycosis (Rhizopus oryzae) with a localized lesion amenable to complete resection;
+2. After 5 days of standardized L-AmB therapy, improvement in imaging and hemoptysis symptoms is minimal, indicating suboptimal drug response;
+3. Necrotic cavitation within the lesion limits drug penetration, resulting in a low likelihood of cure with medical therapy alone;
+4. Persistent hemoptysis with a high risk of progression to fatal massive hemoptysis;
+5. Lesion immediately adjacent to the visceral pleura with risk of dissemination;
+6. Patient's vital signs are stable, without respiratory failure or absolute surgical contraindications;
+7. Guidelines explicitly recommend: localized pulmonary mucormycosis should be actively considered for combined medical and surgical therapy,
+   following the principles of "early assessment, individualized decision-making, and multidisciplinary collaboration."
+
+II. Perioperative Antifungal Treatment Regimen
+───────────────────────────────────────────────────────────────────────────────
+1. Preoperative Antifungal Therapy (present through day of surgery):
+   - Continue L-AmB 5 mg/kg/d IV infusion without interruption;
+   - Recommend performing surgery after at least 7–10 days of L-AmB therapy (i.e., between 2026-08-12 and 2026-08-15)
+     to ensure an adequate preoperative drug load and reduce the risk of intraoperative dissemination;
+   - If hemoptysis volume suddenly increases or other emergencies arise, proceed immediately to emergency surgery regardless of treatment duration.
+
+2. Intraoperative Antifungal Therapy:
+   - Administer one dose of L-AmB 5 mg/kg IV infusion 30 minutes prior to surgery on the day of operation;
+   - Amphotericin B irrigation solution may be used intraoperatively (if applicable) to irrigate the thoracic cavity and bronchial stump.
+
+3. Postoperative Antifungal Therapy:
+   - Continue L-AmB 5 mg/kg/d IV infusion postoperatively for at least 4–6 weeks;
+   - Once the patient tolerates oral intake well and is clinically stable, consider sequential switch to oral posaconazole
+     delayed-release tablets 300mg bid (Day 1 loading dose), followed by 300mg qd maintenance;
+     or isavuconazole 200mg q8h loading for 2 days, followed by 200mg qd maintenance;
+   - Total antifungal duration: recommend continuing at least until radiological lesions have completely resolved or stabilized and clinical
+     symptoms have disappeared, plus consolidation for at least another 4–6 weeks; total course is generally no less than 3–6 months;
+   - Criteria for sequential switch: normal temperature, declining inflammatory markers, stable or improving imaging,
+     and negative pathological resection margins.
+
+III. Surgical Approach Recommendations
+───────────────────────────────────────────────────────────────────────────────
+1. Recommended Procedure: Right Lower Lobectomy
+   Rationale:
+   - The lesion is located in the posterior basal segment of the right lower lobe, measuring approx. 4.3×3.6cm, involving the basal segmental bronchus;
+   - Bronchoscopy showed near-complete obstruction of the basal segmental bronchus; wedge resection cannot address endobronchial disease;
+   - Lobectomy ensures an adequate resection margin and reduces the risk of local recurrence;
+   - The lesion does not involve other lobes, so pneumonectomy is unnecessary;
+   - Wedge resection is not recommended: insufficient margin, high risk of residual infection, and inability to address endobronchial lesions.
+
+2. Surgical Approach:
+   - Prioritize video-assisted thoracoscopic surgery (VATS) or robot-assisted thoracoscopic surgery (RATS)
+     to minimize surgical trauma;
+   - If severe adhesions or uncontrollable bleeding are encountered intraoperatively, convert promptly to thoracotomy.
+
+3. Intraoperative Precautions:
+   - Handle gently to avoid squeezing the lesion and causing fungal dissemination;
+   - Securely close the bronchial stump with a stapler, and reinforce by covering with a pedicled muscle flap or pleural flap if necessary
+     to prevent bronchopleural fistula;
+   - Thoroughly remove any potentially contaminated tissue within the thoracic cavity;
+   - Send resection margins for intraoperative frozen-section pathology to ensure margins are free of fungal invasion;
+   - Collect fresh tissue specimens intraoperatively for fungal culture and susceptibility testing.
+
+IV. Surgical Timing
+───────────────────────────────────────────────────────────────────────────────
+1. Planned Surgical Window: 2026-08-12 to 2026-08-15 (Days 7–10 of L-AmB therapy)
+   - Sufficient preoperative antifungal preparation will have been completed by this time, reducing the risk of intraoperative dissemination;
+   - Surgery should not be overly delayed lest massive hemoptysis or lesion dissemination occur and forfeit the surgical window.
+2. Indications for Emergency Surgery (operate immediately if any of the following occur at any time):
+   - Massive hemoptysis (>200ml/24h or single episode >100ml);
+   - Lesion breaching the pleura causing empyema or hemopneumothorax;
+   - Imaging indicating rapid lesion enlargement or extension toward the mediastinum.
+
+V. Postoperative Management Plan
+───────────────────────────────────────────────────────────────────────────────
+1. Intensive Care and Vital Sign Monitoring:
+   - Transfer to ICU or PCCM ward postoperatively for monitoring for at least 48 hours;
+   - Continuously monitor heart rate, blood pressure, SpO₂, respiratory rate, and body temperature;
+   - Closely observe the volume, color, and character of chest tube drainage.
+2. Glycemic Management:
+   - Continue perioperative insulin pump therapy with a target blood glucose of 7.8–10.0 mmol/L;
+   - Monitor fingerstick blood glucose every 2–4 hours;
+   - Endocrinology consultation to assist with regimen adjustment.
+3. Antifungal Therapy:
+   - Resume IV L-AmB therapy as soon as possible postoperatively (within 24 hours after surgery);
+   - Monitor hepatic and renal function and electrolytes (especially serum potassium and magnesium) every 2–3 days.
+4. Airway Management:
+   - Encourage early coughing and expectoration; perform fiberoptic bronchoscopic suctioning if necessary;
+   - Nebulized inhalation to promote airway humidification;
+   - Monitor for signs of bronchopleural fistula (persistent air leak, subcutaneous emphysema, etc.).
+5. Nutritional Support:
+   - Early postoperative enteral nutrition ensuring adequate caloric and protein intake;
+   - Correct anemia; transfuse packed red blood cells if necessary.
+6. Complication Prophylaxis:
+   - Deep vein thrombosis prophylaxis: low-molecular-weight heparin + intermittent pneumatic compression devices;
+   - Stress ulcer prophylaxis: proton pump inhibitor;
+   - Prophylaxis against secondary bacterial infection: rational use of antibacterial agents as appropriate.
+7. Pathology Follow-up:
+   - Follow up on the final pathology report regarding whether resection margins show fungal invasion;
+   - If margins are positive, discuss reoperation or intensified antifungal therapy.
+
+VI. Key Points for Patient and Family Disclosure and Communication
+───────────────────────────────────────────────────────────────────────────────
+1. Disease Disclosure:
+   - Clearly inform the patient and family that the diagnosis is "pulmonary mucormycosis," a serious fungal infection
+     closely associated with long-term poor glycemic control;
+   - Explain that antifungal drug therapy has been administered for 5 days; although fever has decreased, lesion shrinkage is minimal
+     and hemoptysis persists, indicating limited efficacy from medical therapy alone.
+2. Communication on Necessity of Surgery:
+   - Explain that the goal of surgery is to completely resect the infected lesion, eliminate the risk of massive hemoptysis, and prevent spread of infection;
+   - Emphasize that per authoritative domestic and international guidelines, for localized pulmonary mucormycosis, combined "medical + surgical"
+     therapy is significantly superior to medical therapy alone;
+   - Inform them that right lower lobectomy is planned, and the remaining lung tissue can compensate postoperatively with a controllable impact on daily life.
+3. Disclosure of Surgical Risks:
+   - Intraoperative bleeding, anesthesia accidents, postoperative infection, bronchopleural fistula, decreased respiratory function, etc.;
+   - Wound healing in diabetic patients may be slower postoperatively, and the risk of infection is slightly higher than average;
+   - Prolonged antifungal drug therapy (several months) will still be required postoperatively.
+4. Prognosis Communication:
+   - If surgery proceeds smoothly alongside standardized antifungal therapy and glycemic management, the prognosis is favorable;
+   - Without surgery, there are serious risks of life-threatening massive hemoptysis and dissemination of infection;
+   - Long-term follow-up with regular repeat chest CT scans and relevant laboratory tests is required.
+5. Signing Informed Consent:
+   - Obtain written informed consent from the patient and family after thorough communication.
+
+===============================================================================
+Part 4: Task 4 — Comprehensive Outcome Determination, Multidimensional Risk Assessment, and Management/Follow-up Plan
+===============================================================================
+
+I. Comprehensive Outcome Determination
+───────────────────────────────────────────────────────────────────────────────
+Patient PATIENT-demo-001, a 58-year-old male, has proven pulmonary mucormycosis (Rhizopus oryzae infection, right lower lobe,
+localized) complicated by poorly controlled type 2 diabetes mellitus. After 5 days of L-AmB 5 mg/kg/d therapy,
+he achieved a partial clinical response but minimal radiological improvement, with persistent hemoptysis. Comprehensive assessment concludes:
+
+★ The patient has clear indications for surgical treatment, and initiation of surgery is recommended.
+★ The recommended procedure is right lower lobectomy.
+★ The planned surgical timing is Days 7–10 of L-AmB therapy (2026-08-12 to 2026-08-15).
+★ Continue perioperative L-AmB antifungal therapy, followed by sequential oral azole therapy postoperatively for a total duration ≥3–6 months.
+★ Simultaneously intensify glycemic management, with multidisciplinary collaboration (PCCM, Thoracic Surgery, Endocrinology, Anesthesiology,
+  Infectious Diseases, Pathology) to jointly ensure treatment efficacy.
+
+II. Multidimensional Risk Assessment
+───────────────────────────────────────────────────────────────────────────────
+
+[Dimension 1: Infection Control Risk]
+- Risk Level: Moderate-to-high
+- Analysis: Drug penetration into Mucorales necrotic tissue is poor, leading to a high failure rate with medical therapy alone;
+  surgical resection fundamentally reduces the infectious burden, though intraoperative manipulation may cause fungal dissemination.
+- Mitigation: Adequate preoperative antifungal therapy, gentle intraoperative handling, and full-course postoperative medical therapy.
+
+[Dimension 2: Bleeding Risk]
+- Risk Level: High
+- Analysis: Mucorales are strongly angioinvasive with intralesional cavitation and necrosis; persistent hemoptysis is already present
+  and may progress to life-threatening massive hemoptysis at any time.
+- Mitigation: Early surgical resection of the lesion is the fundamental solution; prepare blood products preoperatively,
+  and establish an emergency contingency plan for massive hemoptysis (interventional embolization or emergency surgery).
+
+[Dimension 3: Surgical Complication Risk]
+- Risk Level: Moderate
+- Analysis: The patient is 58 years old without underlying cardiopulmonary disease, and his general condition can tolerate lobectomy;
+  however, poorly controlled diabetes increases the risks of wound infection and poor bronchial stump healing.
+- Mitigation: Intensified perioperative glycemic management, bronchial stump reinforcement, and close postoperative monitoring.
+
+[Dimension 4: Metabolic/Endocrine Risk]
+- Risk Level: Moderate-to-high
+- Analysis: HbA1c is 9.2% and current fasting blood glucose is 7–10 mmol/L; under perioperative stress,
+  blood glucose may rise further, exacerbating infection and impairing healing.
+- Mitigation: Co-management with Endocrinology, continuous insulin pump infusion, and tight blood glucose monitoring.
+
+[Dimension 5: Drug Toxicity Risk]
+- Risk Level: Moderate
+- Analysis: Prolonged L-AmB use can cause nephrotoxicity, hypokalemia, hypomagnesemia, and hepatotoxicity;
+  currently Cr 85 μmol/L is normal and ALT is mildly elevated.
+- Mitigation: Monitor renal function and electrolytes every 2–3 days and supplement electrolytes promptly;
+  switch sequentially to oral azoles as early as possible once clinically stable.
+
+[Dimension 6: Long-Term Prognostic Risk]
+- Risk Level: Moderate
+- Analysis: If surgery achieves complete resection and antifungal therapy is adequate, the prognosis is favorable;
+  however, if long-term glycemic control remains poor, there is a risk of recurrence.
+- Mitigation: Long-term post-discharge follow-up, optimization of diabetes management, and periodic imaging re-evaluation.
+
+III. Specific Management and Follow-up Plan
+───────────────────────────────────────────────────────────────────────────────
+
+[Phase 1: Preoperative Preparation Period (2026-08-10 to Day of Surgery)]
+1. Continue L-AmB 5 mg/kg/d IV infusion;
+2. Intensified glycemic control via insulin pump, targeting fasting blood glucose <8.0 mmol/L and postprandial <10.0 mmol/L;
+3. Complete preoperative workup: pulmonary function tests, echocardiography, arterial blood gas analysis, blood typing and crossmatching;
+4. Multidisciplinary team (MDT) consultation: joint discussion among PCCM, Thoracic Surgery, Anesthesiology, Endocrinology, and Infectious Diseases;
+5. Correct anemia: oral iron + vitamin C; prepare 2–4U of packed red blood cells;
+6. Monitor changes in hemoptysis volume; initiate emergency surgery protocol immediately if massive hemoptysis occurs;
+7. Conduct informed consent discussion with the patient and family and obtain signed surgical consent.
+
+[Phase 2: Surgical Period (Planned 2026-08-12 to 2026-08-15)]
+1. Procedure: right lower lobectomy (prioritize VATS/RATS; convert to thoracotomy if necessary);
+2. Anesthesia: general anesthesia with double-lumen endotracheal intubation and one-lung ventilation;
+3. Administer L-AmB 5 mg/kg IV infusion 30 minutes before surgery;
+4. Send intraoperative frozen-section pathology to confirm negative resection margins;
+5. Collect fresh tissue intraoperatively for fungal culture + drug susceptibility testing;
+6. Close the bronchial stump with a stapler + reinforce with a pedicled tissue flap.
+
+[Phase 3: Postoperative Inpatient Period (Postoperative Weeks 1–4)]
+1. ICU/PCCM monitoring for ≥48 hours;
+2. Resume L-AmB 5 mg/kg/d IV infusion within 24 hours postoperatively;
+3. Continue insulin pump glycemic control, gradually transitioning to a subcutaneous insulin regimen;
+4. Monitor every 2–3 days: CBC, hepatic and renal function, electrolytes, CRP, PCT;
+5. Repeat chest CT on postoperative days 3 and 7 to evaluate the surgical site;
+6. Monitor chest tube drainage volume and character, removing the tube at an appropriate time;
+7. Encourage early ambulation and respiratory function exercises;
+8. Follow up on the final pathology report (resection margins, extent of fungal invasion).
+
+[Phase 4: Sequential Therapy Period (1–6 Months Post-Discharge)]
+1. Once clinically stable with good oral tolerance, sequentially switch L-AmB to:
+   - Posaconazole delayed-release tablets 300mg qd (loading dose 300mg bid on the first two days), or
+   - Isavuconazole 200mg qd (loading dose 200mg q8h for the first two days);
+2. Total antifungal duration: at least 3–6 months, with timing of discontinuation determined by radiological and clinical recovery;
+3. Optimize long-term diabetes management regimen; recommend regular follow-up in the Endocrinology outpatient clinic;
+4. Monthly monitoring: hepatic and renal function, CBC, blood glucose/HbA1c;
+5. Repeat chest CT at 1 month, 3 months, and 6 months postoperatively;
+6. Monitor for adverse drug reactions (azole-related hepatotoxicity, QTc prolongation, etc.).
+
+[Phase 5: Long-Term Follow-up (Beyond 6 Months)]
+1. If the antifungal course is completed and imaging shows stability/resolution, therapy may be discontinued for observation;
+2. Repeat chest CT every 3–6 months for at least 2 years;
+3. Monitor HbA1c every 3 months to ensure long-term glycemic target attainment (target <7.0%);
+4. Seek medical attention and re-evaluation immediately if symptoms such as cough, hemoptysis, or fever recur;
+5. Health education: strict glycemic management, balanced diet, moderate exercise, and avoidance of immunocompromised states.
+
+===============================================================================
+Appendix
+===============================================================================
+
+Reference Guideline Title: Guidelines for the Diagnosis and Treatment of Invasive Pulmonary Fungal Diseases (2025 Edition)
+Guideline Year: 2025
+Issuing Organization: Chinese Thoracic Society, Chinese Medical Association
+
+Summary of Core Guideline Recommendations:
+- Proven diagnosis of pulmonary mucormycosis requires integration of host factors, clinical manifestations, microbiological, and histopathological evidence;
+- First-line antifungal agent is liposomal amphotericin B (L-AmB) at a recommended dose of 5 mg/kg/d;
+- For localized pulmonary mucormycosis, combined medical and surgical therapy is strongly recommended, and surgery should follow
+ the principles of "early assessment, individualized decision-making, and multidisciplinary collaboration";
+- Surgical approach should be selected according to lesion extent to ensure negative resection margins;
+- Postoperatively, full-course antifungal therapy must be continued, with sequential switch to oral azoles as appropriate;
+- Control of underlying diseases (especially diabetes mellitus) is a key determinant of treatment success.
+
+===============================================================================
+Report Completion Time: 2026-08-10 10:30
+Report Prepared By: AI Assistant (Staff ID CLINICIAN-demo-001)
+Department: Department of Pulmonary and Critical Care Medicine (PCCM)
+===============================================================================

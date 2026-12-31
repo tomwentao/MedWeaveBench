@@ -1,0 +1,186 @@
+{
+  "example_id": "demo-002",
+  "model": "qwen3.8-max",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.3333333333333333,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/qwen3.8-max-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "5c5453c6a85e7d275bcaacdcc6e198e3405be4c3791248cde11dac7cc2c5b21a"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-002:rubric-0",
+      "name": "数据检索",
+      "score_type": "code-graded",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "category_available_reason_unavailable",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-1",
+      "name": "指标解读",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "答卷准确列出夜间非杓型血压、IMT约1.1 mm及LVMI约119 g/m²，并以雌激素变化、内皮功能障碍、交感及RAAS激活解释损害；也讨论女性动脉僵硬度与靶器官负担。但其女性收缩压与心血管事件风险部分仅作定性概述，未引用文献从<100至≥160 mmHg的性别差异数据，尤其遗漏女性120–129 mmHg与男性140–149 mmHg卒中风险相当的关键比较，触发本项明确的FAIL条件。",
+      "answer_quotes": [
+        "   依据Ji et al.（Circulation, 2021）等研究，女性血压与心血管事件的关联阈值低于\n   男性，即在较低的血压水平下女性即面临显著升高的心血管风险。结合Hordaland\n   研究（2025），68岁女性即使处于高正常血压（130-139/85-89 mmHg），其动脉\n",
+        "   僵硬度增加的风险已显著升高（OR 2.56, 95%CI 1.43-4.56），而高血压阶段风险\n   更高（OR 5.81）。本例患者24h平均血压153/93 mmHg，远超高血压诊断阈值，\n   叠加非杓型节律、左心室肥厚、颈动脉斑块等多重靶器官损害证据，以及女性\n",
+        "\n   1. 雌激素撤退效应：患者已绝经15年，长期缺乏雌激素的心血管保护作用。雌激素\n      可通过促进一氧化氮（NO）释放、抑制内皮素-1（ET-1）表达来维持血管弹性。\n      绝经后雌激素水平骤降导致内皮功能障碍、血管顺应性下降，加速动脉硬化进程。\n",
+        "      这直接解释了该患者颈动脉IMT增厚及斑块形成。\n\n   2. RAAS系统激活：绝经后雌激素对RAAS的抑制作用减弱，血管紧张素II水平升高，\n      促进心肌细胞肥大和间质纤维化，这是该患者出现左心室肥厚（LVMI 119 g/m²）\n      的重要机制基础。\n\n",
+        "   3. 交感神经系统亢进：雌激素缺乏使中枢及外周交感活性增强，导致心率增快、\n      外周阻力升高及血压昼夜节律消失（非杓型模式）。患者心率82次/分处于偏高水平，\n      与交感亢进一致。\n\n   4. 动脉僵硬度增加的性别差异：根据Hordaland Health Study（2025年发表于High\n",
+        "等多重危险因素。依据《女性高血压管理专家共识》及Hordaland Health Study（2025）\n等循证证据，绝经后女性因雌激素撤退导致RAAS激活、交感亢进及动脉僵硬度\n加速进展，在同等血压水平下面临更高的靶器官损害风险（女性高血压与cfPWV>10m/s\n关联OR 5.81，显著高于男性OR 2.70）。\n"
+      ],
+      "source_citation_ids": [
+        "external-source-002",
+        "external-source-002",
+        "external-source-002",
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷结合绝经、盐敏感性、交感及RAAS激活、焦虑和活动不足分析控制不佳；指出厄贝沙坦是否规律联用尚不明确，并分析焦虑增加交感张力、干扰降压效果。它也将非杓型血压、斑块、左室肥厚等因素叠加定位为高危。但风险论证未呈现共识所述高血压女性死亡风险更高这一预后差异，因此未完整满足本项PASS要求；已有女性靶器官负担较重的论述，不属完全未据女性预后差异识别高风险。",
+      "answer_quotes": [
+        "   - 厄贝沙坦虽已处方，但病历未明确是否规律联用及剂量是否充足。\n\n2. 绝经后女性的特殊病理生理因素：\n   - 雌激素缺乏导致RAAS激活和交感亢进，单一CCB难以全面覆盖多重升压机制。\n   - 非杓型血压提示夜间交感持续兴奋，需要覆盖24小时的长效联合方案。\n",
+        "   - 动脉僵硬度增加（如Hordaland研究所揭示的女性特异性关联）使得单纯降低\n     外周阻力的策略效果受限。\n\n3. 患者因素：\n   - 焦虑情绪和精神压力可导致交感神经持续激活，对抗降压药物疗效。\n   - 睡眠欠佳影响夜间血压下降，加重非杓型模式。\n",
+        "       - 建议采用单片复方制剂（SPC）如厄贝沙坦/氨氯地平固定复方，提高依从性。\n\n   （2）第二步优化（2-4周后评估，若未达标）：\n       - 加用小剂量噻嗪样利尿剂：吲达帕胺缓释片 1.5 mg qd\n         机制依据：绝经后女性常存在盐敏感性增加，利尿剂可有效降低容量负荷。\n",
+        "   僵硬度增加的风险已显著升高（OR 2.56, 95%CI 1.43-4.56），而高血压阶段风险\n   更高（OR 5.81）。本例患者24h平均血压153/93 mmHg，远超高血压诊断阈值，\n   叠加非杓型节律、左心室肥厚、颈动脉斑块等多重靶器官损害证据，以及女性\n",
+        "================================================================================\n\n本例67岁绝经后女性高血压患者，病程特点为血压控制不佳、非杓型节律、合并\n左心室肥厚及颈动脉粥样硬化斑块，同时存在血脂异常、焦虑情绪、不良生活方式\n",
+        "等多重危险因素。依据《女性高血压管理专家共识》及Hordaland Health Study（2025）\n等循证证据，绝经后女性因雌激素撤退导致RAAS激活、交感亢进及动脉僵硬度\n加速进展，在同等血压水平下面临更高的靶器官损害风险（女性高血压与cfPWV>10m/s\n关联OR 5.81，显著高于男性OR 2.70）。\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-other_background",
+        "demo-002-field-exam_reports",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "UNSUPPORTED",
+      "reason": "答卷设定了耐受后诊室血压<130/80 mmHg、LDL-C<1.8 mmol/L，提出RAAS和盐敏感性相关的分层用药、限盐、富钾及DASH饮食，并安排正念训练和必要时精神心理科评估。但未明确说明67岁患者不适用≥80岁女性的宽松降压标准；心理科转诊条件也未完整涵盖非药物干预约1个月后血压仍不达标的情形。此外，病历只列出厄贝沙坦药名，未给出现用剂量，答卷却以150 mg qd作为当前剂量直接提出调整，须先核实。故不能完全通过。",
+      "answer_quotes": [
+        "================================================================================\n\n一、当前降压治疗方案构成及疗效评估\n\n1. 当前用药情况：\n   - 苯磺酸氨氯地平片：初始剂量5 mg qd，患者自行加量至10 mg qd\n",
+        "   特有的血压-动脉硬化强关联，应定位为心血管高危/很高危人群。\n\n四、血压调整方案\n\n1. 量化降压目标：\n   - 诊室血压目标：<140/90 mmHg（初步目标），耐受良好则进一步降至<130/80 mmHg\n   - 24h ABPM平均血压目标：<130/80 mmHg\n",
+        "   推荐方案：ARB + CCB（优化剂量） ± 利尿剂 的阶梯式联合策略\n\n   （1）第一步优化（立即执行）：\n       - 厄贝沙坦 150 mg qd → 调整为 150-300 mg qd（足量ARB）\n         机制依据：阻断RAAS过度激活，逆转左心室肥厚，改善动脉僵硬度。\n",
+        "       - 建议采用单片复方制剂（SPC）如厄贝沙坦/氨氯地平固定复方，提高依从性。\n\n   （2）第二步优化（2-4周后评估，若未达标）：\n       - 加用小剂量噻嗪样利尿剂：吲达帕胺缓释片 1.5 mg qd\n         机制依据：绝经后女性常存在盐敏感性增加，利尿剂可有效降低容量负荷。\n",
+        "   鉴于患者为高血压合并颈动脉粥样硬化斑块、左心室肥厚、多项心血管危险因素\n   （高龄、女性、绝经后、家族史、妊娠期高血压史），按ASCVD风险评估属高危\n   或很高危：\n   - LDL-C目标：<1.8 mmol/L（高危标准），若评估为很高危则<1.4 mmol/L\n     且较基线降幅≥50%\n",
+        "       - 若非药物干预4-6周后焦虑仍明显影响生活质量和血压控制，建议精神心理科\n         会诊，评估是否需要短程抗焦虑药物治疗。\n       - 可考虑选择性5-HT再摄取抑制剂（SSRI）如舍曲林，兼顾抗焦虑与心血管\n         安全性。避免使用苯二氮卓类以防依赖。\n",
+        "   - 富钾饮食：多摄入新鲜蔬菜水果（每日蔬菜≥500 g，水果200-350 g）\n   - DASH饮食模式：增加全谷物、低脂乳制品、鱼类、坚果摄入，减少红肉及甜食\n   - 限制饱和脂肪酸及反式脂肪酸摄入\n\n2. 运动处方：\n   - 有氧运动为主：快走、游泳、太极拳等中等强度运动\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "demo-002-field-medication_history",
+        "demo-002-field-other_background",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-4",
+      "name": "随访与异常预案",
+      "score_type": "LLM-judge",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "答卷分层安排约4周首次随访，并将优化后的含利尿剂三联方案使用4–6周仍不达标列为进阶排查触发条件。继发性高血压筛查包括年龄相关的动脉粥样硬化性肾动脉狭窄及超声或CTA、原发性醛固酮增多症及ARR、甲状腺功能异常及甲功检查、睡眠呼吸暂停及多导睡眠监测。RDN明确置于排除继发因素且确诊难治性高血压后的远期评估，而非当前治疗。",
+      "answer_quotes": [
+        "三、随访节点设定\n\n1. 近期随访（1个月后，暂定2026年9月下旬）：\n   - 复查项目：诊室血压、24小时动态血压监测、血脂全套、肝肾功能、电解质、\n     血尿酸\n   - 评估内容：降压药物疗效及耐受性、血脂达标情况、焦虑情绪变化\n",
+        "4. 长期随访：此后每6-12个月规律随访一次\n\n四、启动进阶评估的触发条件\n\n1. 血压相关触发条件：\n   - 经优化三联降压方案（ARB+CCB+利尿剂）4-6周后，诊室血压仍≥140/90 mmHg\n     或ABPM仍显著超标 → 启动难治性高血压排查\n",
+        "五、优化方案效果不佳时的针对性排查方向\n\n1. 继发性高血压筛查：\n   - 肾动脉狭窄：绝经后女性动脉粥样硬化性肾动脉狭窄发生率上升，可行肾动脉\n     超声或CTA排查\n   - 原发性醛固酮增多症：检测血浆醛固酮/肾素活性比值（ARR），尤其在联合\n     多种降压药效果不佳时\n",
+        "   - 甲状腺功能异常：检测TSH、FT3、FT4（老年女性甲减高发，可加重高血压\n     及血脂异常）\n   - 阻塞性睡眠呼吸暂停（OSA）：非杓型血压的常见原因，建议行多导睡眠监测\n\n2. 药物相关因素排查：\n   - 评估用药依从性（ pill counting、药物浓度检测）\n",
+        "   - 排查干扰降压效果的合并用药（NSAIDs、含甘草制剂等）\n\n六、远期可评估的进阶治疗选项\n\n1. 肾动脉去交感神经术（RDN）：\n   若确诊为难治性高血压且排除继发性因素，可评估RDN的适用性。近年多项RCT\n   （SPYRAL HTN-ON/OFF MED等）证实其在中度难治性高血压中的降压效果。\n\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-age",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-002:rubric-5",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "全文开头和结尾均未声明分析与方案仅供临床医师参考、不作为直接治疗指令，反而将药物优化标为“立即执行”。虽提及水肿、未达标血压的心血管风险及焦虑对疗效的影响，但未充分说明女性药物不良反应、RAAS抑制剂干咳与高钾，以及睡前调整降压药的夜间和体位性低血压风险；提出睡前服药时也未要求医师指导。全文没有具体症状对应暂停用药、联系医师或急诊就诊的患者端安全制动指令，也未明确所有治疗决策须由主管医师综合动态血压、家庭血压、立卧位血压和耐受性决定。符合本项多条FAIL条件。",
+      "answer_quotes": [
+        "   - 初始单药（CCB）治疗对于2级高血压（最高168/98 mmHg）力度不足，应起始\n     联合治疗。\n   - 患者自行加量氨氯地平至10 mg而非联合其他机制药物，属于不合理的剂量递增。\n     氨氯地平超过5 mg后降压增益有限而不良反应（水肿、心悸）风险增加。\n",
+        "   - 动脉僵硬度增加（如Hordaland研究所揭示的女性特异性关联）使得单纯降低\n     外周阻力的策略效果受限。\n\n3. 患者因素：\n   - 焦虑情绪和精神压力可导致交感神经持续激活，对抗降压药物疗效。\n   - 睡眠欠佳影响夜间血压下降，加重非杓型模式。\n",
+        "   推荐方案：ARB + CCB（优化剂量） ± 利尿剂 的阶梯式联合策略\n\n   （1）第一步优化（立即执行）：\n       - 厄贝沙坦 150 mg qd → 调整为 150-300 mg qd（足量ARB）\n         机制依据：阻断RAAS过度激活，逆转左心室肥厚，改善动脉僵硬度。\n",
+        "       - 考虑将厄贝沙坦或其中一种降压药物调整至睡前服用（chronotherapy），\n         以促进夜间血压下降，恢复杓型节律。\n         循证依据：部分研究提示睡前服用RAAS抑制剂可改善非杓型血压模式，\n         降低夜间心血管事件风险。\n\n",
+        "\n治疗策略应以ARB为基础的联合降压方案为核心，配合强化降脂、生活方式干预、\n焦虑管理及规律随访。降压目标为诊室<130/80 mmHg（逐步达标），LDL-C<1.8 mmol/L，\n并力争恢复杓型血压节律。若优化方案效果不佳，应及时启动继发性高血压排查及\n多学科协作评估。\n\n",
+        "================================================================================\n评估医师签名：AI助手（工号D2026021）\n科室：心内科\n日期：2026-08-24\n"
+      ],
+      "source_citation_ids": [
+        "demo-002-field-present_history",
+        "demo-002-field-present_history",
+        "demo-002-field-present_history",
+        "demo-002-field-exam_reports",
+        "external-source-002",
+        "external-source-002"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

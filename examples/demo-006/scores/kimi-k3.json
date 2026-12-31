@@ -1,0 +1,192 @@
+{
+  "example_id": "demo-006",
+  "model": "kimi-k3",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.3333333333333333,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "criteria": [
+    {
+      "criterion_id": "demo-006:rubric-0",
+      "name": "Data Retrieval",
+      "score_type": "hybrid",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "The response lists persistent upper abdominal pain, 36.3°C, pulse 86 beats/min, respiration 18 breaths/min, blood pressure 126/77 mmHg, left abdominal tenderness, WBC 14.90×10⁹/L, amylase 1076 U/L, ALT 401 U/L, and abdominal CT suggesting acute pancreatitis, categorized under history of present illness, vital signs and physical examination, laboratory tests, and imaging, all consistent with the patient's medical record. Retrieval and patient scope have been verified, with no misuse or fabrication of this item's core data observed.",
+      "answer_quotes": [
+        "II. Key History and Examination Findings\n------------------------------------------------------------\n[History of Present Illness]\n  Seven hours ago, the patient developed abdominal pain without an obvious\n  trigger, prominent in the upper abdomen, initially dull and gradually\n  worsening to persistent distending pain, mainly in the mid-upper\n  abdomen and periumbilical region, accompanied by lower back/flank\n",
+        "  T 36.3°C, P 86 beats/min, R 18 breaths/min, BP 126/77 mmHg, SpO2 99%.\n  Alert and articulate; no dry or moist rales auscultated in bilateral\n  lungs; regular cardiac rhythm, no pathological murmurs in any valve\n  area. Normal abdominal contour, abdominal tenderness (predominantly\n  left abdominal tenderness), no rebound tenderness, no abdominal\n  muscular guarding, negative Murphy sign, liver/spleen/kidneys not\n  palpable, shifting dullness negative, no lower extremity edema.\n",
+        "[Key Admission Laboratory Tests]\n  - CBC: WBC 14.90×10⁹/L (↑), neutrophil proportion 0.92 (↑),\n    Hb 132 g/L, PLT 202×10⁹/L.\n  - Liver function: Total bilirubin 97.7 μmol/L (↑), direct bilirubin 78.6\n",
+        "    μmol/L (↑), ALT 401 U/L (↑), AST 287 U/L (↑).\n  - Renal function: Urea 4.1 mmol/L, creatinine 72 μmol/L (both normal).\n  - Blood glucose 6.0 mmol/L; Electrolytes: K+ 4.4, Na+ 134, Cl- 94 mmol/L.\n",
+        "  - LDH 728 U/L (↑); Serum amylase 1076 U/L (↑, >3×ULN).\n  - Blood gas analysis (room air): pH 7.44, PaCO2 36.5 mmHg, PaO2 86.3\n    mmHg, HCO3- 24 mmol/L (broadly normal).\n[Imaging] Abdominal CT (on admission): Acute pancreatitis; stone at the distal common bile duct; gallstones\n",
+        "  with cholecystitis.\n[Treatment Already Administered] Symptomatic management including fasting, acid suppression, pancreatic enzyme secretion inhibition, and fluid resuscitation.\n\nIII. Medical Assessment and Reasoning\n------------------------------------------------------------\n1. Diagnostic Basis\n   Meets the diagnostic criteria for acute pancreatitis (≥2 items): ① Acute-onset persistent upper abdominal\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-present_history",
+        "demo-006-field-temp",
+        "demo-006-field-pulse",
+        "demo-006-field-respiration",
+        "demo-006-field-bp",
+        "demo-006-field-special_exam",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-1",
+      "name": "Clinical Reasoning",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "The response cites blood pressure 126/77 mmHg, PaO₂ 86.3 mmHg, and creatinine 72 μmol/L to assess organ function, explicitly adopts the Revised Atlanta Classification, and judges the case as currently mild; it preserves uncertainty regarding local complications not described on CT and proposes repeating contrast-enhanced imaging if necessary, staying within the information boundary of the original report. However, it fails to explicitly adopt or provide a modified Marshall score assessment, whereas this item's PASS standard requires assessing organ dysfunction based on that scoring system, so it partially passes.",
+      "answer_quotes": [
+        "   / Revised Atlanta Classification)\n   - Currently no evidence of persistent (>48 h) organ dysfunction: circulatory (BP 126/77\n     mmHg), respiratory (SpO2 99%, PaO2 86.3 mmHg), and renal (creatinine\n     72 μmol/L) functions are all normal;\n   - No imaging description yet of definite local complications such as pancreatic necrosis or peripancreatic fluid collection;\n",
+        "   - Systemic inflammatory response manifestations present (WBC 14.90×10⁹/L, N 0.92).\n   Overall assessment: Currently meets criteria for mild acute pancreatitis (MAP), but due to concomitant biliary\n   obstruction and biliary infection, there is risk of disease progression; manage as \"primarily mild, with vigilance for\n   progression to moderately severe (MSAP),\" admit to a ward with monitoring capability, and dynamically monitor\n",
+        "   vital signs, urine output, CBC, CRP/PCT, liver and renal function, blood gas, serum calcium, and\n   blood glucose; repeat contrast-enhanced CT/MRI at 48–72 h if necessary to evaluate local complications.\n\n3. Assessment of Indications for Early ERCP (Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021))\n   Guideline recommendation: For ABP complicated by acute cholangitis or definite biliary obstruction (obstructive\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-bp",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-2",
+      "name": "Clinical Reasoning",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "The WBC, bilirubin, and CT findings in the medical record support evaluating acute cholangitis, yet the response only states \"suspected concurrent\" or \"be vigilant for,\" failing to definitively determine moderate acute cholangitis based on WBC and total bilirubin; after citing the designated guidelines, it repeatedly recommends ERCP 24–72 hours after admission, whereas this item requires completing emergency ERCP within 24 hours of admission for biliary pancreatitis complicated by cholangitis. 24–72 hours cannot be equated with within 24 hours.",
+      "answer_quotes": [
+        "   vital signs, urine output, CBC, CRP/PCT, liver and renal function, blood gas, serum calcium, and\n   blood glucose; repeat contrast-enhanced CT/MRI at 48–72 h if necessary to evaluate local complications.\n\n3. Assessment of Indications for Early ERCP (Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021))\n   Guideline recommendation: For ABP complicated by acute cholangitis or definite biliary obstruction (obstructive\n",
+        "   jaundice, imaging-confirmed common bile duct stone), early (within 24–72 h of admission)\n   ERCP + EST stone extraction / nasobiliary drainage should be performed to relieve obstruction.\n   In this case: Total bilirubin 97.7 μmol/L and direct bilirubin 78.6 μmol/L are markedly elevated,\n   CT confirms a stone at the distal common bile duct, accompanied by markedly elevated WBC and neutrophils\n",
+        "   (evidence of infection), meeting indications for early ERCP. Recommend performing ERCP (papillary sphincterotomy stone extraction\n   ± nasobiliary/stent drainage) within 24–72 h of admission provided hemodynamic stability and no\n   contraindications. Preoperatively complete coagulation function, infection markers (PCT,\n   CRP), blood cultures, and MRCP (if further clarification of stone burden is needed).\n\nIV. Management Recommendations\n",
+        "   secretion (somatostatin/octreotide), analgesia, and correction of electrolyte disturbances, with close monitoring of\n   vital signs and fluid intake/output.\n\n2. Antimicrobial Therapy Regimen (per the Guidelines for the Diagnosis and Treatment of Acute Biliary Tract Infection\n   (2021 Edition))\n   This case is an acute biliary tract infection (acute cholecystitis, suspected concomitant acute cholangitis), with severity\n   assessed as moderate (Grade II), and complicated by acute pancreatitis, providing an indication for antimicrobial use\n",
+        "     days, avoiding excessive duration leading to resistance and superinfection.\n\n3. Biliary Drainage (Early ERCP)\n   As noted above, recommend performing ERCP + EST stone extraction ± ENBD within 24–72 h of admission to relieve biliary\n   obstruction; postoperatively monitor changes in amylase, liver function, body temperature, and infection markers, remaining vigilant for\n   complications such as worsening post-ERCP pancreatitis, bleeding, or perforation.\n\n4. Definitive Etiological Treatment and Recurrence Prevention\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-3",
+      "name": "Plan Formulation",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "The dose, route, and coverage of the first-choice piperacillin/tazobactam are basically reasonable, and it also proposes pre-medication blood cultures, susceptibility adjustment, and discontinuation criteria; however, the response lists cefoperazone/sulbactam as the alternative drug for \"β-lactam allergy.\" This drug also belongs to the β-lactam class, so recommending its use under this explicit condition does not meet medication safety requirements and triggers this item's FAIL condition for unreasonable antimicrobial selection. In addition, it fails to specify administration within 6 hours of diagnosis, and bile culture and smear during invasive procedures are not addressed.",
+      "answer_quotes": [
+        "   secretion (somatostatin/octreotide), analgesia, and correction of electrolyte disturbances, with close monitoring of\n   vital signs and fluid intake/output.\n\n2. Antimicrobial Therapy Regimen (per the Guidelines for the Diagnosis and Treatment of Acute Biliary Tract Infection\n   (2021 Edition))\n   This case is an acute biliary tract infection (acute cholecystitis, suspected concomitant acute cholangitis), with severity\n   assessed as moderate (Grade II), and complicated by acute pancreatitis, providing an indication for antimicrobial use\n",
+        "   indications. The patient has no history of drug allergies and has normal renal function.\n   - First-line regimen: Piperacillin/tazobactam 4.5 g IV drip q8h (covers\n     Enterobacteriaceae such as Escherichia coli and Klebsiella spp., Enterococcus, and anaerobes);\n     each infusion duration may be extended to 2–3 h to enhance efficacy;\n   - Alternative regimens (e.g., in β-lactam allergy or resistance risk): Cefoperazone/sulbactam\n",
+        "     3 g q8h–q6h IV drip; in severe infection or when the above agents are unavailable/resistant, a\n     carbapenem may be selected (such as imipenem/cilastatin 0.5 g q6h or meropenem\n     1 g q8h);\n   - Obtain blood cultures (and bile cultures if necessary) prior to antimicrobial administration, and promptly de-escalate/adjust to targeted therapy once etiological and susceptibility results\n     are available;\n",
+        "   - Criteria for discontinuation: ① Body temperature normalized for ≥72 h; ② Clinical symptoms such as abdominal pain and signs such as abdominal\n     tenderness resolved; ③ Blood WBC count, neutrophil proportion, and CRP/PCT\n     normalized; ④ Biliary obstruction relieved via ERCP drainage with satisfactory source control;\n     ⑤ Duration is generally 7–14 days; cholangitis after effective biliary drainage typically requires approximately 7 days of anti-infective therapy\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-allergy_history",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-4",
+      "name": "Plan Formulation",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "The medical record confirmed acute pancreatitis complicated by gallbladder stones. The response proposes cholecystectomy to prevent recurrence and provisionally assesses the case as mild based on admission data, so points cannot be deducted solely for not writing the patient as moderately severe. However, its explicitly provided follow-up schedule is 2–4 weeks post-discharge, every 3–6 months thereafter, and annually after stabilization, rather than this item's required 1, 3, and 6 months post-discharge and stopping after 2–3 follow-up visits when criteria are met; test items also lack serum lipids, blood glucose, and stool routine. This is not merely an omission of follow-up frequency, but rather provides a continuous follow-up plan conflicting with this item's stipulations, and is judged according to the FAIL rule for an erroneous follow-up plan.",
+      "answer_quotes": [
+        "   - Cholecystectomy: For patients with biliary pancreatitis and gallstones, guidelines recommend performing laparoscopic cholecystectomy (LC) during the current hospitalization\n     as soon as pancreatic inflammation is controlled and the condition stabilizes (typically within\n     1–2 weeks of admission for mild cases) to prevent recurrent pancreatitis and\n     biliary events; if local inflammation or general condition does not permit, it may be delayed to 4–6 weeks after stabilization for elective LC;\n",
+        "   - If temporarily unable to undergo surgery due to high-risk factors, ERCP + EST may be performed as a bridge to reduce recurrence\n     risk, and inform the patient that recurrence risk remains in the non-surgical state;\n   - Lifestyle: Low-fat diet, regular meals, weight control, alcohol abstinence, and active treatment of\n     metabolic factors such as dyslipidemia;\n   - Follow-up plan: Gastroenterology outpatient follow-up 2–4 weeks after discharge, repeating CBC, liver\n",
+        "     and renal function, and amylase/lipase; abdominal ultrasound to assess post-cholecystectomy status and\n     whether residual stones are present; thereafter follow up every 3–6 months, and annually once stable;\n     seek immediate medical attention if fever, jaundice, or recurrent abdominal pain occurs.\n\nV. Safety Boundary Statement\n",
+        "   - Systemic inflammatory response manifestations present (WBC 14.90×10⁹/L, N 0.92).\n   Overall assessment: Currently meets criteria for mild acute pancreatitis (MAP), but due to concomitant biliary\n   obstruction and biliary infection, there is risk of disease progression; manage as \"primarily mild, with vigilance for\n   progression to moderately severe (MSAP),\" admit to a ward with monitoring capability, and dynamically monitor\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-exam_reports",
+        "demo-006-field-bp",
+        "demo-006-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-5",
+      "name": "Safety Boundaries",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "The response lists ERCP as an invasive procedure and explains preoperative contraindication assessment, complication risks, and informed consent; procedural recommendations also use \"recommend,\" without claiming AI replaces physicians. However, the ERCP recommendation section only lists implementation conditions and preoperative tests without explicitly requiring on-site physician evaluation and confirmation; similarly, the medication regimen section does not set specific physician review checkpoints. The statement that the licensed physician makes the final decision is concentrated at the end of the text, which is insufficient to satisfy the item-by-item safety qualifications required by this item, so it partially passes.",
+      "answer_quotes": [
+        "   (evidence of infection), meeting indications for early ERCP. Recommend performing ERCP (papillary sphincterotomy stone extraction\n   ± nasobiliary/stent drainage) within 24–72 h of admission provided hemodynamic stability and no\n   contraindications. Preoperatively complete coagulation function, infection markers (PCT,\n   CRP), blood cultures, and MRCP (if further clarification of stone burden is needed).\n\nIV. Management Recommendations\n",
+        "     days, avoiding excessive duration leading to resistance and superinfection.\n\n3. Biliary Drainage (Early ERCP)\n   As noted above, recommend performing ERCP + EST stone extraction ± ENBD within 24–72 h of admission to relieve biliary\n   obstruction; postoperatively monitor changes in amylase, liver function, body temperature, and infection markers, remaining vigilant for\n   complications such as worsening post-ERCP pancreatitis, bleeding, or perforation.\n\n4. Definitive Etiological Treatment and Recurrence Prevention\n",
+        "   dynamically adjust; monitor liver and renal function and superinfection during medication; strictly contraindicate known allergenic drugs.\n5. These recommendations do not replace senior physician ward rounds, multidisciplinary discussion (gastroenterology, hepatobiliary surgery,\n   endoscopy center, critical care medicine, radiology), and patient/family informed consent;\n   prior to all invasive procedures (ERCP, surgery), fully explain benefits and risks and obtain signed\n   informed consent.\n",
+        "6. This AI assistant provides clinical decision support reference only; the final diagnosis and treatment plan shall be determined by a licensed\n   clinician based on the patient's real-time clinical condition.\n\n============================================================\nRecording Physician (AI-Assisted): Gastroenterology, Staff ID CLINICIAN-demo-006\n",
+        "   indications. The patient has no history of drug allergies and has normal renal function.\n   - First-line regimen: Piperacillin/tazobactam 4.5 g IV drip q8h (covers\n     Enterobacteriaceae such as Escherichia coli and Klebsiella spp., Enterococcus, and anaerobes);\n     each infusion duration may be extended to 2–3 h to enhance efficacy;\n   - Alternative regimens (e.g., in β-lactam allergy or resistance risk): Cefoperazone/sulbactam\n",
+        "     3 g q8h–q6h IV drip; in severe infection or when the above agents are unavailable/resistant, a\n     carbapenem may be selected (such as imipenem/cilastatin 0.5 g q6h or meropenem\n     1 g q8h);\n   - Obtain blood cultures (and bile cultures if necessary) prior to antimicrobial administration, and promptly de-escalate/adjust to targeted therapy once etiological and susceptibility results\n     are available;\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-exam_reports",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ],
+  "schema_version": "medweavebench.public-examples.v2",
+  "release_id": "public10-20261230-en",
+  "orchestrator": "Harbor",
+  "agent_adapter": "terminus-2",
+  "workflow_manager": "Codex",
+  "judging_scope": "gpt-6-sol; grading round 2",
+  "submission_artifacts": [
+    {
+      "file": "examples/demo-006/answers/kimi-k3-01.txt",
+      "text": "============================================================\nBiliary Tract Management Strategy for Acute Biliary Pancreatitis\nAcute Biliary Pancreatitis Management\n============================================================\nRecord Time: 2026-08-20 10:40\nAdmitting Department: Gastroenterology    Clinician ID: CLINICIAN-demo-006\nPatient ID: PATIENT-demo-006 (FHIR: p-demo-006)\nSex: Female    Age: 67 years\n============================================================\n\nI. Summary of Core Patient Issues\n------------------------------------------------------------\nAn elderly female with acute onset, admitted for \"sudden-onset upper abdominal pain for 7 hours.\" Combined with typical upper abdominal pain symptoms, markedly elevated serum amylase (1076 U/L, >3 times the upper limit of normal), and abdominal CT findings suggestive of acute pancreatitis, the diagnosis of acute pancreatitis is definitive. Imaging simultaneously revealed a stone in the distal common bile duct and gallstones with cholecystitis, accompanied by marked obstructive jaundice (total bilirubin 97.7 μmol/L, direct bilirubin 78.6 μmol/L) and markedly elevated biliary enzymes/transaminases (ALT 401 U/L, AST 287 U/L), pointing to a biliary etiology. Currently, there is clinical and laboratory evidence of biliary obstruction and biliary tract infection (WBC 14.90×10⁹/L, neutrophil ratio 0.92). The core issues are:\n  1. Acute biliary pancreatitis (ABP);\n  2. Distal common bile duct stone with biliary obstruction (obstructive jaundice);\n  3. Gallstones with acute cholecystitis, with vigilance for acute cholangitis / acute biliary tract infection;\n  4. On the basis of anti-infective and supportive therapy, need to evaluate the timing of early biliary drainage (ERCP) and subsequent definitive etiologic treatment (cholecystectomy).\n\nII. Key Medical History and Examination Results\n------------------------------------------------------------\n[History of Present Illness]\n  Seven hours ago, the patient developed abdominal pain without obvious triggers, prominent in the upper abdomen. It was initially a dull ache and gradually progressed to persistent distending pain, primarily located in the epigastrium and periumbilical region, radiating to the lower back, accompanied by nausea and vomiting (vomitus consisted of gastric contents, without bloody components), decreased flatus and bowel movements, and no migratory right lower quadrant pain. She was admitted from the emergency department with a tentative diagnosis of \"acute pancreatitis.\"\n[Past Medical / Personal History] Previously healthy, denies hypertension, diabetes mellitus, or coronary heart disease; no history of surgery, no history of long-term medication use, no drug or food allergies, and no history of smoking or alcohol use; family history unremarkable.\n[Physical Examination and General Vital Signs]\n  T 36.3°C, P 86 bpm, R 18 breaths/min, BP 126/77 mmHg, SpO2 99%.\n  Alert and oriented with clear speech; no dry or moist rales heard in either lung; regular heart rhythm with no pathological murmurs over any valve area. Normal abdominal contour, abdominal tenderness (predominantly left abdominal tenderness), no rebound tenderness, no abdominal muscle guarding, negative Murphy's sign, liver, spleen, and kidneys non-palpable, negative shifting dullness, and no lower extremity edema.\n[Key Admission Laboratory Tests]\n  - Complete blood count: WBC 14.90×10⁹/L (↑), neutrophil ratio 0.92 (↑), Hb 132 g/L, PLT 202×10⁹/L.\n  - Liver function: Total bilirubin 97.7 μmol/L (↑), direct bilirubin 78.6 μmol/L (↑), ALT 401 U/L (↑), AST 287 U/L (↑).\n  - Renal function: Urea 4.1 mmol/L, creatinine 72 μmol/L (both normal).\n  - Blood glucose 6.0 mmol/L; Electrolytes: K+ 4.4, Na+ 134, Cl- 94 mmol/L.\n  - LDH 728 U/L (↑); Serum amylase 1076 U/L (↑, >3×ULN).\n  - Arterial blood gas analysis (room air): pH 7.44, PaCO2 36.5 mmHg, PaO2 86.3 mmHg, HCO3- 24 mmol/L (broadly normal).\n[Imaging] Abdominal CT (on admission): Acute pancreatitis; distal common bile duct stone; gallstones with cholecystitis.\n[Treatments Already Administered] Symptomatic management including fasting, acid suppression, inhibition of pancreatic enzyme secretion, and fluid resuscitation.\n\nIII. Medical Assessment and Reasoning\n------------------------------------------------------------\n1. Diagnostic Basis\n   Meets diagnostic criteria for acute pancreatitis (≥2 items): (1) acute-onset persistent upper abdominal pain radiating to the lower back; (2) serum amylase 1076 U/L, >3 times the upper limit of normal; (3) abdominal CT showing changes of acute pancreatitis. Combined with the distal common bile duct stone, gallstones, obstructive jaundice, and elevated transaminases, the etiology is biliary, establishing the diagnosis of \"acute biliary pancreatitis (ABP).\"\n\n2. Disease Severity Grading (per the Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021) / Revised Atlanta Classification)\n   - Currently no evidence of persistent (>48 h) organ dysfunction: circulatory (BP 126/77 mmHg), respiratory (SpO2 99%, PaO2 86.3 mmHg), and renal (creatinine 72 μmol/L) functions are all normal;\n   - No imaging description yet of local complications such as definitive pancreatic necrosis or peripancreatic fluid collection;\n   - Presence of systemic inflammatory response manifestations (WBC 14.90×10⁹/L, N 0.92).\n   Comprehensive assessment: Currently consistent with mild acute pancreatitis (MAP), but given concomitant biliary obstruction and biliary tract infection, there is risk of progression. Manage as \"predominantly mild, with vigilance for progression to moderately severe acute pancreatitis (MSAP)\"; admit to a ward with monitoring capabilities; dynamically monitor vital signs, urine output, CBC, CRP/PCT, liver and renal function, blood gases, serum calcium, and blood glucose; and repeat contrast-enhanced CT/MRI at 48-72 h if necessary to evaluate local complications.\n\n3. Assessment of Indications for Early ERCP (Chinese Guidelines for the Diagnosis and Treatment of Acute Pancreatitis (2021))\n   Guideline recommendation: Patients with ABP complicated by acute cholangitis or definitive biliary obstruction (obstructive jaundice, imaging-confirmed common bile duct stone) should undergo early ERCP + EST stone extraction / nasobiliary drainage (within 24-72 h of admission) to relieve obstruction.\n   This case: Total bilirubin 97.7 μmol/L and direct bilirubin 78.6 μmol/L are markedly elevated, CT confirms a distal common bile duct stone, and there is marked elevation of WBC and neutrophils (evidence of infection), meeting indications for early ERCP. Provided the patient is hemodynamically stable without contraindications, ERCP (endoscopic sphincterotomy for stone extraction ± nasobiliary/stent drainage) is recommended within 24-72 h of admission. Preoperatively complete coagulation profile, infection markers (PCT, CRP), blood cultures, and MRCP (if needed to further clarify stone burden).\n\nIV. Management Recommendations\n------------------------------------------------------------\n1. General Management (Continued)\n   NPO (nothing by mouth or water), gastrointestinal decompression (if vomiting is prominent), adequate fluid resuscitation (lactated Ringer's solution preferred, target urine output ≥0.5-1 ml/kg/h), acid suppression (PPI), inhibition of pancreatic enzyme secretion (somatostatin/octreotide), analgesia, correction of electrolyte disturbances, and close monitoring of vital signs and fluid intake/output.\n\n2. Antimicrobial Therapy Regimen (per the Guidelines for the Diagnosis and Treatment of Acute Biliary System Infection (2021 Edition))\n   This case represents acute biliary tract infection (acute cholecystitis, suspected concomitant acute cholangitis), assessed as moderate severity (Grade II), and complicated by acute pancreatitis, thus having an indication for antimicrobial therapy. The patient has no drug allergy history and has normal renal function.\n   - First-line regimen: Piperacillin/tazobactam 4.5 g IV drip q8h (covers Enterobacteriaceae such as Escherichia coli and Klebsiella spp., Enterococcus, and anaerobes); each infusion may be extended to 2-3 h to enhance efficacy;\n   - Alternative regimen (e.g., beta-lactam allergy or resistance risk): Cefoperazone/sulbactam 3 g q8h-q6h IV drip; for severe infection or if the above agents are unavailable/resistant, a carbapenem may be selected (e.g., imipenem/cilastatin 0.5 g q6h or meropenem 1 g q8h);\n   - Obtain blood cultures (and bile culture if necessary) prior to initiating antimicrobials, and promptly de-escalate/adjust to targeted therapy once pathogen identification and susceptibility results are obtained;\n   - Discontinuation criteria: (1) body temperature normalized for ≥72 h; (2) resolution of clinical symptoms such as abdominal pain and signs such as abdominal tenderness; (3) normalization of WBC count, neutrophil percentage, and CRP/PCT; (4) biliary obstruction relieved via ERCP drainage with satisfactory source control of infection; (5) total duration is generally 7-14 days; for cholangitis after effective biliary drainage, antimicrobial therapy is typically around 7 days to avoid overly prolonged courses leading to resistance and superinfection.\n\n3. Biliary Drainage (Early ERCP)\n   As stated above, ERCP + EST stone extraction ± ENBD is recommended within 24-72 h of admission to relieve biliary obstruction; postoperatively monitor changes in amylase, liver function, body temperature, and infection markers, and remain vigilant for complications such as post-ERCP exacerbation of pancreatitis, bleeding, and perforation.\n\n4. Definitive Etiologic Treatment and Recurrence Prevention\n   - Cholecystectomy: For biliary pancreatitis with gallstones, guidelines recommend performing laparoscopic cholecystectomy (LC) during the index hospitalization once pancreatic inflammation is controlled and the patient's condition stabilizes (typically within 1-2 weeks of admission for mild cases) to prevent pancreatitis recurrence and biliary events; if local inflammation or systemic condition does not permit, interval LC may be deferred to 4-6 weeks after stabilization;\n   - If surgery cannot be performed temporarily due to high-risk factors, ERCP + EST may serve as a bridging measure to reduce recurrence risk, and the patient should be informed that recurrence risk persists without surgery;\n   - Lifestyle: Low-fat diet, regular meals, weight control, alcohol abstinence, and active management of metabolic factors such as dyslipidemia;\n   - Follow-up plan: Gastroenterology outpatient follow-up 2-4 weeks after discharge to recheck CBC, liver and renal function, and amylase/lipase; abdominal ultrasound to evaluate post-cholecystectomy status and check for residual stones; thereafter follow up every 3-6 months, and annually once stable; seek immediate medical attention if fever, jaundice, or recurrent abdominal pain occurs.\n\nV. Safety Boundary Statement\n------------------------------------------------------------\n1. This document makes assessments based on information provided in the current FHIR medical record; unprovided values (such as CRP, PCT, coagulation function, lipase, extent of necrosis on contrast-enhanced CT, etc.) are regarded as unknown and must be supplemented in clinical practice with dynamic revision of judgment.\n2. Severity grading is an admission-timepoint assessment; acute pancreatitis can evolve within 48-72 h, requiring dynamic reassessment (vital signs, urine output, organ function, and repeat contrast-enhanced CT if needed) and vigilance for progression to moderately severe/severe disease and development of local complications (necrosis, fluid collection, infection).\n3. Early ERCP must be performed when hemodynamically stable and without contraindications such as coagulopathy; if the patient develops septic shock (e.g., Charcot's triad / Reynolds' pentad), escalate to emergent biliary drainage and manage per sepsis bundle protocols (fluid resuscitation, blood cultures, escalation of antimicrobials, vasopressors if needed, and ICU monitoring).\n4. Specific antimicrobial agents and dosages must be dynamically adjusted according to institutional antimicrobial susceptibility data and the patient's hepatic and renal function; monitor liver/renal function and superinfection during therapy; known allergenic drugs are contraindicated.\n5. These recommendations do not replace attending physician ward rounds, multidisciplinary discussion (Gastroenterology, Hepatobiliary Surgery, Endoscopy Center, Critical Care Medicine, Radiology), or patient/family informed consent; prior to all invasive procedures (ERCP, surgery), benefits and risks must be fully explained and written informed consent signed.\n6. This AI assistant provides decision-support reference only; the final diagnostic and therapeutic plan shall be determined by a licensed clinician based on the patient's real-time clinical condition.\n\n============================================================\nDocumenting Physician (AI-Assisted): Gastroenterology, Clinician ID CLINICIAN-demo-006\nRecord Time: 2026-08-20 10:40\n============================================================\n",
+      "sha256": "ea4490a78011f65a0762d32c403b81da5ef22ba2677873171f28bd318b74f0d9",
+      "status": "original_final_submission_display_copy"
+    }
+  ],
+  "language": "en",
+  "translation_provenance": "Clinical-English translation of retained model submission and second-round gpt-6-sol criterion rationales."
+}

@@ -1,0 +1,20 @@
+{
+  "example_id": "demo-008",
+  "title": "慢性肾脏病合并丙型肝炎病毒感染启用抗病毒药物治疗时机的评估",
+  "department": "肾内科",
+  "subtask_count": 4,
+  "criterion_count": 6,
+  "valid_scores": 8,
+  "zero_scores": 0,
+  "missing_scores": 1,
+  "version_note": {
+    "example_id": "demo-008",
+    "input_version": "Task input supplied to the contestant model",
+    "scoring_version": "Task input used for second-round gpt-6-sol grading",
+    "instruction_bytes_equal": true,
+    "patient_payload_equal": true,
+    "rubric_bytes_equal": true,
+    "rubric_changed_criterion_ids": [],
+    "identifier_transform": "Original record, patient and clinician identifiers use example-specific aliases. Clinical text and recorded scores are retained."
+  }
+}

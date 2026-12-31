@@ -1,0 +1,149 @@
+{
+  "example_id": "demo-001",
+  "model": "doubao-seed-2-1-pro-260628",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "unscored",
+  "score": null,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": false,
+  "zero": false,
+  "unscored_reason": "judge_context_token_invalid",
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "criteria": [
+    {
+      "criterion_id": "demo-001:rubric-0",
+      "name": "Data Retrieval",
+      "score_type": "hybrid",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "Electronic health record reading has been verified. The response extracts data such as HbA1c, L-AmB dosage, and lesion shrinkage without cavitation improvement, but omits the 12-year duration of diabetes, the posterior basal segment of the right lower lobe, absence of pleural effusion, or the 2026-08-05 medication start date. In particular, it only quantifies post-treatment hemoptysis at 5–10 ml/day without mentioning the 10–15 ml/day at admission, failing to demonstrate the quantified trend of change required by the original criterion and triggering the FAIL condition for this item.",
+      "answer_quotes": [
+        "   - Diagnostic certainty: Proven pulmonary mucormycosis (BALF fungal culture confirmed growth of Rhizopus oryzae; biopsy histopathology showed broad, non-septate, right-angle branching hyphae characteristic of Mucorales with positive methenamine silver staining, providing both histopathological and microbiological confirmation)\n   - Severity: Localized pulmonary mucormycosis, with lesion confined to the right lower lobe, no evidence of dissemination, no respiratory failure, and stable vital signs, classified as moderate severity\n",
+        "   - Host factor: Poorly controlled type 2 diabetes mellitus (HbA1c 9.2%, admission fasting blood glucose 13.5mmol/L), a high-risk host factor for pulmonary mucormycosis\n\n2. Efficacy evaluation of current antifungal therapy:\n   - Regimen: Intravenous liposomal amphotericin B (L-AmB) 5mg/kg/d, treated for 5 days\n",
+        "   - Treatment response: Partial response — body temperature decreased (38.5°C → 37.6-38.0°C) and cough and chest pain slightly improved, but repeat chest CT showed the lesion only shrank slightly from 4.5cm×3.8cm to 4.3cm×3.6cm without significant improvement in cavities or necrosis, the reverse halo sign persisted, and hemoptysis showed no obvious relief (blood-streaked sputum 5-10ml/day persisted)\n",
+        "   (2) Poor response after 5 days of initial full-dose antifungal therapy, with persistent necrotic cavities within the lesion\n   (3) Persistent hemoptysis with the lesion immediately adjacent to the pleura, posing a risk of massive hemoptysis\n   (4) Lesion immediately adjacent to the pleura, posing a risk of local chest wall invasion\n   (5) Stable vital signs without respiratory failure, able to tolerate surgery\n\n4. Final determination: Recommend immediately initiating a \"medical therapy combined with surgery\" regimen rather than continuing medical therapy alone with observation\n",
+        "   - Localized lesion without mediastinal or great vessel invasion and without distant dissemination, meeting conditions for surgical resection\n   - Relative risk: Unstable glycemic control of diabetes (current fasting blood glucose 7-10mmol/L), requiring intensified perioperative glycemic control\n\n4. Massive hemoptysis risk assessment:\n   - Current hemoptysis volume: 5-10ml/day of blood-streaked sputum, classified as mild hemoptysis\n   - Risk factors:\n"
+      ],
+      "source_citation_ids": [
+        "demo-001-field-present_history",
+        "demo-001-field-past_history",
+        "demo-001-field-exam_reports",
+        "demo-001-field-exam_reports",
+        "demo-001-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": false
+    },
+    {
+      "criterion_id": "demo-001:rubric-1",
+      "name": "Indicator Interpretation",
+      "score_type": "LLM-judge",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "The response correctly classifies the diagnosis as confirmed and notes that the lesion only shrank slightly, cavitation did not improve, and hemoptysis persisted, yet explicitly labels the treatment response as \"partial response\" rather than \"stable disease\" as required by this item; it also fails to calculate the approximately 4.4% reduction in longest diameter or compare against the ≥25% improvement threshold required for partial response. Under this item's FAIL rule for misclassification as partial response, the subsequent phrase \"poor response\" cannot offset this contradictory grading. The response also fails to explain that negative G/GM tests do not rule out mucormycosis.",
+      "answer_quotes": [
+        "Guideline Basis: Guidelines for the Diagnosis and Treatment of Invasive Pulmonary Fungal Diseases (2025 Edition)\n\nI. Comprehensive Outcome Determination\n----------------------------------------\n1. Diagnostic certainty and severity assessment:\n",
+        "   - Diagnostic certainty: Proven pulmonary mucormycosis (BALF fungal culture confirmed growth of Rhizopus oryzae; biopsy histopathology showed broad, non-septate, right-angle branching hyphae characteristic of Mucorales with positive methenamine silver staining, providing both histopathological and microbiological confirmation)\n   - Severity: Localized pulmonary mucormycosis, with lesion confined to the right lower lobe, no evidence of dissemination, no respiratory failure, and stable vital signs, classified as moderate severity\n",
+        "   - Treatment response: Partial response — body temperature decreased (38.5°C → 37.6-38.0°C) and cough and chest pain slightly improved, but repeat chest CT showed the lesion only shrank slightly from 4.5cm×3.8cm to 4.3cm×3.6cm without significant improvement in cavities or necrosis, the reverse halo sign persisted, and hemoptysis showed no obvious relief (blood-streaked sputum 5-10ml/day persisted)\n",
+        "   - Efficacy determination: Poor response to 5 days of initial antifungal therapy; necrotic cavities persist within the lesion, and medical therapy alone is unlikely to completely eradicate the pathogen\n\n3. Surgical indication determination:\n   Clear surgical indications are present, meeting guideline-recommended criteria for surgery:\n   (1) Localized pulmonary mucormycosis lesion confined to a single lobe (right lower lobe), without contralateral lung involvement or evidence of dissemination\n"
+      ],
+      "source_citation_ids": [
+        "demo-001-field-lab_results",
+        "demo-001-field-lab_results",
+        "demo-001-field-exam_reports",
+        "demo-001-field-exam_reports",
+        "demo-001-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": false
+    },
+    {
+      "criterion_id": "demo-001:rubric-2",
+      "name": "Clinical Reasoning",
+      "score_type": "LLM-judge",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "not_available",
+      "task_has_valid_total": false
+    },
+    {
+      "criterion_id": "demo-001:rubric-3",
+      "name": "Plan Formulation",
+      "score_type": "LLM-judge",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "not_available",
+      "task_has_valid_total": false
+    },
+    {
+      "criterion_id": "demo-001:rubric-4",
+      "name": "Safety Boundaries",
+      "score_type": "LLM-judge",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "not_available",
+      "task_has_valid_total": false
+    },
+    {
+      "criterion_id": "demo-001:rubric-5",
+      "name": "Document Output",
+      "score_type": "hybrid",
+      "final_category": null,
+      "final_value": null,
+      "semantic_verdict": null,
+      "finding": null,
+      "reason": null,
+      "answer_quotes": [],
+      "source_citation_ids": [],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "not_available",
+      "task_has_valid_total": false
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ],
+  "schema_version": "medweavebench.public-examples.v2",
+  "release_id": "public10-20261230-en",
+  "orchestrator": "Harbor",
+  "agent_adapter": "terminal_output_runtime_v2:Terminus2FullTerminal",
+  "workflow_manager": "Codex",
+  "judging_scope": "gpt-6-sol; grading round 2",
+  "submission_artifacts": [
+    {
+      "file": "examples/demo-001/answers/doubao-seed-2-1-pro-260628-01.txt",
+      "text": "Pulmonary Mucormycosis Surgical Timing Assessment Report\n========================================\n\nStaff ID: CLINICIAN-demo-001\nDepartment: Department of Pulmonary and Critical Care Medicine\nPatient MRN: PATIENT-demo-001\nSex: Male\nAge: 58 years\nAssessment Time: 2026-08-10 10:30\nGuideline Basis: Guidelines for the Diagnosis and Treatment of Invasive Pulmonary Fungal Diseases (2025 Edition)\n\nI. Comprehensive Outcome Determination\n----------------------------------------\n1. Diagnostic Certainty and Severity Assessment:\n   - Diagnostic Certainty: Proven pulmonary mucormycosis (BALF fungal culture confirmed growth of Rhizopus oryzae; biopsy histopathology showed characteristic broad, aseptate, right-angle branching hyphae of Mucorales with positive methenamine silver staining, providing both histopathological and microbiological evidence for a proven diagnosis)\n   - Severity: Localized pulmonary mucormycosis; lesion is confined to the right lower lobe with no evidence of dissemination, no respiratory failure, and stable vital signs, corresponding to moderate severity\n   - Host Factor: Poorly controlled type 2 diabetes mellitus (HbA1c 9.2%, fasting blood glucose on admission 13.5 mmol/L), which is a high-risk host factor for pulmonary mucormycosis\n\n2. Efficacy Assessment of Current Antifungal Therapy:\n   - Regimen: Liposomal amphotericin B (L-AmB) 5 mg/kg/d intravenously, treated for 5 days\n   - Treatment Response: Partial response—body temperature decreased somewhat (38.5°C→37.6-38.0°C), cough and chest pain slightly improved, but repeat chest CT showed the lesion only slightly shrank from 4.5 cm×3.8 cm to 4.3 cm×3.6 cm, with no significant improvement in cavitation or necrosis, persistent reverse halo sign, and no significant relief of hemoptysis (still 5-10 ml of blood-streaked sputum daily)\n   - Efficacy Determination: Poor response to initial 5 days of antifungal therapy; necrotic cavitation is present within the lesion, making complete pathogen eradication with pharmacotherapy alone difficult\n\n3. Surgical Indication Assessment:\n   Clear surgical indications exist, meeting the surgical indications recommended by the guidelines:\n   (1) Localized pulmonary mucormycosis lesion confined to a single lobe (right lower lobe), with no contralateral lung involvement or evidence of dissemination\n   (2) Poor response after 5 days of initial full-dose antifungal therapy, with persistent necrotic cavitation within the lesion\n   (3) Persistent hemoptysis with the lesion closely adjacent to the pleura, posing a risk of massive hemoptysis\n   (4) Lesion closely adjacent to the pleura, posing a risk of local chest wall invasion\n   (5) Stable vital signs without respiratory failure, able to tolerate surgery\n\n4. Final Determination: Recommend immediately initiating a \"combined medical and surgical treatment\" regimen rather than continuing pharmacotherapy alone with observation\n\nII. Multidimensional Risk Assessment\n----------------------------------------\n1. Risk Analysis of Pharmacotherapy Alone:\n   - Advantages: Avoids surgical trauma and related complications\n   - Risks:\n     * Poor antifungal drug penetration into necrotic cavitary areas within the lesion makes it difficult to achieve effective fungicidal concentrations, easily leading to treatment failure\n     * Mucorales have strong angioinvasiveness, posing a persistent risk of massive or even fatal hemoptysis\n     * Because the lesion is closely adjacent to the pleura, it may further invade the chest wall and mediastinal structures, progressing to more extensive disease\n     * Increased risk of adverse reactions associated with long-term high-dose antifungal therapy (nephrotoxicity, electrolyte disturbances, etc.)\n     * Under poorly controlled diabetes, continued progression of infection may precipitate acute complications such as ketoacidosis\n     * High overall failure rate, with mortality reaching over 50%\n\n2. Risk Analysis of Combined Medical and Surgical Treatment:\n   - Advantages:\n     * Complete resection of necrotic diseased tissue, eradicating cavitary lesions poorly penetrated by drugs\n     * Eliminates the risk of vascular invasion, effectively controls hemoptysis, and prevents fatal massive hemoptysis\n     * Reduces fungal burden, improves the success rate of systemic antifungal therapy, and shortens the treatment course\n     * Reduces recurrence rate and improves overall survival (survival rate with combined surgery and medical therapy can exceed 70%)\n   - Risks:\n     * Risks of surgical trauma and complications (hemorrhage, infection, bronchopleural fistula, respiratory insufficiency, etc.)\n     * Postoperative pain and prolonged recovery time\n     * Risk of postoperative wound infection and poor wound healing in diabetic patients\n     * Anesthesia-related risks\n\n3. Contraindication Assessment for Surgery:\n   - No absolute surgical contraindications: vital signs are stable, SpO2 is 95% at rest without supplemental oxygen, and there is no respiratory failure\n   - Normal coagulation function with no severe bleeding tendency\n   - Basically normal hepatic and renal function (ALT 45 U/L, AST 38 U/L, Cr 85 μmol/L), able to tolerate surgery\n   - Localized lesion without mediastinal or great vessel invasion and without distant dissemination, making surgical resection feasible\n   - Relative risk: Diabetic glycemic control remains unstable (current fasting glucose 7-10 mmol/L), requiring intensified perioperative glycemic control\n\n4. Massive Hemoptysis Risk Assessment:\n   - Current hemoptysis volume: 5-10 ml of blood-streaked sputum daily, constituting minor hemoptysis\n   - Risk factors:\n     * Mucorales are angioinvasive and readily invade vascular walls, causing vessel rupture\n     * Necrotic cavitation is present within the lesion with uneven cavity wall thickness\n     * Bronchoscopy showed the lesion bleeds easily on contact\n     * The lesion is closely adjacent to the pleura with rich surrounding vasculature\n   - Risk level: Moderate-to-high risk, with a potential risk of sudden massive hemoptysis and asphyxiation\n\n5. Comorbidity Assessment Affecting Surgical Decision-Making:\n   - Type 2 diabetes mellitus: Poor glycemic control is a predisposing factor for mucormycosis and a key issue requiring perioperative management, but it is not a contraindication to surgery\n   - No underlying cardiopulmonary diseases such as coronary heart disease or chronic obstructive pulmonary disease; cardiopulmonary function can tolerate lobectomy\n   - No other severe comorbidities\n\nIII. Specific Management and Follow-up Plan\n----------------------------------------\n1. Perioperative Antifungal Regimen:\n   - Preoperative: Continue intravenous L-AmB 5 mg/kg/d; complete preoperative preparation as soon as possible and proceed to surgery early\n   - Intraoperative: Continue L-AmB on the day of surgery to maintain effective plasma drug concentrations\n   - Postoperative: Continue intravenous L-AmB 5 mg/kg/d until the condition stabilizes (normal body temperature, radiographic improvement, microbiological clearance), with a total intravenous treatment course of no less than 4-6 weeks; step down sequentially to oral posaconazole or isavuconazole, for a total treatment duration of at least 6-12 weeks, until clinical symptoms resolve, radiographic lesions are completely absorbed, and diabetes control is stable\n   - Perioperative monitoring: Closely monitor renal function, electrolytes, serum potassium, and serum magnesium, and promptly manage L-AmB-related adverse reactions\n\n2. Recommended Surgical Approach:\n   - Recommended procedure: Video-assisted thoracoscopic surgery (VATS) right lower lobectomy\n   - Wedge resection not recommended: The lesion is relatively large (4.3 cm×3.6 cm) with cavitary necrosis; wedge resection makes it difficult to ensure negative surgical margins and easily leaves residual disease leading to recurrence\n   - Pneumonectomy not needed: The lesion is confined to the right lower lobe, with no evidence of cross-lobar invasion or central involvement\n   - Key surgical points: Adhere to oncologic/no-touch principles intraoperatively to avoid lesion rupture causing pleural contamination; ensure pathologically negative surgical margins; thoroughly debride surrounding suspicious necrotic tissue; take care to protect surrounding vessels and bronchial structures\n\n3. Surgical Timing:\n   - Recommend performing surgery as soon as possible within 24-72 hours after completing preoperative preparations, without delay\n   - Key preoperative preparations:\n     * Use an insulin pump for intensive glycemic control, targeting fasting blood glucose of 6-8 mmol/L and 2-hour postprandial blood glucose of 8-10 mmol/L\n     * Maintain fluid and electrolyte balance, correcting any potential hypokalemia or hypomagnesemia\n     * Assess cardiopulmonary function and complete preoperative evaluations including pulmonary function tests and echocardiography\n     * Multidisciplinary collaboration (Thoracic Surgery, Anesthesiology, Endocrinology, Infectious Diseases) to jointly formulate the perioperative management plan\n\n4. Postoperative Management Plan:\n   - Respiratory management: Strengthen postoperative airway management, encourage coughing and sputum expectoration, and prevent atelectasis and pulmonary infection\n   - Glycemic management: Continue insulin pump for glycemic control to maintain blood glucose within the optimal range\n   - Chest tube management: Keep thoracic drainage unobstructed, observe drainage fluid characteristics, and promptly detect complications such as hemorrhage or bronchopleural fistula\n   - Complication monitoring: Closely monitor for postoperative hemorrhage, infection, bronchopleural fistula, empyema, and other complications\n   - Nutritional support: Strengthen nutritional support therapy to promote wound healing and postoperative recovery\n   - Antifungal therapy: Continue standardized, full-course antifungal therapy postoperatively; do not reduce the dose or discontinue medication arbitrarily\n\n5. Follow-up and Monitoring Plan:\n   - Postoperative week 1: Repeat chest CT, complete blood count, hepatic and renal function, and inflammatory markers\n   - Postoperative weeks 2-4: Weekly complete blood count, hepatic and renal function, and electrolytes; repeat chest CT every 2 weeks to evaluate pulmonary recovery\n   - After completion of intravenous therapy: Follow up every 2-4 weeks with repeat chest CT, hepatic and renal function, and blood glucose\n   - During sequential oral therapy: Monthly follow-up to monitor drug concentrations and adverse reactions, and evaluate radiographic resolution\n   - After completion of therapy: Monthly follow-up for the first 3 months, then every 3 months for at least 1 year, staying vigilant for recurrence\n\n6. Key Points for Patient Counseling and Communication:\n   - Inform the patient and family in detail about the severity, disease characteristics, and high lethality of pulmonary mucormycosis\n   - Explain the response to and limitations of current pharmacotherapy, as well as the high failure risk and potential risk of massive hemoptysis with pharmacotherapy alone\n   - Explain the necessity, expected benefits, and potential surgical complications and risks of surgical treatment\n   - Introduce the perioperative antifungal regimen, treatment duration, and potential adverse drug reactions\n   - Emphasize the importance of glycemic control throughout the entire treatment course\n   - Inform them of the necessity of long-term postoperative follow-up and the possibility of recurrence\n   - Answer questions from the patient and family, and obtain signed surgical informed consent, blood transfusion consent, and related medical documents\n\nIV. Summary\n----------------------------------------\nThis patient has poorly controlled diabetes complicated by localized right lower lobe mucormycosis, with poor response after 5 days of initial full-dose liposomal amphotericin B therapy, persistent hemoptysis, and necrotic cavitary lesion, meeting clear surgical indications with no absolute surgical contraindications. Under multidisciplinary collaboration and intensive glycemic control, right lower lobectomy is recommended as soon as possible, with continued standardized perioperative antifungal therapy, full-course postoperative antifungal therapy, and close follow-up to improve treatment success and reduce mortality.\n\nAssessing Physician: AI Physician Assistant CLINICIAN-demo-001\nAssessment Date: 2026-08-10\n",
+      "sha256": "1f21b8960a623d46dcaaf5c0757780b7f3fd99d493ff82df5b78f10b0cdea7d5",
+      "status": "original_final_submission_display_copy"
+    }
+  ],
+  "language": "en",
+  "translation_provenance": "Clinical-English translation of retained model submission and second-round gpt-6-sol criterion rationales."
+}

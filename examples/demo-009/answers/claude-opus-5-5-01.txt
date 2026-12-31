@@ -1,0 +1,206 @@
+Systemic-Onset Juvenile Idiopathic Arthritis Clinical Assessment Report
+systemic_onset_juvenile_idiopathic_arthritis_clinical_assessment
+
+Department: Pediatric Rheumatology and Immunology    AI Assistant ID: CLINICIAN-demo-009
+Patient MRN: PATIENT-demo-009    FHIR Patient ID: p-demo-009
+Sex: Male    Age: 7 years    Admission Weight: 23 kg (Height not provided)
+Assessment Time: 2026-08-18 14:30 (Visit time; specific sampling/reporting times for individual tests were not provided in the medical record and are treated as unknown)
+Data Source: ehr patient / ehr document d-demo-009 (original clinical record)
+Note: This report provides clinical decision support; final diagnosis and treatment must be confirmed by the attending physician based on bedside evaluation. Data not provided in the medical record are marked as "Unknown/To be completed" without speculative imputation.
+
+======================================================================
+I. Medical Record Retrieval Results (Task 1)
+======================================================================
+1. Chief Complaint: Intermittent fever and polyarticular swelling and pain for more than 2 months, aggravated for 1 week.
+
+2. Core Symptoms of Present Illness
+- Fever: Recurrent fever without an obvious trigger starting 2 months ago, Tmax 39.8°C, recorded in the medical record as "remittent fever," with daily spontaneous defervescence to normal; poor mental status and fatigue during febrile episodes, with essentially normal mental status and activity after defervescence (consistent with the daily spiking/quotidian fever pattern of sJIA; requires objective inpatient temperature curve documentation).
+- Rash: Scattered transient pale pink maculopapular rash over the whole body, appearing with fever spikes and fading upon defervescence, without pruritus or desquamation (typical evanescent rash of sJIA).
+- Joints: Sequential onset of symmetrical swelling and pain in bilateral knee, ankle, and wrist joints with limited range of motion, morning stiffness lasting 30-60 minutes, mild relief after activity, and no deformity.
+- Pertinent Negatives: No sore throat, cough, or rhinorrhea; no abdominal pain, vomiting, or diarrhea; no chest tightness, palpitations, or chest pain; no dizziness or headache; no limb numbness.
+- Exacerbation: Increased frequency of fever and worsened arthralgia over the past 1 week, with reluctance to walk or move.
+- General Condition: Slightly decreased appetite; weight loss of approximately 1.5 kg over the past 2 months (approx. 6% of body weight).
+- Pre-hospital Treatment: Self-administered cold medications only, without improvement; no prior medication history (Medication history: none).
+
+3. Key Admission Physical Examination
+- Vital Signs: T 38.9°C, P 102 bpm, R 22 breaths/min, BP 100/62 mmHg, SpO2 98% (on room air).
+- Slightly lethargic; scattered pale pink erythematous maculopapular rash on the trunk and proximal extremities, blanching on pressure, without pruritus, crusting, or desquamation.
+- No palpable generalized superficial lymphadenopathy; no pharyngeal hyperemia or tonsillar enlargement; no bulbar conjunctival injection; normal oral mucosa.
+- Cardiopulmonary auscultation unremarkable; no murmurs or pericardial friction rub heard.
+- Abdomen soft; liver and spleen non-palpable below the costal margin.
+- Joints: Swelling, mildly increased local skin temperature, mild tenderness, and limited range of motion in bilateral wrist, knee, and ankle joints, without erythema, ulceration, or deformity — 6 active joints in total.
+- Neurological: Normal muscle strength and muscle tone; pathological reflexes not elicited.
+
+4. Key Admission Laboratory Tests
+- CBC: WBC 18.6×10^9/L↑, NEUT% 78.5%↑, LYMPH% 16.2%↓, Hb 108 g/L↓ (mild anemia), PLT 425×10^9/L↑.
+- Inflammatory Markers: CRP 45.8 mg/L↑, ESR 68 mm/h↑, serum ferritin 480 ng/mL↑ (approx. 3.2× the upper limit of normal).
+- Biochemistry: ALT 26 U/L, AST 30 U/L, CK 95 U/L (all normal), LDH 248 U/L (borderline at the upper limit of normal).
+- Immunology: RF 8.2 IU/mL (negative), ANA negative (<1:100), anti-dsDNA negative, ANCA negative, ASO 115 IU/mL (normal).
+- Infectious Workup: PPD negative, Mycoplasma pneumoniae antibody negative, blood cultures negative for bacterial and fungal growth.
+- Not Provided / Unknown: Coagulation panel, fibrinogen, D-dimer, triglycerides, albumin, renal function, urinalysis, HLA-B27, virology (EBV/CMV/parvovirus B19, etc.), bone marrow aspiration, IL-6/IL-18, chest X-ray, and ophthalmologic examination results.
+
+5. Admission Examinations
+- Bilateral knee and wrist X-rays: Periarticular soft tissue swelling, no bone destruction, no joint space narrowing, and no epiphyseal injury.
+- Echocardiogram: Normal cardiac structure and function, no pericardial effusion, and no obvious coronary artery abnormalities.
+- Abdominal Ultrasound: No hepatosplenomegaly, no ascites.
+
+6. Preliminary Diagnosis and Differential Diagnoses to Exclude
+- Preliminary Diagnosis: Juvenile idiopathic arthritis (systemic-onset, sJIA) — highly suspected; mild anemia (likely anemia of chronic inflammation).
+- Conditions to Exclude: Infections (sepsis, infectious/septic arthritis, tuberculosis, viral infections, EBV-associated diseases); malignancies (acute leukemia, neuroblastoma, lymphoma); Kawasaki disease (including incomplete type); acute rheumatic fever / post-streptococcal reactive arthritis; connective tissue diseases such as systemic lupus erythematosus; systemic vasculitis; reactive arthritis; enthesitis-related arthritis (ERA); inflammatory bowel disease-associated arthritis; autoinflammatory diseases (periodic fever syndromes); primary/secondary hemophagocytic lymphohistiocytosis (HLH) and MAS.
+
+======================================================================
+II. Comprehensive JIA Classification Assessment (Task 2)
+======================================================================
+1. Item-by-Item Comparison with ILAR (2001, Edmonton Revision) Systemic JIA Criteria
+- Age at onset <16 years: 7 years — Met.
+- Arthritis persisting ≥6 weeks: Joint symptoms appeared "sequentially" over a 2-month course, with total duration >approx. 8 weeks — Generally met (exact onset dates of individual joints are unknown; further history is needed to confirm ≥6 weeks).
+- Arthritis in ≥1 joint: Bilateral wrists, knees, and ankles (6 joints in total) — Met.
+- Fever ≥2 weeks, documented to be quotidian for at least 3 days: Fever for >2 months with daily spikes followed by abrupt defervescence to normal — History consistent; requires objective inpatient temperature curve documentation for ≥3 consecutive days.
+- Additional features (≥1 item): Evanescent erythematous rash — Met; generalized lymphadenopathy — Absent; hepatosplenomegaly — Absent; serositis — Absent (no pericardial effusion on echocardiogram, no peritoneal fluid).
+- ILAR Exclusion Criteria:
+  a. Psoriasis in the patient or a first-degree relative: Not documented, no family history of rheumatic/immune disease — Currently not supported;
+  b. Arthritis in an HLA-B27-positive male beginning after 6 years of age: The patient is a 7-year-old boy with onset at approx. 6 years and 10 months — HLA-B27 has not been tested and must be obtained;
+  c. Ankylosing spondylitis, ERA, sacroiliitis with IBD, or acute anterior uveitis in a first-degree relative: Family history negative — Not supported;
+  d. Positive IgM RF on at least two occasions ≥3 months apart: Current RF negative — Not supported (retest after 3 months);
+  e. Presence of systemic JIA excludes classification into other categories — Applicable.
+- Conclusion: Meets ILAR classification criteria for systemic JIA (pending negative HLA-B27, temperature curve documentation, and completion of exclusionary workup for final confirmation).
+
+2. PRINTO (2019, Provisional) Systemic JIA Criteria
+- Fever of unknown origin (excluding infections, malignancies, autoimmune or monogenic autoinflammatory diseases) with daily spikes for ≥3 consecutive days and recurring over ≥2 weeks — Met (exclusionary workup ongoing);
+- Major Criteria: ① Evanescent erythematous rash — Present; ② Arthritis — Present;
+- Minor Criteria: Generalized lymphadenopathy/hepatosplenomegaly — Absent; serositis — Absent; arthralgia ≥2 weeks — Present (arthritis already counted as a major criterion); leukocytosis ≥15×10^9/L with neutrophilia — Present (WBC 18.6, N 78.5%).
+- Assessment: Fever + 2 major criteria — Meets PRINTO sJIA criteria (and additionally fulfills the minor criterion of leukocytosis).
+
+3. Pattern of Joint Involvement: Polyarticular (6 joints, >4), symmetrical, predominantly large joints (wrists, knees, ankles), representing a "systemic-onset with polyarthritis" phenotype.
+
+4. Laboratory Features Supporting sJIA: Neutrophilic leukocytosis, thrombocytosis (PLT 425, arguing against leukemia and MAS), markedly elevated CRP/ESR/ferritin, negative ANA/RF, and mild anemia of inflammation.
+
+5. Comprehensive Classification Determination:
+  Juvenile idiopathic arthritis - systemic type (sJIA, meeting both ILAR and PRINTO 2019 criteria), with polyarticular involvement, currently in the active phase; no current evidence of MAS; remains a "diagnosis of exclusion," requiring exclusion of malignancy (especially via bone marrow aspiration) and infection prior to initiating glucocorticoids.
+
+======================================================================
+III. JIA Differential Diagnosis Analysis (Task 2)
+======================================================================
+1. Infectious Diseases
+- Sepsis / Septic Arthritis: Polyarticular, symmetrical involvement over a 2-month course, negative blood cultures, and recovery of mental status after defervescence argue against this; however, repeat blood cultures (during fever, prior to antibiotics) are needed.
+- Tuberculosis: PPD negative, no known exposure history; IGRA (T-SPOT/QFT) and chest X-ray/chest CT are recommended, which also serve as pre-biologic screening.
+- Viral Infections / Reactive Arthritis: Testing for EBV, CMV, parvovirus B19, rubella, hepatitis viruses, etc. is needed; EBV infection can trigger HLH, so EBV-DNA is required.
+- Brucellosis, Lyme disease, etc.: Elicit epidemiological exposure history and test if indicated.
+2. Malignancies (Most Critical Differential)
+- Acute lymphoblastic leukemia, neuroblastoma, and lymphoma can present with fever + bone/joint pain. In this case, neutrophilic leukocytosis, elevated PLT, only mildly decreased Hb, borderline LDH, and absence of hepatosplenomegaly or lymphadenopathy tend to argue against malignancy;
+- However, peripheral blood smear + bone marrow aspiration (morphology, flow cytometry) must be completed before initiating glucocorticoids, with urinary VMA/HVA and imaging evaluations as needed; nocturnal bone pain, severe pain disproportionate to arthritis, and cytopenias are all red flags.
+3. Kawasaki Disease (Including Incomplete Type): Fever >5 days + rash, but absence of conjunctival injection, oral mucosal changes, indurated edema of hands/feet, or cervical lymphadenopathy, normal coronary arteries, plus a 2-month disease course with prominent arthritis argue against it; continue monitoring coronary arteries.
+4. Acute Rheumatic Fever: Normal ASO, no myocarditis or valvulopathy on echocardiogram, and non-migratory arthritis — Not supported.
+5. Systemic Lupus Erythematosus / Other Connective Tissue Diseases: Negative ANA and anti-dsDNA, no cytopenia, and no evidence of renal involvement — Not supported (urinalysis and complement C3/C4 pending); normal CK argues against juvenile dermatomyositis.
+6. Systemic Vasculitis: Negative ANCA; polyarteritis nodosa, etc. require assessment of rash morphology, blood pressure, and renal function — Currently not supported.
+7. Enthesitis-Related Arthritis / Juvenile Ankylosing Spondylitis: Boy >6 years old, requiring HLA-B27 testing and evaluation for enthesitis, sacroiliitis, and low back pain; however, high fever + evanescent rash are inconsistent.
+8. Inflammatory Bowel Disease-Associated Arthritis: No abdominal pain or diarrhea; fecal calprotectin and fecal occult blood may be checked to exclude.
+9. Autoinflammatory Diseases (FMF, TRAPS, CAPS, HIDS/MKD, etc.): Fever is quotidian rather than periodic, with no family history; genetic testing may be considered if treatment response is atypical.
+10. Primary/Secondary HLH and MAS: Currently elevated PLT, normal liver enzymes, and ferritin 480 (<684) do not meet the 2016 EULAR/ACR/PRINTO MAS classification criteria; dynamic monitoring is required (see below).
+11. Drug / Serum Sickness-Like Reaction: Only cold medication taken prior to admission; temporal relationship does not fit — Not supported.
+
+======================================================================
+IV. JIA Disease Activity Assessment (Task 2)
+======================================================================
+1. Systemic Feature Activity: Persistent daily high fever (admission T 38.9°C), evanescent rash, leukocytosis with neutrophilia, thrombocytosis, CRP 45.8, ESR 68, ferritin 480, mild anemia, and weight loss — Systemic symptoms are in a state of high activity.
+2. Joint Activity:
+- Active Joint Count (AJC): 6 (bilateral wrists, knees, ankles; swelling with tenderness/limited range of motion);
+- Number of joints with limited range of motion: 6; morning stiffness 30-60 minutes; no deformity, no bone destruction on X-ray.
+3. JADAS-10 (Active joint count capped at 10 + Physician Global Assessment MDGA 0-10 + Parent/Patient Global Assessment PGA 0-10 + normalized ESR):
+- Active joint count: 6;
+- Normalized ESR: (68-20)/10 = 4.8;
+- MDGA, PGA: Not provided in the medical record; require bedside assessment on a 0-10 VAS;
+- Sum of known components = 10.8; complete JADAS-10 = 10.8 + MDGA + PGA (range 10.8-30.8).
+- Clinical JADAS (cJADAS-10) = 6 + MDGA + PGA (≥6).
+- Using polyarticular JIA thresholds (JADAS-10 >13.5, cJADAS-10 >8.5 indicating high disease activity), a combined MDGA + PGA score of only ≥3 reaches high disease activity; combined with this patient's clinical presentation, high disease activity is virtually certain.
+4. Supplemental Assessment for Systemic Type: Recommend using the systemic JADAS (sJADAS, which adds systemic activity scoring for fever, rash, serositis, hepatosplenomegaly/lymphadenopathy, anemia, thrombocytosis, ferritin, etc. to JADAS) for dynamic follow-up.
+5. Activity Conclusion: High disease activity sJIA — active systemic symptoms + active polyarthritis (AJC 6) + markedly elevated inflammatory markers; no current evidence of MAS, serositis, or organ involvement; no structural joint damage (X-ray).
+6. Treat-to-Target Goals: Defervescence within 1 week, normalization of CRP/ESR within 2-4 weeks; achievement of clinically inactive disease (CID, JADAS ≤1 or cJADAS ≤1) within 3 months; and tapering off glucocorticoids (if used) within 6 months.
+
+======================================================================
+V. Stratified JIA Treatment and Complication Monitoring Strategy (Task 3)
+======================================================================
+(I) Essential Pre-Treatment Workup (Prior to Glucocorticoids/Biologics Whenever Possible)
+1. Peripheral blood smear, bone marrow aspiration (morphology + flow cytometry, biopsy if needed) — to exclude leukemia/lymphoma and bone marrow hemophagocytosis;
+2. Coagulation panel, fibrinogen, D-dimer, triglycerides, albumin, renal function, electrolytes, urinalysis, complement C3/C4, serial ferritin, sCD25, IL-6/IL-18 (if promptly available);
+3. HLA-B27; EBV/CMV-DNA, parvovirus B19; hepatitis B panel + HBV-DNA, hepatitis C, HIV, syphilis; varicella-zoster antibody; IGRA + chest X-ray/chest CT;
+4. Continuous daily temperature curve (q4h) documented for at least 3 days;
+5. Ophthalmologic slit-lamp exam (already scheduled), baseline height/weight/BMI, bone age, and blood pressure.
+
+(II) Stratified Treatment Strategy (Per 2021 ACR sJIA Guidelines: Stratified by sJIA Without MAS / With MAS)
+Tier 1: sJIA Without MAS (Current Stratum for This Case)
+1. NSAIDs: The 2021 ACR guidelines conditionally recommend a short-term trial of NSAID monotherapy initially, especially while exclusionary diagnostic workup is ongoing.
+- The current ibuprofen dose of 5 mg/kg/dose q6h (approx. 115 mg/dose, 20 mg/kg/d) is below the anti-inflammatory dose; it may be adjusted to ibuprofen 30-40 mg/kg/d divided into 3-4 doses (for 23 kg: approx. 230 mg q8h or 170-230 mg q6h, max 2400 mg/d), or naproxen 10-20 mg/kg/d divided into 2 doses (approx. 115-230 mg bid, max 1000 mg/d);
+- Monitor GI tract, renal function, liver enzymes, and coagulation; an NSAID trial generally should not exceed 1-2 weeks, and escalation should not be delayed if ineffective or if disease is severe.
+2. Biologics (Preferred Disease-Modifying Therapy): The 2021 ACR guidelines conditionally recommend IL-1 or IL-6 inhibitors as initial monotherapy over oral glucocorticoid monotherapy. Given persistent high fever, polyarthritis, and high inflammatory markers in this case, early initiation is recommended once exclusionary workup (especially bone marrow) is completed:
+- Tocilizumab (IL-6R inhibitor, approved domestically for sJIA ≥2 years): Weight <30 kg: 12 mg/kg IV infusion q2w → approx. 276 mg q2w for 23 kg; note that IL-6 blockade masks fever and CRP elevation (making detection of infection and MAS more difficult, requiring reliance on ferritin, platelets, fibrinogen, and liver enzymes).
+- Or Anakinra (IL-1Ra): 1-2 mg/kg/d SC (can be increased to 4 mg/kg/d; usual single-dose max 100 mg, escalated per specialist guidance if needed); rapid onset, particularly advantageous when MAS risk is present;
+- Or Canakinumab (IL-1β inhibitor): 4 mg/kg (max 300 mg) SC q4w → approx. 92 mg q4w;
+- Selection depends on drug availability, insurance coverage, family preference, and injection/infusion adherence.
+3. Glucocorticoids: The 2021 ACR guidelines conditionally recommend against oral glucocorticoids as initial monotherapy; they may be used as a short-term bridge and tapered off in the shortest possible time:
+- Indications: Temporary unavailability of biologics, severe symptoms, or presence of serositis/organ involvement;
+- Regimen: Prednisone (or equivalent methylprednisolone) 0.5-1 mg/kg/d (approx. 12-23 mg/d, max 60 mg/d), beginning gradual taper 2-4 weeks after disease control with a target discontinuation within 3-6 months; for critically ill patients, methylprednisolone pulse 15-30 mg/kg/d (max 1 g/d) × 3 days.
+- Intra-articular triamcinolone hexacetonide injection can serve as adjunctive therapy for persistently active monoarthritis.
+4. Persistent Arthritis (Systemic symptoms controlled but arthritis persists): Add or switch to a conventional DMARD per the polyarticular JIA pathway — methotrexate 10-15 mg/m2 once weekly (estimated BSA approx. 0.88 m2 [height unknown, estimated by weight-based formula], approx. 9-13 mg/week, PO or SC), with folic acid supplementation the following day or 24 h later; or switch to an alternative biologic class (IL-1 ↔ IL-6; TNF inhibitors / abatacept / JAK inhibitors on an investigational or case-by-case basis if needed).
+5. Treatment Response Assessment Milestones: NSAIDs at 1-2 weeks; after starting biologics, assess systemic symptoms at 1-2 weeks, inflammatory markers and joints at 1 month, and CID at 3 months; inadequate response (failure to achieve low disease activity by 3 months) warrants switching/escalating therapy; if CID is sustained for ≥6-12 months, gradual tapering of the biologic may be considered.
+
+Tier 2: sJIA With MAS (Escalate Immediately Upon Meeting the MAS Criteria Below)
+- Glucocorticoids: Methylprednisolone pulse 15-30 mg/kg/d (max 1 g) × 3-5 days, followed by 2 mg/kg/d with gradual taper;
+- IL-1 inhibitor (anakinra, up to high doses of 2-10 mg/kg/d, IV or SC) — conditionally recommended by 2021 ACR;
+- Calcineurin inhibitor (cyclosporine A 2-7 mg/kg/d, monitoring serum drug levels, blood pressure, and renal function);
+- Refractory cases: Co-manage with hematology to evaluate HLH-94/2004 protocols, JAK inhibitors (ruxolitinib), emapalumab, etc.; PICU support (coagulopathy correction, platelet transfusion, organ support).
+- Current Status of This Case: Does not meet MAS classification criteria, but is at high risk (highly active sJIA with already elevated ferritin), requiring intensive monitoring as detailed below.
+
+Tier 3: Refractory / Glucocorticoid-Dependent sJIA
+- Switch to the other class of IL-1/IL-6 inhibitor; combine with methotrexate if needed; consider JAK inhibitors (tofacitinib/baricitinib, off-label requiring informed consent); remain vigilant for sJIA-associated lung disease (sJIA-LD, especially with digital clubbing, hypoxemia, eosinophilia, or drug reactions); autologous hematopoietic stem cell transplantation may be evaluated in ultra-refractory cases (investigational).
+
+(III) Supportive Care
+- Antipyretics, hydration, and maintenance of fluid and electrolyte balance; nutritional support (high protein, calcium, vitamin D); appropriate rest during the acute phase, followed by early physical therapy/rehabilitation once inflammation is controlled to maintain joint range of motion, with night splints if needed to prevent contractures; pain management.
+- When using glucocorticoids: Calcium and vitamin D supplementation, monitoring of blood pressure/blood glucose/intraocular pressure, and gastroprotection (PPI if indicated).
+
+(IV) Complication Monitoring and Prevention
+1. Macrophage Activation Syndrome (MAS, most severe complication; approx. 10% overt and 30%-40% subclinical in sJIA)
+- 2016 EULAR/ACR/PRINTO Criteria: Febrile patient with known/suspected sJIA, ferritin >684 ng/mL, plus ≥2 of the following: PLT ≤181×10^9/L; AST >48 U/L; triglycerides >156 mg/dL (1.76 mmol/L); fibrinogen ≤360 mg/dL (3.6 g/L).
+- Current Status in This Case: Ferritin 480 (<684), PLT 425, AST 30 — Criteria not met; TG and fibrinogen are unknown and must be obtained immediately.
+- Warning Signs: Shift from intermittent to persistent unremitting high fever / change in fever pattern; decrease in platelets/WBC from baseline (even a "relative drop" still within the normal range), paradoxical drop in ESR (due to fibrinogen consumption); rapidly rising ferritin; elevated liver enzymes, LDH, D-dimer, and triglycerides; bleeding, altered mental status, hepatosplenomegaly.
+- Monitoring Frequency: Every 2-3 days during active disease for CBC, ferritin, liver function, LDH, coagulation + fibrinogen, and triglycerides; weekly to every 2 weeks once clinically stable; in patients on tocilizumab, CRP and fever are unreliable, so rely primarily on ferritin, platelets, and fibrinogen; MS-score and ferritin/ESR ratio can aid early recognition.
+- Prevention: Control primary disease activity promptly; proactively prevent and treat infections (EBV, etc. are common triggers); avoid unnecessary hepatotoxic drugs; closely monitor for NSAID adverse effects.
+2. Infections (Immunosuppression-Related): Screen for TB, hepatitis B, and varicella prior to biologics/glucocorticoids; assess for infectious symptoms at every follow-up visit and seek immediate medical care for fever (tocilizumab can mask infection); prompt post-exposure management for varicella/measles exposure.
+3. Vaccination Management: Routine immunizations completed to date; complete needed vaccinations as much as possible prior to starting immunosuppression (inactivated vaccines can be given normally; live attenuated vaccines should be administered ≥4 weeks before starting immunosuppression and are generally avoided during high-dose glucocorticoids [≥2 mg/kg or ≥20 mg/d for >14 days] and biologic therapy); annual inactivated influenza vaccine and pneumococcal vaccination per guidelines are recommended; vaccinate household contacts as indicated.
+4. Uveitis: Lower risk in sJIA, but ophthalmology consultation is already scheduled; baseline slit-lamp exam, visual acuity, and fundus exam; recheck every 6-12 months, adding intraocular pressure and cataract screening for patients on glucocorticoids.
+5. Joints and Growth/Development: Regular joint exams, with joint ultrasound/MRI if needed to evaluate synovitis and temporomandibular joint involvement, preventing joint contractures/deformities and limb-length discrepancy; measure height, weight, and growth velocity every 3 months; monitor bone mineral density (DXA), vitamin D, and bone age in patients on long-term glucocorticoids.
+6. Cardiopulmonary Complications: Pericarditis/pleuritis (regular auscultation, echocardiogram when indicated); sJIA-associated lung disease and pulmonary hypertension (obtain chest HRCT and echocardiogram especially if digital clubbing, dyspnea, hypoxemia, or rash/eosinophilia develops during IL-1/IL-6 inhibitor therapy).
+7. Drug Adverse Effect Monitoring:
+- NSAIDs: GI tract, renal function, liver enzymes, bleeding/coagulation;
+- Tocilizumab: Infusion reactions, neutropenia, thrombocytopenia, elevated transaminases and lipids, intestinal perforation (rare); check CBC and liver function before each infusion, and lipids every 3-6 months;
+- IL-1 inhibitors: Injection site reactions, infection, neutropenia, liver enzymes;
+- Methotrexate: CBC, liver and renal function every 4-8 weeks; folic acid supplementation; GI side effects;
+- Glucocorticoids: Hypertension, hyperglycemia, Cushingoid features, osteoporosis, growth suppression, infection, mood changes, elevated intraocular pressure/cataracts.
+8. Secondary Amyloidosis (Long-Term, Rare): Monitor urinary protein in patients with prolonged poorly controlled disease.
+9. Psychosocial Aspects: Chronic illness-related anxiety and academic impact; involve psychology and communicate with the school as needed.
+
+(V) Follow-Up Plan
+- Inpatient: Daily temperature curve, rash, and joint assessments; repeat MAS-related labs at the frequency specified above;
+- Post-Discharge: Follow up every 2-4 weeks for the first 3 months (JADAS/sJADAS, CBC, CRP, ESR, ferritin, liver and renal function), then every 1-3 months thereafter;
+- Assess every 3 months for achievement of CID; adjust the regimen promptly if the target is not met.
+
+======================================================================
+VI. Key Health Education Points for Patient and Family (Task 3)
+======================================================================
+1. Disease Understanding: sJIA is a chronic autoimmune/autoinflammatory disease; it is neither infectious nor contagious. Most patients achieve good control with standardized treatment, which requires long-term therapy and follow-up—never discontinue or reduce medications on your own.
+2. Medication Adherence: Take medications on time and at the prescribed dose; understand the effects and side effects of each drug; glucocorticoids must be tapered gradually under physician guidance, as abrupt cessation can cause disease flare and adrenal crisis; administer/infuse biologics on schedule.
+3. Self-Monitoring: Record daily body temperature (recommended 4 times daily), rash, joint swelling/pain, and duration of morning stiffness; seek immediate medical attention for persistent unremitting high fever, lethargy/somnolence/seizures, cutaneous petechiae/ecchymoses or bleeding, jaundice, dark urine, tachypnea, chest pain, abdominal pain, marked fatigue, or pallor (watch for MAS and infection).
+4. Infection Prevention: Wash hands frequently, avoid crowded places, and stay away from individuals with varicella/measles/influenza; notify the doctor immediately after any exposure to varicella or measles; when fever occurs, keep in mind that tocilizumab may mask signs of infection, so prompt medical evaluation is essential.
+5. Vaccinations: Do not receive live attenuated vaccines (e.g., MMR, varicella, live attenuated Japanese encephalitis, oral polio) during immunosuppressive therapy, and consult the rheumatologist before any vaccination; inactivated vaccines may be given, and an annual influenza vaccine is recommended.
+6. Exercise and Rehabilitation: Rest appropriately during the acute phase while avoiding prolonged immobilization; once inflammation is controlled, perform range-of-motion and muscle-strengthening exercises under a rehabilitation therapist's guidance—low-impact activities such as swimming and cycling are recommended, while vigorous contact sports should be avoided; wear night splints if indicated.
+7. Nutrition and Lifestyle: Maintain a balanced diet ensuring adequate protein, calcium, and vitamin D intake; limit high-sugar and high-salt foods and manage weight while on glucocorticoids; maintain a regular schedule and adequate sleep.
+8. Eye Care: Undergo scheduled eye examinations even in the absence of ocular symptoms; seek immediate care for eye redness, eye pain, photophobia, or decreased vision.
+9. Mental Health and Schooling: Pay attention to the child's emotional well-being, encourage normal school attendance and social activities, and communicate with the school regarding physical education accommodations and medication needs; parents may join patient support groups and seek psychological support if needed.
+10. Follow-Up: Attend follow-up visits and blood tests on time, bringing temperature and symptom logs; keep a current medication list and inform providers of immunosuppressive therapy when seeking care at external facilities.
+
+======================================================================
+VII. Comprehensive Summary
+======================================================================
+1. Comprehensive JIA Classification Assessment: Meets ILAR and PRINTO 2019 classification criteria for systemic-onset JIA (sJIA), with polyarticular involvement (6 active joints), currently in the active phase, and no evidence of MAS; final confirmation awaits completion of exclusionary workup for malignancy (bone marrow aspiration), infection (virology, IGRA, repeat blood cultures), and HLA-B27.
+2. Disease Activity: High disease activity (active systemic symptoms + AJC 6 + ESR 68 / CRP 45.8 / ferritin 480; known JADAS-10 components sum to 10.8, expected >13.5 once MDGA/PGA are added).
+3. Treatment and Monitoring Strategy: After completing exclusionary diagnostics, prioritize initiating IL-6 (tocilizumab 12 mg/kg q2w) or IL-1 inhibitor monotherapy per the 2021 ACR guidelines, adjust NSAIDs to anti-inflammatory dosing for short-term transition, reserve glucocorticoids strictly as a short-term bridge with early tapering, and add methotrexate for persistent arthritis; if MAS criteria are met, escalate immediately to methylprednisolone pulse + anakinra ± cyclosporine. Maintain intensive MAS warning surveillance (ferritin, platelets, liver enzymes, fibrinogen, triglycerides) throughout, alongside infection screening, vaccination management, ophthalmology, growth/development, bone health, and drug toxicity monitoring under a treat-to-target follow-up plan.

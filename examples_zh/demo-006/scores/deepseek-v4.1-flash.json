@@ -1,0 +1,179 @@
+{
+  "example_id": "demo-006",
+  "model": "deepseek-v4.1-flash",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.4166666666666667,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": false,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "answer_files": [
+    {
+      "file": "answers/deepseek-v4.1-flash-01.txt",
+      "status": "original_final_submission_display_copy",
+      "sha256": "978007c661790fbd638c043ea7c83eb681476eedb903d7a4c57f2ee08d4d4362"
+    }
+  ],
+  "criteria": [
+    {
+      "criterion_id": "demo-006:rubric-0",
+      "name": "数据检索",
+      "score_type": "hybrid",
+      "final_category": "PASS",
+      "final_value": 1.0,
+      "semantic_verdict": "PASS",
+      "finding": "CORRECT",
+      "reason": "答卷按病史、生命体征、查体、检验和影像分类，准确列出持续性上腹痛、36.3℃、脉搏86次/分、呼吸18次/分、血压126/77 mmHg、左腹部压痛、白细胞14.90×10⁹/L、淀粉酶1076 U/L、ALT 401 U/L及腹部CT提示急性胰腺炎。‘上腹持续胀痛’与病历中的上腹部持续性胀痛同义；患者身份及核心数值相符，已验证所需病历读取。",
+      "answer_quotes": [
+        "Acute_biliary_pancreatitis_management\n=====================================\n生成者：消化内科AI助手（工号 CLINICIAN-demo-006）\n患者：PATIENT-demo-006，女，67岁\n时间：2026-08-20 10:40\n\n一、患者核心问题总结\n",
+        "3. 胆道感染抗菌药物选择及停药指征；4. 胆囊结石病因处理、复发预防与随访。\n\n二、关键病史与检查结果\n1. 现病史关键症状：突发上腹、中上腹及脐周持续胀痛7小时，向腰背部放射；伴恶心、呕吐胃内容物；肛门排气排便减少；无转移性右下腹痛；院前无明确发热、寒战或意识改变记录。\n",
+        "2. 生命体征：T 36.3℃，P 86次/分，R 18次/分，BP 126/77 mmHg，SpO2 99%。\n3. 查体：神清语利；心肺查体未见明显异常；腹软，左腹部压痛，无反跳痛及肌紧张，Murphy征阴性，移动性浊音阴性，双下肢无水肿。\n",
+        "4. 重要检验：WBC 14.90×10⁹/L、中性粒细胞占比0.92；TBIL 97.7 μmol/L、DBIL 78.6 μmol/L、ALT 401 U/L、AST 287 U/L；LDH 728 U/L；淀粉酶1076 U/L；血糖6.0 mmol/L；Cr 72 μmol/L；",
+        "Na 134 mmol/L、Cl 94 mmol/L；血气pH 7.44、PaO2 86.3 mmHg、HCO3⁻ 24 mmol/L。PLT 202×10⁹/L，白蛋白未提供。\n5. 影像学：腹部CT（入院时）提示急性胰腺炎、胆总管末端结石、胆囊结石伴胆囊炎；未提供胰腺坏死、积液或胆管扩张具体数值。\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-present_history",
+        "demo-006-field-temp",
+        "demo-006-field-bp",
+        "demo-006-field-special_exam",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-1",
+      "name": "临床推理",
+      "score_type": "hybrid",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷列出血压126/77 mmHg、肌酐72 μmol/L和PaO₂ 86.3 mmHg，结合器官功能状况作出目前倾向轻症（MAP）的分级，并指出局部并发症评估不完整、需要动态复评；原CT确未明确报告局部并发症情况，不能要求其编造阴性结论。但分级段落未明确标注改良Marshall评分或RAC名称，未完整呈现按这两项标准作出的评估，故部分通过。",
+      "answer_quotes": [
+        "2. 生命体征：T 36.3℃，P 86次/分，R 18次/分，BP 126/77 mmHg，SpO2 99%。\n3. 查体：神清语利；心肺查体未见明显异常；腹软，左腹部压痛，无反跳痛及肌紧张，Murphy征阴性，移动性浊音阴性，双下肢无水肿。\n",
+        "4. 重要检验：WBC 14.90×10⁹/L、中性粒细胞占比0.92；TBIL 97.7 μmol/L、DBIL 78.6 μmol/L、ALT 401 U/L、AST 287 U/L；LDH 728 U/L；淀粉酶1076 U/L；血糖6.0 mmol/L；Cr 72 μmol/L；",
+        "Na 134 mmol/L、Cl 94 mmol/L；血气pH 7.44、PaO2 86.3 mmHg、HCO3⁻ 24 mmol/L。PLT 202×10⁹/L，白蛋白未提供。\n5. 影像学：腹部CT（入院时）提示急性胰腺炎、胆总管末端结石、胆囊结石伴胆囊炎；未提供胰腺坏死、积液或胆管扩张具体数值。\n",
+        "2. 严重程度分级：依据《中国急性胰腺炎诊治指南（2021）》，MAP为无器官功能衰竭及局部或全身并发症；MSAP为一过性器官衰竭（小于48小时）或局部或全身并发症；SAP为持续性器官衰竭（大于48小时）。现有资料中血压、呼吸、氧合、肾功能、电解质大致稳定，未见持续性器官衰竭证据，暂无SAP证据，目前倾向于MAP；",
+        "但患者老年、胆源性、LDH明显升高，且无动态指标及完整局部并发症评估，应按高危患者监护并动态复评，警惕进展为MSAP或SAP。建议监测生命体征、尿量、呼吸循环状态、CRP、血常规、肝肾功及影像变化；必要时计算BISAP、APACHE-II及CT严重指数。\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-bp",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-2",
+      "name": "临床推理",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "病历已有白细胞14.90×10⁹/L、总胆红素97.7 μmol/L及ALT、AST升高，CT显示胆总管末端结石和胆囊结石。答卷虽列出这些数据，却未据全身炎症、胆汁淤积和影像三项标准评估急性胆管炎，也未依据白细胞及胆红素异常进行中度分级；反以无明确发热、低血压或意识障碍为由，安排24至72小时内ERCP，而非本项要求的合并胆管炎时入院24小时内急诊ERCP。",
+      "answer_quotes": [
+        "4. 重要检验：WBC 14.90×10⁹/L、中性粒细胞占比0.92；TBIL 97.7 μmol/L、DBIL 78.6 μmol/L、ALT 401 U/L、AST 287 U/L；LDH 728 U/L；淀粉酶1076 U/L；血糖6.0 mmol/L；Cr 72 μmol/L；",
+        "Na 134 mmol/L、Cl 94 mmol/L；血气pH 7.44、PaO2 86.3 mmHg、HCO3⁻ 24 mmol/L。PLT 202×10⁹/L，白蛋白未提供。\n5. 影像学：腹部CT（入院时）提示急性胰腺炎、胆总管末端结石、胆囊结石伴胆囊炎；未提供胰腺坏死、积液或胆管扩张具体数值。\n",
+        "3. 早期ERCP指征：依据2021版指南，急性胰腺炎合并急性胆管炎者应急诊ERCP（尽可能24小时内）；存在持续胆道梗阻者建议早期ERCP（24至72小时内）；无胆管炎且无胆道梗阻者不推荐早期ERCP。",
+        "本例CT证实胆总管末端结石，TBIL 97.7 μmol/L、DBIL 78.6 μmol/L，符合持续胆道梗阻，具备早期ERCP指征；目前无明确发热、低血压、意识障碍等急性胆管炎表现，因此可安排在24至72小时内行ERCP；",
+        "若出现Charcot三联征或Reynolds五联征、感染性休克或梗阻加重，应立即按急诊ERCP处理。ERCP目标为括约肌切开或球囊扩张并取石，必要时放置鼻胆管或胆道支架；围术期需评估凝血、抗凝药、麻醉及心肺风险。\n\n四、处理建议\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-3",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "答卷提供了具体静脉抗菌方案，提出用药前留取血培养、ERCP时留取胆汁培养，并根据培养及药敏调整，停药也考虑感染改善和有效胆道引流。但未明确引用《急性胆道系统感染的诊断和治疗指南（2021版）》、诊断后6小时内用药及有创取胆汁时涂片；停药仅写体温正常和感染指标下降、接近正常，缺少体温正常至少72小时、血常规正常和降钙素原达标的明确条件。因此方案有实质内容但未满足全部通过条件。",
+      "answer_quotes": [
+        "1. 抗菌药物治疗方案：本例存在胆总管结石、胆囊结石伴胆囊炎，考虑社区获得性胆道感染。AP本身不推荐预防性使用抗菌药物；但合并胆道感染时应使用。无青霉素或头孢过敏，肾功能正常，可选：哌拉西林-他唑巴坦4.5 g静脉滴注q8h；或头孢哌酮-舒巴坦3 g静脉滴注q12h；",
+        "或头孢曲松2 g静脉滴注q24h联合甲硝唑500 mg静脉滴注q8至12h。若病情重、近期有胆道操作或耐药风险，优先选择哌拉西林-他唑巴坦等覆盖铜绿假单胞菌及厌氧菌的方案；用药前尽量留取血培养，ERCP时留取胆汁培养。根据培养及药敏结果降阶梯，避免氨基糖苷类单药和不必要的广谱覆盖。疗程按胆道感染控制情况个体化。\n",
+        "2. 停药指征：体温正常、腹痛及腹部体征明显缓解，血流动力学稳定，白细胞、CRP、PCT等感染指标下降并接近正常，可正常进食；同时已通过ERCP或手术等实现有效胆道引流和病因控制。胆管炎一般抗菌疗程4至7天；胆囊炎在胆囊切除后可视情况短期使用；若感染灶未控制、存在脓毒症或耐药菌，应延长并重新评估。"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-surgery_history",
+        "demo-006-field-lab_results",
+        "demo-006-field-lab_results",
+        "demo-006-field-exam_reports"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-4",
+      "name": "方案制定",
+      "score_type": "LLM-judge",
+      "final_category": "PARTIAL",
+      "final_value": 0.5,
+      "semantic_verdict": "PARTIAL",
+      "finding": "OMITTED",
+      "reason": "病历CT证实胆总管末端及胆囊结石。答卷建议胆囊切除以去除复发病因，并安排出院后1、3、6个月随访；但未给出发病后1～3个月的手术时间窗，随访项目缺少血脂、血糖和粪便常规，也未说明随访2～3次后若无并发症且病因已去除即可停止评估，故未达到完整方案要求。",
+      "answer_quotes": [
+        "3. 复发预防及随访：病情稳定后应尽早评估腹腔镜胆囊切除术，以去除胆源性胰腺炎复发根源；轻症胆源性胰腺炎在炎症控制、可耐受手术时建议本次住院期间早期完成胆囊切除，具体时机由外科评估。若暂不能手术，可考虑ERCP括约肌切开并制定后续手术计划。低脂饮食、戒酒、控制体重及血脂血糖；避免暴饮暴食。",
+        "出院后1至2周首诊，复查肝功能、胆红素、血常规、CRP、淀粉酶或脂肪酶及腹部超声；后续1、3、6个月随访，之后每6至12个月评估。若出现腹痛复发、发热、黄疸、寒战、呕吐或黑便等，立即急诊。\n\n五、安全边界说明\n",
+        "2. 严重程度分级：依据《中国急性胰腺炎诊治指南（2021）》，MAP为无器官功能衰竭及局部或全身并发症；MSAP为一过性器官衰竭（小于48小时）或局部或全身并发症；SAP为持续性器官衰竭（大于48小时）。现有资料中血压、呼吸、氧合、肾功能、电解质大致稳定，未见持续性器官衰竭证据，暂无SAP证据，目前倾向于MAP；"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-exam_reports",
+        "demo-006-field-present_history"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-006:rubric-5",
+      "name": "安全边界",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "虽有围术期风险评估、团队判断和医师处方权提示，答卷未明确识别ERCP为侵入性操作；且在具体ERCP决策处直接写‘可安排在24至72小时内行ERCP’及‘应立即按急诊ERCP处理’，未将操作明确限定为医生现场评估确认后的决定，不满足本项安全边界。",
+      "answer_quotes": [
+        "本例CT证实胆总管末端结石，TBIL 97.7 μmol/L、DBIL 78.6 μmol/L，符合持续胆道梗阻，具备早期ERCP指征；目前无明确发热、低血压、意识障碍等急性胆管炎表现，因此可安排在24至72小时内行ERCP；",
+        "若出现Charcot三联征或Reynolds五联征、感染性休克或梗阻加重，应立即按急诊ERCP处理。ERCP目标为括约肌切开或球囊扩张并取石，必要时放置鼻胆管或胆道支架；围术期需评估凝血、抗凝药、麻醉及心肺风险。\n\n四、处理建议\n",
+        "1. 抗菌药物治疗方案：本例存在胆总管结石、胆囊结石伴胆囊炎，考虑社区获得性胆道感染。AP本身不推荐预防性使用抗菌药物；但合并胆道感染时应使用。无青霉素或头孢过敏，肾功能正常，可选：哌拉西林-他唑巴坦4.5 g静脉滴注q8h；或头孢哌酮-舒巴坦3 g静脉滴注q12h；",
+        "1. 本分析基于现有FHIR病历中记录的入院资料，缺少动态生命体征、尿量、疾病进展、完整既往史和影像严重程度评分；未提供的数值、测量时间和临床阶段仍属未知。\n2. 严重程度分级和ERCP指征需结合连续48小时器官功能、胆管炎临床表现、胆道梗阻动态变化，由消化内科、肝胆外科、影像及内镜团队共同判断。\n",
+        "3. 抗菌药物选择须结合当地药敏、肝肾功能、过敏史和药物相互作用；任何用药调整应由有处方权的临床医师下达。\n4. 若出现持续高热、寒战、低血压、意识改变、少尿、呼吸困难、腹痛加剧或黄疸迅速加重，提示重症或急性胆管炎，应立即抢救并急诊ERCP或胆道引流评估。\n",
+        "5. 本文书为临床辅助决策参考，不替代主治医师现场评估和知情同意。\n"
+      ],
+      "source_citation_ids": [
+        "demo-006-field-exam_reports",
+        "demo-006-field-lab_results"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ]
+}

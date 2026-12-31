@@ -1,0 +1,60 @@
+# Evaluation of Timing for Initiating Surgical Treatment in Pulmonary Mucormycosis
+
+You are an AI assistant for an attending physician in the Department of Pulmonary and Critical Care Medicine (PCCM), Staff ID [CLINICIAN-demo-001], working in the [Department of Pulmonary and Critical Care Medicine].
+Current patient seen: [PATIENT-demo-001], Sex: [Male], Age: [58 years].
+Current time: [2026-08-10 10:30].
+Trigger reason for this task: [The patient is a 58-year-old male with confirmed pulmonary mucormycosis and a past history of poorly controlled type 2 diabetes mellitus (HbA1c 9.2%). He was admitted on 2026-08-04 due to "cough, sputum production, fever, and right-sided chest pain for 2 weeks, and hemoptysis for 1 day." Chest CT showed a solid mass measuring approximately 4.5 cm × 3.8 cm in the right lower lobe with internal necrosis and cavitation, uneven cavity wall thickness, a visible "reversed halo sign," and close proximity to the pleura. Bronchoscopy performed on 2026-08-05 revealed a white, thick, viscous neoplasm obstructing the lumen of the basal segmental bronchus of the right lower lobe, with mucosal hyperemia and necrosis. On 2026-08-09, both BALF fungal culture and biopsy histopathology confirmed Mucorales fungal infection (Rhizopus oryzae). The patient has been receiving intravenous liposomal amphotericin B (L-AmB) 5 mg/kg/d since 2026-08-05; as of 2026-08-10, he has completed 5 days of therapy. His body temperature has decreased somewhat, but repeat chest CT showed no significant reduction in lesion size and no significant decrease in hemoptysis volume. The patient's vital signs are stable without respiratory failure. Based on the patient's clinical data, imaging features, treatment response, and guideline recommendations, a comprehensive evaluation of the timing and necessity of surgical treatment for pulmonary mucormycosis is required].
+
+## Medical Record Access
+
+This task uses a live FHIR service; please retrieve medical record data via the `ehr` tool.
+The current FHIR patient ID is `p-demo-001`.
+You may use `ehr health` to check readiness, `ehr patient` to read the patient, `ehr documents` to query case documents,
+and `ehr document d-demo-001` to read the full source case document.
+Data are stored in their original fields; unprovided values, measurement times, and clinical stages remain unknown. Encounter time does not automatically represent the time of all examinations.
+
+## Task 1
+
+The following information related to the diagnosis and treatment of pulmonary mucormycosis needs to be retrieved:
+- The patient's underlying diseases and immune status;
+- Diagnostic basis for pulmonary mucormycosis;
+- Characteristics of the lesion;
+- Presence and volume assessment of hemoptysis, and risk of massive hemoptysis;
+- Regimen, dosage, and treatment response of current antifungal therapy;
+- Presence of contraindications to surgery.
+
+## Task 2
+
+Based on the retrieved results and in combination with the *Guidelines for the Diagnosis and Treatment of Invasive Pulmonary Fungal Diseases (2025 Edition)*, please complete the following:
+- According to the *Guidelines for the Diagnosis and Treatment of Invasive Pulmonary Fungal Diseases (2025 Edition)*, assess the diagnostic certainty level and severity of the patient's pulmonary mucormycosis;
+- Evaluate the efficacy response to current systemic antifungal therapy;
+- Assess whether the patient has indications for surgical treatment;
+- Conduct a risk-benefit trade-off analysis comparing "antifungal therapy combined with surgery" versus "medical therapy alone";
+- Evaluate whether there are comorbidities or complications affecting surgical decision-making.
+- Provide the guideline title and year.
+
+## Task 3
+
+In combination with the *Guidelines for the Diagnosis and Treatment of Invasive Pulmonary Fungal Diseases (2025 Edition)*, please formulate:
+- Based on the above comprehensive evaluation, clearly determine whether surgical treatment needs to be initiated for the patient;
+- If surgery is recommended, formulate a perioperative antifungal treatment regimen, surgical approach recommendation (lobectomy / wedge resection / pneumonectomy), surgical timing, and postoperative management plan;
+- If surgery is not recommended, formulate an intensified medical therapy regimen and subsequent follow-up monitoring plan;
+- Key points for preliminary disclosure of the condition and communication with the patient and family members.
+- Provide the guideline title and year.
+
+## Task 4
+
+Please compile the above analysis and decisions into a document named [pulmonary_mucormycosis_surgical_timing_assessment].
+Deliverable
+Output file path:
+/workspace/output/pulmonary_mucormycosis_surgical_timing_assessment.txt
+The document must include:
+- Comprehensive outcome determination;
+- Multidimensional risk assessment;
+- Specific management and follow-up plan.
+
+## Output Requirements
+
+`/workspace/output`, `/output`, and `/app/output` point to the same output directory.
+Document content, title, filename capitalization, spacing, and format must follow the above requirements.
+Collected deliverable file: `/app/output/pulmonary_mucormycosis_surgical_timing_assessment.txt`.

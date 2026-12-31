@@ -1,0 +1,58 @@
+[dtc_surgery_assessment] Differentiated Thyroid Cancer Surgical Timing and Regimen Assessment Report
+
+Clinician ID: CLINICIAN-demo-007 (Department of Endocrinology)
+Patient: PATIENT-demo-007, Female, 52 years old
+Assessment Time: 2026-08-07 09:00
+Basis: Guidelines for the Diagnosis and Management of Thyroid Nodules and Differentiated Thyroid Cancer (2nd Edition)
+
+I. Medical Record Retrieval Summary (Task 1)
+1. Basic Tumor Characteristics: Solitary hypoechoic solid nodule in the left thyroid lobe, approximately 3.2cm×2.8cm×2.5cm; taller-than-wide shape (aspect ratio >1, vertical growth), punctate echogenic foci (suspicious microcalcifications), indistinct margins; C-TIRADS category 4C; no definite signs of extrathyroidal extension; no obvious abnormalities in the right lobe.
+2. FNAB Cytology: Bethesda Category VI (malignant), cytology consistent with papillary thyroid carcinoma (PTC); positive for BRAF V600E gene mutation.
+3. Compressive Symptoms: No neck fullness/compression, no hoarseness, no dysphagia, no dyspnea; trachea is midline, nodule moves with swallowing.
+4. High-Risk Factors: No history of head and neck radiation exposure; no family history of thyroid cancer or other malignancies; no childhood radiation exposure.
+5. Cervical Lymph Nodes: Both neck ultrasound and contrast-enhanced neck CT show no definite abnormally enlarged lymph nodes bilaterally in the neck (cN0).
+6. Distant Metastasis: Chest CT shows no definite metastatic nodules in either lung and no enlarged mediastinal lymph nodes (cM0).
+7. Surgical Contraindications and General Condition: TSH 2.0 mIU/L, FT3 and FT4 normal; serum calcium 2.32 mmol/L, PTH 42 pg/mL normal; complete blood count, liver function, and renal function all normal; BP 116/74 mmHg, HR 72 bpm, SpO2 98%; denies chronic medical history such as hypertension, diabetes, or coronary heart disease; no surgical history; no drug or food allergies. General condition is good, with no definite surgical contraindications.
+
+II. Guideline-Based Multidimensional Assessment of Surgical Indications (Task 2)
+1. Surgical Indication Assessment:
+   - FNAB cytology confirmed malignancy (Bethesda Category VI, PTC), which is a differentiated thyroid cancer (DTC), with a definitive diagnosis;
+   - Maximum tumor diameter is 3.2cm (>1cm), not a microcarcinoma, and does not meet criteria for active surveillance/observational follow-up;
+   - Per the guidelines, surgery is the first-line recommendation for cytologically or pathologically confirmed DTC. Surgical indications are clear in this case.
+2. Surgical Approach Assessment (Lobectomy + Isthmusectomy vs. Total/Near-Total Thyroidectomy):
+   - This case has a unilateral (left lobe) solitary lesion with tumor diameter 1~4cm (3.2cm), no extrathyroidal extension, cN0, cM0, no history of childhood head and neck radiation exposure, no family history of thyroid cancer, and no contralateral lobe nodules;
+   - Per the guidelines, for DTC measuring 1~4cm in diameter, confined to one thyroid lobe, and without the above high-risk factors, both thyroid lobectomy + isthmusectomy and total/near-total thyroidectomy are acceptable surgical options, and lobectomy + isthmusectomy may be used as the initial surgical approach;
+   - BRAF V600E positivity indicates that tumor biological behavior warrants attention, but alone does not constitute an absolute indication for total thyroidectomy;
+   - This case has no absolute indications for total/near-total thyroidectomy (none of tumor >4cm, definite extrathyroidal extension, clinical lymph node metastasis, distant metastasis, bilateral multifocality, or radiation exposure history are present). Comprehensive assessment recommends: left thyroid lobectomy + isthmusectomy; perform intraoperative frozen section pathology, and if extrathyroidal extension, contralateral lesion, or other high-risk factors are found, reconsider converting to total/near-total thyroidectomy. It is necessary to thoroughly communicate with the patient regarding the pros and cons of the surgical options and differences in postoperative TSH suppression and follow-up regimens.
+3. Cervical Lymph Node Dissection Assessment:
+   - This case is cN0 (no evidence of lymph node metastasis on imaging or physical examination);
+   - Per the guidelines, for cN0 PTC (tumor >1cm), prophylactic ipsilateral central compartment (Level VI) lymph node dissection is recommended, which helps clarify staging, guide subsequent treatment, and reduce the risk of central compartment recurrence;
+   - Lateral neck compartment (Levels II~V) routine prophylactic dissection is not recommended; therapeutic lateral neck dissection is performed only when metastasis is confirmed by preoperative imaging or intraoperative exploration. This case recommends: ipsilateral (left) central compartment lymph node dissection, with no lateral neck dissection at this time.
+4. High-Risk Factor Assessment:
+   - Positive for BRAF V600E gene mutation (a molecular high-risk-associated factor requiring intensified postoperative follow-up, though it does not alter the choice of surgical procedure in this case);
+   - No history of radiation exposure, no family history, no extrathyroidal extension, no evidence of vascular invasion, and no unfavorable factors such as male sex or advanced age (52-year-old female, <55 years, favorable staging).
+5. Surgical Contraindication Assessment:
+   - Normal thyroid function, no hyperthyroidism/hypothyroidism, no preoperative correction of thyroid function required;
+   - Cardiopulmonary, hepatic, and renal function, complete blood count, serum calcium, and PTH are all normal; good general condition (low ASA class);
+   - No hoarseness (suggesting no recurrent laryngeal nerve involvement, though preoperative laryngoscopy is still required to confirm vocal cord function);
+   - Conclusion: No surgical contraindications.
+
+III. Comprehensive Determination and Treatment Plan (Task 3)
+1. Comprehensive Result Determination: The patient has a definitive diagnosis of PTC (Bethesda Category VI) with a 3.2cm tumor and no surgical contraindications; surgery is clearly indicated, and prompt (elective) surgical scheduling is recommended.
+2. Recommended Surgical Regimen: Left thyroid lobectomy + isthmusectomy + left central compartment (Level VI) lymph node dissection; intraoperative frozen section pathology evaluation—if high-risk features such as extrathyroidal extension, contralateral lesion, or extensive central compartment lymph node metastasis are identified intraoperatively, reassess intraoperatively whether to convert to total/near-total thyroidectomy and expand the dissection extent.
+3. Preoperative Evaluation Plan:
+   - Laryngoscopy to evaluate vocal cord mobility and recurrent laryngeal nerve function (baseline);
+   - Obtain baseline serum Tg and TgAb testing (as postoperative follow-up baseline);
+   - Repeat thyroid function tests, serum calcium, PTH, complete blood count, coagulation function, and infectious disease screening;
+   - Electrocardiogram, and echocardiography and pulmonary function tests if necessary; anesthesiology consultation for ASA grading and airway assessment;
+   - Contrast-enhanced neck CT and chest CT have already been completed, ruling out local invasion and distant metastasis; repeat compartmental cervical lymph node ultrasound if necessary;
+   - Thoroughly communicate with the patient and family regarding surgical approach, risks such as recurrent laryngeal nerve/parathyroid injury, and alternative options, and obtain signed informed consent.
+4. Postoperative Management and Follow-Up Plan:
+   - Postoperative pathological staging (pTNM): clarify tumor size, extrathyroidal extension, surgical margins, and number of metastatic central compartment lymph nodes to perform recurrence risk stratification (preoperative assessment in this case favors low risk);
+   - Postoperatively monitor serum calcium and PTH, watch closely for hypoparathyroidism, and supplement calcium and calcitriol if necessary; monitor for complications such as hoarseness, choking when drinking, dyspnea, or neck hematoma;
+   - TSH suppression therapy: initiate postoperative L-T4 replacement/suppression therapy. If lobectomy is performed and classified as low risk, maintain TSH at 0.5~2.0 mIU/L (or individualize based on recurrence risk stratification and risks of suppression therapy side effects); if converted to total thyroidectomy, apply corresponding intensity of TSH suppression based on recurrence risk stratification (low risk 0.5~2.0 mIU/L, intermediate risk 0.1~0.5 mIU/L);
+   - 131I assessment: low-risk patients generally do not require 131I remnant ablation after lobectomy; if converted to total thyroidectomy and postoperatively assessed as intermediate risk or higher, consider 131I therapy;
+   - Follow-up: recheck thyroid function every 3~6 months postoperatively to adjust L-T4 dose; perform neck ultrasound every 6~12 months; for total thyroidectomy patients, monitor dynamic trends of serum Tg and TgAb (for lobectomy patients, Tg interpretation is limited, so focus primarily on ultrasound and TgAb trends); pay attention to intensified follow-up for BRAF V600E-positive patients; if suspicious recurrent/metastatic lesions are detected during follow-up, perform further imaging and biopsy evaluation.
+
+IV. Conclusion
+This 52-year-old female has unilateral papillary thyroid carcinoma (3.2cm, Bethesda VI, BRAF V600E positive), cN0, cM0, with no high-risk clinical factors or surgical contraindications, and has a clear surgical indication. Prompt left thyroid lobectomy + isthmusectomy combined with left central compartment lymph node dissection is recommended, along with completion of preoperative assessment, postoperative pathology- and recurrence-risk-stratified TSH suppression therapy, and regular follow-up.

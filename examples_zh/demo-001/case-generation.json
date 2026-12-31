@@ -1,0 +1,38 @@
+{
+  "patient": {
+    "patient_age": "58岁",
+    "patient_allergy_history": "否认药物及食物过敏史",
+    "patient_bp": "138/82 mmHg",
+    "patient_chief_complaint": "咳嗽、咳痰、发热、右侧胸痛2周，咯血1天",
+    "patient_department": "呼吸与危重症医学科（PCCM）",
+    "patient_exam_reports": "- 胸部增强CT（2026-08-04）：右肺下叶后基底段可见一大小约4.5cm×3.8cm团块状实变影，内见多发坏死及不规则空洞，空洞壁厚薄不均，可见“反晕征”（中心低密度磨玻璃影，边缘高密度环），病灶紧邻脏层胸膜，与胸壁分界尚清，无胸壁侵犯，未累及纵隔、心包及大血管。同侧肺门及纵隔未见明显肿大淋巴结，无胸腔积液。\r\n- 支气管镜检查（2026-08-05）：镜下见右肺下叶基底段支气管开口处黏膜充血、水肿、糜烂，管腔内可见大量白色黏稠、伪膜样新生物，几乎完全阻塞管腔，触之易出血。未见其他叶段异常。\r\n- BALF真菌培养（2026-08-09回报）：毛霉目真菌生长，经形态学及分子鉴定为米根霉。\r\n- 活检组织病理（2026-08-09回报）：镜下见坏死组织及大量宽大、无分隔或极少分隔、呈直角分支的透明菌丝，伴周围组织坏死及中性粒细胞浸润，六胺银染色阳性。病理诊断：符合毛霉病。\r\n- 复查胸部CT平扫（2026-08-10）：右肺下叶病灶大小约4.3cm×3.6cm，较前略有缩小，但内空洞及坏死未见明显改善，反晕征仍可见，病灶仍紧邻胸膜。",
+    "patient_family_history": "未提供",
+    "patient_gender": "男",
+    "patient_general_exam": "神志清楚，精神萎靡，查体合作，口唇无紫绀，浅表淋巴结未及肿大。",
+    "patient_id": "PATIENT-demo-001",
+    "patient_lab_results": "- 血常规（入院时）：WBC 15.8×10⁹/L，NEUT% 90%，HGB 112g/L，PLT 280×10⁹/L\n- CRP（入院时）：120 mg/L\n- PCT（入院时）：0.25 ng/mL\n- HbA1c：9.2%\n- 空腹血糖：13.5 mmol/L（入院时）→ 7-10 mmol/L（当前，胰岛素泵控制中）\n- 生化（入院时）：ALT 45 U/L，AST 38 U/L，Cr 85 μmol/L，BUN 7.2 mmol/L，凝血功能正常\n- G试验（入院时）：阴性（<80 pg/mL）\n- GM试验（入院时）：阴性（<0.5）",
+    "patient_medication_history": "二甲双胍缓释片0.5g 2次/d，格列美脲2mg 1次/d。",
+    "patient_other_background": "其他：否认外伤史，否认污水吸入史。",
+    "patient_past_history": "2型糖尿病病史12年，血糖控制不佳，否认高血压、冠心病、肝炎、结核病史。",
+    "patient_present_history": "患者于2周前无明显诱因下出现咳嗽，初为干咳，后转为咳大量白色黏痰，偶有黄痰，伴发热（体温最高39.2℃），以午后为著，伴右侧胸痛，呈持续性钝痛，深吸气时明显，无畏寒、寒战。曾于当地医院予“头孢曲松”抗感染治疗5天，症状无明显改善。1天前出现痰中带血，为鲜红色血丝及小血块，每日约10-15ml，无大咯血，无呼吸困难。发病以来精神、食欲、睡眠差，体重下降约3kg。二便正常。",
+    "patient_pulse": "96次/分",
+    "patient_respiration": "22次/分",
+    "patient_smoking_alcohol_history": "否认吸烟饮酒史。",
+    "patient_special_exam": "胸廓对称，右下肺呼吸音低，可闻及少量湿啰音，未闻及胸膜摩擦音。心音有力，律齐，各瓣膜听诊区未闻及病理性杂音。腹平软，无压痛、反跳痛及肌紧张。双下肢无水肿，无皮肤损害。",
+    "patient_spo2": "95%（静息，未吸氧）",
+    "patient_surgery_history": "否认。",
+    "patient_temp": "38.5℃（入院时）→ 37.6-38.0℃（当前）",
+    "patient_treatment_course": "患者目前为确诊肺毛霉病（右肺下叶，局限性），于2026-08-05起予L-AmB 5mg/kg/d静脉抗真菌治疗，至2026-08-10已治疗5天。治疗后体温有所下降（从38.5℃降至37.6-38.0℃），咳嗽、胸痛略有减轻，但血糖控制仍不稳定（空腹血糖7-10 mmol/L）。复查CT示病灶略有缩小但不明显（4.5×3.8cm→4.3×3.6cm），空洞及坏死无改善，咯血症状仍持续（痰中带血，每日5-10ml）。需依据《侵袭性肺真菌病诊断与治疗指南（2025年版）》手术治疗应遵循“早期评估、个体化决策、多学科协作”的原则，综合评估该患者肺毛霉病的手术时机。",
+    "patient_vaccination_history": "未提供",
+    "patient_visit_time": "2026-08-10 10:30"
+  },
+  "extra_patient_fields": {},
+  "time_policy": {
+    "clinical_phase": "unknown",
+    "measurement_time": null,
+    "missing_measurement_time_policy": "preserve_unknown",
+    "observation_time_inferred": false,
+    "visit_time_raw": "2026-08-10 10:30",
+    "visit_time_role": "source_field_only"
+  }
+}

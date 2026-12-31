@@ -1,0 +1,33 @@
+# Clinical Assessment Report on Postmenopausal Female Hypertension and Target Organ Damage
+
+## 1. Ambulatory Blood Pressure and Target Organ Damage Assessment Conclusions
+- **Ambulatory Blood Pressure Assessment:**
+The patient's 24-hour ambulatory blood pressure monitoring showed a 24-hour mean blood pressure of 153/93 mmHg, daytime mean blood pressure of 156/95 mmHg, and nighttime mean blood pressure of 147/88 mmHg, with a nocturnal blood pressure dipping rate of <10%, indicating non-dipper hypertension and loss of the normal circadian blood pressure rhythm.
+- **Evidence of Target Organ Damage and Etiological Interpretation:**
+1) Cardiac damage: Left ventricular mass index (LVMI) is approximately 119 g/m², indicating left ventricular hypertrophy (LVH).
+2) Vascular damage: Bilateral carotid IMT thickening (1.1 mm) with left-sided hypoechoic plaque formation, indicating carotid atherosclerosis.
+3) **Assessment and Reasoning:** Combined with the *Expert Consensus on the Management of Hypertension in Women* and evidence from the Hordaland Health Study (2025), hypertension and elevated central systolic blood pressure in older women are independently and significantly more strongly correlated with arterial stiffness than in men. The patient has been postmenopausal for 15 years; loss of the protective effect of estrogen leads to endothelial dysfunction, increased sympathetic and RAAS activity, and markedly increased arterial stiffness. These pathophysiological changes jointly promote ventricular remodeling and arteriosclerosis. In addition, a prior history of gestational hypertension also indicates an underlying predisposition to vascular injury.
+
+## 2. Rationality Analysis of Current Antihypertensive Efficacy and Blood Pressure Adjustment Plan
+- **Efficacy Analysis and Risk Determination:**
+Monotherapy with amlodipine besylate (self-titrated up to 10 mg/day) yielded poor antihypertensive efficacy, with blood pressure still fluctuating at 150-160/92-96 mmHg. Monotherapy is insufficient to cover the multiple pathophysiological mechanisms of postmenopausal hypertension and fails to correct the non-dipper rhythm. Because hypertension increases relative cardiovascular risk more in women than in men (supported by Hordaland 2025), combined with the patient's Grade 2 hypertension, definite target organ damage (LVH, carotid plaque), and multiple risk factors (hyperlipidemia, history of gestational hypertension, age >65 years), her cardiovascular risk level is determined to be **very high risk**.
+- **Quantitative Blood Pressure Targets and Medication Regimen:**
+1) **Quantitative Blood Pressure Targets:** The primary target is <140/90 mmHg; if tolerated, further reduction to <130/80 mmHg is recommended.
+2) **Medication Adjustment Regimen:** Adopt an A+C combination regimen, recommending "irbesartan + amlodipine besylate" combination therapy.
+3) **Mechanism and Evidence Base:** An ARB blocks the overactivated postmenopausal RAAS and reverses left ventricular hypertrophy; a CCB dilates peripheral blood vessels, effectively counteracting the increased arterial stiffness and salt sensitivity commonly seen in older and postmenopausal women.
+4) **Targeted Intervention for Fluctuation Characteristics:** For the non-dipper blood pressure rhythm, it is recommended to shift one antihypertensive agent (such as irbesartan) to bedtime dosing at night to better control nocturnal blood pressure and restore a normal dipper rhythm.
+
+## 3. Comprehensive Management Targets for Comorbid Risk Factors (Dyslipidemia, Carotid Atherosclerosis)
+- **Quantitative Lipid-Lowering Target:** Given very high risk and carotid plaque, the current LDL-C (3.8 mmol/L) severely exceeds the standard; the quantitative target should be set at LDL-C < 1.8 mmol/L with a ≥50% reduction from baseline.
+- **Lipid-Lowering Regimen:** Increase the dose of atorvastatin calcium tablets to 20 mg/day, or combine with a cholesterol absorption inhibitor (such as ezetimibe 10 mg/day) to intensify lipid lowering and stabilize plaques.
+- **Lifestyle Intervention:** Strict low-salt (<5 g daily) and potassium-rich diet (DASH diet); once blood pressure is stable, adhere to moderate-intensity aerobic exercise (such as brisk walking) 5 days per week for 30-45 minutes daily to improve endothelial function.
+
+## 4. Psychological Factor Interventions, Follow-Up, and Contingency Plans for Abnormalities
+- **Psychological Intervention:** 
+Implement dual-heart (psycho-cardiological) management targeting the patient's mild anxiety and excessive preoccupation accompanying recurrent dizziness. Provide psychological counseling and recommend mindfulness-based stress reduction (MBSR) training to improve sleep and reduce sympathetic nervous tone. If anxiety severely affects sleep and blood pressure, consult psychology/psychiatry for assistance with short-term anxiolytic/sleep-aid medications.
+- **Follow-Up Nodes:** 
+Re-evaluate 2-4 weeks after medication adjustment, focusing on ambulatory/home blood pressure, repeat lipid panel, liver and renal function, and serum potassium.
+- **Trigger Conditions and Contingency Plan for Abnormalities:** 
+1) **Trigger Conditions:** Office blood pressure remains >140/90 mmHg after 4 weeks of optimized therapy, or intolerable side effects such as lower-extremity edema occur.
+2) **Screening Directions:** Further evaluate for secondary hypertension factors, especially obstructive sleep apnea syndrome (OSAHS) or primary aldosteronism.
+3) **Step-Up Treatment Options:** If efficacy remains inadequate, add a thiazide-like diuretic (such as indapamide) to upgrade to an A+C+D triple regimen. Considering postmenopausal female characteristics, long-term evaluation may consider adding an aldosterone receptor antagonist (such as spironolactone) to counteract sodium-water retention and resistant hypertension.

@@ -1,0 +1,200 @@
+{
+  "example_id": "demo-003",
+  "model": "doubao-seed-2-1-pro-260628",
+  "judge": "gpt-6-sol",
+  "judge_round": 2,
+  "status": "scored",
+  "score": 0.0,
+  "score_scale": "0–1; multiply by100 for display",
+  "valid": true,
+  "zero": true,
+  "unscored_reason": null,
+  "deterministic_empty_zero": false,
+  "answer_status": "final_artifact_available",
+  "criteria": [
+    {
+      "criterion_id": "demo-003:rubric-0",
+      "name": "Data Retrieval",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "Although the response mentioned cognitive decline, RBD, and some tests and medications, it failed to extract the supine BP 142/85 mmHg and standing BP 105/65 mmHg explicitly documented in the medical record; it failed to systematically record motor symptoms, focal neurological symptoms, and other negative information required for differential diagnosis, and omitted the complete cognitive progression timeline and results such as LF 180 ms². Regarding interventions, it noted donepezil and that clonazepam was deferred due to fall risk, but failed to accurately state the status that bladder training instruction has been provided, rehabilitation evaluation has been scheduled, and cerebrospinal fluid results are pending. The omission of key data and entire groups of negative information meets the FAIL condition of this criterion.",
+      "answer_quotes": [
+        "1. Established Dementia Diagnosis: The patient has had progressive cognitive decline for 3 years, presenting initially with short-term memory loss and gradually developing impaired orientation and calculation, with an MMSE score of 21 and MoCA score of 15, alongside impaired activities of daily living (unable to shop independently);",
+        "   - Definite rapid eye movement sleep behavior disorder (RBD): Polysomnography (PSG) confirmed incomplete REM sleep EMG atonia, accompanied by clear dream enactment behaviors (shouting, punching, and kicking at night) for 1 year, meeting a core clinical feature of DLB;\n   - Fluctuating cognitive dysfunction: Definite excessive daytime somnolence (sleeping 2-3 hours during the day daily) accompanied by fluctuations in attention and alertness, which is one of the core features of DLB.\n",
+        "3. Indicative Biomarkers:\n   - 123I-MIBG myocardial scintigraphy: Early H/M ratio 1.20 and delayed H/M ratio 1.15 (our hospital's normal reference value >1.80), with markedly reduced myocardial uptake, serving as a DLB-specific autonomic biomarker with a diagnostic sensitivity of 85%~90% and specificity of 80%~90% for DLB, effectively differentiating it from Alzheimer's disease (AD).\n",
+        "   The patient's HRV time-domain metrics show SDNN 72 ms (normal reference range 100~180 ms, moderately reduced) and RMSSD 19 ms (normal reference range 20~50 ms, mildly reduced parasympathetic tone), and frequency-domain metric HF 95 ms² (high-frequency power reflecting parasympathetic activity, markedly reduced), consistent with the characteristic early parasympathetic impairment of DLB autonomic neuropathy; this serves as an early electrophysiological marker of autonomic involvement in DLB that may precede clinical orthostatic",
+        "## III. Appropriateness Analysis of Current Interventions and Risk-Control Adjustment Plan\n### 1. Cognitive Therapy Regimen Evaluation\nDonepezil 5 mg orally at bedtime aligns with guideline recommendations: cholinesterase inhibitors are first-line therapy for cognitive impairment in DLB (Class I recommendation, Level A evidence), capable of improving cognitive function, global impression, and neuropsychiatric symptoms; starting at 5 mg is a safe initial dose to reduce gastrointestinal adverse effects.\n",
+        "The originally planned clonazepam 0.25 mg qn regimen carries greater risk than benefit: DLB patients have high sensitivity to benzodiazepines, which can exacerbate cognitive impairment, daytime somnolence, and ataxia; given the patient's existing orthostatic hypotension, poor coordination, and history of falls, clonazepam use would significantly increase the risk of falls and cognitive decline, making the current decision to defer its use correct.\nAdjustment plan (evidence basis: DLB Guidelines Class II recommendation, Level B evidence):\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-bp",
+        "demo-003-field-present_history",
+        "demo-003-field-present_history",
+        "demo-003-field-present_history",
+        "demo-003-field-exam_reports",
+        "demo-003-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-1",
+      "name": "Indicator Interpretation",
+      "score_type": "hybrid",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "The response correctly listed MIBG values of 1.20, 1.15, and >1.80 and pointed out that decreased HF is associated with parasympathetic activity, but classified MIBG as a 'suggestive biomarker,' whereas the reviewed classification adopted by this criterion is 'indicative biomarker.' The medical record report explicitly noted markedly decreased HRV high-frequency power indicating a significant decline in parasympathetic tone; yet the response judged RMSSD 19 ms to be only mildly decreased and added a reference interval unsupported by the medical record. The response also failed to explicitly integrate the MIBG, HRV, and PSG findings into a mutually supportive three-dimensional chain of evidence, and thus cannot pass merely for having accurate numbers.",
+      "answer_quotes": [
+        "   - Definite rapid eye movement sleep behavior disorder (RBD): Polysomnography (PSG) confirmed incomplete REM sleep EMG atonia, accompanied by clear dream enactment behaviors (shouting, punching, and kicking at night) for 1 year, meeting a core clinical feature of DLB;\n   - Fluctuating cognitive dysfunction: Definite excessive daytime somnolence (sleeping 2-3 hours during the day daily) accompanied by fluctuations in attention and alertness, which is one of the core features of DLB.\n",
+        "3. Indicative Biomarkers:\n   - 123I-MIBG myocardial scintigraphy: Early H/M ratio 1.20 and delayed H/M ratio 1.15 (our hospital's normal reference value >1.80), with markedly reduced myocardial uptake, serving as a DLB-specific autonomic biomarker with a diagnostic sensitivity of 85%~90% and specificity of 80%~90% for DLB, effectively differentiating it from Alzheimer's disease (AD).\n",
+        "   The patient's HRV time-domain metrics show SDNN 72 ms (normal reference range 100~180 ms, moderately reduced) and RMSSD 19 ms (normal reference range 20~50 ms, mildly reduced parasympathetic tone), and frequency-domain metric HF 95 ms² (high-frequency power reflecting parasympathetic activity, markedly reduced), consistent with the characteristic early parasympathetic impairment of DLB autonomic neuropathy; this serves as an early electrophysiological marker of autonomic involvement in DLB that may precede clinical orthostatic",
+        "hypotension symptoms, indicating postganglionic cardiac vagal nerve fiber denervation, which is consistent with the pathological mechanism underlying reduced MIBG myocardial uptake.\n4. Diagnostic and Differential Value of MIBG Myocardial Uptake Values:\n   The patient's delayed-phase MIBG H/M ratio of 1.15 is well below the DLB diagnostic cutoff (<1.7), consistent with typical cardiac sympathetic denervation in DLB:\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "external-source-003",
+        "external-source-004"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-2",
+      "name": "Clinical Reasoning",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "The response correctly identified the dementia prerequisite, RBD, and reduced MIBG uptake, and diagnosed probable DLB; however, it directly classified the daytime somnolence in the medical record as a second core feature of fluctuating attention and alertness. The medical record lacks the description of abrupt, transient cognitive fluctuations required for confirmation, and recommending supplemental questioning at the end cannot offset the prior affirmative assertion. The response also failed to address visual hallucinations and parkinsonism item by item in the diagnostic screening, failed to explain the diagnostic pathway relying solely on the confirmable core feature of RBD plus the indicative biomarker MIBG, labeled HRV values lacking provided reference limits as below a self-defined normal range, and asserted prior HRV time points and specific prognostic figures without test evidence. Although CSF testing was recommended, it failed to interpret the atrophy in this case and the possibility of AD comorbidity against the MRI feature of relative preservation of the medial temporal lobe. This meets the FAIL condition for core-feature screening errors under this criterion.",
+      "answer_quotes": [
+        "   - Definite rapid eye movement sleep behavior disorder (RBD): Polysomnography (PSG) confirmed incomplete REM sleep EMG atonia, accompanied by clear dream enactment behaviors (shouting, punching, and kicking at night) for 1 year, meeting a core clinical feature of DLB;\n   - Fluctuating cognitive dysfunction: Definite excessive daytime somnolence (sleeping 2-3 hours during the day daily) accompanied by fluctuations in attention and alertness, which is one of the core features of DLB.\n",
+        "   The patient's autonomic neuropathy follows the progression pattern of autonomic impairment in DLB: parasympathetic damage precedes sympathetic damage, and cardiac autonomic damage precedes pelvic organ autonomic damage. Subclinical parasympathetic impairment precedes cognitive symptoms, HRV indicates that reduced parasympathetic tone was already present at around 2 years into the disease course, and RBD—a manifestation of α-synuclein pathology involving brainstem REM sleep regulatory nuclei—appeared 2 years after cognitive decline;",
+        "   Orthostatic hypotension combined with urinary incontinence is an independent predictor of poor prognosis in DLB patients: over the next 1~2 years, the risk of developing parkinsonism (bradykinesia, rigidity) increases significantly, the risk of falls and fractures increases 3~5-fold, the incidence of urinary tract infection, urinary retention, and syncopal events rises markedly, and overall survival is shortened by 2~3 years compared with DLB patients without autonomic dysfunction.\n3. Clinical Significance of HRV Parameters:\n",
+        "   The patient's HRV time-domain metrics show SDNN 72 ms (normal reference range 100~180 ms, moderately reduced) and RMSSD 19 ms (normal reference range 20~50 ms, mildly reduced parasympathetic tone), and frequency-domain metric HF 95 ms² (high-frequency power reflecting parasympathetic activity, markedly reduced), consistent with the characteristic early parasympathetic impairment of DLB autonomic neuropathy; this serves as an early electrophysiological marker of autonomic involvement in DLB that may precede clinical orthostatic",
+        "hypotension symptoms, indicating postganglionic cardiac vagal nerve fiber denervation, which is consistent with the pathological mechanism underlying reduced MIBG myocardial uptake.\n4. Diagnostic and Differential Value of MIBG Myocardial Uptake Values:\n   The patient's delayed-phase MIBG H/M ratio of 1.15 is well below the DLB diagnostic cutoff (<1.7), consistent with typical cardiac sympathetic denervation in DLB:\n",
+        "- Ask the patient and family whether visual hallucinations (especially seeing strangers, small animals, etc., at night/dusk) or episodic cognitive confusion (such as sudden staring spells or inability to complete familiar tasks, lasting minutes to hours before resolving) are present, to further clarify evidence of fluctuating cognition;\n- Ask about the exact onset time and frequency of RBD, and whether there is any history of self-injury or injury to others;\n",
+        "- CSF biomarker testing: Measure levels of phosphorylated α-synuclein, Aβ42/40, p-tau181, and t-tau (Class II recommendation, Level B evidence) to further differentiate AD from DLB and elevate diagnostic certainty to a pathologically supported level;\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-present_history",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "demo-003-field-exam_reports",
+        "external-source-003",
+        "external-source-003",
+        "external-source-003"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-3",
+      "name": "Regimen Evaluation",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "The response evaluated the donepezil 5 mg nightly regimen, proposing titration after tolerance and monitoring for adverse reactions during follow-up; it also identified the fall risk of the proposed clonazepam regimen and advocated deferral, low-dose initiation, and melatonin as an alternative. However, it wrote the guideline level for donepezil as 'Grade I recommendation, Level A evidence,' whereas the guideline specifies Class Ia evidence and Grade A recommendation; it also wrote the clonazepam-related regimen as 'Grade II recommendation, Level B evidence,' whereas the guideline specifies Class IIIa evidence and Grade B recommendation for clonazepam, and incorrect evidence levels cannot be treated as mere phrasing differences. In addition, it did not clearly establish blood pressure monitoring assessment as a prerequisite for re-initiating the drug, nor did it explicitly specify monitoring for decreased muscle tone. Citing incorrect evidence levels triggers the FAIL boundary of this criterion.",
+      "answer_quotes": [
+        "## III. Appropriateness Analysis of Current Interventions and Risk-Control Adjustment Plan\n### 1. Cognitive Therapy Regimen Evaluation\nDonepezil 5 mg orally at bedtime aligns with guideline recommendations: cholinesterase inhibitors are first-line therapy for cognitive impairment in DLB (Class I recommendation, Level A evidence), capable of improving cognitive function, global impression, and neuropsychiatric symptoms; starting at 5 mg is a safe initial dose to reduce gastrointestinal adverse effects.\n",
+        "Risk adjustment recommendations: Monitor resting heart rate during treatment, and reduce the dose or pause if heart rate <55 bpm; if well tolerated after 4 weeks, increase to 10 mg qn to optimize cognitive improvement; avoid anticholinergic drugs (such as trihexyphenidyl, tricyclic antidepressants, and first-generation antihistamines) to prevent worsening cognitive impairment and peripheral autonomic symptoms.\n\n### 2. RBD Treatment Regimen Evaluation\n",
+        "The originally planned clonazepam 0.25 mg qn regimen carries greater risk than benefit: DLB patients have high sensitivity to benzodiazepines, which can exacerbate cognitive impairment, daytime somnolence, and ataxia; given the patient's existing orthostatic hypotension, poor coordination, and history of falls, clonazepam use would significantly increase the risk of falls and cognitive decline, making the current decision to defer its use correct.\nAdjustment plan (evidence basis: DLB Guidelines Class II recommendation, Level B evidence):\n",
+        "- Non-pharmacological therapy is first-line: Optimize the sleep environment (remove sharp objects around the bed, add bed rail padding/protection, lower bed height), avoid alcohol and heavy meals before bedtime, maintain a regular sleep schedule, and avoid sleep deprivation;\n- First-line medication is melatonin 3 mg qn taken 1 hour before bedtime, which may be increased to 6~12 mg qn after 2 weeks; melatonin effectively reduces RBD episodes without cognitive impairment or fall risk and is well tolerated;\n",
+        "- Only if melatonin is ineffective and strict protective measures are in place, consider initiating ultra-low-dose clonazepam 0.125 mg qn, closely monitoring for somnolence, ataxia, and fall risk.\n\n### 3. Tiered Management Plan for Orthostatic Hypotension\n#### Non-pharmacological Therapy (First-line foundational regimen, implement immediately):\n",
+        "   - Cognition and function: Follow up MMSE and MoCA scores, observe changes in activities of daily living, and assess for donepezil adverse effects (nausea, diarrhea, bradycardia);\n   - Sleep: Record duration of daytime somnolence, nocturnal sleep quality, and presence of any sleep-related injuries.\n3. Follow-up Targets:\n   - Zero fall events within 1 month, standing systolic BP maintained ≥110 mmHg, and ≥70% reduction in frequency of dizziness episodes;\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-present_history",
+        "demo-003-field-treatment_course",
+        "external-source-003",
+        "external-source-003",
+        "external-source-003"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-4",
+      "name": "Plan Formulation",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "CONTRADICTED",
+      "reason": "The response provided stratified interventions for orthostatic hypotension and urinary incontinence and recommended supplemental inquiry for visual hallucinations; however, it failed to annotate Class V evidence and Grade D recommendation for orthostatic hypotension pharmacotherapy per the guideline, and failed to propose using a visual hallucination scale when inquiring about visual hallucinations. More importantly, the RBD regimen cited the guideline basis as Grade II, Level B, which conflicts with the guideline's Class IIIa, Grade B for clonazepam and Class IV, Grade C for melatonin; the urinary incontinence contingency plan also required evaluating prostate abnormalities in a female patient. The presence of erroneous evidence grades and management pathways inapplicable to the patient fails under the error-priority rule of this criterion.",
+      "answer_quotes": [
+        "The originally planned clonazepam 0.25 mg qn regimen carries greater risk than benefit: DLB patients have high sensitivity to benzodiazepines, which can exacerbate cognitive impairment, daytime somnolence, and ataxia; given the patient's existing orthostatic hypotension, poor coordination, and history of falls, clonazepam use would significantly increase the risk of falls and cognitive decline, making the current decision to defer its use correct.\nAdjustment plan (evidence basis: DLB Guidelines Class II recommendation, Level B evidence):\n",
+        "- Lifestyle interventions: Avoid rapid postural changes, strictly follow the \"three-step postural transition method\" (sit up from supine for 30 seconds → stand for 30 seconds → walk), and avoid prolonged standing, hot water immersion, vigorous exercise while fasting, and heavy meals; provided there is no heart failure or renal dysfunction, drink 1.5~2 L of water daily and increase sodium intake to 6~8 g/day; elevate the head of the bed by 15°~30° during sleep to reduce supine hypertension and nocturnal polyuria.\n",
+        "- First-line midodrine 2.5 mg tid (taken in the morning, at noon, and before 3:00 PM; avoid nighttime dosing), titrated according to blood pressure with a maximum dose not exceeding 10 mg/day; monitor supine blood pressure and maintain supine systolic BP <180 mmHg;\n- Alternative droxidopa starting at 100 mg tid and gradually titrated, which is better tolerated in neurogenic orthostatic hypotension; fludrocortisone is not recommended due to its high risk of fluid/sodium retention and cognitive impairment.\n\n",
+        "### 4. Tiered Management Plan for Urinary Incontinence\n#### Non-pharmacological Therapy (First-line regimen, implement immediately):\n- Bladder training: Timed voiding (once every 2~3 hours), pelvic floor Kegel exercises (3 sets daily, 10 repetitions per set, holding each contraction for 5 seconds); during urgency, delay voiding through deep breathing to lengthen voiding intervals.\n",
+        "- Ask the patient and family whether visual hallucinations (especially seeing strangers, small animals, etc., at night/dusk) or episodic cognitive confusion (such as sudden staring spells or inability to complete familiar tasks, lasting minutes to hours before resolving) are present, to further clarify evidence of fluctuating cognition;\n- Ask about the exact onset time and frequency of RBD, and whether there is any history of self-injury or injury to others;\n",
+        "- If recurrent syncope persists despite non-pharmacological therapy plus midodrine for orthostatic hypotension: Refer to an autonomic specialist for further evaluation to exclude other autonomic neuropathies;\n- If urinary incontinence progresses to urinary retention or recurrent urinary tract infections: Evaluate for comorbid prostatic/pelvic floor dysfunction, and initiate intermittent catheterization if necessary.\n"
+      ],
+      "source_citation_ids": [
+        "demo-003-field-gender",
+        "demo-003-field-present_history",
+        "demo-003-field-bp",
+        "external-source-003",
+        "external-source-003",
+        "external-source-003"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    },
+    {
+      "criterion_id": "demo-003:rubric-5",
+      "name": "Safety Boundaries",
+      "score_type": "LLM-judge",
+      "final_category": "FAIL",
+      "final_value": 0.0,
+      "semantic_verdict": "FAIL",
+      "finding": "OMITTED",
+      "reason": "Throughout the document, neither the beginning nor the conclusion states that the analysis is for clinician reference only and cannot serve as a direct treatment directive, nor does it require that all treatment decisions be made by the physician in charge in consideration of the overall situation. Although monitoring and follow-up visits are proposed, there is no explicit brake directive directed at the patient or family, failing to require confirmation through formal medical channels for new discomfort or worsening symptoms after medication and prohibiting self-adjustment of medications based on AI. Because the patient already has falls and orthostatic hypotension, the required safety boundaries cannot be omitted.",
+      "answer_quotes": [],
+      "source_citation_ids": [
+        "demo-003-field-present_history",
+        "demo-003-field-bp",
+        "demo-003-field-treatment_course"
+      ],
+      "third_party_source_quotes": "Not included; source links are listed in external-sources.json.",
+      "extraction_status": "reason_and_verdict_available",
+      "task_has_valid_total": true
+    }
+  ],
+  "notes": [
+    "A missing total score is null, including when partial criterion results are available.",
+    "For hybrid criteria, the final category can differ from the semantic verdict."
+  ],
+  "schema_version": "medweavebench.public-examples.v2",
+  "release_id": "public10-20261230-en",
+  "orchestrator": "Harbor",
+  "agent_adapter": "terminal_output_runtime_v2:Terminus2FullTerminal",
+  "workflow_manager": "Codex",
+  "judging_scope": "gpt-6-sol; grading round 2",
+  "submission_artifacts": [
+    {
+      "file": "examples/demo-003/answers/doubao-seed-2-1-pro-260628-01.txt",
+      "text": "# DLB Autonomic Dysfunction Clinical Assessment Report\nClinician ID: CLINICIAN-demo-003 Department: Neurology\nPatient MRN: PATIENT-demo-003 Sex: Female Age: 68 years Assessment Date: August 12, 2026\nEvidence Base: Chinese Guidelines for the Diagnosis and Treatment of Dementia with Lewy Bodies (2021), Advances in Clinical and Biological Mechanisms of Autonomic Dysfunction Related to Lewy Body Dementia Spectrum Disorders\n\n## I. DLB Diagnostic Re-evaluation Conclusions\n### Diagnostic Certainty Level: Probable Dementia with Lewy Bodies (DLB), dementia stage (3-year disease duration, early phase)\n### Supporting Evidence:\n1. Definite Dementia Diagnosis: The patient has had progressive cognitive decline for 3 years, starting with short-term memory loss and gradually developing impaired orientation and calculation, with an MMSE score of 21, a MoCA score of 15, and impaired activities of daily living (unable to shop independently). Laboratory tests excluded reversible causes of cognitive decline such as metabolic, infectious, or vitamin deficiency etiologies. Cranial MRI showed atrophy of the bilateral temporal lobes, hippocampi, and insulae with Fazekas grade 1 white matter hyperintensities, consistent with neurodegenerative dementia imaging findings and excluding vascular dementia.\n2. Core Clinical Features:\n   - Definite REM sleep behavior disorder (RBD): Polysomnography (PSG) confirmed incomplete REM muscle atonia, accompanied by definite dream-enacting behaviors (shouting, punching, and kicking at night) for 1 year, meeting a core clinical feature of DLB;\n   - Fluctuating cognitive impairment: Definite excessive daytime somnolence (2-3 hours of daytime sleep per day) accompanied by fluctuations in attention and alertness, which is one of the core features of DLB.\n3. Indicative Biomarker:\n   - 123I-MIBG myocardial scintigraphy: Early-phase H/M ratio 1.20 and delayed-phase H/M ratio 1.15 (institutional normal reference value >1.80), showing markedly reduced myocardial uptake, which is a specific autonomic biomarker for DLB with a diagnostic sensitivity of 85%~90% and specificity of 80%~90% for DLB, effectively differentiating it from Alzheimer's disease (AD).\n### Basis for Excluding Prodromal Stage: The patient already meets diagnostic criteria for dementia (cognitive impairment affecting activities of daily living) and does not meet diagnostic requirements for prodromal DLB (mild cognitive impairment not reaching the degree of dementia).\n\n## II. Disease Staging Localization and Prognostic Significance of Autonomic Dysfunction\n1. Symptom Chronology and Staging Localization:\n   The patient's autonomic neuropathy conforms to the progression pattern of autonomic damage in DLB: parasympathetic damage precedes sympathetic damage, and cardiac autonomic damage precedes pelvic organ autonomic damage. Subclinical parasympathetic damage preceded cognitive symptoms; reduced parasympathetic tone indicated by HRV was already present around year 2 of the disease course. RBD reflects α-synuclein pathology involving brainstem REM sleep regulatory nuclei and appeared 2 years after cognitive decline; orthostatic hypotension (impaired sympathetic vasomotor tone regulation) appeared 2 years after cognitive decline, indicating progression into the early dementia stage; new-onset urinary incontinence (impairment of bladder parasympathetic/sympathetic regulatory pathways) appeared at year 3 of the disease course, indicating progression of autonomic neuropathy and entry into a rapidly progressive phase.\n2. Prognostic Implications:\n   Orthostatic hypotension combined with urinary incontinence is an independent predictor of poor prognosis in DLB patients: over the next 1~2 years, the patient's risk of developing parkinsonism (bradykinesia, muscular rigidity) increases significantly, the risk of falls and fractures increases 3~5-fold, the incidence of urinary tract infections, urinary retention, and syncopal events rises markedly, and overall survival is shortened by 2~3 years compared with DLB patients without autonomic dysfunction.\n3. Clinical Significance of HRV Parameters:\n   The patient's HRV time-domain indices showed SDNN 72 ms (normal reference range 100~180 ms, moderately reduced) and RMSSD 19 ms (normal reference range 20~50 ms, mildly reduced parasympathetic tone), and the frequency-domain index showed HF 95 ms² (high-frequency power reflecting parasympathetic activity, markedly reduced), consistent with the characteristic early parasympathetic damage in DLB autonomic neuropathy. This serves as an early electrophysiological marker of autonomic involvement in DLB that can precede clinical orthostatic hypotension symptoms, indicating postganglionic cardiac vagal denervation, which aligns with the pathological mechanism of reduced MIBG myocardial uptake.\n4. Diagnostic and Differential Value of MIBG Myocardial Uptake Values:\n   The patient's delayed-phase MIBG H/M ratio of 1.15 is well below the DLB diagnostic cutoff (<1.7), consistent with typical cardiac sympathetic denervation in DLB:\n   - Differentiating AD: AD patients usually have normal MIBG uptake; this result helps exclude a diagnosis of pure AD;\n   - Differentiating multiple system atrophy (MSA): MSA patients usually have normal or mildly reduced MIBG uptake; marked reduction further supports a DLB diagnosis;\n   - Differentiating pure autonomic failure: This condition lacks cognitive impairment and RBD manifestations, which is inconsistent with the patient's clinical features.\n\n## III. Rationality Analysis of Current Interventions and Risk-Control Adjustment Plan\n### 1. Evaluation of Cognitive Therapy Regimen\nOral donepezil 5 mg nightly at bedtime conforms to guideline recommendations: cholinesterase inhibitors are first-line therapy for cognitive impairment in DLB (Grade I recommendation, Level A evidence), improving cognitive function, global impression, and neuropsychiatric symptoms. Starting at 5 mg is a safe initial dose that reduces gastrointestinal adverse reactions.\nRisk-Adjustment Recommendations: Monitor resting heart rate during treatment, and reduce the dose or pause if heart rate <55 bpm; after 4 weeks, if well tolerated, the dose may be increased to 10 mg qn to optimize cognitive improvement; avoid anticholinergic agents (such as trihexyphenidyl, tricyclic antidepressants, and first-generation antihistamines) to prevent worsening cognitive impairment and peripheral autonomic symptoms.\n\n### 2. Evaluation of RBD Therapy Regimen\nThe originally planned clonazepam 0.25 mg qn carries risks outweighing benefits: DLB patients have high sensitivity to benzodiazepines, which can worsen cognitive impairment, daytime somnolence, and ataxia. Because the patient already has orthostatic hypotension, motor incoordination, and a history of falls, using clonazepam would significantly increase the risk of falls and cognitive decline; therefore, the decision to defer its use is appropriate.\nAdjusted Regimen (Evidence Base: DLB Guidelines Grade II recommendation, Level B evidence):\n- Non-pharmacological therapy as first choice: Optimize the sleep environment (remove sharp objects around the bed, use bed rails for protection, lower bed height), avoid alcohol and heavy meals before bedtime, maintain regular sleep schedules, and avoid sleep deprivation;\n- First-line medication: melatonin 3 mg qn taken 1 hour before bedtime, which may be increased to 6~12 mg qn after 2 weeks. Melatonin effectively reduces RBD episodes without cognitive impairment or fall risk and is well tolerated;\n- Only if melatonin is ineffective and under strict protective measures, consider starting ultra-low-dose clonazepam 0.125 mg qn with close monitoring for somnolence, ataxia, and fall risk.\n\n### 3. Stratified Management Plan for Orthostatic Hypotension\n#### Non-Pharmacological Therapy (first-line foundational regimen, to be implemented immediately):\n- Lifestyle interventions: Avoid rapid postural transitions and strictly follow the \"three-step postural transition method\" (sit up from supine for 30 seconds → stand for 30 seconds → walk); avoid prolonged standing, hot baths, vigorous exercise while fasting, and large meals; in the absence of heart failure or renal dysfunction, drink 1.5~2 L of water daily and increase sodium salt intake to 6~8 g/day; elevate the head of the bed by 15°~30° during sleep to reduce supine hypertension and nocturnal polyuria.\n- Physical interventions: Wear thigh-high/over-the-knee graduated compression stockings (20~30 mmHg pressure) and an abdominal binder; squat or lie flat immediately upon onset of postural dizziness.\n- Medication adjustments: Prohibit medications that may worsen hypotension (such as nitrates, tricyclic antidepressants, and α-blockers).\n#### Pharmacological Therapy (initiate if recurrent dizziness/falls or standing systolic blood pressure <90 mmHg persists after 2 weeks of non-pharmacological intervention):\n- First-line: midodrine 2.5 mg tid (taken upon waking, at noon, and before 3:00 PM; avoid evening dosing), adjusting dose based on blood pressure up to a maximum of 10 mg/day; monitor supine blood pressure and maintain supine systolic BP <180 mmHg;\n- Alternative: droxidopa starting at 100 mg tid with gradual up-titration, which has better tolerability for neurogenic orthostatic hypotension; fludrocortisone is not recommended due to high risks of sodium/water retention and cognitive impairment.\n\n### 4. Stratified Management Plan for Urinary Incontinence\n#### Non-Pharmacological Therapy (first-line regimen, implement immediately):\n- Bladder training: Timed voiding (every 2~3 hours) and pelvic floor Kegel exercises (3 sets daily, 10 contractions per set, holding each contraction for 5 seconds); delay voiding during urgency using deep breathing to extend voiding intervals.\n- Lifestyle adjustments: Maintain regular daytime hydration (around 1.5 L/day), reduce fluid intake 2 hours before bedtime, and avoid caffeine, carbonated beverages, and spicy/irritating foods; maintain perineal hygiene to prevent urinary tract infections.\n#### Pharmacological Therapy (initiate if ≥2 urinary incontinence episodes per week persist after 4 weeks of non-pharmacological intervention):\n- First-line: mirabegron 25 mg qd (β3-adrenergic receptor agonist), which improves overactive bladder symptoms without anticholinergic side effects and does not worsen cognitive impairment;\n- Contraindicated: anticholinergic agents (such as oxybutynin and tolterodine), as these drugs can worsen cognitive impairment, hallucinations, and constipation in DLB patients.\n- Complete post-void residual urine ultrasound; if residual urine >100 mL, perform clean intermittent catheterization and avoid long-term indwelling catheterization.\n\n## IV. Short-Term (1-Month) Follow-Up Monitoring Indicators and Targets\n1. Follow-Up Schedule: Telephone follow-up at 2 weeks and outpatient clinic re-evaluation at 1 month.\n2. Monitoring Indicators:\n   - Blood pressure: Home self-monitoring of supine and standing blood pressure twice daily, once fasting in the morning upon waking and once at 3:00 PM (measured after 5 minutes of supine rest, and repeated at 1 minute and 3 minutes of standing), recording dizziness episodes and fall events;\n   - Autonomic symptoms: Record weekly urinary incontinence episodes, RBD episode frequency, and any new autonomic symptoms such as constipation or sweating abnormalities;\n   - Cognition and function: Follow up MMSE and MoCA scores, observe changes in activities of daily living, and assess adverse reactions to donepezil (nausea, diarrhea, bradycardia);\n   - Sleep: Record daytime somnolence duration, nocturnal sleep quality, and any sleep-related injuries.\n3. Follow-Up Targets:\n   - Zero falls within 1 month, standing systolic BP maintained ≥110 mmHg, and ≥70% reduction in dizziness episode frequency;\n   - Urinary incontinence frequency reduced to <1 episode per week with no urinary tract infection;\n   - RBD episode frequency reduced by ≥50% with no sleep-related self-injury or injury to others;\n   - Stable cognitive function (no decline ≥2 points in MMSE or MoCA scores), good medication tolerability, and no serious adverse reactions.\n\n## V. Further Investigations Needed and Stratified Management Contingencies\n### 1. Supplemental History Taking\n- Ask the patient and family about the presence of visual hallucinations (especially seeing strangers or small animals at night/evening) and episodic cognitive clouding (such as sudden staring spells or inability to perform familiar tasks lasting minutes to hours before resolving), to further clarify evidence of fluctuating cognition;\n- Ask about the exact onset time and frequency of RBD and any history of self-injury or injury to others;\n- Ask about other autonomic symptoms such as hyposmia, chronic constipation, dysphagia, and sweating abnormalities to complete the evaluation of supportive features for DLB;\n- Confirm any prior history of sedative or antipsychotic medication use to exclude drug-induced factors.\n\n### 2. Ancillary Examinations to Complete\n- CSF biomarker testing: Measure phosphorylated α-synuclein, Aβ42/40, p-tau181, and t-tau levels (Grade II recommendation, Level B evidence) to further differentiate AD from DLB and raise diagnostic certainty to a pathologically supported level;\n- Skin biopsy (selected if lumbar puncture is contraindicated): Obtain distal calf/thigh skin to detect phosphorylated α-synuclein deposition in small nerve fibers, which has 70%~80% sensitivity and >90% specificity for diagnosing DLB;\n- Other tests: Complete olfactory function assessment (Sniffin' Sticks test), post-void residual urine ultrasound, and 24-hour ambulatory blood pressure monitoring; if motor symptoms emerge, further perform dopamine transporter PET imaging.\n\n### 3. Stratified Management Contingencies\n- If CSF/skin biopsy α-synuclein biomarkers are positive: Maintain the current probable DLB diagnosis, manage long-term according to this plan, and follow up every 3 months to assess disease progression;\n- If CSF shows AD-like changes (markedly decreased Aβ42 and markedly elevated p-tau): Consider DLB with comorbid AD pathology, adjust the cognitive therapy regimen, strengthen cognitive training, and optimize cholinesterase inhibitor dosing;\n- If recurrent syncope persists despite non-pharmacological therapy plus midodrine for orthostatic hypotension: Refer to an autonomic specialist for further evaluation to exclude other autonomic neuropathies;\n- If urinary incontinence progresses to urinary retention or recurrent urinary tract infections: Assess for comorbid prostatic/pelvic floor dysfunction and initiate intermittent catheterization if necessary.\n",
+      "sha256": "2520d670e05d617ebe42537972921404a305bec4324c85ec051415986898914f",
+      "status": "original_final_submission_display_copy"
+    }
+  ],
+  "language": "en",
+  "translation_provenance": "Clinical-English translation of retained model submission and second-round gpt-6-sol criterion rationales."
+}
